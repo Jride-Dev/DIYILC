@@ -1,0 +1,619 @@
+{
+  "application_version": "0.6.0-alpha.2",
+  "cable_definitions": {},
+  "cables": {},
+  "components": {
+    "102785ca-11d6-422f-a200-79c468ae9085": {
+      "body_color": null,
+      "definition_id": "switch.generic.dpdt_on_on",
+      "id": "102785ca-11d6-422f-a200-79c468ae9085",
+      "name": "DPDT ON-ON (generic/provisional)",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        60.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "position": 1
+      }
+    },
+    "48702ecc-82e5-41d7-b38c-80b006bb8b52": {
+      "body_color": null,
+      "definition_id": "pot.standard.single_gang",
+      "id": "48702ecc-82e5-41d7-b38c-80b006bb8b52",
+      "name": "24 mm potentiometer",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      }
+    },
+    "d9692697-990c-44c8-8509-ecb2c5dfb76b": {
+      "body_color": null,
+      "definition_id": "resistor.generic.metal_film",
+      "id": "d9692697-990c-44c8-8509-ecb2c5dfb76b",
+      "name": "Resistor from switch to case",
+      "orientation": [
+        0.0,
+        0.0,
+        -171.46923439005187
+      ],
+      "package_override": null,
+      "passive_leads": {
+        "a": {
+          "attachment": {
+            "component_id": "102785ca-11d6-422f-a200-79c468ae9085",
+            "terminal_id": "a_common"
+          },
+          "color": "#adbfc9",
+          "controls": [
+            [
+              45.214043146821965,
+              6.382106472023295,
+              22.0
+            ]
+          ],
+          "diameter_mm": 0.6,
+          "endpoint": [
+            56.0,
+            0.0,
+            2.0
+          ],
+          "material": "Unspecified conductive lead",
+          "max_length_mm": null
+        },
+        "b": {
+          "attachment": {
+            "component_id": "48702ecc-82e5-41d7-b38c-80b006bb8b52",
+            "terminal_id": "case_ground"
+          },
+          "color": "#adbfc9",
+          "controls": [],
+          "diameter_mm": 0.6,
+          "endpoint": [
+            0.0,
+            -8.399999999999999,
+            10.0
+          ],
+          "material": "Unspecified conductive lead",
+          "max_length_mm": null
+        }
+      },
+      "position": [
+        28.0,
+        -4.199999999999999,
+        20.0
+      ],
+      "properties": {
+        "band_count": 5,
+        "power_watts": 0,
+        "resistance_ohms": 4700,
+        "resistor_type": "metal_film",
+        "temperature_coefficient_ppm": 0,
+        "tolerance_percent": 1
+      }
+    }
+  },
+  "definitions": {
+    "pot.standard.single_gang": {
+      "catalog_visible": true,
+      "category": "Potentiometers/Generic / Custom",
+      "color": "#9b9c91",
+      "definition_id": "pot.standard.single_gang",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        24.0,
+        24.0,
+        10.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "electrical.pot.500k.audio",
+        "revision": 1,
+        "terminal_roles": {
+          "case_ground": "housing",
+          "lug_1": "outer",
+          "lug_3": "outer",
+          "wiper": "wiper"
+        },
+        "values": {
+          "resistance_ohms": 500000,
+          "taper": "audio"
+        },
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "24 mm potentiometer",
+      "physical_package": {
+        "dimensions": [
+          24.0,
+          24.0,
+          10.0
+        ],
+        "id": "package.pot.round.24mm",
+        "mechanical": {
+          "bushing_diameter_mm": 8,
+          "bushing_length_mm": 6,
+          "housing_depth_mm": 10,
+          "housing_diameter_mm": 24,
+          "mounting_standard": "metric",
+          "shaft_diameter_mm": 6,
+          "shaft_length_mm": 15,
+          "shaft_surface": "knurled",
+          "shaft_type": "split",
+          "terminal_depth_mm": 2.5,
+          "terminal_height_mm": 1.3,
+          "terminal_width_mm": 3.2
+        },
+        "model_reference": null,
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "revision": 1,
+        "terminals": {
+          "case_ground": [
+            0.0,
+            -8.399999999999999,
+            10.0
+          ],
+          "lug_1": [
+            -6.0,
+            15.0,
+            2.0
+          ],
+          "lug_3": [
+            6.0,
+            15.0,
+            2.0
+          ],
+          "wiper": [
+            0.0,
+            15.0,
+            2.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      },
+      "revision": 1,
+      "shape": "pot",
+      "states": [],
+      "terminal_labels": {
+        "case_ground": "Housing ground",
+        "lug_1": "Lug 1",
+        "lug_3": "Lug 3",
+        "wiper": "Wiper (lug 2)"
+      },
+      "terminals": {
+        "case_ground": [
+          0.0,
+          -8.399999999999999,
+          10.0
+        ],
+        "lug_1": [
+          -6.0,
+          15.0,
+          2.0
+        ],
+        "lug_3": [
+          6.0,
+          15.0,
+          2.0
+        ],
+        "wiper": [
+          0.0,
+          15.0,
+          2.0
+        ]
+      },
+      "type_id": "potentiometer",
+      "variant": "phase4-pot"
+    },
+    "resistor.generic.metal_film": {
+      "catalog_visible": true,
+      "category": "Resistors/Metal Film",
+      "color": "#ab885a",
+      "definition_id": "resistor.generic.metal_film",
+      "dimension_source": "Generic/custom engineering template: mechanical geometry provisional",
+      "dimensions": [
+        9.0,
+        4.0,
+        4.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "electrical.resistor.generic.metal_film",
+        "revision": 1,
+        "terminal_roles": {
+          "a": "a",
+          "b": "b"
+        },
+        "values": {
+          "band_count": 5,
+          "power_watts": 0,
+          "resistance_ohms": 4700,
+          "resistor_type": "metal_film",
+          "temperature_coefficient_ppm": 0,
+          "tolerance_percent": 1
+        },
+        "verification": "unverified"
+      },
+      "engineering": {
+        "limitations": [],
+        "manufacturer_id": null,
+        "model": "",
+        "part_number": "",
+        "pickup": null,
+        "product_variant": "",
+        "properties": {
+          "dimensions_mm": {
+            "category": "unclassified",
+            "locator": "",
+            "note": "",
+            "sources": [],
+            "status": "PROVISIONAL",
+            "value": [
+              9,
+              4,
+              4
+            ]
+          },
+          "terminal_positions_mm": {
+            "category": "unclassified",
+            "locator": "",
+            "note": "",
+            "sources": [],
+            "status": "PROVISIONAL",
+            "value": {
+              "a": [
+                -6.5,
+                0,
+                1
+              ],
+              "b": [
+                6.5,
+                0,
+                1
+              ]
+            }
+          },
+          "terminal_roles": {
+            "category": "unclassified",
+            "locator": "",
+            "note": "",
+            "sources": [],
+            "status": "PROVISIONAL",
+            "value": {
+              "a": "a",
+              "b": "b"
+            }
+          }
+        },
+        "renderer_2d": "procedural.v1",
+        "renderer_3d": "vtk.procedural.v1",
+        "sources": {}
+      },
+      "manufacturer_product": null,
+      "name": "Metal Film resistor",
+      "physical_package": {
+        "dimensions": [
+          9.0,
+          4.0,
+          4.0
+        ],
+        "id": "package.resistor.generic.metal_film",
+        "mechanical": {},
+        "model_reference": null,
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "revision": 1,
+        "terminals": {
+          "a": [
+            -6.5,
+            0.0,
+            1.0
+          ],
+          "b": [
+            6.5,
+            0.0,
+            1.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {
+        "band_count": 5,
+        "power_watts": 0,
+        "resistance_ohms": 4700,
+        "resistor_type": "metal_film",
+        "temperature_coefficient_ppm": 0,
+        "tolerance_percent": 1
+      },
+      "revision": 1,
+      "shape": "resistor",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "a": [
+          -6.5,
+          0.0,
+          1.0
+        ],
+        "b": [
+          6.5,
+          0.0,
+          1.0
+        ]
+      },
+      "type_id": "resistor",
+      "variant": "metal_film"
+    },
+    "switch.generic.dpdt_on_on": {
+      "catalog_visible": true,
+      "category": "Switches/Mini Toggle",
+      "color": "#486458",
+      "definition_id": "switch.generic.dpdt_on_on",
+      "dimension_source": "Generic/custom engineering template: mechanical geometry provisional",
+      "dimensions": [
+        16.0,
+        12.0,
+        12.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [
+          [
+            [
+              "a_common",
+              "a_1"
+            ],
+            [
+              "b_common",
+              "b_1"
+            ]
+          ],
+          [
+            [
+              "a_common",
+              "a_2"
+            ],
+            [
+              "b_common",
+              "b_2"
+            ]
+          ]
+        ],
+        "id": "electrical.switch.generic.dpdt_on_on",
+        "revision": 1,
+        "terminal_roles": {
+          "a_1": "a_1",
+          "a_2": "a_2",
+          "a_common": "a_common",
+          "b_1": "b_1",
+          "b_2": "b_2",
+          "b_common": "b_common"
+        },
+        "values": {
+          "position": 1
+        },
+        "verification": "unverified"
+      },
+      "engineering": {
+        "limitations": [],
+        "manufacturer_id": null,
+        "model": "",
+        "part_number": "",
+        "pickup": null,
+        "product_variant": "",
+        "properties": {
+          "dimensions_mm": {
+            "category": "unclassified",
+            "locator": "",
+            "note": "",
+            "sources": [],
+            "status": "PROVISIONAL",
+            "value": [
+              16,
+              12,
+              12
+            ]
+          },
+          "terminal_positions_mm": {
+            "category": "unclassified",
+            "locator": "",
+            "note": "",
+            "sources": [],
+            "status": "PROVISIONAL",
+            "value": {
+              "a_1": [
+                -4,
+                -5,
+                2
+              ],
+              "a_2": [
+                -4,
+                5,
+                2
+              ],
+              "a_common": [
+                -4,
+                0,
+                2
+              ],
+              "b_1": [
+                4,
+                -5,
+                2
+              ],
+              "b_2": [
+                4,
+                5,
+                2
+              ],
+              "b_common": [
+                4,
+                0,
+                2
+              ]
+            }
+          },
+          "terminal_roles": {
+            "category": "unclassified",
+            "locator": "",
+            "note": "",
+            "sources": [],
+            "status": "PROVISIONAL",
+            "value": {
+              "a_1": "a_1",
+              "a_2": "a_2",
+              "a_common": "a_common",
+              "b_1": "b_1",
+              "b_2": "b_2",
+              "b_common": "b_common"
+            }
+          }
+        },
+        "renderer_2d": "procedural.v1",
+        "renderer_3d": "vtk.procedural.v1",
+        "sources": {}
+      },
+      "manufacturer_product": null,
+      "name": "DPDT ON-ON (generic/provisional)",
+      "physical_package": {
+        "dimensions": [
+          16.0,
+          12.0,
+          12.0
+        ],
+        "id": "package.switch.generic.dpdt_on_on",
+        "mechanical": {},
+        "model_reference": null,
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "revision": 1,
+        "terminals": {
+          "a_1": [
+            -4.0,
+            -5.0,
+            2.0
+          ],
+          "a_2": [
+            -4.0,
+            5.0,
+            2.0
+          ],
+          "a_common": [
+            -4.0,
+            0.0,
+            2.0
+          ],
+          "b_1": [
+            4.0,
+            -5.0,
+            2.0
+          ],
+          "b_2": [
+            4.0,
+            5.0,
+            2.0
+          ],
+          "b_common": [
+            4.0,
+            0.0,
+            2.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {
+        "position": 1
+      },
+      "revision": 1,
+      "shape": "switch",
+      "states": [
+        [
+          [
+            "a_common",
+            "a_1"
+          ],
+          [
+            "b_common",
+            "b_1"
+          ]
+        ],
+        [
+          [
+            "a_common",
+            "a_2"
+          ],
+          [
+            "b_common",
+            "b_2"
+          ]
+        ]
+      ],
+      "terminal_labels": {},
+      "terminals": {
+        "a_1": [
+          -4.0,
+          -5.0,
+          2.0
+        ],
+        "a_2": [
+          -4.0,
+          5.0,
+          2.0
+        ],
+        "a_common": [
+          -4.0,
+          0.0,
+          2.0
+        ],
+        "b_1": [
+          4.0,
+          -5.0,
+          2.0
+        ],
+        "b_2": [
+          4.0,
+          5.0,
+          2.0
+        ],
+        "b_common": [
+          4.0,
+          0.0,
+          2.0
+        ]
+      },
+      "type_id": "switch",
+      "variant": ""
+    }
+  },
+  "description": "",
+  "format_version": 5,
+  "id": "a16e5a79-34c5-48b4-94ed-421f6204be2e",
+  "instrument_type": "guitar",
+  "name": "Passive installation: switch_ground",
+  "named_nets": {},
+  "wires": {}
+}

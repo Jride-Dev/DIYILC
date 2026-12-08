@@ -8,7 +8,7 @@ This is an **intent**, not a promise of shipped capabilities.
 - Save/load stability, project preservation and diagnostics.
 - Real-world usability testing of click-to-place, terminal selection, cables and wiring.
 - Bug triage, documentation and tester onboarding.
-- First official tagged GitHub pre-release and downloadable installer.
+- Maintain official prereleases with audited source and verified installer checksums.
 
 ## Next: recognition quality
 

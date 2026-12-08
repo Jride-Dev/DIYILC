@@ -1,0 +1,12 @@
+.venv/
+build/
+dist/
+release/*.exe
+release/*.candidate
+__pycache__/
+.pytest_cache/
+*.egg-info/
+*.spec
+
+# FreeCAD automatic backups; original FCStd sources are tracked.
+assets/source/*.FCBak

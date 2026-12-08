@@ -1,0 +1,578 @@
+{
+  "review_date": "2026-12-04",
+  "scope": "Property-level evidence only; photographs are appearance references, never dimensional evidence. Original CAD only; external images are linked, not redistributed.",
+  "access_limits": [
+    "Alpha direct PDF TLS failed; family reference only, no exact suffix",
+    "Switchcraft direct download failed; indexed fields only; restricted drawing not redistributed",
+    "Vintage indexed advertisement only; no exact identity or dimensions"
+  ],
+  "components": [
+    {
+      "id": "potentiometer.bourns_pdb241_gtr02",
+      "name": "Bourns PDB241-GTR02-504A2 / short plain shaft",
+      "base": "pot.standard.single_gang",
+      "body_dimensions_mm": [
+        24,
+        24,
+        11.5
+      ],
+      "terminals": {
+        "lug_1": [
+          -6.7,
+          16,
+          1.5
+        ],
+        "wiper": [
+          0,
+          16,
+          1.5
+        ],
+        "lug_3": [
+          6.7,
+          16,
+          1.5
+        ],
+        "case_ground": [
+          0,
+          -8,
+          0.5
+        ]
+      },
+      "source_url": "https://www.bourns.com/docs/Product-Datasheets/PDB241-GTR.pdf",
+      "verified_dimensions": {
+        "body_diameter_mm": 24,
+        "body_depth_mm": 11.5,
+        "bushing_length_mm": 9.5,
+        "shaft_length_from_mount_mm": 19,
+        "shaft_diameter_mm": 6.35,
+        "lug_pitch_mm": 6.7,
+        "lug_eyelet_diameter_mm": 2
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "manufacturer": "Bourns",
+      "part_number": "PDB241-GTR02-504A2",
+      "values": {
+        "resistance_ohms": 500000,
+        "taper": "audio",
+        "tolerance_percent": 20
+      },
+      "shaft": "plain",
+      "bushing": 9.5,
+      "shaft_total": 19,
+      "shaft_diameter": 6.35,
+      "definition_id": "production82.potentiometer.bourns_pdb241_gtr02",
+      "marking_style": "none"
+    },
+    {
+      "id": "potentiometer.cts_450g_split",
+      "name": "CTS 450GT24K504B4S / split 24-tooth shaft",
+      "base": "potentiometer.cts.450gt24k504b4s",
+      "body_dimensions_mm": [
+        23.8,
+        23.8,
+        11.3
+      ],
+      "terminals": {
+        "lug_1": [
+          -6.8,
+          19,
+          1
+        ],
+        "wiper": [
+          0,
+          19,
+          1
+        ],
+        "lug_3": [
+          6.8,
+          19,
+          1
+        ],
+        "case_ground": [
+          0,
+          -8,
+          0.5
+        ]
+      },
+      "source_url": "https://www.ctscorp.com/Files/DataSheets/Potentiometers/Potentiometer-450G-datasheet.pdf",
+      "verified_dimensions": {
+        "body_diameter_mm": 23.8,
+        "body_depth_mm": 11.3,
+        "shaft_length_from_mount_mm": 12.7,
+        "shaft_diameter_mm": 6,
+        "bushing_length_mm": 6.35
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "manufacturer": "CTS",
+      "part_number": "450GT24K504B4S",
+      "shaft": "split",
+      "bushing": 6.35,
+      "shaft_total": 12.7,
+      "shaft_diameter": 6,
+      "definition_id": "production82.potentiometer.cts_450g_split",
+      "marking_style": "none"
+    },
+    {
+      "id": "potentiometer.alpha16_style",
+      "name": "Generic Alpha RV16AF-10-style mini / provisional",
+      "base": "pot.standard.single_gang",
+      "body_dimensions_mm": [
+        16,
+        16,
+        7
+      ],
+      "terminals": {
+        "lug_1": [
+          -5,
+          11.5,
+          1
+        ],
+        "wiper": [
+          0,
+          11.5,
+          1
+        ],
+        "lug_3": [
+          5,
+          11.5,
+          1
+        ],
+        "case_ground": [
+          0,
+          -5,
+          0.4
+        ]
+      },
+      "source_url": "https://www.taiwanalpha.com/downloads?id=95&target=products",
+      "verified_dimensions": {
+        "nominal_housing_mm": 16
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "shaft": "mini_split",
+      "bushing": 6,
+      "shaft_total": 15,
+      "shaft_diameter": 6,
+      "provisional_variant": "RV16AF-10 family referenced; suffix and small geometry unverified",
+      "definition_id": "production82.potentiometer.alpha16_style",
+      "marking_style": "none"
+    },
+    {
+      "id": "capacitor.cde225p_223_400",
+      "name": "CDE 225P22394XA3 / 22 nF 400 V",
+      "base": "capacitor.generic.polyester_film",
+      "body_dimensions_mm": [
+        20.3,
+        7.9,
+        14.7
+      ],
+      "terminals": {
+        "a": [
+          -7.8,
+          0,
+          -4
+        ],
+        "b": [
+          7.8,
+          0,
+          -4
+        ]
+      },
+      "source_url": "https://www.cde.com/resources/catalogs/225p.pdf",
+      "verified_dimensions": {
+        "body_length_max_mm": 20.3,
+        "body_thickness_max_mm": 7.9,
+        "body_height_max_mm": 14.7,
+        "lead_spacing_mm": 15.6,
+        "lead_diameter_mm": 0.6
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "manufacturer": "Cornell Dubilier",
+      "part_number": "225P22394XA3",
+      "values": {
+        "capacitance_farads": 2.2e-08,
+        "voltage_rating": 400,
+        "tolerance_percent": 10,
+        "dielectric": "polyester"
+      },
+      "marking_style": "cde225p",
+      "definition_id": "production82.capacitor.cde225p_223_400"
+    },
+    {
+      "id": "capacitor.disc75",
+      "name": "Generic dipped ceramic disc / 22 nF",
+      "base": "capacitor.generic.ceramic_disc",
+      "body_dimensions_mm": [
+        7.5,
+        2.6,
+        7.5
+      ],
+      "terminals": {
+        "a": [
+          -2.5,
+          0,
+          -3
+        ],
+        "b": [
+          2.5,
+          0,
+          -3
+        ]
+      },
+      "source_url": "https://www.vishay.com/en/product/28549/",
+      "verified_dimensions": {},
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "values": {
+        "capacitance_farads": 2.2e-08,
+        "tolerance_percent": 20,
+        "dielectric": "ceramic"
+      },
+      "marking_style": "disc",
+      "definition_id": "production82.capacitor.disc75"
+    },
+    {
+      "id": "capacitor.vintage_paper_tubular",
+      "name": "Generic vintage molded paper tubular / Telecap-style",
+      "base": "capacitor.generic.polyester_film",
+      "body_dimensions_mm": [
+        25,
+        8,
+        8
+      ],
+      "terminals": {
+        "a": [
+          -14,
+          0,
+          4
+        ],
+        "b": [
+          14,
+          0,
+          4
+        ]
+      },
+      "source_url": "https://www.worldradiohistory.com/Archive-Radio-Maintenance/50s/Radio-Maintenance-1950-05.pdf",
+      "verified_dimensions": {},
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "values": {
+        "capacitance_farads": 2.2e-08,
+        "tolerance_percent": 20,
+        "dielectric": "paper",
+        "voltage_rating": 0
+      },
+      "marking_style": "tubular",
+      "provisional_variant": "1950 Sprague Telecap paper/oil molded tubular construction referenced; no Sprague product identity, voltage or dimensions claimed",
+      "definition_id": "production82.capacitor.vintage_paper_tubular"
+    },
+    {
+      "id": "resistor.carbon_comp_half",
+      "name": "Generic carbon composition / half-watt-style",
+      "base": "resistor.generic.carbon_composition",
+      "body_dimensions_mm": [
+        9.5,
+        3.5,
+        3.5
+      ],
+      "terminals": {
+        "a": [
+          -6,
+          0,
+          1.75
+        ],
+        "b": [
+          6,
+          0,
+          1.75
+        ]
+      },
+      "source_url": "https://www.ohmite.com/CompositIOn/",
+      "verified_dimensions": {},
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "values": {
+        "resistance_ohms": 470000,
+        "tolerance_percent": 5
+      },
+      "marking_style": "bands",
+      "provisional_variant": "Generic construction and dimensions; half-watt-style is not a certified power rating",
+      "definition_id": "production82.resistor.carbon_comp_half"
+    },
+    {
+      "id": "resistor.mrs25",
+      "name": "Vishay MRS25 / 47 kOhm 1%",
+      "base": "resistor.generic.metal_film",
+      "body_dimensions_mm": [
+        6.5,
+        2.5,
+        2.5
+      ],
+      "terminals": {
+        "a": [
+          -4.5,
+          0,
+          1.25
+        ],
+        "b": [
+          4.5,
+          0,
+          1.25
+        ]
+      },
+      "source_url": "https://www.vishay.com/docs/28724/mrs16m25.pdf",
+      "verified_dimensions": {
+        "body_length_max_mm": 6.5,
+        "body_diameter_max_mm": 2.5,
+        "lead_diameter_mm": 0.6
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "manufacturer": "Vishay",
+      "part_number": "MRS25000C4702FCT00",
+      "values": {
+        "resistance_ohms": 47000,
+        "tolerance_percent": 1
+      },
+      "marking_style": "bands",
+      "definition_id": "production82.resistor.mrs25"
+    },
+    {
+      "id": "pickup.sh4_jb",
+      "name": "Seymour Duncan SH-4 JB / uncovered black, standard spacing",
+      "base": "pickup.seymour_duncan.sh4.bridge.4c.uncovered",
+      "body_dimensions_mm": [
+        68.453,
+        36.5252,
+        19.7104
+      ],
+      "terminals": {
+        "coil_a_start": [
+          -8,
+          25,
+          2
+        ],
+        "coil_a_finish": [
+          -4,
+          25,
+          2
+        ],
+        "coil_b_start": [
+          0,
+          25,
+          2
+        ],
+        "coil_b_finish": [
+          4,
+          25,
+          2
+        ],
+        "shield": [
+          8,
+          25,
+          2
+        ]
+      },
+      "source_url": "https://www.seymourduncan.com/wp-content/uploads/2019/08/HB-6-String-Uncovered-Short-Magnet-Short-Leg-Bottom-Plate.gif",
+      "verified_dimensions": {
+        "bobbin_length_mm": 66.64959999999999,
+        "baseplate_length_mm": 68.45299999999999,
+        "mount_hole_pitch_mm": 77.8002,
+        "width_mm": 36.5252,
+        "overall_height_mm": 19.7104
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification",
+        "Row centers use the explicit provisional 18 mm design spacing; unlabeled/tab-offset callouts are not treated as row-pitch evidence"
+      ],
+      "manufacturer": "Seymour Duncan",
+      "part_number": "SH-4",
+      "pickup_style": "screw_slug",
+      "photo_url": "https://www.seymourduncan.com/single-product/jb-model",
+      "definition_id": "production82.pickup.sh4_jb",
+      "marking_style": "none"
+    },
+    {
+      "id": "pickup.x2n_dp102",
+      "name": "DiMarzio DP102 X2N / black dual blade",
+      "base": "pickup.dimarzio.dp102",
+      "body_dimensions_mm": [
+        68.58,
+        38.1,
+        24.9428
+      ],
+      "terminals": {
+        "coil_a_start": [
+          -8,
+          25,
+          2
+        ],
+        "coil_a_finish": [
+          -4,
+          25,
+          2
+        ],
+        "coil_b_start": [
+          0,
+          25,
+          2
+        ],
+        "coil_b_finish": [
+          4,
+          25,
+          2
+        ],
+        "shield": [
+          8,
+          25,
+          2
+        ]
+      },
+      "source_url": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/diagrams/X2N_DAXdim_1.pdf",
+      "verified_dimensions": {
+        "baseplate_length_mm": 68.58,
+        "bobbin_length_mm": 66.92899999999999,
+        "width_mm": 38.099999999999994,
+        "blade_length_mm": 55.88,
+        "mount_hole_pitch_mm": 78.74,
+        "body_height_mm": 16.8402,
+        "overall_height_mm": 24.9428
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification",
+        "Row centers use the explicit provisional 18 mm design spacing; unlabeled/tab-offset callouts are not treated as row-pitch evidence"
+      ],
+      "manufacturer": "DiMarzio",
+      "part_number": "DP102",
+      "pickup_style": "dual_blade",
+      "photo_url": "https://www.dimarzio.com/pickups/high-power/x2n",
+      "definition_id": "production82.pickup.x2n_dp102",
+      "marking_style": "none"
+    },
+    {
+      "id": "switch.oak51993",
+      "name": "Oak Grigsby 51993 five-way / provisional small geometry",
+      "base": "switch.blade.5way.strat",
+      "body_dimensions_mm": [
+        47.625,
+        9.525,
+        30
+      ],
+      "terminals": {
+        "pole_a_common": [
+          -16.444620863753396,
+          0,
+          12.014647491800797
+        ],
+        "pole_a_throw_1": [
+          -13.405777754582115,
+          0,
+          6.751216830485562
+        ],
+        "pole_a_throw_2": [
+          -8.750000000000007,
+          0,
+          2.8445554337723262
+        ],
+        "pole_a_throw_3": [
+          -3.038843109171281,
+          0,
+          0.7658643222863581
+        ],
+        "pole_b_throw_3": [
+          3.0388431091712746,
+          0,
+          0.7658643222863581
+        ],
+        "pole_b_throw_2": [
+          8.750000000000002,
+          0,
+          2.8445554337723244
+        ],
+        "pole_b_throw_1": [
+          13.405777754582111,
+          0,
+          6.751216830485557
+        ],
+        "pole_b_common": [
+          16.444620863753396,
+          0,
+          12.0146474918008
+        ]
+      },
+      "source_url": "https://www.electro-nc.com/sites/electro-nc/files/catalogoak.pdf",
+      "verified_dimensions": {
+        "frame_length_mm": 47.625,
+        "mount_hole_pitch_mm": 41.275,
+        "frame_width_mm": 9.524999999999999,
+        "lever_length_mm": 15.875,
+        "lever_thickness_mm": 1.27,
+        "detent_angle_degrees": 15
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "manufacturer": "Oak Grigsby",
+      "part_number": "51993",
+      "lug_coordinate_status": "PROVISIONAL; functional pole IDs/contact matrix retained, precise angular clip positions require product drawing",
+      "definition_id": "production82.switch.oak51993",
+      "marking_style": "none"
+    },
+    {
+      "id": "jack.switchcraft11_style",
+      "name": "Generic Switchcraft 11-style open TS / provisional details",
+      "base": "output_jack.switchcraft.11",
+      "body_dimensions_mm": [
+        25.78,
+        14.3,
+        25.4
+      ],
+      "terminals": {
+        "tip": [
+          -10,
+          7,
+          3
+        ],
+        "sleeve": [
+          7,
+          7,
+          3
+        ]
+      },
+      "source_url": "https://www.switchcraft.com/assets/1/24/11_cd.pdf",
+      "verified_dimensions": {
+        "bushing_thread": "3/8-32 UNEF",
+        "maximum_width_mm": 14.3
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "provisional_variant": "Switchcraft 11 reference; spring profile and solder coordinates unverified, no exact-replica claim",
+      "definition_id": "production82.jack.switchcraft11_style",
+      "marking_style": "none"
+    }
+  ]
+}

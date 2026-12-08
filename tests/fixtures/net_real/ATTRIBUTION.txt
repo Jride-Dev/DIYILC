@@ -1,0 +1,8 @@
+Real-world raster recognition evaluation documents. See manifest.json for per-file authors, original URLs, revisions and SHA256 hashes.
+
+Triode: Chetvorno, CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+NPN: Omegatron; optimization D. Ilyin, CC0 1.0, same URL.
+Les Paul Twenty-Dual: Peter Weber, author of the wiring concept and artwork. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ . Original artwork unchanged. This concerns the artwork; no commercial rights to the underlying wiring scheme are asserted.
+Bass preamp: Arnaud Ferraris, CERN OHL 1.2; original source and licence retained. Rendering to PNG is the only change.
+Anthracite fuzz: Copyright 2026 Hayata Yamamoto (Yamamoto Circuit Design), CERN-OHL-S-2.0. Original source, licensing declarations and licence retained. Rendering to PNG is the only change.
+Independent annotations describe source connectivity only; they do not certify circuit operation or construction safety.

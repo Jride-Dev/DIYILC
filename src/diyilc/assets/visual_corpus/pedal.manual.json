@@ -1,0 +1,418 @@
+{
+  "components": [
+    {
+      "reference": "B1",
+      "kind": "battery",
+      "value": "9V",
+      "functions": {
+        "1": "positive",
+        "2": "negative"
+      },
+      "package": "generic851.battery_9v",
+      "pin_map": {
+        "1": "+",
+        "2": "-"
+      },
+      "bounds": [
+        60,
+        45,
+        130,
+        130
+      ],
+      "pins": {
+        "1": [
+          73,
+          122
+        ],
+        "2": [
+          177,
+          122
+        ]
+      },
+      "page": 0
+    },
+    {
+      "reference": "J1",
+      "kind": "mono_jack",
+      "value": "Input",
+      "functions": {
+        "1": "tip",
+        "2": "sleeve"
+      },
+      "package": "jack-ts",
+      "pin_map": {
+        "1": "tip",
+        "2": "sleeve"
+      },
+      "bounds": [
+        305,
+        45,
+        130,
+        130
+      ],
+      "pins": {
+        "1": [
+          318,
+          122
+        ],
+        "2": [
+          422,
+          122
+        ]
+      },
+      "page": 0
+    },
+    {
+      "reference": "J2",
+      "kind": "mono_jack",
+      "value": "Output",
+      "functions": {
+        "1": "tip",
+        "2": "sleeve"
+      },
+      "package": "jack-ts",
+      "pin_map": {
+        "1": "tip",
+        "2": "sleeve"
+      },
+      "bounds": [
+        550,
+        45,
+        130,
+        130
+      ],
+      "pins": {
+        "1": [
+          563,
+          122
+        ],
+        "2": [
+          667,
+          122
+        ]
+      },
+      "page": 0
+    },
+    {
+      "reference": "C1",
+      "kind": "capacitor",
+      "value": "100nF",
+      "functions": {
+        "1": "unknown",
+        "2": "unknown"
+      },
+      "package": "cap-47",
+      "pin_map": {
+        "1": "a",
+        "2": "b"
+      },
+      "bounds": [
+        795,
+        45,
+        130,
+        130
+      ],
+      "pins": {
+        "1": [
+          808,
+          122
+        ],
+        "2": [
+          912,
+          122
+        ]
+      },
+      "page": 0
+    },
+    {
+      "reference": "R1",
+      "kind": "resistor",
+      "value": "4k7",
+      "functions": {
+        "1": "unknown",
+        "2": "unknown"
+      },
+      "package": "res-4700",
+      "pin_map": {
+        "1": "a",
+        "2": "b"
+      },
+      "bounds": [
+        60,
+        335,
+        130,
+        130
+      ],
+      "pins": {
+        "1": [
+          73,
+          412
+        ],
+        "2": [
+          177,
+          412
+        ]
+      },
+      "page": 0
+    },
+    {
+      "reference": "Q1",
+      "kind": "npn",
+      "value": "2N3904",
+      "functions": {
+        "11": "base",
+        "22": "collector",
+        "33": "emitter"
+      },
+      "package": "generic851.to92",
+      "pin_map": {
+        "11": "1",
+        "22": "2",
+        "33": "3"
+      },
+      "bounds": [
+        305,
+        335,
+        130,
+        130
+      ],
+      "pins": {
+        "11": [
+          318,
+          412
+        ],
+        "22": [
+          422,
+          412
+        ],
+        "33": [
+          318,
+          428
+        ]
+      },
+      "page": 0
+    },
+    {
+      "reference": "RV1",
+      "kind": "potentiometer",
+      "value": "100k",
+      "functions": {
+        "1": "lug_1",
+        "2": "wiper",
+        "3": "lug_3"
+      },
+      "package": "",
+      "pin_map": {},
+      "bounds": [
+        550,
+        335,
+        130,
+        130
+      ],
+      "pins": {
+        "1": [
+          563,
+          412
+        ],
+        "2": [
+          667,
+          412
+        ],
+        "3": [
+          563,
+          428
+        ]
+      },
+      "page": 0
+    }
+  ],
+  "routes": [
+    {
+      "endpoints": [
+        "B1:1",
+        "R1:1"
+      ],
+      "points": [
+        [
+          73,
+          122
+        ],
+        [
+          73,
+          412
+        ]
+      ],
+      "name": "+9V",
+      "domain": "power"
+    },
+    {
+      "endpoints": [
+        "J1:1",
+        "C1:1"
+      ],
+      "points": [
+        [
+          318,
+          122
+        ],
+        [
+          808,
+          122
+        ]
+      ],
+      "name": "INPUT",
+      "domain": "signal"
+    },
+    {
+      "endpoints": [
+        "C1:2",
+        "Q1:11"
+      ],
+      "points": [
+        [
+          912,
+          122
+        ],
+        [
+          318,
+          412
+        ]
+      ],
+      "name": "BASE",
+      "domain": "signal"
+    },
+    {
+      "endpoints": [
+        "R1:2",
+        "Q1:22"
+      ],
+      "points": [
+        [
+          177,
+          412
+        ],
+        [
+          422,
+          412
+        ]
+      ],
+      "name": "COLLECTOR",
+      "domain": "signal"
+    },
+    {
+      "endpoints": [
+        "Q1:22",
+        "RV1:1"
+      ],
+      "points": [
+        [
+          422,
+          412
+        ],
+        [
+          563,
+          412
+        ]
+      ],
+      "name": "COLLECTOR",
+      "domain": "signal"
+    },
+    {
+      "endpoints": [
+        "RV1:2",
+        "J2:1"
+      ],
+      "points": [
+        [
+          667,
+          412
+        ],
+        [
+          563,
+          122
+        ]
+      ],
+      "name": "OUTPUT",
+      "domain": "signal"
+    },
+    {
+      "endpoints": [
+        "B1:2",
+        "J1:2"
+      ],
+      "points": [
+        [
+          177,
+          122
+        ],
+        [
+          422,
+          122
+        ]
+      ],
+      "name": "GND",
+      "domain": "signal_ground"
+    },
+    {
+      "endpoints": [
+        "J1:2",
+        "J2:2"
+      ],
+      "points": [
+        [
+          422,
+          122
+        ],
+        [
+          667,
+          122
+        ]
+      ],
+      "name": "GND",
+      "domain": "signal_ground"
+    },
+    {
+      "endpoints": [
+        "J2:2",
+        "Q1:33"
+      ],
+      "points": [
+        [
+          667,
+          122
+        ],
+        [
+          318,
+          428
+        ]
+      ],
+      "name": "GND",
+      "domain": "signal_ground"
+    },
+    {
+      "endpoints": [
+        "Q1:33",
+        "RV1:3"
+      ],
+      "points": [
+        [
+          318,
+          428
+        ],
+        [
+          563,
+          428
+        ]
+      ],
+      "name": "GND",
+      "domain": "signal_ground"
+    }
+  ],
+  "crossing": {
+    "point": [
+      115,
+      615
+    ],
+    "decision": "unconnected"
+  }
+}

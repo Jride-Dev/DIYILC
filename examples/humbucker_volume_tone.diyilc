@@ -1,0 +1,430 @@
+{
+  "application_version": "0.1.0-alpha.1",
+  "components": {
+    "0a0d6ea0-e8bb-407f-b4e9-aa48037a3076": {
+      "definition_id": "cap-22",
+      "id": "0a0d6ea0-e8bb-407f-b4e9-aa48037a3076",
+      "name": "22 nF film capacitor",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        140.0,
+        110.0,
+        0.0
+      ],
+      "properties": {
+        "capacitance_farads": 2.2e-08,
+        "dielectric": "film",
+        "voltage_rating": 0
+      }
+    },
+    "35a0cb52-f2a7-441b-a14e-fdf1566d544d": {
+      "definition_id": "humbucker",
+      "id": "35a0cb52-f2a7-441b-a14e-fdf1566d544d",
+      "name": "Uncovered humbucker",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "properties": {
+        "coil_count": 2,
+        "conductor_configuration": "Four conductors and shield",
+        "dc_resistance_ohms": 0,
+        "magnet": "",
+        "magnetic_polarity": "unspecified",
+        "winding_direction": "unspecified",
+        "wire_colors": ""
+      }
+    },
+    "4e8ac440-c9d2-4b87-9108-313af62bd9f3": {
+      "definition_id": "jack-ts",
+      "id": "4e8ac440-c9d2-4b87-9108-313af62bd9f3",
+      "name": "Mono TS output jack",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        150.0,
+        60.0,
+        0.0
+      ],
+      "properties": {}
+    },
+    "56f8e491-7d30-4bc5-ac5f-6418850de90a": {
+      "definition_id": "pot-500-audio",
+      "id": "56f8e491-7d30-4bc5-ac5f-6418850de90a",
+      "name": "500 k\u03a9 audio pot",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        95.0,
+        110.0,
+        0.0
+      ],
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      }
+    },
+    "ab13a94c-06a1-48e2-9da2-aa3e007c1e2d": {
+      "definition_id": "pot-500-audio",
+      "id": "ab13a94c-06a1-48e2-9da2-aa3e007c1e2d",
+      "name": "500 k\u03a9 audio pot",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        100.0,
+        60.0,
+        0.0
+      ],
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      }
+    }
+  },
+  "definitions": {
+    "cap-22": {
+      "category": "Capacitors",
+      "color": "#c96c3e",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        14.0,
+        7.0,
+        9.0
+      ],
+      "name": "22 nF film capacitor",
+      "properties": {
+        "capacitance_farads": 2.2e-08,
+        "dielectric": "film",
+        "voltage_rating": 0
+      },
+      "shape": "cap",
+      "states": [],
+      "terminals": {
+        "a": [
+          -6.0,
+          6.0,
+          1.0
+        ],
+        "b": [
+          6.0,
+          6.0,
+          1.0
+        ]
+      },
+      "variant": ""
+    },
+    "humbucker": {
+      "category": "Pickups",
+      "color": "#394454",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        70.0,
+        38.0,
+        17.0
+      ],
+      "name": "Uncovered humbucker",
+      "properties": {
+        "coil_count": 2,
+        "conductor_configuration": "Four conductors and shield",
+        "dc_resistance_ohms": 0,
+        "magnet": "",
+        "magnetic_polarity": "unspecified",
+        "winding_direction": "unspecified",
+        "wire_colors": ""
+      },
+      "shape": "pickup",
+      "states": [],
+      "terminals": {
+        "a_finish": [
+          -6.0,
+          19.0,
+          1.0
+        ],
+        "a_start": [
+          -12.0,
+          19.0,
+          1.0
+        ],
+        "b_finish": [
+          6.0,
+          19.0,
+          1.0
+        ],
+        "b_start": [
+          0.0,
+          19.0,
+          1.0
+        ],
+        "shield": [
+          12.0,
+          19.0,
+          1.0
+        ]
+      },
+      "variant": "single"
+    },
+    "jack-ts": {
+      "category": "Output Jacks",
+      "color": "#667d91",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        20.0,
+        17.0,
+        18.0
+      ],
+      "name": "Mono TS output jack",
+      "properties": {},
+      "shape": "jack",
+      "states": [],
+      "terminals": {
+        "sleeve": [
+          6.0,
+          9.0,
+          2.0
+        ],
+        "tip": [
+          -7.0,
+          9.0,
+          2.0
+        ]
+      },
+      "variant": ""
+    },
+    "pot-500-audio": {
+      "category": "Potentiometers",
+      "color": "#82929e",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        24.0,
+        24.0,
+        12.0
+      ],
+      "name": "500 k\u03a9 audio pot",
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      },
+      "shape": "pot",
+      "states": [],
+      "terminals": {
+        "1": [
+          -6.0,
+          15.0,
+          2.0
+        ],
+        "2": [
+          0.0,
+          16.0,
+          2.0
+        ],
+        "3": [
+          6.0,
+          15.0,
+          2.0
+        ],
+        "case": [
+          0.0,
+          -11.0,
+          7.0
+        ]
+      },
+      "variant": ""
+    }
+  },
+  "description": "",
+  "format_version": 1,
+  "id": "34ff05b6-0f78-47ba-b0c5-ecc2b62da11e",
+  "instrument_type": "guitar",
+  "name": "Humbucker with volume and tone",
+  "wires": {
+    "244911da-9051-4416-902a-dd027a18b62d": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "35a0cb52-f2a7-441b-a14e-fdf1566d544d",
+        "terminal_id": "b_start"
+      },
+      "id": "244911da-9051-4416-902a-dd027a18b62d",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "35a0cb52-f2a7-441b-a14e-fdf1566d544d",
+        "terminal_id": "a_finish"
+      }
+    },
+    "3aa294af-a452-4886-abff-4ae5b1f75224": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "ab13a94c-06a1-48e2-9da2-aa3e007c1e2d",
+        "terminal_id": "1"
+      },
+      "id": "3aa294af-a452-4886-abff-4ae5b1f75224",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "35a0cb52-f2a7-441b-a14e-fdf1566d544d",
+        "terminal_id": "a_start"
+      }
+    },
+    "57ee7eb6-e0cc-457c-8ace-82d3efd9dcdd": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "4e8ac440-c9d2-4b87-9108-313af62bd9f3",
+        "terminal_id": "sleeve"
+      },
+      "id": "57ee7eb6-e0cc-457c-8ace-82d3efd9dcdd",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "ab13a94c-06a1-48e2-9da2-aa3e007c1e2d",
+        "terminal_id": "case"
+      }
+    },
+    "6132f1db-389d-4705-bcb6-e02b436a431d": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "0a0d6ea0-e8bb-407f-b4e9-aa48037a3076",
+        "terminal_id": "a"
+      },
+      "id": "6132f1db-389d-4705-bcb6-e02b436a431d",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "56f8e491-7d30-4bc5-ac5f-6418850de90a",
+        "terminal_id": "2"
+      }
+    },
+    "7e3a7fa1-ab24-4c1c-a25f-f7db419ddea2": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "4e8ac440-c9d2-4b87-9108-313af62bd9f3",
+        "terminal_id": "tip"
+      },
+      "id": "7e3a7fa1-ab24-4c1c-a25f-f7db419ddea2",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "ab13a94c-06a1-48e2-9da2-aa3e007c1e2d",
+        "terminal_id": "2"
+      }
+    },
+    "84543a2b-14fb-4156-b32c-f8b2abe92362": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "4e8ac440-c9d2-4b87-9108-313af62bd9f3",
+        "terminal_id": "sleeve"
+      },
+      "id": "84543a2b-14fb-4156-b32c-f8b2abe92362",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "35a0cb52-f2a7-441b-a14e-fdf1566d544d",
+        "terminal_id": "shield"
+      }
+    },
+    "b5c6c263-ebeb-446e-9c66-59e193bec154": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "4e8ac440-c9d2-4b87-9108-313af62bd9f3",
+        "terminal_id": "sleeve"
+      },
+      "id": "b5c6c263-ebeb-446e-9c66-59e193bec154",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "0a0d6ea0-e8bb-407f-b4e9-aa48037a3076",
+        "terminal_id": "b"
+      }
+    },
+    "c1f60984-033e-4ab3-b8c2-bd0794d690cb": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "4e8ac440-c9d2-4b87-9108-313af62bd9f3",
+        "terminal_id": "sleeve"
+      },
+      "id": "c1f60984-033e-4ab3-b8c2-bd0794d690cb",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "ab13a94c-06a1-48e2-9da2-aa3e007c1e2d",
+        "terminal_id": "3"
+      }
+    },
+    "c801d1d4-22d0-4f40-a05f-26ceb4ab2e7e": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "56f8e491-7d30-4bc5-ac5f-6418850de90a",
+        "terminal_id": "1"
+      },
+      "id": "c801d1d4-22d0-4f40-a05f-26ceb4ab2e7e",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "ab13a94c-06a1-48e2-9da2-aa3e007c1e2d",
+        "terminal_id": "1"
+      }
+    },
+    "f761a4a1-d48e-4ba2-94e7-75bb0baec3c8": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "4e8ac440-c9d2-4b87-9108-313af62bd9f3",
+        "terminal_id": "sleeve"
+      },
+      "id": "f761a4a1-d48e-4ba2-94e7-75bb0baec3c8",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "35a0cb52-f2a7-441b-a14e-fdf1566d544d",
+        "terminal_id": "b_finish"
+      }
+    }
+  }
+}

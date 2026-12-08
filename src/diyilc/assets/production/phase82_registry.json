@@ -1,0 +1,3616 @@
+{
+  "revision": 1,
+  "source_units": "mm",
+  "export_units": "m",
+  "assets": [
+    {
+      "id": "potentiometer.bourns_pdb241_gtr02",
+      "file": "phase82.potentiometer.bourns_pdb241_gtr02.glb",
+      "triangles": 60954,
+      "parts": 25,
+      "bytes": 1486972,
+      "sha256": "1be36ce58cc04514c59bd364ce2fe4343cc21b09281ef55543ea0004664d8030",
+      "geometry_hash": "8c75431d78550511aa5ec033501dedee92c68e477dbf7f8ac5b0ba7ad619cf71",
+      "cad_bounds_mm": [
+        -12.0,
+        12.0,
+        -11.996270184009798,
+        16.35,
+        -0.5,
+        30.5
+      ],
+      "source_bounds_mm": [
+        -11.998376476494716,
+        12.0,
+        -11.996270184009798,
+        16.35,
+        -0.49958037845429704,
+        30.5
+      ],
+      "source_file": "assets/source/phase82.potentiometer.bourns_pdb241_gtr02.FCStd",
+      "materials": [
+        "brass",
+        "nickel",
+        "phenolic",
+        "satin_nickel",
+        "steel",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase82.potentiometer.bourns_pdb241_gtr02.png",
+      "name": "Bourns PDB241-GTR02-504A2 / short plain shaft",
+      "base": "pot.standard.single_gang",
+      "body_dimensions_mm": [
+        24,
+        24,
+        11.5
+      ],
+      "terminals": {
+        "lug_1": [
+          -6.7,
+          16,
+          1.5
+        ],
+        "wiper": [
+          0,
+          16,
+          1.5
+        ],
+        "lug_3": [
+          6.7,
+          16,
+          1.5
+        ],
+        "case_ground": [
+          0,
+          -8,
+          0.5
+        ]
+      },
+      "source_url": "https://www.bourns.com/docs/Product-Datasheets/PDB241-GTR.pdf",
+      "verified_dimensions": {
+        "body_diameter_mm": 24,
+        "body_depth_mm": 11.5,
+        "bushing_length_mm": 9.5,
+        "shaft_length_from_mount_mm": 19,
+        "shaft_diameter_mm": 6.35,
+        "lug_pitch_mm": 6.7,
+        "lug_eyelet_diameter_mm": 2
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "manufacturer": "Bourns",
+      "part_number": "PDB241-GTR02-504A2",
+      "values": {
+        "resistance_ohms": 500000,
+        "taper": "audio",
+        "tolerance_percent": 20
+      },
+      "shaft": "plain",
+      "bushing": 9.5,
+      "shaft_total": 19,
+      "shaft_diameter": 6.35,
+      "definition_id": "production82.potentiometer.bourns_pdb241_gtr02",
+      "marking_style": "none",
+      "part_bounds_mm": {
+        "drawn metal housing": [
+          -12.0,
+          12.0,
+          -11.996270184009798,
+          11.996270184009795,
+          0.5,
+          11.5
+        ],
+        "recessed rear closure": [
+          -11.55,
+          11.55,
+          -11.546410052109431,
+          11.546410052109428,
+          0.1,
+          0.75
+        ],
+        "rolled rear seam": [
+          -11.9,
+          11.9,
+          -11.896301265809717,
+          11.896301265809713,
+          0.6,
+          1.15
+        ],
+        "stamped front bearing plate": [
+          -11.75,
+          11.75,
+          -11.746347888509593,
+          11.746347888509591,
+          10.85,
+          11.5
+        ],
+        "folded retaining finger 0": [
+          9.313077923940998,
+          11.518539142837865,
+          1.9897670300113601,
+          3.3294180939608826,
+          0.6,
+          2.7
+        ],
+        "folded retaining finger 1": [
+          -3.3294180939608826,
+          -1.989767030011361,
+          9.313077923941,
+          11.518539142837868,
+          0.6,
+          2.7
+        ],
+        "folded retaining finger 2": [
+          -11.518539142837863,
+          -9.313077923940995,
+          -3.3294180939608813,
+          -1.9897670300113592,
+          0.6,
+          2.7
+        ],
+        "folded retaining finger 3": [
+          1.989767030011361,
+          3.329418093960882,
+          -11.518539142837868,
+          -9.313077923940998,
+          0.6,
+          2.7
+        ],
+        "phenolic rear terminal board": [
+          -10.0,
+          10.0,
+          8.7,
+          15.7,
+          0.15,
+          1.2999999999999998
+        ],
+        "staked terminal rivet lug_1": [
+          -7.6000000000000005,
+          -5.8,
+          11.300279736199265,
+          13.099720263800734,
+          1.25,
+          1.6
+        ],
+        "bent terminal riser lug_1": [
+          -7.45,
+          -5.95,
+          12.2,
+          16.0,
+          1.2,
+          1.85
+        ],
+        "terminal:lug_1": [
+          -8.7,
+          -4.699999999999999,
+          15.65,
+          16.35,
+          -0.5,
+          3.5
+        ],
+        "staked terminal rivet wiper": [
+          -0.9,
+          0.9,
+          11.300279736199265,
+          13.099720263800734,
+          1.25,
+          1.6
+        ],
+        "bent terminal riser wiper": [
+          -0.75,
+          0.75,
+          12.2,
+          16.0,
+          1.2,
+          1.85
+        ],
+        "terminal:wiper": [
+          -2.0,
+          2.0,
+          15.65,
+          16.35,
+          -0.5,
+          3.5
+        ],
+        "staked terminal rivet lug_3": [
+          5.8,
+          7.6000000000000005,
+          11.300279736199265,
+          13.099720263800734,
+          1.25,
+          1.6
+        ],
+        "bent terminal riser lug_3": [
+          5.95,
+          7.45,
+          12.2,
+          16.0,
+          1.2,
+          1.85
+        ],
+        "terminal:lug_3": [
+          4.7,
+          8.7,
+          15.65,
+          16.35,
+          -0.5,
+          3.5
+        ],
+        "terminal:case_ground": [
+          -1.6,
+          1.6,
+          -9.599502691201307,
+          -6.400497308798694,
+          0.375,
+          0.625
+        ],
+        "turned mounting bushing": [
+          -4.7625,
+          4.7625,
+          -4.761019729278889,
+          4.761019729278887,
+          11.5,
+          21.0
+        ],
+        "actual swept bushing thread": [
+          -4.89243190230892,
+          4.892500000000002,
+          -4.8924879028759705,
+          4.892469680104771,
+          11.570033380305006,
+          20.92988130297023
+        ],
+        "mounting washer": [
+          -7.0,
+          7.0,
+          -6.9978242740057155,
+          6.997824274005714,
+          11.65,
+          12.15
+        ],
+        "hex mounting nut": [
+          -7.5,
+          7.5,
+          -6.495190528383289,
+          6.49519052838329,
+          12.4,
+          14.4
+        ],
+        "plain shaft": [
+          -3.175,
+          3.175,
+          -3.174013152852592,
+          3.1740131528525914,
+          20.7,
+          30.5
+        ],
+        "anti rotation register": [
+          -1.0,
+          1.0,
+          -11.5,
+          -10.5,
+          11.0,
+          12.2
+        ]
+      },
+      "batch": "phase82",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_SMALL_GEOMETRY",
+      "license": "Original DIYILC CAD; external reference images and CAD are not bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center at bottom z=0 unless explicit local terminal extends below",
+        "forward": "-Y",
+        "rotation": "right handed intrinsic roll X, pitch Y, yaw Z; same Component.transform as existing models",
+        "mounting_plane_z_mm": 11.5
+      }
+    },
+    {
+      "id": "potentiometer.cts_450g_split",
+      "file": "phase82.potentiometer.cts_450g_split.glb",
+      "triangles": 61076,
+      "parts": 27,
+      "bytes": 1491980,
+      "sha256": "303f10c5aa4ed669fe98e7fb173be63a39cfaefa4299644b8bcca70e13dd640a",
+      "geometry_hash": "7c08bb53274018221fdf7384ae94db6731ee2f29cfb175f63f1864c2654f8b1d",
+      "cad_bounds_mm": [
+        -11.9,
+        11.9,
+        -11.896301265809717,
+        19.349999999999998,
+        -1.0,
+        24.0
+      ],
+      "source_bounds_mm": [
+        -11.897117792060484,
+        11.9,
+        -11.89612064039957,
+        19.349999999999998,
+        -0.9995803784542971,
+        24.0
+      ],
+      "source_file": "assets/source/phase82.potentiometer.cts_450g_split.FCStd",
+      "materials": [
+        "brass",
+        "nickel",
+        "phenolic",
+        "satin_nickel",
+        "steel",
+        "tinned_copper"
+      ],
+      "cad_notes": [
+        "Some fillet edges omitted by CAD kernel"
+      ],
+      "thumbnail": "phase82.potentiometer.cts_450g_split.png",
+      "name": "CTS 450GT24K504B4S / split 24-tooth shaft",
+      "base": "potentiometer.cts.450gt24k504b4s",
+      "body_dimensions_mm": [
+        23.8,
+        23.8,
+        11.3
+      ],
+      "terminals": {
+        "lug_1": [
+          -6.8,
+          19,
+          1
+        ],
+        "wiper": [
+          0,
+          19,
+          1
+        ],
+        "lug_3": [
+          6.8,
+          19,
+          1
+        ],
+        "case_ground": [
+          0,
+          -8,
+          0.5
+        ]
+      },
+      "source_url": "https://www.ctscorp.com/Files/DataSheets/Potentiometers/Potentiometer-450G-datasheet.pdf",
+      "verified_dimensions": {
+        "body_diameter_mm": 23.8,
+        "body_depth_mm": 11.3,
+        "shaft_length_from_mount_mm": 12.7,
+        "shaft_diameter_mm": 6,
+        "bushing_length_mm": 6.35
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "manufacturer": "CTS",
+      "part_number": "450GT24K504B4S",
+      "shaft": "split",
+      "bushing": 6.35,
+      "shaft_total": 12.7,
+      "shaft_diameter": 6,
+      "definition_id": "production82.potentiometer.cts_450g_split",
+      "marking_style": "none",
+      "part_bounds_mm": {
+        "drawn metal housing": [
+          -11.9,
+          11.9,
+          -11.896301265809717,
+          11.896301265809713,
+          0.5,
+          11.3
+        ],
+        "recessed rear closure": [
+          -11.450000000000001,
+          11.450000000000001,
+          -11.44644113390935,
+          11.446441133909348,
+          0.1,
+          0.75
+        ],
+        "rolled rear seam": [
+          -11.8,
+          11.8,
+          -11.796332347609635,
+          11.796332347609633,
+          0.6,
+          1.15
+        ],
+        "stamped front bearing plate": [
+          -11.65,
+          11.65,
+          -11.646378970309513,
+          11.64637897030951,
+          10.65,
+          11.3
+        ],
+        "folded retaining finger 0": [
+          9.216186681769933,
+          11.421647900666802,
+          1.9650266340859077,
+          3.30467769803543,
+          0.6,
+          2.7
+        ],
+        "folded retaining finger 1": [
+          2.1886203400846664,
+          3.5665932609916577,
+          9.149323078132324,
+          11.358418115419573,
+          0.6,
+          2.7
+        ],
+        "folded retaining finger 2": [
+          -8.447185786278306,
+          -6.435429326990044,
+          6.603128320841226,
+          8.634908540589334,
+          0.6,
+          2.7
+        ],
+        "folded retaining finger 3": [
+          -11.421647900666798,
+          -9.216186681769928,
+          -3.304677698035429,
+          -1.965026634085906,
+          0.6,
+          2.7
+        ],
+        "folded retaining finger 4": [
+          -3.566593260991662,
+          -2.1886203400846695,
+          -11.35841811541957,
+          -9.149323078132323,
+          0.6,
+          2.7
+        ],
+        "folded retaining finger 5": [
+          6.435429326990045,
+          8.447185786278311,
+          -8.634908540589329,
+          -6.603128320841224,
+          0.6,
+          2.7
+        ],
+        "phenolic rear terminal board": [
+          -10.2,
+          10.2,
+          8.7,
+          15.7,
+          0.15,
+          1.2999999999999998
+        ],
+        "staked terminal rivet lug_1": [
+          -7.7,
+          -5.8999999999999995,
+          11.300279736199265,
+          13.099720263800734,
+          1.25,
+          1.6
+        ],
+        "bent terminal riser lug_1": [
+          -7.55,
+          -6.05,
+          12.2,
+          19.0,
+          1.2,
+          1.85
+        ],
+        "terminal:lug_1": [
+          -8.8,
+          -4.800000000000001,
+          18.65,
+          19.349999999999998,
+          -1.0,
+          3.0
+        ],
+        "staked terminal rivet wiper": [
+          -0.9,
+          0.9,
+          11.300279736199265,
+          13.099720263800734,
+          1.25,
+          1.6
+        ],
+        "bent terminal riser wiper": [
+          -0.75,
+          0.75,
+          12.2,
+          19.0,
+          1.2,
+          1.85
+        ],
+        "terminal:wiper": [
+          -2.0,
+          2.0,
+          18.65,
+          19.349999999999998,
+          -1.0,
+          3.0
+        ],
+        "staked terminal rivet lug_3": [
+          5.8999999999999995,
+          7.7,
+          11.300279736199265,
+          13.099720263800734,
+          1.25,
+          1.6
+        ],
+        "bent terminal riser lug_3": [
+          6.05,
+          7.55,
+          12.2,
+          19.0,
+          1.2,
+          1.85
+        ],
+        "terminal:lug_3": [
+          4.8,
+          8.8,
+          18.65,
+          19.349999999999998,
+          -1.0,
+          3.0
+        ],
+        "terminal:case_ground": [
+          -1.6,
+          1.6,
+          -9.599502691201307,
+          -6.400497308798694,
+          0.375,
+          0.625
+        ],
+        "turned mounting bushing": [
+          -4.7625,
+          4.7625,
+          -4.761019729278889,
+          4.761019729278887,
+          11.3,
+          17.65
+        ],
+        "actual swept bushing thread": [
+          -4.892413051011628,
+          4.892500000000001,
+          -4.892478300732347,
+          4.892454605819774,
+          11.370033380305005,
+          17.579866865001122
+        ],
+        "mounting washer": [
+          -7.0,
+          7.0,
+          -6.9978242740057155,
+          6.997824274005714,
+          11.450000000000001,
+          11.950000000000001
+        ],
+        "hex mounting nut": [
+          -7.5,
+          7.5,
+          -6.495190528383289,
+          6.49519052838329,
+          12.2,
+          14.200000000000001
+        ],
+        "split fine knurled shaft": [
+          -3.0,
+          3.0,
+          -2.9996869934949637,
+          2.9996869934949637,
+          17.349999999999998,
+          24.0
+        ],
+        "anti rotation register": [
+          -1.0,
+          1.0,
+          -11.4,
+          -10.4,
+          10.8,
+          12.0
+        ]
+      },
+      "batch": "phase82",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_SMALL_GEOMETRY",
+      "license": "Original DIYILC CAD; external reference images and CAD are not bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center at bottom z=0 unless explicit local terminal extends below",
+        "forward": "-Y",
+        "rotation": "right handed intrinsic roll X, pitch Y, yaw Z; same Component.transform as existing models",
+        "mounting_plane_z_mm": 11.3
+      }
+    },
+    {
+      "id": "potentiometer.alpha16_style",
+      "file": "phase82.potentiometer.alpha16_style.glb",
+      "triangles": 60686,
+      "parts": 26,
+      "bytes": 1481380,
+      "sha256": "1dcdd5b247e35e2c5e9297057c8880abf759621b65842ee825ec30e269c86e61",
+      "geometry_hash": "f7923401eea33ee51af456ef9c1f87f7c2639eeef10c842034f3e999ddd9bb02",
+      "cad_bounds_mm": [
+        -8.0,
+        8.0,
+        -7.997513456006532,
+        11.85,
+        -1.0,
+        22.0
+      ],
+      "source_bounds_mm": [
+        -7.997117792060484,
+        7.999277709000829,
+        -7.997513456006532,
+        11.85,
+        -0.9995803784542971,
+        22.0
+      ],
+      "source_file": "assets/source/phase82.potentiometer.alpha16_style.FCStd",
+      "materials": [
+        "brass",
+        "nickel",
+        "phenolic",
+        "satin_nickel",
+        "steel",
+        "tinned_copper"
+      ],
+      "cad_notes": [
+        "Some fillet edges omitted by CAD kernel"
+      ],
+      "thumbnail": "phase82.potentiometer.alpha16_style.png",
+      "name": "Generic Alpha RV16AF-10-style mini / provisional",
+      "base": "pot.standard.single_gang",
+      "body_dimensions_mm": [
+        16,
+        16,
+        7
+      ],
+      "terminals": {
+        "lug_1": [
+          -5,
+          11.5,
+          1
+        ],
+        "wiper": [
+          0,
+          11.5,
+          1
+        ],
+        "lug_3": [
+          5,
+          11.5,
+          1
+        ],
+        "case_ground": [
+          0,
+          -5,
+          0.4
+        ]
+      },
+      "source_url": "https://www.taiwanalpha.com/downloads?id=95&target=products",
+      "verified_dimensions": {
+        "nominal_housing_mm": 16
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "shaft": "mini_split",
+      "bushing": 6,
+      "shaft_total": 15,
+      "shaft_diameter": 6,
+      "provisional_variant": "RV16AF-10 family referenced; suffix and small geometry unverified",
+      "definition_id": "production82.potentiometer.alpha16_style",
+      "marking_style": "none",
+      "part_bounds_mm": {
+        "drawn metal housing": [
+          -8.0,
+          8.0,
+          -7.997513456006532,
+          7.99751345600653,
+          0.5,
+          7.0
+        ],
+        "recessed rear closure": [
+          -7.55,
+          7.55,
+          -7.5476533241061645,
+          7.547653324106163,
+          0.1,
+          0.75
+        ],
+        "rolled rear seam": [
+          -7.9,
+          7.9,
+          -7.897544537806451,
+          7.897544537806449,
+          0.6,
+          1.15
+        ],
+        "stamped front bearing plate": [
+          -7.75,
+          7.75,
+          -7.747591160506327,
+          7.747591160506326,
+          6.35,
+          7.0
+        ],
+        "folded retaining finger 0": [
+          5.437428237098417,
+          7.642889455995287,
+          1.0001511929932694,
+          2.3398022569427916,
+          0.6,
+          2.7
+        ],
+        "folded retaining finger 1": [
+          -2.3398022569427908,
+          -1.0001511929932683,
+          5.437428237098418,
+          7.642889455995287,
+          0.6,
+          2.7
+        ],
+        "folded retaining finger 2": [
+          -7.642889455995289,
+          -5.43742823709842,
+          -2.3398022569427894,
+          -1.0001511929932672,
+          0.6,
+          2.7
+        ],
+        "folded retaining finger 3": [
+          1.0001511929932672,
+          2.339802256942789,
+          -7.642889455995286,
+          -5.437428237098418,
+          0.6,
+          2.7
+        ],
+        "phenolic rear terminal board": [
+          -7.25,
+          7.25,
+          6.0,
+          11.0,
+          0.15,
+          1.2999999999999998
+        ],
+        "staked terminal rivet lug_1": [
+          -5.9,
+          -4.1,
+          7.600279736199266,
+          9.399720263800734,
+          1.25,
+          1.6
+        ],
+        "bent terminal riser lug_1": [
+          -5.75,
+          -4.25,
+          8.5,
+          11.5,
+          1.2,
+          1.85
+        ],
+        "terminal:lug_1": [
+          -6.5,
+          -3.5,
+          11.15,
+          11.85,
+          -1.0,
+          3.0
+        ],
+        "staked terminal rivet wiper": [
+          -0.9,
+          0.9,
+          7.600279736199266,
+          9.399720263800734,
+          1.25,
+          1.6
+        ],
+        "bent terminal riser wiper": [
+          -0.75,
+          0.75,
+          8.5,
+          11.5,
+          1.2,
+          1.85
+        ],
+        "terminal:wiper": [
+          -1.5,
+          1.5,
+          11.15,
+          11.85,
+          -1.0,
+          3.0
+        ],
+        "staked terminal rivet lug_3": [
+          4.1,
+          5.9,
+          7.600279736199266,
+          9.399720263800734,
+          1.25,
+          1.6
+        ],
+        "bent terminal riser lug_3": [
+          4.25,
+          5.75,
+          8.5,
+          11.5,
+          1.2,
+          1.85
+        ],
+        "terminal:lug_3": [
+          3.5,
+          6.5,
+          11.15,
+          11.85,
+          -1.0,
+          3.0
+        ],
+        "terminal:case_ground": [
+          -1.6,
+          1.6,
+          -6.599502691201306,
+          -3.400497308798694,
+          0.275,
+          0.525
+        ],
+        "turned mounting bushing": [
+          -3.5,
+          3.5,
+          -3.4989121370028577,
+          3.498912137002857,
+          7.0,
+          13.0
+        ],
+        "actual swept bushing thread": [
+          -3.629998422960308,
+          3.6299999999999963,
+          -3.6298318642465803,
+          3.6299376601414166,
+          7.070033380305006,
+          12.929778855777553
+        ],
+        "mounting washer": [
+          -5.6,
+          5.6,
+          -5.598259419204572,
+          5.59825941920457,
+          7.15,
+          7.65
+        ],
+        "hex mounting nut": [
+          -5.8,
+          5.8,
+          -5.0229473419497435,
+          5.022947341949744,
+          7.9,
+          9.400000000000002
+        ],
+        "split fine knurled shaft": [
+          -3.0,
+          3.0,
+          -3.0,
+          3.0,
+          12.7,
+          22.0
+        ],
+        "mini shell support ear -6.8": [
+          -7.3999999999999995,
+          -6.199999999999999,
+          -1.5,
+          1.5,
+          0.5,
+          6.5
+        ],
+        "mini shell support ear 6.8": [
+          6.2,
+          7.4,
+          -1.5,
+          1.5,
+          0.5,
+          6.5
+        ]
+      },
+      "batch": "phase82",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_SMALL_GEOMETRY",
+      "license": "Original DIYILC CAD; external reference images and CAD are not bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center at bottom z=0 unless explicit local terminal extends below",
+        "forward": "-Y",
+        "rotation": "right handed intrinsic roll X, pitch Y, yaw Z; same Component.transform as existing models",
+        "mounting_plane_z_mm": 7
+      }
+    },
+    {
+      "id": "capacitor.cde225p_223_400",
+      "file": "phase82.capacitor.cde225p_223_400.glb",
+      "triangles": 58400,
+      "parts": 7,
+      "bytes": 1408816,
+      "sha256": "3a6bc46d3d071c80696e137d8fe980dfc576a157e3199b69360cec3c6a2f3b93",
+      "geometry_hash": "e70223a363ecf115c8ce5a81bbcfac6f7f388ed12a6b5809d092c024be79e607",
+      "cad_bounds_mm": [
+        -10.150000000000002,
+        10.150000000000002,
+        -3.950000000000005,
+        3.9500000000000055,
+        -4.325,
+        14.700000000000015
+      ],
+      "source_bounds_mm": [
+        -10.150000000000002,
+        10.150000000000002,
+        -3.950000000000005,
+        3.9500000000000055,
+        -4.325,
+        14.700000000000015
+      ],
+      "source_file": "assets/source/phase82.capacitor.cde225p_223_400.FCStd",
+      "materials": [
+        "orange_polyester",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase82.capacitor.cde225p_223_400.png",
+      "name": "CDE 225P22394XA3 / 22 nF 400 V",
+      "base": "capacitor.generic.polyester_film",
+      "body_dimensions_mm": [
+        20.3,
+        7.9,
+        14.7
+      ],
+      "terminals": {
+        "a": [
+          -7.8,
+          0,
+          -4
+        ],
+        "b": [
+          7.8,
+          0,
+          -4
+        ]
+      },
+      "source_url": "https://www.cde.com/resources/catalogs/225p.pdf",
+      "verified_dimensions": {
+        "body_length_max_mm": 20.3,
+        "body_thickness_max_mm": 7.9,
+        "body_height_max_mm": 14.7,
+        "lead_spacing_mm": 15.6,
+        "lead_diameter_mm": 0.6
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "manufacturer": "Cornell Dubilier",
+      "part_number": "225P22394XA3",
+      "values": {
+        "capacitance_farads": 2.2e-08,
+        "voltage_rating": 400,
+        "tolerance_percent": 10,
+        "dielectric": "polyester"
+      },
+      "marking_style": "cde225p",
+      "definition_id": "production82.capacitor.cde225p_223_400",
+      "part_bounds_mm": {
+        "pressed pillow film winding and dipped coating": [
+          -10.150000000000002,
+          10.150000000000002,
+          -3.950000000000005,
+          3.9500000000000055,
+          0.0,
+          14.700000000000015
+        ],
+        "dipped straight lead entry -7.8": [
+          -8.55,
+          -7.05,
+          -0.7497668865006124,
+          0.7497668865006122,
+          -0.8,
+          1.3
+        ],
+        "dipped straight lead entry 7.8": [
+          7.05,
+          8.55,
+          -0.7497668865006124,
+          0.7497668865006122,
+          -0.8,
+          1.3
+        ],
+        "tinned exit lead a": [
+          -8.1,
+          -7.5,
+          -0.2999067546002449,
+          0.29990675460024485,
+          -4.0,
+          0.7999999999999998
+        ],
+        "terminal:a": [
+          -8.124802018781207,
+          -7.475101015849734,
+          -0.3248020187812061,
+          0.3248020187812061,
+          -4.325,
+          -3.675
+        ],
+        "tinned exit lead b": [
+          7.5,
+          8.1,
+          -0.2999067546002449,
+          0.29990675460024485,
+          -4.0,
+          0.7999999999999998
+        ],
+        "terminal:b": [
+          7.475197981218794,
+          8.124898984150265,
+          -0.3248020187812061,
+          0.3248020187812061,
+          -4.325,
+          -3.675
+        ]
+      },
+      "batch": "phase82",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_SMALL_GEOMETRY",
+      "license": "Original DIYILC CAD; external reference images and CAD are not bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center at bottom z=0 unless explicit local terminal extends below",
+        "forward": "-Y",
+        "rotation": "right handed intrinsic roll X, pitch Y, yaw Z; same Component.transform as existing models",
+        "mounting_plane_z_mm": 0
+      }
+    },
+    {
+      "id": "capacitor.disc75",
+      "file": "phase82.capacitor.disc75.glb",
+      "triangles": 37376,
+      "parts": 7,
+      "bytes": 904264,
+      "sha256": "50c1e60f1cdfab1d46bffde39e4bbe31500da92e9342dc1369dd77480a9a8cdb",
+      "geometry_hash": "73ad828ce3fcd59649fe2c71c3d6ab73dea7e9c6966ee4f4062a6658807fa18f",
+      "cad_bounds_mm": [
+        -3.7499999999999996,
+        3.749544669581735,
+        -1.2990381056766578,
+        1.2990381056766578,
+        -3.325,
+        7.5
+      ],
+      "source_bounds_mm": [
+        -3.7499999999999996,
+        3.749544669581735,
+        -1.2990381056766578,
+        1.2990381056766578,
+        -3.325,
+        7.5
+      ],
+      "source_file": "assets/source/phase82.capacitor.disc75.FCStd",
+      "materials": [
+        "ceramic_coat",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase82.capacitor.disc75.png",
+      "name": "Generic dipped ceramic disc / 22 nF",
+      "base": "capacitor.generic.ceramic_disc",
+      "body_dimensions_mm": [
+        7.5,
+        2.6,
+        7.5
+      ],
+      "terminals": {
+        "a": [
+          -2.5,
+          0,
+          -3
+        ],
+        "b": [
+          2.5,
+          0,
+          -3
+        ]
+      },
+      "source_url": "https://www.vishay.com/en/product/28549/",
+      "verified_dimensions": {},
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "values": {
+        "capacitance_farads": 2.2e-08,
+        "tolerance_percent": 20,
+        "dielectric": "ceramic"
+      },
+      "marking_style": "disc",
+      "definition_id": "production82.capacitor.disc75",
+      "part_bounds_mm": {
+        "convex dipped ceramic body": [
+          -3.7499999999999996,
+          3.749544669581735,
+          -1.2990381056766578,
+          1.2990381056766578,
+          0.0,
+          7.5
+        ],
+        "asymmetric dipped lead entry 0": [
+          -3.25,
+          -1.750088858429669,
+          -0.7494450609673026,
+          0.7494450609673027,
+          -1.2000000000000002,
+          1.5
+        ],
+        "asymmetric dipped lead entry 1": [
+          1.75,
+          3.249911141570331,
+          -0.7494450609673026,
+          0.7494450609673027,
+          -1.2000000000000002,
+          1.5
+        ],
+        "tinned exit lead a": [
+          -2.8,
+          -2.2,
+          -0.2999067546002449,
+          0.29990675460024485,
+          -3.0,
+          0.7999999999999998
+        ],
+        "terminal:a": [
+          -2.824802018781206,
+          -2.1751010158497346,
+          -0.3248020187812061,
+          0.3248020187812061,
+          -3.325,
+          -2.675
+        ],
+        "tinned exit lead b": [
+          2.2,
+          2.8,
+          -0.2999067546002449,
+          0.29990675460024485,
+          -3.0,
+          0.7999999999999998
+        ],
+        "terminal:b": [
+          2.175197981218794,
+          2.8248989841502654,
+          -0.3248020187812061,
+          0.3248020187812061,
+          -3.325,
+          -2.675
+        ]
+      },
+      "batch": "phase82",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_SMALL_GEOMETRY",
+      "license": "Original DIYILC CAD; external reference images and CAD are not bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center at bottom z=0 unless explicit local terminal extends below",
+        "forward": "-Y",
+        "rotation": "right handed intrinsic roll X, pitch Y, yaw Z; same Component.transform as existing models",
+        "mounting_plane_z_mm": 0
+      }
+    },
+    {
+      "id": "capacitor.vintage_paper_tubular",
+      "file": "phase82.capacitor.vintage_paper_tubular.glb",
+      "triangles": 38952,
+      "parts": 12,
+      "bytes": 946652,
+      "sha256": "0dea2cb4522779bf66c31cce034d1f4772ea027bec7b01cf05435667dfe6c65c",
+      "geometry_hash": "c44bbc8d3b243b47addfc67b4936a82737b31d1332369b5124302055c9dfded1",
+      "cad_bounds_mm": [
+        -14.324802018781206,
+        14.324898984150265,
+        -4.068734970743322,
+        4.068734970743323,
+        -0.07000000000000028,
+        8.07
+      ],
+      "source_bounds_mm": [
+        -14.324802018781206,
+        14.324898984150265,
+        -4.068734970743322,
+        4.068734970743323,
+        -0.07000000000000028,
+        8.07
+      ],
+      "source_file": "assets/source/phase82.capacitor.vintage_paper_tubular.FCStd",
+      "materials": [
+        "aged_phenolic",
+        "phenolic",
+        "solder",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase82.capacitor.vintage_paper_tubular.png",
+      "name": "Generic vintage molded paper tubular / Telecap-style",
+      "base": "capacitor.generic.polyester_film",
+      "body_dimensions_mm": [
+        25,
+        8,
+        8
+      ],
+      "terminals": {
+        "a": [
+          -14,
+          0,
+          4
+        ],
+        "b": [
+          14,
+          0,
+          4
+        ]
+      },
+      "source_url": "https://www.worldradiohistory.com/Archive-Radio-Maintenance/50s/Radio-Maintenance-1950-05.pdf",
+      "verified_dimensions": {},
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "values": {
+        "capacitance_farads": 2.2e-08,
+        "tolerance_percent": 20,
+        "dielectric": "paper",
+        "voltage_rating": 0
+      },
+      "marking_style": "tubular",
+      "provisional_variant": "1950 Sprague Telecap paper/oil molded tubular construction referenced; no Sprague product identity, voltage or dimensions claimed",
+      "definition_id": "production82.capacitor.vintage_paper_tubular",
+      "part_bounds_mm": {
+        "molded phenolic paper capacitor tube": [
+          -12.5,
+          12.5,
+          -3.998756728003265,
+          3.998756728003266,
+          0.0,
+          8.0
+        ],
+        "sealed end shoulder -12.0": [
+          -12.0,
+          -11.5,
+          -3.898787809803183,
+          3.898787809803184,
+          0.10000000000000009,
+          7.9
+        ],
+        "solder sealed axial feedthrough -12.0": [
+          -12.0,
+          -11.6,
+          -0.9996891820008162,
+          0.9996891820008165,
+          3.0,
+          5.0
+        ],
+        "sealed end shoulder 11.5": [
+          11.5,
+          12.0,
+          -3.898787809803183,
+          3.898787809803184,
+          0.10000000000000009,
+          7.9
+        ],
+        "solder sealed axial feedthrough 11.5": [
+          11.5,
+          11.9,
+          -0.9996891820008162,
+          0.9996891820008165,
+          3.0,
+          5.0
+        ],
+        "mold end rib -10.5": [
+          -10.5,
+          -10.25,
+          -4.068734970743322,
+          4.068734970743323,
+          -0.07000000000000028,
+          8.07
+        ],
+        "mold end rib 10.5": [
+          10.5,
+          10.75,
+          -4.068734970743322,
+          4.068734970743323,
+          -0.07000000000000028,
+          8.07
+        ],
+        "longitudinal mold seam": [
+          -11.5,
+          11.5,
+          3.9050630723656723,
+          4.044936927634327,
+          3.93,
+          4.07
+        ],
+        "axial tinned lead a": [
+          -14.0,
+          -12.5,
+          -0.29990675460024485,
+          0.2999067546002449,
+          3.7,
+          4.3
+        ],
+        "terminal:a": [
+          -14.324802018781206,
+          -13.675101015849735,
+          -0.3248020187812061,
+          0.3248020187812061,
+          3.675,
+          4.325
+        ],
+        "axial tinned lead b": [
+          12.5,
+          14.0,
+          -0.29990675460024485,
+          0.2999067546002449,
+          3.7,
+          4.3
+        ],
+        "terminal:b": [
+          13.675197981218794,
+          14.324898984150265,
+          -0.3248020187812061,
+          0.3248020187812061,
+          3.675,
+          4.325
+        ]
+      },
+      "batch": "phase82",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_SMALL_GEOMETRY",
+      "license": "Original DIYILC CAD; external reference images and CAD are not bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center at bottom z=0 unless explicit local terminal extends below",
+        "forward": "-Y",
+        "rotation": "right handed intrinsic roll X, pitch Y, yaw Z; same Component.transform as existing models",
+        "mounting_plane_z_mm": 0
+      }
+    },
+    {
+      "id": "resistor.carbon_comp_half",
+      "file": "phase82.resistor.carbon_comp_half.glb",
+      "triangles": 59976,
+      "parts": 31,
+      "bytes": 1471288,
+      "sha256": "11aafa14517537bc29929fcb85b986d360374596ac9b2037231b6b80cb53b32c",
+      "geometry_hash": "33e5f88b97506809ef55ec22446e03011e1d36dd35872069c6aa47c4473fae3c",
+      "cad_bounds_mm": [
+        -6.324802018781206,
+        6.324898984150265,
+        -1.7620309526262665,
+        1.762002469993677,
+        0.00030461376494272935,
+        3.499532535876593
+      ],
+      "source_bounds_mm": [
+        -6.324802018781206,
+        6.324898984150265,
+        -1.7620309526262665,
+        1.762002469993677,
+        0.00030461376494272935,
+        3.499532535876593
+      ],
+      "source_file": "assets/source/phase82.resistor.carbon_comp_half.FCStd",
+      "materials": [
+        "carbon_composition",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase82.resistor.carbon_comp_half.png",
+      "name": "Generic carbon composition / half-watt-style",
+      "base": "resistor.generic.carbon_composition",
+      "body_dimensions_mm": [
+        9.5,
+        3.5,
+        3.5
+      ],
+      "terminals": {
+        "a": [
+          -6,
+          0,
+          1.75
+        ],
+        "b": [
+          6,
+          0,
+          1.75
+        ]
+      },
+      "source_url": "https://www.ohmite.com/CompositIOn/",
+      "verified_dimensions": {},
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "values": {
+        "resistance_ohms": 470000,
+        "tolerance_percent": 5
+      },
+      "marking_style": "bands",
+      "provisional_variant": "Generic construction and dimensions; half-watt-style is not a certified power rating",
+      "definition_id": "production82.resistor.carbon_comp_half",
+      "part_bounds_mm": {
+        "molded carbon composition body": [
+          -4.75,
+          4.75,
+          -1.749984735129023,
+          1.75,
+          0.00030461376494272935,
+          3.499532535876593
+        ],
+        "embedded lead collar -4.75": [
+          -4.75,
+          -4.57,
+          -0.6647933060305429,
+          0.664793306030543,
+          1.085,
+          2.415
+        ],
+        "embedded lead collar 4.57": [
+          4.57,
+          4.75,
+          -0.6647933060305429,
+          0.664793306030543,
+          1.085,
+          2.415
+        ],
+        "moulded surface grain 0": [
+          -0.09510449166988595,
+          -0.039336172278501245,
+          1.0378774776982929,
+          1.093720890340439,
+          3.091049706673813,
+          3.1470497066738132
+        ],
+        "moulded surface grain 1": [
+          3.0899236615677506,
+          3.145691980959135,
+          -1.7620309526262665,
+          -1.7061875399841204,
+          1.6664111352982098,
+          1.7224111352982099
+        ],
+        "moulded surface grain 2": [
+          1.901692098201377,
+          1.9574604175927617,
+          0.6308665431993195,
+          0.6867099558414655,
+          0.11693830576707834,
+          0.17293830576707833
+        ],
+        "moulded surface grain 3": [
+          -2.3116170470415507,
+          -2.255848727650166,
+          -0.766207417432413,
+          -0.710364004790267,
+          0.1519174516068196,
+          0.2079174516068196
+        ],
+        "moulded surface grain 4": [
+          -0.4702591575563963,
+          -0.4144908381650116,
+          1.4549559219561758,
+          1.510799334598322,
+          0.8212786559901882,
+          0.8772786559901883
+        ],
+        "moulded surface grain 5": [
+          -2.691410196341829,
+          -2.6356418769504444,
+          -1.5336134029533368,
+          -1.4777699903111907,
+          0.8599573591215715,
+          0.9159573591215715
+        ],
+        "moulded surface grain 6": [
+          2.2449000858803037,
+          2.300668405271688,
+          -0.6378748783851536,
+          -0.5820314657430075,
+          3.3462481731216345,
+          3.4022481731216345
+        ],
+        "moulded surface grain 7": [
+          -2.7855208121905117,
+          -2.7297524927991272,
+          1.2044816389435342,
+          1.2603250515856803,
+          2.9432317530184866,
+          2.9992317530184867
+        ],
+        "moulded surface grain 8": [
+          -1.0296647589681183,
+          -0.9738964395767336,
+          -0.8218345673156296,
+          -0.7659911546734836,
+          3.2647013220800187,
+          3.320701322080019
+        ],
+        "moulded surface grain 9": [
+          -0.12989822616164085,
+          -0.07412990677025613,
+          -1.760281069289766,
+          -1.7044376566476198,
+          1.8176871858437964,
+          1.8736871858437965
+        ],
+        "moulded surface grain 10": [
+          -3.3414263440256433,
+          -3.285658024634259,
+          0.6947320151410568,
+          0.7505754277832029,
+          3.29933845412357,
+          3.35533845412357
+        ],
+        "moulded surface grain 11": [
+          -1.3355237473198458,
+          -1.279755427928461,
+          -1.1102130677135371,
+          -1.054369655071391,
+          3.0780495599554047,
+          3.134049559955405
+        ],
+        "moulded surface grain 12": [
+          0.3726755750290511,
+          0.4284438944204358,
+          -1.7117166676705053,
+          -1.6558732550283592,
+          1.3035988430533878,
+          1.3595988430533879
+        ],
+        "moulded surface grain 13": [
+          -0.41900785950934194,
+          -0.3632395401179572,
+          -0.4015558822073244,
+          -0.3457124695651783,
+          0.02770884951558508,
+          0.08370884951558508
+        ],
+        "moulded surface grain 14": [
+          0.9455353865723197,
+          1.0013037059637044,
+          -1.3240574795591418,
+          -1.2682140669169957,
+          2.8753677025704136,
+          2.9313677025704137
+        ],
+        "moulded surface grain 15": [
+          1.0492715369799637,
+          1.1050398563713484,
+          1.4169610759437665,
+          1.4728044885859126,
+          0.7615111944876106,
+          0.8175111944876107
+        ],
+        "moulded surface grain 16": [
+          -1.3647689285588374,
+          -1.3090006091674526,
+          1.6828794956424644,
+          1.7387229082846105,
+          2.0107633068104662,
+          2.0667633068104663
+        ],
+        "moulded surface grain 17": [
+          3.0551510057975175,
+          3.110919325188902,
+          1.6622176499345946,
+          1.7180610625767407,
+          1.3300128108781137,
+          1.3860128108781138
+        ],
+        "moulded surface grain 18": [
+          -1.9369912126943134,
+          -1.8812228933029287,
+          -0.5483574639238838,
+          -0.49251405128173775,
+          3.377104716387573,
+          3.433104716387573
+        ],
+        "moulded surface grain 19": [
+          -2.5310595684657513,
+          -2.475291249074367,
+          1.7061590573515308,
+          1.762002469993677,
+          1.7784703910083846,
+          1.8344703910083846
+        ],
+        "moulded surface grain 20": [
+          3.1789443452592483,
+          3.234712664650633,
+          1.53200219676487,
+          1.5878456094070161,
+          2.481514592737439,
+          2.537514592737439
+        ],
+        "moulded surface grain 21": [
+          -1.110768028342978,
+          -1.0549997089515932,
+          1.6099339900912497,
+          1.6657774027333958,
+          1.1495895548387456,
+          1.2055895548387456
+        ],
+        "moulded surface grain 22": [
+          2.7381252666435953,
+          2.79389358603498,
+          1.6827395050174643,
+          1.7385829176596104,
+          2.0115914709064624,
+          2.0675914709064624
+        ],
+        "moulded surface grain 23": [
+          2.6583568810109885,
+          2.714125200402373,
+          -1.2874904768149704,
+          -1.2316470641728243,
+          0.5288061714891032,
+          0.5848061714891033
+        ],
+        "axial tinned lead a": [
+          -6.0,
+          -4.75,
+          -0.29990675460024485,
+          0.2999067546002449,
+          1.45,
+          2.05
+        ],
+        "terminal:a": [
+          -6.324802018781206,
+          -5.675101015849735,
+          -0.3248020187812061,
+          0.3248020187812061,
+          1.425,
+          2.075
+        ],
+        "axial tinned lead b": [
+          4.75,
+          6.0,
+          -0.29990675460024485,
+          0.2999067546002449,
+          1.45,
+          2.05
+        ],
+        "terminal:b": [
+          5.675197981218794,
+          6.324898984150265,
+          -0.3248020187812061,
+          0.3248020187812061,
+          1.425,
+          2.075
+        ]
+      },
+      "batch": "phase82",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_SMALL_GEOMETRY",
+      "license": "Original DIYILC CAD; external reference images and CAD are not bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center at bottom z=0 unless explicit local terminal extends below",
+        "forward": "-Y",
+        "rotation": "right handed intrinsic roll X, pitch Y, yaw Z; same Component.transform as existing models",
+        "mounting_plane_z_mm": 0
+      }
+    },
+    {
+      "id": "resistor.mrs25",
+      "file": "phase82.resistor.mrs25.glb",
+      "triangles": 36504,
+      "parts": 7,
+      "bytes": 883260,
+      "sha256": "77ff7431f1f89e52aa33c7761acd4c665ce18ce32c42e7989ff25ce41aa46c70",
+      "geometry_hash": "272f4807177c432fdb736e1f4ee4d03e60d3a59cf16155c0b028100e4060c630",
+      "cad_bounds_mm": [
+        -4.824802018781206,
+        4.824898984150265,
+        -1.249986432606684,
+        1.25,
+        0.00010608424713010046,
+        2.49997400990955
+      ],
+      "source_bounds_mm": [
+        -4.824802018781206,
+        4.824898984150265,
+        -1.249986432606684,
+        1.25,
+        0.00010608424713010046,
+        2.49997400990955
+      ],
+      "source_file": "assets/source/phase82.resistor.mrs25.FCStd",
+      "materials": [
+        "metal_film_coat",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase82.resistor.mrs25.png",
+      "name": "Vishay MRS25 / 47 kOhm 1%",
+      "base": "resistor.generic.metal_film",
+      "body_dimensions_mm": [
+        6.5,
+        2.5,
+        2.5
+      ],
+      "terminals": {
+        "a": [
+          -4.5,
+          0,
+          1.25
+        ],
+        "b": [
+          4.5,
+          0,
+          1.25
+        ]
+      },
+      "source_url": "https://www.vishay.com/docs/28724/mrs16m25.pdf",
+      "verified_dimensions": {
+        "body_length_max_mm": 6.5,
+        "body_diameter_max_mm": 2.5,
+        "lead_diameter_mm": 0.6
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "manufacturer": "Vishay",
+      "part_number": "MRS25000C4702FCT00",
+      "values": {
+        "resistance_ohms": 47000,
+        "tolerance_percent": 1
+      },
+      "marking_style": "bands",
+      "definition_id": "production82.resistor.mrs25",
+      "part_bounds_mm": {
+        "lacquer coated metal film body": [
+          -3.25,
+          3.25,
+          -1.249986432606684,
+          1.25,
+          0.00010608424713010046,
+          2.49997400990955
+        ],
+        "embedded lead collar -3.25": [
+          -3.25,
+          -3.07,
+          -0.47485236145038767,
+          0.4748523614503878,
+          0.775,
+          1.725
+        ],
+        "embedded lead collar 3.07": [
+          3.07,
+          3.25,
+          -0.47485236145038767,
+          0.4748523614503878,
+          0.775,
+          1.725
+        ],
+        "axial tinned lead a": [
+          -4.5,
+          -3.25,
+          -0.29990675460024485,
+          0.2999067546002449,
+          0.95,
+          1.55
+        ],
+        "terminal:a": [
+          -4.824802018781206,
+          -4.175101015849735,
+          -0.3248020187812061,
+          0.3248020187812061,
+          0.925,
+          1.575
+        ],
+        "axial tinned lead b": [
+          3.25,
+          4.5,
+          -0.29990675460024485,
+          0.2999067546002449,
+          0.95,
+          1.55
+        ],
+        "terminal:b": [
+          4.175197981218794,
+          4.824898984150265,
+          -0.3248020187812061,
+          0.3248020187812061,
+          0.925,
+          1.575
+        ]
+      },
+      "batch": "phase82",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_SMALL_GEOMETRY",
+      "license": "Original DIYILC CAD; external reference images and CAD are not bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center at bottom z=0 unless explicit local terminal extends below",
+        "forward": "-Y",
+        "rotation": "right handed intrinsic roll X, pitch Y, yaw Z; same Component.transform as existing models",
+        "mounting_plane_z_mm": 0
+      }
+    },
+    {
+      "id": "pickup.sh4_jb",
+      "file": "phase82.pickup.sh4_jb.glb",
+      "triangles": 61824,
+      "parts": 81,
+      "bytes": 1555036,
+      "sha256": "6b285170431740382051110e85440210d95f625cb92c5c719112f89a554bca25",
+      "geometry_hash": "b1092d3baedbdb4f17bfe21d72870328beb3cc2bc30afb87865719348b9c500d",
+      "cad_bounds_mm": [
+        -43.4001,
+        43.4001,
+        -18.2626,
+        25.324802018781206,
+        0.4,
+        19.710399999999996
+      ],
+      "source_bounds_mm": [
+        -43.399919318430776,
+        43.399919318430776,
+        -18.2626,
+        25.324802018781206,
+        0.4,
+        19.710399999999996
+      ],
+      "source_file": "assets/source/phase82.pickup.sh4_jb.FCStd",
+      "materials": [
+        "bobbin_black",
+        "coil_tape",
+        "nickel",
+        "pvc",
+        "rubber",
+        "satin_nickel",
+        "steel",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase82.pickup.sh4_jb.png",
+      "name": "Seymour Duncan SH-4 JB / uncovered black, standard spacing",
+      "base": "pickup.seymour_duncan.sh4.bridge.4c.uncovered",
+      "body_dimensions_mm": [
+        68.453,
+        36.5252,
+        19.7104
+      ],
+      "terminals": {
+        "coil_a_start": [
+          -8,
+          25,
+          2
+        ],
+        "coil_a_finish": [
+          -4,
+          25,
+          2
+        ],
+        "coil_b_start": [
+          0,
+          25,
+          2
+        ],
+        "coil_b_finish": [
+          4,
+          25,
+          2
+        ],
+        "shield": [
+          8,
+          25,
+          2
+        ]
+      },
+      "source_url": "https://www.seymourduncan.com/wp-content/uploads/2019/08/HB-6-String-Uncovered-Short-Magnet-Short-Leg-Bottom-Plate.gif",
+      "verified_dimensions": {
+        "bobbin_length_mm": 66.64959999999999,
+        "baseplate_length_mm": 68.45299999999999,
+        "mount_hole_pitch_mm": 77.8002,
+        "width_mm": 36.5252,
+        "overall_height_mm": 19.7104
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification",
+        "Row centers use the explicit provisional 18 mm design spacing; unlabeled/tab-offset callouts are not treated as row-pitch evidence"
+      ],
+      "manufacturer": "Seymour Duncan",
+      "part_number": "SH-4",
+      "pickup_style": "screw_slug",
+      "photo_url": "https://www.seymourduncan.com/single-product/jb-model",
+      "definition_id": "production82.pickup.sh4_jb",
+      "marking_style": "none",
+      "part_bounds_mm": {
+        "formed baseplate": [
+          -34.2265,
+          34.2265,
+          -18.2626,
+          18.2626,
+          6.35,
+          7.1499999999999995
+        ],
+        "pierced lowered mounting ear -1": [
+          -43.4001,
+          -34.4001,
+          -4.5,
+          4.5,
+          0.6999999999999998,
+          1.5
+        ],
+        "bent mounting ear riser -1": [
+          -35.3001,
+          -34.5001,
+          -4.5,
+          4.5,
+          0.8,
+          7.1499999999999995
+        ],
+        "pierced lowered mounting ear 1": [
+          34.4001,
+          43.4001,
+          -4.5,
+          4.5,
+          0.6999999999999998,
+          1.5
+        ],
+        "bent mounting ear riser 1": [
+          34.5001,
+          35.3001,
+          -4.5,
+          4.5,
+          0.8,
+          7.1499999999999995
+        ],
+        "bobbin lower flange 0": [
+          -33.3248,
+          33.3248,
+          -17.25,
+          -0.7499999999999982,
+          7.35,
+          8.45
+        ],
+        "coil former 0": [
+          -30.324800000000007,
+          30.324800000000007,
+          -15.0,
+          -2.999999999999999,
+          8.35,
+          17.9104
+        ],
+        "protected coil wrap 0": [
+          -31.824800000000003,
+          31.824800000000003,
+          -16.5,
+          -1.4999999999999982,
+          8.35,
+          17.510399999999997
+        ],
+        "wrap edge 0 0": [
+          -31.874800000000004,
+          31.874800000000004,
+          -16.54,
+          -1.4599999999999982,
+          8.75,
+          8.805
+        ],
+        "wrap edge 0 1": [
+          -31.874800000000004,
+          31.874800000000004,
+          -16.54,
+          -1.4599999999999982,
+          10.176733333333333,
+          10.231733333333333
+        ],
+        "wrap edge 0 2": [
+          -31.874800000000004,
+          31.874800000000004,
+          -16.54,
+          -1.4599999999999982,
+          11.603466666666666,
+          11.658466666666666
+        ],
+        "wrap edge 0 3": [
+          -31.874800000000004,
+          31.874800000000004,
+          -16.54,
+          -1.4599999999999982,
+          13.0302,
+          13.0852
+        ],
+        "wrap edge 0 4": [
+          -31.874800000000004,
+          31.874800000000004,
+          -16.54,
+          -1.4599999999999982,
+          14.456933333333332,
+          14.511933333333332
+        ],
+        "wrap edge 0 5": [
+          -31.874800000000004,
+          31.874800000000004,
+          -16.54,
+          -1.4599999999999982,
+          15.883666666666667,
+          15.938666666666666
+        ],
+        "bobbin upper flange 0": [
+          -33.3248,
+          33.3248,
+          -17.2,
+          -0.7999999999999998,
+          17.7604,
+          18.9104
+        ],
+        "flush cylindrical slug 0": [
+          -26.5,
+          -22.5,
+          -10.999378364001632,
+          -7.0006216359983675,
+          18.8604,
+          19.510399999999997
+        ],
+        "flush cylindrical slug 1": [
+          -16.700000000000003,
+          -12.700000000000001,
+          -10.999378364001632,
+          -7.0006216359983675,
+          18.8604,
+          19.510399999999997
+        ],
+        "flush cylindrical slug 2": [
+          -6.9,
+          -2.9000000000000004,
+          -10.999378364001632,
+          -7.0006216359983675,
+          18.8604,
+          19.510399999999997
+        ],
+        "flush cylindrical slug 3": [
+          2.9000000000000004,
+          6.9,
+          -10.999378364001632,
+          -7.0006216359983675,
+          18.8604,
+          19.510399999999997
+        ],
+        "flush cylindrical slug 4": [
+          12.700000000000001,
+          16.700000000000003,
+          -10.999378364001632,
+          -7.0006216359983675,
+          18.8604,
+          19.510399999999997
+        ],
+        "flush cylindrical slug 5": [
+          22.5,
+          26.5,
+          -10.999378364001632,
+          -7.0006216359983675,
+          18.8604,
+          19.510399999999997
+        ],
+        "bobbin lower flange 1": [
+          -33.3248,
+          33.3248,
+          0.7499999999999982,
+          17.25,
+          7.35,
+          8.45
+        ],
+        "coil former 1": [
+          -30.324800000000007,
+          30.324800000000007,
+          2.999999999999999,
+          15.0,
+          8.35,
+          17.9104
+        ],
+        "protected coil wrap 1": [
+          -31.824800000000003,
+          31.824800000000003,
+          1.4999999999999982,
+          16.5,
+          8.35,
+          17.510399999999997
+        ],
+        "wrap edge 1 0": [
+          -31.874800000000004,
+          31.874800000000004,
+          1.46,
+          16.54,
+          8.75,
+          8.805
+        ],
+        "wrap edge 1 1": [
+          -31.874800000000004,
+          31.874800000000004,
+          1.46,
+          16.54,
+          10.176733333333333,
+          10.231733333333333
+        ],
+        "wrap edge 1 2": [
+          -31.874800000000004,
+          31.874800000000004,
+          1.46,
+          16.54,
+          11.603466666666666,
+          11.658466666666666
+        ],
+        "wrap edge 1 3": [
+          -31.874800000000004,
+          31.874800000000004,
+          1.46,
+          16.54,
+          13.0302,
+          13.0852
+        ],
+        "wrap edge 1 4": [
+          -31.874800000000004,
+          31.874800000000004,
+          1.46,
+          16.54,
+          14.456933333333332,
+          14.511933333333332
+        ],
+        "wrap edge 1 5": [
+          -31.874800000000004,
+          31.874800000000004,
+          1.46,
+          16.54,
+          15.883666666666667,
+          15.938666666666666
+        ],
+        "bobbin upper flange 1": [
+          -33.3248,
+          33.3248,
+          0.7999999999999998,
+          17.2,
+          17.7604,
+          18.9104
+        ],
+        "adjustable slotted screw 0": [
+          -26.5,
+          -22.5,
+          7.0006216359983675,
+          10.999378364001632,
+          18.810399999999998,
+          19.710399999999996
+        ],
+        "pole screw lower end 0": [
+          -25.35,
+          -23.65,
+          8.150264195299306,
+          9.849735804700694,
+          0.4,
+          5.9
+        ],
+        "pole thread ridge 0 0": [
+          -25.44,
+          -23.56,
+          8.060292168919233,
+          9.939707831080767,
+          0.5,
+          0.62
+        ],
+        "pole thread ridge 0 1": [
+          -25.44,
+          -23.56,
+          8.060292168919233,
+          9.939707831080767,
+          1.1,
+          1.2200000000000002
+        ],
+        "pole thread ridge 0 2": [
+          -25.44,
+          -23.56,
+          8.060292168919233,
+          9.939707831080767,
+          1.7,
+          1.8199999999999998
+        ],
+        "pole thread ridge 0 3": [
+          -25.44,
+          -23.56,
+          8.060292168919233,
+          9.939707831080767,
+          2.3,
+          2.42
+        ],
+        "adjustable slotted screw 1": [
+          -16.700000000000003,
+          -12.700000000000001,
+          7.0006216359983675,
+          10.999378364001632,
+          18.810399999999998,
+          19.710399999999996
+        ],
+        "pole screw lower end 1": [
+          -15.55,
+          -13.850000000000001,
+          8.150264195299306,
+          9.849735804700694,
+          0.4,
+          5.9
+        ],
+        "pole thread ridge 1 0": [
+          -15.64,
+          -13.760000000000002,
+          8.060292168919233,
+          9.939707831080767,
+          0.5,
+          0.62
+        ],
+        "pole thread ridge 1 1": [
+          -15.64,
+          -13.760000000000002,
+          8.060292168919233,
+          9.939707831080767,
+          1.1,
+          1.2200000000000002
+        ],
+        "pole thread ridge 1 2": [
+          -15.64,
+          -13.760000000000002,
+          8.060292168919233,
+          9.939707831080767,
+          1.7,
+          1.8199999999999998
+        ],
+        "pole thread ridge 1 3": [
+          -15.64,
+          -13.760000000000002,
+          8.060292168919233,
+          9.939707831080767,
+          2.3,
+          2.42
+        ],
+        "adjustable slotted screw 2": [
+          -6.9,
+          -2.9000000000000004,
+          7.0006216359983675,
+          10.999378364001632,
+          18.810399999999998,
+          19.710399999999996
+        ],
+        "pole screw lower end 2": [
+          -5.75,
+          -4.050000000000001,
+          8.150264195299306,
+          9.849735804700694,
+          0.4,
+          5.9
+        ],
+        "pole thread ridge 2 0": [
+          -5.84,
+          -3.96,
+          8.060292168919233,
+          9.939707831080767,
+          0.5,
+          0.62
+        ],
+        "pole thread ridge 2 1": [
+          -5.84,
+          -3.96,
+          8.060292168919233,
+          9.939707831080767,
+          1.1,
+          1.2200000000000002
+        ],
+        "pole thread ridge 2 2": [
+          -5.84,
+          -3.96,
+          8.060292168919233,
+          9.939707831080767,
+          1.7,
+          1.8199999999999998
+        ],
+        "pole thread ridge 2 3": [
+          -5.84,
+          -3.96,
+          8.060292168919233,
+          9.939707831080767,
+          2.3,
+          2.42
+        ],
+        "adjustable slotted screw 3": [
+          2.9000000000000004,
+          6.9,
+          7.0006216359983675,
+          10.999378364001632,
+          18.810399999999998,
+          19.710399999999996
+        ],
+        "pole screw lower end 3": [
+          4.050000000000001,
+          5.75,
+          8.150264195299306,
+          9.849735804700694,
+          0.4,
+          5.9
+        ],
+        "pole thread ridge 3 0": [
+          3.9600000000000004,
+          5.84,
+          8.060292168919233,
+          9.939707831080767,
+          0.5,
+          0.62
+        ],
+        "pole thread ridge 3 1": [
+          3.9600000000000004,
+          5.84,
+          8.060292168919233,
+          9.939707831080767,
+          1.1,
+          1.2200000000000002
+        ],
+        "pole thread ridge 3 2": [
+          3.9600000000000004,
+          5.84,
+          8.060292168919233,
+          9.939707831080767,
+          1.7,
+          1.8199999999999998
+        ],
+        "pole thread ridge 3 3": [
+          3.9600000000000004,
+          5.84,
+          8.060292168919233,
+          9.939707831080767,
+          2.3,
+          2.42
+        ],
+        "adjustable slotted screw 4": [
+          12.700000000000001,
+          16.700000000000003,
+          7.0006216359983675,
+          10.999378364001632,
+          18.810399999999998,
+          19.710399999999996
+        ],
+        "pole screw lower end 4": [
+          13.850000000000001,
+          15.55,
+          8.150264195299306,
+          9.849735804700694,
+          0.4,
+          5.9
+        ],
+        "pole thread ridge 4 0": [
+          13.760000000000002,
+          15.64,
+          8.060292168919233,
+          9.939707831080767,
+          0.5,
+          0.62
+        ],
+        "pole thread ridge 4 1": [
+          13.760000000000002,
+          15.64,
+          8.060292168919233,
+          9.939707831080767,
+          1.1,
+          1.2200000000000002
+        ],
+        "pole thread ridge 4 2": [
+          13.760000000000002,
+          15.64,
+          8.060292168919233,
+          9.939707831080767,
+          1.7,
+          1.8199999999999998
+        ],
+        "pole thread ridge 4 3": [
+          13.760000000000002,
+          15.64,
+          8.060292168919233,
+          9.939707831080767,
+          2.3,
+          2.42
+        ],
+        "adjustable slotted screw 5": [
+          22.5,
+          26.5,
+          7.0006216359983675,
+          10.999378364001632,
+          18.810399999999998,
+          19.710399999999996
+        ],
+        "pole screw lower end 5": [
+          23.65,
+          25.35,
+          8.150264195299306,
+          9.849735804700694,
+          0.4,
+          5.9
+        ],
+        "pole thread ridge 5 0": [
+          23.56,
+          25.44,
+          8.060292168919233,
+          9.939707831080767,
+          0.5,
+          0.62
+        ],
+        "pole thread ridge 5 1": [
+          23.56,
+          25.44,
+          8.060292168919233,
+          9.939707831080767,
+          1.1,
+          1.2200000000000002
+        ],
+        "pole thread ridge 5 2": [
+          23.56,
+          25.44,
+          8.060292168919233,
+          9.939707831080767,
+          1.7,
+          1.8199999999999998
+        ],
+        "pole thread ridge 5 3": [
+          23.56,
+          25.44,
+          8.060292168919233,
+          9.939707831080767,
+          2.3,
+          2.42
+        ],
+        "baseplate bobbin retaining screw 0": [
+          -25.20855,
+          -22.70855,
+          -1.2496114775010205,
+          1.2496114775010203,
+          5.85,
+          6.449999999999999
+        ],
+        "baseplate bobbin retaining screw 1": [
+          22.70855,
+          25.20855,
+          -1.2496114775010205,
+          1.2496114775010203,
+          5.85,
+          6.449999999999999
+        ],
+        "cable strain relief grommet": [
+          -36.2265,
+          -33.2265,
+          14.563128390598612,
+          17.962071609401388,
+          4.6499999999999995,
+          8.049999999999999
+        ],
+        "four conductor jacket exit": [
+          -41.236316423311735,
+          -32.77752221876801,
+          15.238827372320756,
+          22.934493033226275,
+          2.0264640300681642,
+          7.431175135100476
+        ],
+        "separate conductor tail coil_a_start": [
+          -40.234974980310724,
+          -7.78006837995982,
+          22.04272587751168,
+          25.0,
+          1.78,
+          3.2198941592495927
+        ],
+        "terminal:coil_a_start": [
+          -8.324802018781206,
+          -7.675101015849735,
+          24.675197981218794,
+          25.324802018781206,
+          1.675,
+          2.325
+        ],
+        "separate conductor tail coil_a_finish": [
+          -40.23404037841369,
+          -3.7800683799598205,
+          22.042713894017957,
+          25.0,
+          1.78,
+          3.219916229362019
+        ],
+        "terminal:coil_a_finish": [
+          -4.324802018781206,
+          -3.6751010158497346,
+          24.675197981218794,
+          25.324802018781206,
+          1.675,
+          2.325
+        ],
+        "separate conductor tail coil_b_start": [
+          -40.23329134504207,
+          0.21993162004017958,
+          22.042705299967082,
+          25.0,
+          1.78,
+          3.219932053520779
+        ],
+        "terminal:coil_b_start": [
+          -0.3248020187812061,
+          0.32489898415026536,
+          24.675197981218794,
+          25.324802018781206,
+          1.675,
+          2.325
+        ],
+        "separate conductor tail coil_b_finish": [
+          -40.23267762358422,
+          4.21993162004018,
+          22.042698928209546,
+          25.0,
+          1.78,
+          3.219943783855639
+        ],
+        "terminal:coil_b_finish": [
+          3.675197981218794,
+          4.324898984150265,
+          24.675197981218794,
+          25.324802018781206,
+          1.675,
+          2.325
+        ],
+        "separate conductor tail shield": [
+          -40.232165596876484,
+          8.21993162004018,
+          22.04269407383766,
+          25.0,
+          1.78,
+          3.219952719596234
+        ],
+        "terminal:shield": [
+          7.675197981218794,
+          8.324898984150265,
+          24.675197981218794,
+          25.324802018781206,
+          1.675,
+          2.325
+        ]
+      },
+      "batch": "phase82",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_SMALL_GEOMETRY",
+      "license": "Original DIYILC CAD; external reference images and CAD are not bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center at bottom z=0 unless explicit local terminal extends below",
+        "forward": "-Y",
+        "rotation": "right handed intrinsic roll X, pitch Y, yaw Z; same Component.transform as existing models",
+        "mounting_plane_z_mm": 0
+      }
+    },
+    {
+      "id": "pickup.x2n_dp102",
+      "file": "phase82.pickup.x2n_dp102.glb",
+      "triangles": 59974,
+      "parts": 41,
+      "bytes": 1472284,
+      "sha256": "7a85ad4f4a119af6973d79cbaa3742055d978ca07986ca98a23b08511a96426a",
+      "geometry_hash": "3c19365aeb14610ef0a5796a28e8d575efd7781c4394a18e56415916768cd4a3",
+      "cad_bounds_mm": [
+        -43.87,
+        43.87,
+        -19.05,
+        25.324802018781206,
+        0.6999999999999998,
+        24.9428
+      ],
+      "source_bounds_mm": [
+        -43.86981931843077,
+        43.86981931843077,
+        -19.05,
+        25.324802018781206,
+        0.6999999999999998,
+        24.9428
+      ],
+      "source_file": "assets/source/phase82.pickup.x2n_dp102.FCStd",
+      "materials": [
+        "bobbin_black",
+        "brass",
+        "coil_tape",
+        "dark_blade_finish",
+        "pvc",
+        "rubber",
+        "steel",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase82.pickup.x2n_dp102.png",
+      "name": "DiMarzio DP102 X2N / black dual blade",
+      "base": "pickup.dimarzio.dp102",
+      "body_dimensions_mm": [
+        68.58,
+        38.1,
+        24.9428
+      ],
+      "terminals": {
+        "coil_a_start": [
+          -8,
+          25,
+          2
+        ],
+        "coil_a_finish": [
+          -4,
+          25,
+          2
+        ],
+        "coil_b_start": [
+          0,
+          25,
+          2
+        ],
+        "coil_b_finish": [
+          4,
+          25,
+          2
+        ],
+        "shield": [
+          8,
+          25,
+          2
+        ]
+      },
+      "source_url": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/diagrams/X2N_DAXdim_1.pdf",
+      "verified_dimensions": {
+        "baseplate_length_mm": 68.58,
+        "bobbin_length_mm": 66.92899999999999,
+        "width_mm": 38.099999999999994,
+        "blade_length_mm": 55.88,
+        "mount_hole_pitch_mm": 78.74,
+        "body_height_mm": 16.8402,
+        "overall_height_mm": 24.9428
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification",
+        "Row centers use the explicit provisional 18 mm design spacing; unlabeled/tab-offset callouts are not treated as row-pitch evidence"
+      ],
+      "manufacturer": "DiMarzio",
+      "part_number": "DP102",
+      "pickup_style": "dual_blade",
+      "photo_url": "https://www.dimarzio.com/pickups/high-power/x2n",
+      "definition_id": "production82.pickup.x2n_dp102",
+      "marking_style": "none",
+      "part_bounds_mm": {
+        "formed baseplate": [
+          -34.29,
+          34.29,
+          -19.05,
+          19.05,
+          8.1026,
+          8.902600000000001
+        ],
+        "pierced lowered mounting ear -1": [
+          -43.87,
+          -34.87,
+          -4.5,
+          4.5,
+          0.6999999999999998,
+          1.5
+        ],
+        "bent mounting ear riser -1": [
+          -35.769999999999996,
+          -34.97,
+          -4.5,
+          4.5,
+          0.8,
+          8.902600000000001
+        ],
+        "pierced lowered mounting ear 1": [
+          34.87,
+          43.87,
+          -4.5,
+          4.5,
+          0.6999999999999998,
+          1.5
+        ],
+        "bent mounting ear riser 1": [
+          34.97,
+          35.769999999999996,
+          -4.5,
+          4.5,
+          0.8,
+          8.902600000000001
+        ],
+        "bobbin lower flange 0": [
+          -33.4645,
+          33.4645,
+          -17.25,
+          -0.7499999999999982,
+          9.1026,
+          10.2026
+        ],
+        "coil former 0": [
+          -30.464500000000005,
+          30.464500000000005,
+          -15.0,
+          -2.999999999999999,
+          10.1026,
+          22.892799999999998
+        ],
+        "protected coil wrap 0": [
+          -31.9645,
+          31.9645,
+          -16.5,
+          -1.4999999999999982,
+          10.1026,
+          22.492799999999995
+        ],
+        "wrap edge 0 0": [
+          -32.0145,
+          32.0145,
+          -16.54,
+          -1.4599999999999982,
+          10.502600000000001,
+          10.5576
+        ],
+        "wrap edge 0 1": [
+          -32.0145,
+          32.0145,
+          -16.54,
+          -1.4599999999999982,
+          12.467633333333334,
+          12.522633333333333
+        ],
+        "wrap edge 0 2": [
+          -32.0145,
+          32.0145,
+          -16.54,
+          -1.4599999999999982,
+          14.432666666666666,
+          14.487666666666666
+        ],
+        "wrap edge 0 3": [
+          -32.0145,
+          32.0145,
+          -16.54,
+          -1.4599999999999982,
+          16.3977,
+          16.4527
+        ],
+        "wrap edge 0 4": [
+          -32.0145,
+          32.0145,
+          -16.54,
+          -1.4599999999999982,
+          18.36273333333333,
+          18.41773333333333
+        ],
+        "wrap edge 0 5": [
+          -32.0145,
+          32.0145,
+          -16.54,
+          -1.4599999999999982,
+          20.327766666666665,
+          20.382766666666665
+        ],
+        "bobbin upper flange 0": [
+          -33.4645,
+          33.4645,
+          -17.2,
+          -0.7999999999999998,
+          22.7428,
+          23.892799999999998
+        ],
+        "continuous wide blade 0": [
+          -27.94,
+          27.94,
+          -10.25,
+          -7.75,
+          23.892799999999998,
+          24.9428
+        ],
+        "bobbin lower flange 1": [
+          -33.4645,
+          33.4645,
+          0.7499999999999982,
+          17.25,
+          9.1026,
+          10.2026
+        ],
+        "coil former 1": [
+          -30.464500000000005,
+          30.464500000000005,
+          2.999999999999999,
+          15.0,
+          10.1026,
+          22.892799999999998
+        ],
+        "protected coil wrap 1": [
+          -31.9645,
+          31.9645,
+          1.4999999999999982,
+          16.5,
+          10.1026,
+          22.492799999999995
+        ],
+        "wrap edge 1 0": [
+          -32.0145,
+          32.0145,
+          1.46,
+          16.54,
+          10.502600000000001,
+          10.5576
+        ],
+        "wrap edge 1 1": [
+          -32.0145,
+          32.0145,
+          1.46,
+          16.54,
+          12.467633333333334,
+          12.522633333333333
+        ],
+        "wrap edge 1 2": [
+          -32.0145,
+          32.0145,
+          1.46,
+          16.54,
+          14.432666666666666,
+          14.487666666666666
+        ],
+        "wrap edge 1 3": [
+          -32.0145,
+          32.0145,
+          1.46,
+          16.54,
+          16.3977,
+          16.4527
+        ],
+        "wrap edge 1 4": [
+          -32.0145,
+          32.0145,
+          1.46,
+          16.54,
+          18.36273333333333,
+          18.41773333333333
+        ],
+        "wrap edge 1 5": [
+          -32.0145,
+          32.0145,
+          1.46,
+          16.54,
+          20.327766666666665,
+          20.382766666666665
+        ],
+        "bobbin upper flange 1": [
+          -33.4645,
+          33.4645,
+          0.7999999999999998,
+          17.2,
+          22.7428,
+          23.892799999999998
+        ],
+        "continuous wide blade 1": [
+          -27.94,
+          27.94,
+          7.75,
+          10.25,
+          23.892799999999998,
+          24.9428
+        ],
+        "baseplate bobbin retaining screw 0": [
+          -25.252999999999997,
+          -22.752999999999997,
+          -1.2496114775010205,
+          1.2496114775010203,
+          7.602600000000001,
+          8.2026
+        ],
+        "baseplate bobbin retaining screw 1": [
+          22.752999999999997,
+          25.252999999999997,
+          -1.2496114775010205,
+          1.2496114775010203,
+          7.602600000000001,
+          8.2026
+        ],
+        "cable strain relief grommet": [
+          -36.29,
+          -33.29,
+          15.350528390598614,
+          18.74947160940139,
+          6.402600000000001,
+          9.8026
+        ],
+        "four conductor jacket exit": [
+          -41.32822913655358,
+          -32.84102221876801,
+          16.026227372320758,
+          23.8772043192046,
+          2.189630787698981,
+          9.183775135100477
+        ],
+        "separate conductor tail coil_a_start": [
+          -40.29681848892088,
+          -7.78006837995982,
+          22.780068643377234,
+          25.0,
+          1.78,
+          3.2198945748243
+        ],
+        "terminal:coil_a_start": [
+          -8.324802018781206,
+          -7.675101015849735,
+          24.675197981218794,
+          25.324802018781206,
+          1.675,
+          2.325
+        ],
+        "separate conductor tail coil_a_finish": [
+          -40.29606754027935,
+          -3.7800683799598205,
+          22.78006858854982,
+          25.0,
+          1.78,
+          3.2199165221014483
+        ],
+        "terminal:coil_a_finish": [
+          -4.324802018781206,
+          -3.6751010158497346,
+          24.675197981218794,
+          25.324802018781206,
+          1.675,
+          2.325
+        ],
+        "separate conductor tail coil_b_start": [
+          -40.29546554581904,
+          0.21993162004017963,
+          22.78006854921236,
+          25.0,
+          1.78,
+          3.219932267430464
+        ],
+        "terminal:coil_b_start": [
+          -0.3248020187812061,
+          0.32489898415026536,
+          24.675197981218794,
+          25.324802018781206,
+          1.675,
+          2.325
+        ],
+        "separate conductor tail coil_b_finish": [
+          -40.294972196031665,
+          4.21993162004018,
+          22.780068520036092,
+          25.0,
+          1.78,
+          3.219943944876317
+        ],
+        "terminal:coil_b_finish": [
+          3.675197981218794,
+          4.324898984150265,
+          24.675197981218794,
+          25.324802018781206,
+          1.675,
+          2.325
+        ],
+        "separate conductor tail shield": [
+          -40.294560519662994,
+          8.21993162004018,
+          22.780068497800904,
+          25.0,
+          1.78,
+          3.2199528438193474
+        ],
+        "terminal:shield": [
+          7.675197981218794,
+          8.324898984150265,
+          24.675197981218794,
+          25.324802018781206,
+          1.675,
+          2.325
+        ]
+      },
+      "batch": "phase82",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_SMALL_GEOMETRY",
+      "license": "Original DIYILC CAD; external reference images and CAD are not bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center at bottom z=0 unless explicit local terminal extends below",
+        "forward": "-Y",
+        "rotation": "right handed intrinsic roll X, pitch Y, yaw Z; same Component.transform as existing models",
+        "mounting_plane_z_mm": 0
+      }
+    },
+    {
+      "id": "switch.oak51993",
+      "file": "phase82.switch.oak51993.glb",
+      "triangles": 59938,
+      "parts": 35,
+      "bytes": 1473096,
+      "sha256": "7fef8dad9640f9b1a58910e8ec021fc22af962fd489e06aa9cea17e4cbe6156d",
+      "geometry_hash": "3257ef9ddba8dbd9e4983cf1a54ffce8b5b007a7a67cb614d7bbb7f1ff98969f",
+      "cad_bounds_mm": [
+        -23.8125,
+        23.8125,
+        -4.7625,
+        4.7625,
+        -0.9341356777136418,
+        45.875
+      ],
+      "source_bounds_mm": [
+        -23.812259091241035,
+        23.8125,
+        -4.7622590912410345,
+        4.7625,
+        -0.933716056167939,
+        45.87469886405129
+      ],
+      "source_file": "assets/source/phase82.switch.oak51993.FCStd",
+      "materials": [
+        "brass",
+        "glass_epoxy",
+        "satin_nickel",
+        "steel",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase82.switch.oak51993.png",
+      "name": "Oak Grigsby 51993 five-way / provisional small geometry",
+      "base": "switch.blade.5way.strat",
+      "body_dimensions_mm": [
+        47.625,
+        9.525,
+        30
+      ],
+      "terminals": {
+        "pole_a_common": [
+          -16.444620863753396,
+          0,
+          12.014647491800797
+        ],
+        "pole_a_throw_1": [
+          -13.405777754582115,
+          0,
+          6.751216830485562
+        ],
+        "pole_a_throw_2": [
+          -8.750000000000007,
+          0,
+          2.8445554337723262
+        ],
+        "pole_a_throw_3": [
+          -3.038843109171281,
+          0,
+          0.7658643222863581
+        ],
+        "pole_b_throw_3": [
+          3.0388431091712746,
+          0,
+          0.7658643222863581
+        ],
+        "pole_b_throw_2": [
+          8.750000000000002,
+          0,
+          2.8445554337723244
+        ],
+        "pole_b_throw_1": [
+          13.405777754582111,
+          0,
+          6.751216830485557
+        ],
+        "pole_b_common": [
+          16.444620863753396,
+          0,
+          12.0146474918008
+        ]
+      },
+      "source_url": "https://www.electro-nc.com/sites/electro-nc/files/catalogoak.pdf",
+      "verified_dimensions": {
+        "frame_length_mm": 47.625,
+        "mount_hole_pitch_mm": 41.275,
+        "frame_width_mm": 9.524999999999999,
+        "lever_length_mm": 15.875,
+        "lever_thickness_mm": 1.27,
+        "detent_angle_degrees": 15
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "manufacturer": "Oak Grigsby",
+      "part_number": "51993",
+      "lug_coordinate_status": "PROVISIONAL; functional pole IDs/contact matrix retained, precise angular clip positions require product drawing",
+      "definition_id": "production82.switch.oak51993",
+      "marking_style": "none",
+      "part_bounds_mm": {
+        "tapped mounting frame": [
+          -23.8125,
+          23.8125,
+          -4.7625,
+          4.7625,
+          29.0,
+          30.0
+        ],
+        "radial glass epoxy stator -1.9": [
+          -16.59991613070287,
+          16.599916130702866,
+          -2.45,
+          -1.35,
+          1.4051804815462425,
+          26.0
+        ],
+        "silver plated contact arc -1.9": [
+          -7.4,
+          7.4,
+          -2.5999999999999996,
+          -2.3999999999999995,
+          10.602300053193957,
+          18.0
+        ],
+        "radial glass epoxy stator 1.9": [
+          -16.59991613070287,
+          16.599916130702866,
+          1.3499999999999999,
+          2.45,
+          1.4051804815462425,
+          26.0
+        ],
+        "silver plated contact arc 1.9": [
+          -7.4,
+          7.4,
+          1.2,
+          1.4,
+          10.602300053193957,
+          18.0
+        ],
+        "contact staking rivet 0": [
+          -12.301986466045795,
+          -11.002390529444734,
+          -2.25,
+          2.25,
+          13.108950222761708,
+          14.408950222761709
+        ],
+        "contact staking rivet 1": [
+          -10.487379387911847,
+          -9.187783451310786,
+          -2.25,
+          2.25,
+          9.801358280291863,
+          11.101358280291864
+        ],
+        "contact staking rivet 2": [
+          -7.7621457790535064,
+          -6.462549842452445,
+          -2.25,
+          2.25,
+          7.192514650816504,
+          8.492514650816505
+        ],
+        "contact staking rivet 3": [
+          -4.378549882153515,
+          -3.0789539455524544,
+          -2.25,
+          2.25,
+          5.523909810721985,
+          6.823909810721986
+        ],
+        "contact staking rivet 4": [
+          -0.649797968300533,
+          0.6497979683005283,
+          -2.25,
+          2.25,
+          4.949999999999999,
+          6.25
+        ],
+        "contact staking rivet 5": [
+          3.07895394555246,
+          4.378549882153521,
+          -2.25,
+          2.25,
+          5.523909810721987,
+          6.823909810721988
+        ],
+        "contact staking rivet 6": [
+          6.46254984245244,
+          7.762145779053502,
+          -2.25,
+          2.25,
+          7.1925146508165,
+          8.492514650816501
+        ],
+        "contact staking rivet 7": [
+          9.187783451310782,
+          10.487379387911844,
+          -2.25,
+          2.25,
+          9.80135828029186,
+          11.10135828029186
+        ],
+        "contact staking rivet 8": [
+          11.002390529444734,
+          12.301986466045795,
+          -2.25,
+          2.25,
+          13.108950222761708,
+          14.408950222761709
+        ],
+        "frame stand off -12": [
+          -13.399564854801143,
+          -10.600435145198858,
+          -3.75,
+          3.75,
+          20.6,
+          23.4
+        ],
+        "frame stand off 12": [
+          10.600435145198857,
+          13.399564854801142,
+          -3.75,
+          3.75,
+          20.6,
+          23.4
+        ],
+        "lever pivot": [
+          -1.999378364001633,
+          1.9993783640016325,
+          -3.5,
+          3.5,
+          22.0,
+          26.0
+        ],
+        "neutral lever blade": [
+          -2.3749,
+          2.3749,
+          -0.635,
+          0.635,
+          24.0,
+          45.875
+        ],
+        "radial clip standoff 0": [
+          -16.632731942582513,
+          -14.28315528127387,
+          -0.549829050100449,
+          0.5498290501004491,
+          11.497816550368547,
+          13.249720734216952
+        ],
+        "terminal:pole_a_common": [
+          -17.644620863753396,
+          -15.244620863753395,
+          -0.35,
+          0.3500000000000001,
+          10.314647491800798,
+          13.714647491800799
+        ],
+        "radial clip standoff 1": [
+          -13.759310939909712,
+          -11.443551238704664,
+          -0.549829050100449,
+          0.5498290501004491,
+          6.3298923867701244,
+          8.522395254542733
+        ],
+        "terminal:pole_a_throw_1": [
+          -14.605777754582114,
+          -12.205777754582114,
+          -0.35,
+          0.3500000000000001,
+          5.051216830485562,
+          8.451216830485562
+        ],
+        "radial clip standoff 2": [
+          -9.226313972081448,
+          -7.223686027918565,
+          -0.5498290501004491,
+          0.549829050100449,
+          2.569555433772326,
+          4.938208781719647
+        ],
+        "terminal:pole_a_throw_2": [
+          -9.950000000000006,
+          -7.550000000000006,
+          -0.35,
+          0.3500000000000001,
+          1.1445554337723263,
+          4.544555433772326
+        ],
+        "radial clip standoff 3": [
+          -3.5804873733279954,
+          -2.1325376719140126,
+          -0.5498290501004491,
+          0.549829050100449,
+          0.6703578245695464,
+          2.929467101328807
+        ],
+        "terminal:pole_a_throw_3": [
+          -4.238843109171281,
+          -1.8388431091712814,
+          -0.35,
+          0.3500000000000001,
+          -0.9341356777136418,
+          2.4658643222863583
+        ],
+        "radial clip standoff 4": [
+          2.1325376719140072,
+          3.580487373327989,
+          -0.5498290501004491,
+          0.549829050100449,
+          0.6703578245695466,
+          2.929467101328807
+        ],
+        "terminal:pole_b_throw_3": [
+          1.8388431091712747,
+          4.238843109171275,
+          -0.35,
+          0.3500000000000001,
+          -0.9341356777136418,
+          2.4658643222863583
+        ],
+        "radial clip standoff 5": [
+          7.223686027918561,
+          9.226313972081442,
+          -0.5498290501004491,
+          0.549829050100449,
+          2.569555433772325,
+          4.938208781719645
+        ],
+        "terminal:pole_b_throw_2": [
+          7.550000000000002,
+          9.950000000000001,
+          -0.35,
+          0.3500000000000001,
+          1.1445554337723245,
+          4.544555433772325
+        ],
+        "radial clip standoff 6": [
+          11.44355123870466,
+          13.759310939909708,
+          -0.549829050100449,
+          0.5498290501004491,
+          6.329892386770119,
+          8.522395254542728
+        ],
+        "terminal:pole_b_throw_1": [
+          12.205777754582112,
+          14.605777754582112,
+          -0.35,
+          0.3500000000000001,
+          5.051216830485557,
+          8.451216830485556
+        ],
+        "radial clip standoff 7": [
+          14.28315528127387,
+          16.632731942582513,
+          -0.549829050100449,
+          0.5498290501004491,
+          11.49781655036855,
+          13.249720734216954
+        ],
+        "terminal:pole_b_common": [
+          15.244620863753397,
+          17.644620863753396,
+          -0.35,
+          0.3500000000000001,
+          10.3146474918008,
+          13.7146474918008
+        ],
+        "detent follower": [
+          1.0003108179991835,
+          2.9996891820008162,
+          -2.0,
+          2.0,
+          25.0,
+          27.0
+        ]
+      },
+      "batch": "phase82",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_SMALL_GEOMETRY",
+      "license": "Original DIYILC CAD; external reference images and CAD are not bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center at bottom z=0 unless explicit local terminal extends below",
+        "forward": "-Y",
+        "rotation": "right handed intrinsic roll X, pitch Y, yaw Z; same Component.transform as existing models",
+        "mounting_plane_z_mm": 30
+      }
+    },
+    {
+      "id": "jack.switchcraft11_style",
+      "file": "phase82.jack.switchcraft11_style.glb",
+      "triangles": 60538,
+      "parts": 15,
+      "bytes": 1467428,
+      "sha256": "9d6151ea9cce15cf0128c4a18231725cc8572e37520f2133eb7d054ab23d8b0d",
+      "geometry_hash": "5476ad16c96e272dadc754222bc9594768dcc7e567b9bdd51c9801742c418740",
+      "cad_bounds_mm": [
+        -12.0,
+        14.35,
+        -6.5,
+        7.3500000000000005,
+        0.9999999999999991,
+        16.0
+      ],
+      "source_bounds_mm": [
+        -12.0,
+        14.35,
+        -6.5,
+        7.3500000000000005,
+        0.9999999999999991,
+        16.0
+      ],
+      "source_file": "assets/source/phase82.jack.switchcraft11_style.FCStd",
+      "materials": [
+        "nickel",
+        "phenolic",
+        "phosphor_bronze",
+        "satin_nickel",
+        "tinned_copper"
+      ],
+      "cad_notes": [
+        "Some fillet edges omitted by CAD kernel"
+      ],
+      "thumbnail": "phase82.jack.switchcraft11_style.png",
+      "name": "Generic Switchcraft 11-style open TS / provisional details",
+      "base": "output_jack.switchcraft.11",
+      "body_dimensions_mm": [
+        25.78,
+        14.3,
+        25.4
+      ],
+      "terminals": {
+        "tip": [
+          -10,
+          7,
+          3
+        ],
+        "sleeve": [
+          7,
+          7,
+          3
+        ]
+      },
+      "source_url": "https://www.switchcraft.com/assets/1/24/11_cd.pdf",
+      "verified_dimensions": {
+        "bushing_thread": "3/8-32 UNEF",
+        "maximum_width_mm": 14.3
+      },
+      "provisional": [
+        "Small construction details, surface finish, body markings and terminal coordinates unless individually sourced",
+        "No whole-component manufacturer dimensional certification"
+      ],
+      "provisional_variant": "Switchcraft 11 reference; spring profile and solder coordinates unverified, no exact-replica claim",
+      "definition_id": "production82.jack.switchcraft11_style",
+      "marking_style": "none",
+      "part_bounds_mm": {
+        "formed open sleeve frame": [
+          -12.0,
+          10.0,
+          -6.5,
+          6.5,
+          2.0,
+          14.0
+        ],
+        "sleeve plug bushing": [
+          8.0,
+          14.35,
+          -4.761019729278887,
+          4.761019729278889,
+          3.2375,
+          12.7625
+        ],
+        "3 8 32 bushing helix": [
+          7.870033380305006,
+          13.92997196430262,
+          -4.892506331728375,
+          4.892461112949504,
+          3.1075,
+          12.892496600859577
+        ],
+        "insulating phenolic contact washer -4": [
+          -4.0,
+          -2.9,
+          -5.498290501004489,
+          5.49829050100449,
+          2.5,
+          13.5
+        ],
+        "contact spacing ring -4": [
+          -2.9,
+          -2.55,
+          -5.398321582804408,
+          5.398321582804409,
+          2.5999999999999996,
+          13.4
+        ],
+        "insulating phenolic contact washer 0": [
+          0.0,
+          1.1,
+          -5.498290501004489,
+          5.49829050100449,
+          2.5,
+          13.5
+        ],
+        "contact spacing ring 0": [
+          1.1,
+          1.4500000000000002,
+          -5.398321582804408,
+          5.398321582804409,
+          2.5999999999999996,
+          13.4
+        ],
+        "plain mounting washer": [
+          10.0,
+          10.500000000000002,
+          -6.348026305705184,
+          6.348026305705183,
+          1.6500000000000004,
+          14.349999999999998
+        ],
+        "hex mounting nut": [
+          11.0,
+          12.800000000000002,
+          -6.06217782649107,
+          6.062177826491071,
+          0.9999999999999991,
+          15.0
+        ],
+        "independent tip contact leaf": [
+          -11.0,
+          3.0,
+          -1.0,
+          1.0,
+          3.0,
+          16.0
+        ],
+        "tip contact dimple": [
+          -7.799512661615276,
+          -6.2002486543993465,
+          -0.7995126616152767,
+          0.7995126616152767,
+          13.899999999999999,
+          15.5
+        ],
+        "isolated tip solder strap": [
+          -10.75,
+          -9.25,
+          0.0,
+          7.0,
+          2.65,
+          3.3499999999999996
+        ],
+        "terminal:tip": [
+          -11.8,
+          -8.200000000000001,
+          6.65,
+          7.3500000000000005,
+          1.0,
+          5.0
+        ],
+        "isolated sleeve solder strap": [
+          6.25,
+          7.75,
+          0.0,
+          7.0,
+          2.65,
+          3.3499999999999996
+        ],
+        "terminal:sleeve": [
+          5.2,
+          8.8,
+          6.65,
+          7.3500000000000005,
+          1.0,
+          5.0
+        ]
+      },
+      "batch": "phase82",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_SMALL_GEOMETRY",
+      "license": "Original DIYILC CAD; external reference images and CAD are not bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center at bottom z=0 unless explicit local terminal extends below",
+        "forward": "-Y",
+        "rotation": "right handed intrinsic roll X, pitch Y, yaw Z; same Component.transform as existing models",
+        "mounting_plane_z_mm": 0
+      }
+    }
+  ]
+}

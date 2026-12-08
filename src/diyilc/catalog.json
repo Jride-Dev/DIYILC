@@ -1,0 +1,6166 @@
+{
+  "strat": {
+    "name": "Strat-style single-coil",
+    "category": "Pickups",
+    "shape": "pickup",
+    "dimensions": [
+      70,
+      18,
+      17
+    ],
+    "terminals": {
+      "start": [
+        -8,
+        9,
+        1
+      ],
+      "finish": [
+        8,
+        9,
+        1
+      ]
+    },
+    "properties": {
+      "coil_count": 1,
+      "magnet": "",
+      "dc_resistance_ohms": 0,
+      "conductor_configuration": "Two conductors",
+      "wire_colors": "",
+      "magnetic_polarity": "unspecified",
+      "winding_direction": "unspecified"
+    },
+    "color": "#394454",
+    "variant": "single"
+  },
+  "tele-bridge": {
+    "name": "Tele-style bridge pickup",
+    "category": "Pickups",
+    "shape": "pickup",
+    "dimensions": [
+      72,
+      25,
+      17
+    ],
+    "terminals": {
+      "start": [
+        -8,
+        12.5,
+        1
+      ],
+      "finish": [
+        8,
+        12.5,
+        1
+      ]
+    },
+    "properties": {
+      "coil_count": 1,
+      "magnet": "",
+      "dc_resistance_ohms": 0,
+      "conductor_configuration": "Two conductors",
+      "wire_colors": "",
+      "magnetic_polarity": "unspecified",
+      "winding_direction": "unspecified"
+    },
+    "color": "#394454",
+    "variant": "single"
+  },
+  "tele-neck": {
+    "name": "Tele-style neck pickup",
+    "category": "Pickups",
+    "shape": "pickup",
+    "dimensions": [
+      67,
+      16,
+      17
+    ],
+    "terminals": {
+      "start": [
+        -8,
+        8,
+        1
+      ],
+      "finish": [
+        8,
+        8,
+        1
+      ]
+    },
+    "properties": {
+      "coil_count": 1,
+      "magnet": "",
+      "dc_resistance_ohms": 0,
+      "conductor_configuration": "Two conductors",
+      "wire_colors": "",
+      "magnetic_polarity": "unspecified",
+      "winding_direction": "unspecified"
+    },
+    "color": "#394454",
+    "variant": "covered"
+  },
+  "humbucker": {
+    "name": "Uncovered humbucker",
+    "category": "Pickups",
+    "shape": "pickup",
+    "dimensions": [
+      70,
+      38,
+      17
+    ],
+    "terminals": {
+      "a_start": [
+        -12,
+        19,
+        1
+      ],
+      "a_finish": [
+        -6,
+        19,
+        1
+      ],
+      "b_start": [
+        0,
+        19,
+        1
+      ],
+      "b_finish": [
+        6,
+        19,
+        1
+      ],
+      "shield": [
+        12,
+        19,
+        1
+      ]
+    },
+    "properties": {
+      "coil_count": 2,
+      "magnet": "",
+      "dc_resistance_ohms": 0,
+      "conductor_configuration": "Four conductors and shield",
+      "wire_colors": "",
+      "magnetic_polarity": "unspecified",
+      "winding_direction": "unspecified"
+    },
+    "color": "#394454",
+    "variant": "single"
+  },
+  "covered-hb": {
+    "name": "Covered humbucker",
+    "category": "Pickups",
+    "shape": "pickup",
+    "dimensions": [
+      70,
+      38,
+      17
+    ],
+    "terminals": {
+      "a_start": [
+        -12,
+        19,
+        1
+      ],
+      "a_finish": [
+        -6,
+        19,
+        1
+      ],
+      "b_start": [
+        0,
+        19,
+        1
+      ],
+      "b_finish": [
+        6,
+        19,
+        1
+      ],
+      "shield": [
+        12,
+        19,
+        1
+      ]
+    },
+    "properties": {
+      "coil_count": 2,
+      "magnet": "",
+      "dc_resistance_ohms": 0,
+      "conductor_configuration": "Four conductors and shield",
+      "wire_colors": "",
+      "magnetic_polarity": "unspecified",
+      "winding_direction": "unspecified"
+    },
+    "color": "#394454",
+    "variant": "covered"
+  },
+  "p90": {
+    "name": "P90 soapbar",
+    "category": "Pickups",
+    "shape": "pickup",
+    "dimensions": [
+      85,
+      35,
+      17
+    ],
+    "terminals": {
+      "start": [
+        -8,
+        17.5,
+        1
+      ],
+      "finish": [
+        8,
+        17.5,
+        1
+      ]
+    },
+    "properties": {
+      "coil_count": 1,
+      "magnet": "",
+      "dc_resistance_ohms": 0,
+      "conductor_configuration": "Two conductors",
+      "wire_colors": "",
+      "magnetic_polarity": "unspecified",
+      "winding_direction": "unspecified"
+    },
+    "color": "#394454",
+    "variant": "single"
+  },
+  "pot-250-audio": {
+    "name": "250 kΩ audio pot",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 250000,
+      "taper": "audio"
+    },
+    "color": "#82929e"
+  },
+  "pot-500-audio": {
+    "name": "500 kΩ audio pot",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 500000,
+      "taper": "audio"
+    },
+    "color": "#82929e"
+  },
+  "pot-250-linear": {
+    "name": "250 kΩ linear pot",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 250000,
+      "taper": "linear"
+    },
+    "color": "#82929e"
+  },
+  "pot-500-linear": {
+    "name": "500 kΩ linear pot",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 500000,
+      "taper": "linear"
+    },
+    "color": "#82929e"
+  },
+  "pot-1000-audio": {
+    "name": "1000 kΩ audio pot",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 1000000,
+      "taper": "audio"
+    },
+    "color": "#82929e"
+  },
+  "pot-25-linear": {
+    "name": "25 kΩ linear pot",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 25000,
+      "taper": "linear"
+    },
+    "color": "#82929e"
+  },
+  "cap-10": {
+    "name": "10 nF film capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      14,
+      7,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 1e-08,
+      "voltage_rating": 0,
+      "dielectric": "film"
+    },
+    "color": "#c96c3e"
+  },
+  "cap-22": {
+    "name": "22 nF film capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      14,
+      7,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 2.2e-08,
+      "voltage_rating": 0,
+      "dielectric": "film"
+    },
+    "color": "#c96c3e"
+  },
+  "cap-33": {
+    "name": "33 nF film capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      14,
+      7,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 3.3e-08,
+      "voltage_rating": 0,
+      "dielectric": "film"
+    },
+    "color": "#c96c3e"
+  },
+  "cap-47": {
+    "name": "47 nF film capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      14,
+      7,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 4.7e-08,
+      "voltage_rating": 0,
+      "dielectric": "film"
+    },
+    "color": "#c96c3e"
+  },
+  "res-1000": {
+    "name": "1 kΩ axial resistor",
+    "category": "Resistors",
+    "shape": "resistor",
+    "dimensions": [
+      9,
+      4,
+      4
+    ],
+    "terminals": {
+      "a": [
+        -11,
+        0,
+        2
+      ],
+      "b": [
+        11,
+        0,
+        2
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 1000,
+      "wattage": 0
+    },
+    "color": "#ab885a"
+  },
+  "res-4700": {
+    "name": "4.7 kΩ axial resistor",
+    "category": "Resistors",
+    "shape": "resistor",
+    "dimensions": [
+      9,
+      4,
+      4
+    ],
+    "terminals": {
+      "a": [
+        -11,
+        0,
+        2
+      ],
+      "b": [
+        11,
+        0,
+        2
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 4700,
+      "wattage": 0
+    },
+    "color": "#ab885a"
+  },
+  "res-10000": {
+    "name": "10 kΩ axial resistor",
+    "category": "Resistors",
+    "shape": "resistor",
+    "dimensions": [
+      9,
+      4,
+      4
+    ],
+    "terminals": {
+      "a": [
+        -11,
+        0,
+        2
+      ],
+      "b": [
+        11,
+        0,
+        2
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 10000,
+      "wattage": 0
+    },
+    "color": "#ab885a"
+  },
+  "res-100000": {
+    "name": "100 kΩ axial resistor",
+    "category": "Resistors",
+    "shape": "resistor",
+    "dimensions": [
+      9,
+      4,
+      4
+    ],
+    "terminals": {
+      "a": [
+        -11,
+        0,
+        2
+      ],
+      "b": [
+        11,
+        0,
+        2
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 100000,
+      "wattage": 0
+    },
+    "color": "#ab885a"
+  },
+  "res-220000": {
+    "name": "220 kΩ axial resistor",
+    "category": "Resistors",
+    "shape": "resistor",
+    "dimensions": [
+      9,
+      4,
+      4
+    ],
+    "terminals": {
+      "a": [
+        -11,
+        0,
+        2
+      ],
+      "b": [
+        11,
+        0,
+        2
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 220000,
+      "wattage": 0
+    },
+    "color": "#ab885a"
+  },
+  "res-470000": {
+    "name": "470 kΩ axial resistor",
+    "category": "Resistors",
+    "shape": "resistor",
+    "dimensions": [
+      9,
+      4,
+      4
+    ],
+    "terminals": {
+      "a": [
+        -11,
+        0,
+        2
+      ],
+      "b": [
+        11,
+        0,
+        2
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 470000,
+      "wattage": 0
+    },
+    "color": "#ab885a"
+  },
+  "switch-3": {
+    "name": "Three-way selector",
+    "category": "Switches",
+    "shape": "switch",
+    "dimensions": [
+      36,
+      13,
+      12
+    ],
+    "terminals": {
+      "common": [
+        -5,
+        8,
+        2
+      ],
+      "a": [
+        0,
+        8,
+        2
+      ],
+      "b": [
+        5,
+        8,
+        2
+      ]
+    },
+    "properties": {
+      "position": 1
+    },
+    "color": "#486458",
+    "states": [
+      [
+        [
+          "common",
+          "a"
+        ]
+      ],
+      [
+        [
+          "common",
+          "a"
+        ],
+        [
+          "common",
+          "b"
+        ]
+      ],
+      [
+        [
+          "common",
+          "b"
+        ]
+      ]
+    ]
+  },
+  "switch-5": {
+    "name": "Five-way selector",
+    "category": "Switches",
+    "shape": "switch",
+    "dimensions": [
+      36,
+      13,
+      12
+    ],
+    "terminals": {
+      "common": [
+        -7.5,
+        8,
+        2
+      ],
+      "a": [
+        -2.5,
+        8,
+        2
+      ],
+      "b": [
+        2.5,
+        8,
+        2
+      ],
+      "c": [
+        7.5,
+        8,
+        2
+      ]
+    },
+    "properties": {
+      "position": 1
+    },
+    "color": "#486458",
+    "states": [
+      [
+        [
+          "common",
+          "a"
+        ]
+      ],
+      [
+        [
+          "common",
+          "a"
+        ],
+        [
+          "common",
+          "b"
+        ]
+      ],
+      [
+        [
+          "common",
+          "b"
+        ]
+      ],
+      [
+        [
+          "common",
+          "b"
+        ],
+        [
+          "common",
+          "c"
+        ]
+      ],
+      [
+        [
+          "common",
+          "c"
+        ]
+      ]
+    ]
+  },
+  "spst": {
+    "name": "SPST toggle",
+    "category": "Switches",
+    "shape": "switch",
+    "dimensions": [
+      36,
+      13,
+      12
+    ],
+    "terminals": {
+      "common": [
+        -2.5,
+        8,
+        2
+      ],
+      "a": [
+        2.5,
+        8,
+        2
+      ]
+    },
+    "properties": {
+      "position": 1
+    },
+    "color": "#486458",
+    "states": [
+      [],
+      [
+        [
+          "common",
+          "a"
+        ]
+      ]
+    ]
+  },
+  "spdt": {
+    "name": "SPDT toggle",
+    "category": "Switches",
+    "shape": "switch",
+    "dimensions": [
+      36,
+      13,
+      12
+    ],
+    "terminals": {
+      "common": [
+        -5,
+        8,
+        2
+      ],
+      "a": [
+        0,
+        8,
+        2
+      ],
+      "b": [
+        5,
+        8,
+        2
+      ]
+    },
+    "properties": {
+      "position": 1
+    },
+    "color": "#486458",
+    "states": [
+      [
+        [
+          "common",
+          "a"
+        ]
+      ],
+      [
+        [
+          "common",
+          "b"
+        ]
+      ]
+    ]
+  },
+  "dpdt": {
+    "name": "DPDT ON-ON toggle",
+    "category": "Switches",
+    "shape": "switch",
+    "dimensions": [
+      36,
+      13,
+      12
+    ],
+    "terminals": {
+      "common": [
+        -12.5,
+        8,
+        2
+      ],
+      "a": [
+        -7.5,
+        8,
+        2
+      ],
+      "common2": [
+        -2.5,
+        8,
+        2
+      ],
+      "d": [
+        2.5,
+        8,
+        2
+      ],
+      "b": [
+        7.5,
+        8,
+        2
+      ],
+      "e": [
+        12.5,
+        8,
+        2
+      ]
+    },
+    "properties": {
+      "position": 1
+    },
+    "color": "#486458",
+    "states": [
+      [
+        [
+          "common",
+          "a"
+        ],
+        [
+          "common2",
+          "d"
+        ]
+      ],
+      [
+        [
+          "common",
+          "b"
+        ],
+        [
+          "common2",
+          "e"
+        ]
+      ]
+    ]
+  },
+  "jack-ts": {
+    "name": "Mono TS output jack",
+    "category": "Output Jacks",
+    "shape": "jack",
+    "dimensions": [
+      20,
+      17,
+      18
+    ],
+    "terminals": {
+      "tip": [
+        -7,
+        9,
+        2
+      ],
+      "sleeve": [
+        6,
+        9,
+        2
+      ]
+    },
+    "properties": {},
+    "color": "#667d91"
+  },
+  "jack-trs": {
+    "name": "Stereo TRS output jack",
+    "category": "Output Jacks",
+    "shape": "jack",
+    "dimensions": [
+      20,
+      17,
+      18
+    ],
+    "terminals": {
+      "tip": [
+        -7,
+        9,
+        2
+      ],
+      "ring": [
+        0,
+        10,
+        2
+      ],
+      "sleeve": [
+        6,
+        9,
+        2
+      ]
+    },
+    "properties": {},
+    "color": "#667d91"
+  },
+  "pot-full-split-audio-25": {
+    "name": "25 kΩ audio · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 25000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-audio-50": {
+    "name": "50 kΩ audio · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 50000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-audio-100": {
+    "name": "100 kΩ audio · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 100000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-audio-250": {
+    "name": "250 kΩ audio · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 250000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-audio-300": {
+    "name": "300 kΩ audio · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 300000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-audio-500": {
+    "name": "500 kΩ audio · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 500000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-audio-1000": {
+    "name": "1000 kΩ audio · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 1000000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-linear-25": {
+    "name": "25 kΩ linear · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 25000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-linear-50": {
+    "name": "50 kΩ linear · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 50000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-linear-100": {
+    "name": "100 kΩ linear · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 100000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-linear-250": {
+    "name": "250 kΩ linear · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 250000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-linear-300": {
+    "name": "300 kΩ linear · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 300000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-linear-500": {
+    "name": "500 kΩ linear · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 500000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-linear-1000": {
+    "name": "1000 kΩ linear · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 1000000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-reverse-audio-25": {
+    "name": "25 kΩ reverse-audio · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 25000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-reverse-audio-50": {
+    "name": "50 kΩ reverse-audio · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 50000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-reverse-audio-100": {
+    "name": "100 kΩ reverse-audio · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 100000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-reverse-audio-250": {
+    "name": "250 kΩ reverse-audio · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 250000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-reverse-audio-300": {
+    "name": "300 kΩ reverse-audio · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 300000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-reverse-audio-500": {
+    "name": "500 kΩ reverse-audio · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 500000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-split-reverse-audio-1000": {
+    "name": "1000 kΩ reverse-audio · full, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 1000000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "full-split"
+  },
+  "pot-full-solid-audio-25": {
+    "name": "25 kΩ audio · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 25000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-audio-50": {
+    "name": "50 kΩ audio · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 50000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-audio-100": {
+    "name": "100 kΩ audio · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 100000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-audio-250": {
+    "name": "250 kΩ audio · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 250000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-audio-300": {
+    "name": "300 kΩ audio · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 300000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-audio-500": {
+    "name": "500 kΩ audio · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 500000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-audio-1000": {
+    "name": "1000 kΩ audio · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 1000000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-linear-25": {
+    "name": "25 kΩ linear · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 25000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-linear-50": {
+    "name": "50 kΩ linear · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 50000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-linear-100": {
+    "name": "100 kΩ linear · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 100000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-linear-250": {
+    "name": "250 kΩ linear · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 250000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-linear-300": {
+    "name": "300 kΩ linear · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 300000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-linear-500": {
+    "name": "500 kΩ linear · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 500000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-linear-1000": {
+    "name": "1000 kΩ linear · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 1000000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-reverse-audio-25": {
+    "name": "25 kΩ reverse-audio · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 25000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-reverse-audio-50": {
+    "name": "50 kΩ reverse-audio · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 50000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-reverse-audio-100": {
+    "name": "100 kΩ reverse-audio · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 100000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-reverse-audio-250": {
+    "name": "250 kΩ reverse-audio · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 250000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-reverse-audio-300": {
+    "name": "300 kΩ reverse-audio · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 300000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-reverse-audio-500": {
+    "name": "500 kΩ reverse-audio · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 500000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-full-solid-reverse-audio-1000": {
+    "name": "1000 kΩ reverse-audio · full, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      24,
+      24,
+      12
+    ],
+    "terminals": {
+      "1": [
+        -6,
+        15,
+        2
+      ],
+      "2": [
+        0,
+        16,
+        2
+      ],
+      "3": [
+        6,
+        15,
+        2
+      ],
+      "case": [
+        0,
+        -11,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 1000000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "full-solid"
+  },
+  "pot-mini-split-audio-25": {
+    "name": "25 kΩ audio · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 25000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-audio-50": {
+    "name": "50 kΩ audio · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 50000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-audio-100": {
+    "name": "100 kΩ audio · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 100000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-audio-250": {
+    "name": "250 kΩ audio · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 250000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-audio-300": {
+    "name": "300 kΩ audio · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 300000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-audio-500": {
+    "name": "500 kΩ audio · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 500000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-audio-1000": {
+    "name": "1000 kΩ audio · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 1000000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-linear-25": {
+    "name": "25 kΩ linear · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 25000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-linear-50": {
+    "name": "50 kΩ linear · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 50000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-linear-100": {
+    "name": "100 kΩ linear · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 100000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-linear-250": {
+    "name": "250 kΩ linear · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 250000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-linear-300": {
+    "name": "300 kΩ linear · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 300000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-linear-500": {
+    "name": "500 kΩ linear · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 500000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-linear-1000": {
+    "name": "1000 kΩ linear · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 1000000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-reverse-audio-25": {
+    "name": "25 kΩ reverse-audio · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 25000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-reverse-audio-50": {
+    "name": "50 kΩ reverse-audio · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 50000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-reverse-audio-100": {
+    "name": "100 kΩ reverse-audio · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 100000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-reverse-audio-250": {
+    "name": "250 kΩ reverse-audio · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 250000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-reverse-audio-300": {
+    "name": "300 kΩ reverse-audio · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 300000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-reverse-audio-500": {
+    "name": "500 kΩ reverse-audio · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 500000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-split-reverse-audio-1000": {
+    "name": "1000 kΩ reverse-audio · mini, split shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 1000000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-split"
+  },
+  "pot-mini-solid-audio-25": {
+    "name": "25 kΩ audio · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 25000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-audio-50": {
+    "name": "50 kΩ audio · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 50000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-audio-100": {
+    "name": "100 kΩ audio · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 100000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-audio-250": {
+    "name": "250 kΩ audio · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 250000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-audio-300": {
+    "name": "300 kΩ audio · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 300000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-audio-500": {
+    "name": "500 kΩ audio · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 500000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-audio-1000": {
+    "name": "1000 kΩ audio · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 1000000,
+      "taper": "audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-linear-25": {
+    "name": "25 kΩ linear · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 25000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-linear-50": {
+    "name": "50 kΩ linear · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 50000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-linear-100": {
+    "name": "100 kΩ linear · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 100000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-linear-250": {
+    "name": "250 kΩ linear · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 250000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-linear-300": {
+    "name": "300 kΩ linear · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 300000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-linear-500": {
+    "name": "500 kΩ linear · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 500000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-linear-1000": {
+    "name": "1000 kΩ linear · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 1000000,
+      "taper": "linear"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-reverse-audio-25": {
+    "name": "25 kΩ reverse-audio · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 25000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-reverse-audio-50": {
+    "name": "50 kΩ reverse-audio · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 50000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-reverse-audio-100": {
+    "name": "100 kΩ reverse-audio · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 100000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-reverse-audio-250": {
+    "name": "250 kΩ reverse-audio · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 250000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-reverse-audio-300": {
+    "name": "300 kΩ reverse-audio · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 300000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-reverse-audio-500": {
+    "name": "500 kΩ reverse-audio · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 500000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "pot-mini-solid-reverse-audio-1000": {
+    "name": "1000 kΩ reverse-audio · mini, solid shaft",
+    "category": "Potentiometers",
+    "shape": "pot",
+    "dimensions": [
+      16,
+      16,
+      10
+    ],
+    "terminals": {
+      "1": [
+        -4.199999999999999,
+        10.5,
+        2
+      ],
+      "2": [
+        0.0,
+        11.2,
+        2
+      ],
+      "3": [
+        4.199999999999999,
+        10.5,
+        2
+      ],
+      "case": [
+        0.0,
+        -7.699999999999999,
+        7
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 1000000,
+      "taper": "reverse-audio"
+    },
+    "color": "#82929e",
+    "variant": "mini-solid"
+  },
+  "cap-film-1": {
+    "name": "1 nF film capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      14,
+      7,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 1e-09,
+      "voltage_rating": 0,
+      "dielectric": "film"
+    },
+    "color": "#c96c3e",
+    "variant": "film"
+  },
+  "cap-film-4.7": {
+    "name": "4.7 nF film capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      14,
+      7,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 4.7e-09,
+      "voltage_rating": 0,
+      "dielectric": "film"
+    },
+    "color": "#c96c3e",
+    "variant": "film"
+  },
+  "cap-film-10": {
+    "name": "10 nF film capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      14,
+      7,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 1e-08,
+      "voltage_rating": 0,
+      "dielectric": "film"
+    },
+    "color": "#c96c3e",
+    "variant": "film"
+  },
+  "cap-film-15": {
+    "name": "15 nF film capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      14,
+      7,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 1.5e-08,
+      "voltage_rating": 0,
+      "dielectric": "film"
+    },
+    "color": "#c96c3e",
+    "variant": "film"
+  },
+  "cap-film-22": {
+    "name": "22 nF film capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      14,
+      7,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 2.2e-08,
+      "voltage_rating": 0,
+      "dielectric": "film"
+    },
+    "color": "#c96c3e",
+    "variant": "film"
+  },
+  "cap-film-33": {
+    "name": "33 nF film capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      14,
+      7,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 3.3e-08,
+      "voltage_rating": 0,
+      "dielectric": "film"
+    },
+    "color": "#c96c3e",
+    "variant": "film"
+  },
+  "cap-film-47": {
+    "name": "47 nF film capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      14,
+      7,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 4.7e-08,
+      "voltage_rating": 0,
+      "dielectric": "film"
+    },
+    "color": "#c96c3e",
+    "variant": "film"
+  },
+  "cap-film-68": {
+    "name": "68 nF film capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      14,
+      7,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 6.8e-08,
+      "voltage_rating": 0,
+      "dielectric": "film"
+    },
+    "color": "#c96c3e",
+    "variant": "film"
+  },
+  "cap-film-100": {
+    "name": "100 nF film capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      14,
+      7,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 1e-07,
+      "voltage_rating": 0,
+      "dielectric": "film"
+    },
+    "color": "#c96c3e",
+    "variant": "film"
+  },
+  "cap-ceramic-1": {
+    "name": "1 nF ceramic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      9,
+      3,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 1e-09,
+      "voltage_rating": 0,
+      "dielectric": "ceramic"
+    },
+    "color": "#aa743e",
+    "variant": "ceramic"
+  },
+  "cap-ceramic-4.7": {
+    "name": "4.7 nF ceramic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      9,
+      3,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 4.7e-09,
+      "voltage_rating": 0,
+      "dielectric": "ceramic"
+    },
+    "color": "#aa743e",
+    "variant": "ceramic"
+  },
+  "cap-ceramic-10": {
+    "name": "10 nF ceramic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      9,
+      3,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 1e-08,
+      "voltage_rating": 0,
+      "dielectric": "ceramic"
+    },
+    "color": "#aa743e",
+    "variant": "ceramic"
+  },
+  "cap-ceramic-15": {
+    "name": "15 nF ceramic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      9,
+      3,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 1.5e-08,
+      "voltage_rating": 0,
+      "dielectric": "ceramic"
+    },
+    "color": "#aa743e",
+    "variant": "ceramic"
+  },
+  "cap-ceramic-22": {
+    "name": "22 nF ceramic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      9,
+      3,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 2.2e-08,
+      "voltage_rating": 0,
+      "dielectric": "ceramic"
+    },
+    "color": "#aa743e",
+    "variant": "ceramic"
+  },
+  "cap-ceramic-33": {
+    "name": "33 nF ceramic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      9,
+      3,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 3.3e-08,
+      "voltage_rating": 0,
+      "dielectric": "ceramic"
+    },
+    "color": "#aa743e",
+    "variant": "ceramic"
+  },
+  "cap-ceramic-47": {
+    "name": "47 nF ceramic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      9,
+      3,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 4.7e-08,
+      "voltage_rating": 0,
+      "dielectric": "ceramic"
+    },
+    "color": "#aa743e",
+    "variant": "ceramic"
+  },
+  "cap-ceramic-68": {
+    "name": "68 nF ceramic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      9,
+      3,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 6.8e-08,
+      "voltage_rating": 0,
+      "dielectric": "ceramic"
+    },
+    "color": "#aa743e",
+    "variant": "ceramic"
+  },
+  "cap-ceramic-100": {
+    "name": "100 nF ceramic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      9,
+      3,
+      9
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 1e-07,
+      "voltage_rating": 0,
+      "dielectric": "ceramic"
+    },
+    "color": "#aa743e",
+    "variant": "ceramic"
+  },
+  "cap-electrolytic-1": {
+    "name": "1 nF electrolytic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      8,
+      8,
+      13
+    ],
+    "terminals": {
+      "positive": [
+        -2,
+        5,
+        1
+      ],
+      "negative": [
+        2,
+        5,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 1e-09,
+      "voltage_rating": 0,
+      "dielectric": "electrolytic"
+    },
+    "color": "#364c66",
+    "variant": "electrolytic"
+  },
+  "cap-electrolytic-4.7": {
+    "name": "4.7 nF electrolytic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      8,
+      8,
+      13
+    ],
+    "terminals": {
+      "positive": [
+        -2,
+        5,
+        1
+      ],
+      "negative": [
+        2,
+        5,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 4.7e-09,
+      "voltage_rating": 0,
+      "dielectric": "electrolytic"
+    },
+    "color": "#364c66",
+    "variant": "electrolytic"
+  },
+  "cap-electrolytic-10": {
+    "name": "10 nF electrolytic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      8,
+      8,
+      13
+    ],
+    "terminals": {
+      "positive": [
+        -2,
+        5,
+        1
+      ],
+      "negative": [
+        2,
+        5,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 1e-08,
+      "voltage_rating": 0,
+      "dielectric": "electrolytic"
+    },
+    "color": "#364c66",
+    "variant": "electrolytic"
+  },
+  "cap-electrolytic-15": {
+    "name": "15 nF electrolytic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      8,
+      8,
+      13
+    ],
+    "terminals": {
+      "positive": [
+        -2,
+        5,
+        1
+      ],
+      "negative": [
+        2,
+        5,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 1.5e-08,
+      "voltage_rating": 0,
+      "dielectric": "electrolytic"
+    },
+    "color": "#364c66",
+    "variant": "electrolytic"
+  },
+  "cap-electrolytic-22": {
+    "name": "22 nF electrolytic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      8,
+      8,
+      13
+    ],
+    "terminals": {
+      "positive": [
+        -2,
+        5,
+        1
+      ],
+      "negative": [
+        2,
+        5,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 2.2e-08,
+      "voltage_rating": 0,
+      "dielectric": "electrolytic"
+    },
+    "color": "#364c66",
+    "variant": "electrolytic"
+  },
+  "cap-electrolytic-33": {
+    "name": "33 nF electrolytic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      8,
+      8,
+      13
+    ],
+    "terminals": {
+      "positive": [
+        -2,
+        5,
+        1
+      ],
+      "negative": [
+        2,
+        5,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 3.3e-08,
+      "voltage_rating": 0,
+      "dielectric": "electrolytic"
+    },
+    "color": "#364c66",
+    "variant": "electrolytic"
+  },
+  "cap-electrolytic-47": {
+    "name": "47 nF electrolytic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      8,
+      8,
+      13
+    ],
+    "terminals": {
+      "positive": [
+        -2,
+        5,
+        1
+      ],
+      "negative": [
+        2,
+        5,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 4.7e-08,
+      "voltage_rating": 0,
+      "dielectric": "electrolytic"
+    },
+    "color": "#364c66",
+    "variant": "electrolytic"
+  },
+  "cap-electrolytic-68": {
+    "name": "68 nF electrolytic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      8,
+      8,
+      13
+    ],
+    "terminals": {
+      "positive": [
+        -2,
+        5,
+        1
+      ],
+      "negative": [
+        2,
+        5,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 6.8e-08,
+      "voltage_rating": 0,
+      "dielectric": "electrolytic"
+    },
+    "color": "#364c66",
+    "variant": "electrolytic"
+  },
+  "cap-electrolytic-100": {
+    "name": "100 nF electrolytic capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      8,
+      8,
+      13
+    ],
+    "terminals": {
+      "positive": [
+        -2,
+        5,
+        1
+      ],
+      "negative": [
+        2,
+        5,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 1e-07,
+      "voltage_rating": 0,
+      "dielectric": "electrolytic"
+    },
+    "color": "#364c66",
+    "variant": "electrolytic"
+  },
+  "cap-paper-in-oil-1": {
+    "name": "1 nF paper-in-oil capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      18,
+      7,
+      7
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 1e-09,
+      "voltage_rating": 0,
+      "dielectric": "paper-in-oil"
+    },
+    "color": "#607859",
+    "variant": "paper-in-oil"
+  },
+  "cap-paper-in-oil-4.7": {
+    "name": "4.7 nF paper-in-oil capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      18,
+      7,
+      7
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 4.7e-09,
+      "voltage_rating": 0,
+      "dielectric": "paper-in-oil"
+    },
+    "color": "#607859",
+    "variant": "paper-in-oil"
+  },
+  "cap-paper-in-oil-10": {
+    "name": "10 nF paper-in-oil capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      18,
+      7,
+      7
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 1e-08,
+      "voltage_rating": 0,
+      "dielectric": "paper-in-oil"
+    },
+    "color": "#607859",
+    "variant": "paper-in-oil"
+  },
+  "cap-paper-in-oil-15": {
+    "name": "15 nF paper-in-oil capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      18,
+      7,
+      7
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 1.5e-08,
+      "voltage_rating": 0,
+      "dielectric": "paper-in-oil"
+    },
+    "color": "#607859",
+    "variant": "paper-in-oil"
+  },
+  "cap-paper-in-oil-22": {
+    "name": "22 nF paper-in-oil capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      18,
+      7,
+      7
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 2.2e-08,
+      "voltage_rating": 0,
+      "dielectric": "paper-in-oil"
+    },
+    "color": "#607859",
+    "variant": "paper-in-oil"
+  },
+  "cap-paper-in-oil-33": {
+    "name": "33 nF paper-in-oil capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      18,
+      7,
+      7
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 3.3e-08,
+      "voltage_rating": 0,
+      "dielectric": "paper-in-oil"
+    },
+    "color": "#607859",
+    "variant": "paper-in-oil"
+  },
+  "cap-paper-in-oil-47": {
+    "name": "47 nF paper-in-oil capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      18,
+      7,
+      7
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 4.7e-08,
+      "voltage_rating": 0,
+      "dielectric": "paper-in-oil"
+    },
+    "color": "#607859",
+    "variant": "paper-in-oil"
+  },
+  "cap-paper-in-oil-68": {
+    "name": "68 nF paper-in-oil capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      18,
+      7,
+      7
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 6.8e-08,
+      "voltage_rating": 0,
+      "dielectric": "paper-in-oil"
+    },
+    "color": "#607859",
+    "variant": "paper-in-oil"
+  },
+  "cap-paper-in-oil-100": {
+    "name": "100 nF paper-in-oil capacitor",
+    "category": "Capacitors",
+    "shape": "cap",
+    "dimensions": [
+      18,
+      7,
+      7
+    ],
+    "terminals": {
+      "a": [
+        -6,
+        6,
+        1
+      ],
+      "b": [
+        6,
+        6,
+        1
+      ]
+    },
+    "properties": {
+      "capacitance_farads": 1e-07,
+      "voltage_rating": 0,
+      "dielectric": "paper-in-oil"
+    },
+    "color": "#607859",
+    "variant": "paper-in-oil"
+  },
+  "res-100": {
+    "name": "100 Ω axial resistor",
+    "category": "Resistors",
+    "shape": "resistor",
+    "dimensions": [
+      9,
+      4,
+      4
+    ],
+    "terminals": {
+      "a": [
+        -11,
+        0,
+        2
+      ],
+      "b": [
+        11,
+        0,
+        2
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 100,
+      "wattage": 0,
+      "tolerance_percent": 5
+    },
+    "color": "#ab885a"
+  },
+  "res-220": {
+    "name": "220 Ω axial resistor",
+    "category": "Resistors",
+    "shape": "resistor",
+    "dimensions": [
+      9,
+      4,
+      4
+    ],
+    "terminals": {
+      "a": [
+        -11,
+        0,
+        2
+      ],
+      "b": [
+        11,
+        0,
+        2
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 220,
+      "wattage": 0,
+      "tolerance_percent": 5
+    },
+    "color": "#ab885a"
+  },
+  "res-470": {
+    "name": "470 Ω axial resistor",
+    "category": "Resistors",
+    "shape": "resistor",
+    "dimensions": [
+      9,
+      4,
+      4
+    ],
+    "terminals": {
+      "a": [
+        -11,
+        0,
+        2
+      ],
+      "b": [
+        11,
+        0,
+        2
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 470,
+      "wattage": 0,
+      "tolerance_percent": 5
+    },
+    "color": "#ab885a"
+  },
+  "res-2200": {
+    "name": "2200 Ω axial resistor",
+    "category": "Resistors",
+    "shape": "resistor",
+    "dimensions": [
+      9,
+      4,
+      4
+    ],
+    "terminals": {
+      "a": [
+        -11,
+        0,
+        2
+      ],
+      "b": [
+        11,
+        0,
+        2
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 2200,
+      "wattage": 0,
+      "tolerance_percent": 5
+    },
+    "color": "#ab885a"
+  },
+  "res-22000": {
+    "name": "22000 Ω axial resistor",
+    "category": "Resistors",
+    "shape": "resistor",
+    "dimensions": [
+      9,
+      4,
+      4
+    ],
+    "terminals": {
+      "a": [
+        -11,
+        0,
+        2
+      ],
+      "b": [
+        11,
+        0,
+        2
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 22000,
+      "wattage": 0,
+      "tolerance_percent": 5
+    },
+    "color": "#ab885a"
+  },
+  "res-47000": {
+    "name": "47000 Ω axial resistor",
+    "category": "Resistors",
+    "shape": "resistor",
+    "dimensions": [
+      9,
+      4,
+      4
+    ],
+    "terminals": {
+      "a": [
+        -11,
+        0,
+        2
+      ],
+      "b": [
+        11,
+        0,
+        2
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 47000,
+      "wattage": 0,
+      "tolerance_percent": 5
+    },
+    "color": "#ab885a"
+  },
+  "res-68000": {
+    "name": "68000 Ω axial resistor",
+    "category": "Resistors",
+    "shape": "resistor",
+    "dimensions": [
+      9,
+      4,
+      4
+    ],
+    "terminals": {
+      "a": [
+        -11,
+        0,
+        2
+      ],
+      "b": [
+        11,
+        0,
+        2
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 68000,
+      "wattage": 0,
+      "tolerance_percent": 5
+    },
+    "color": "#ab885a"
+  },
+  "res-330000": {
+    "name": "330000 Ω axial resistor",
+    "category": "Resistors",
+    "shape": "resistor",
+    "dimensions": [
+      9,
+      4,
+      4
+    ],
+    "terminals": {
+      "a": [
+        -11,
+        0,
+        2
+      ],
+      "b": [
+        11,
+        0,
+        2
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 330000,
+      "wattage": 0,
+      "tolerance_percent": 5
+    },
+    "color": "#ab885a"
+  },
+  "res-680000": {
+    "name": "680000 Ω axial resistor",
+    "category": "Resistors",
+    "shape": "resistor",
+    "dimensions": [
+      9,
+      4,
+      4
+    ],
+    "terminals": {
+      "a": [
+        -11,
+        0,
+        2
+      ],
+      "b": [
+        11,
+        0,
+        2
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 680000,
+      "wattage": 0,
+      "tolerance_percent": 5
+    },
+    "color": "#ab885a"
+  },
+  "res-1000000": {
+    "name": "1e+06 Ω axial resistor",
+    "category": "Resistors",
+    "shape": "resistor",
+    "dimensions": [
+      9,
+      4,
+      4
+    ],
+    "terminals": {
+      "a": [
+        -11,
+        0,
+        2
+      ],
+      "b": [
+        11,
+        0,
+        2
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 1000000,
+      "wattage": 0,
+      "tolerance_percent": 5
+    },
+    "color": "#ab885a"
+  },
+  "res-2200000": {
+    "name": "2.2e+06 Ω axial resistor",
+    "category": "Resistors",
+    "shape": "resistor",
+    "dimensions": [
+      9,
+      4,
+      4
+    ],
+    "terminals": {
+      "a": [
+        -11,
+        0,
+        2
+      ],
+      "b": [
+        11,
+        0,
+        2
+      ]
+    },
+    "properties": {
+      "resistance_ohms": 2200000,
+      "wattage": 0,
+      "tolerance_percent": 5
+    },
+    "color": "#ab885a"
+  },
+  "p90-dogear": {
+    "name": "P90 dogear",
+    "category": "Pickups",
+    "shape": "pickup",
+    "dimensions": [
+      85,
+      35,
+      17
+    ],
+    "terminals": {
+      "start": [
+        -8,
+        17.5,
+        1
+      ],
+      "finish": [
+        8,
+        17.5,
+        1
+      ]
+    },
+    "properties": {
+      "coil_count": 1,
+      "magnet": "",
+      "dc_resistance_ohms": 0,
+      "conductor_configuration": "Two conductors",
+      "wire_colors": "",
+      "magnetic_polarity": "unspecified",
+      "winding_direction": "unspecified"
+    },
+    "color": "#394454",
+    "variant": "p90-dogear"
+  },
+  "jazz-bass": {
+    "name": "Jazz Bass single-coil",
+    "category": "Pickups",
+    "shape": "pickup",
+    "dimensions": [
+      92,
+      19,
+      17
+    ],
+    "terminals": {
+      "start": [
+        -8,
+        9,
+        1
+      ],
+      "finish": [
+        8,
+        9,
+        1
+      ]
+    },
+    "properties": {
+      "coil_count": 1,
+      "magnet": "",
+      "dc_resistance_ohms": 0,
+      "conductor_configuration": "Two conductors",
+      "wire_colors": "",
+      "magnetic_polarity": "unspecified",
+      "winding_direction": "unspecified"
+    },
+    "color": "#394454",
+    "variant": "jazz-bass"
+  },
+  "precision-bass": {
+    "name": "Precision Bass split-coil",
+    "category": "Pickups",
+    "shape": "pickup",
+    "dimensions": [
+      68,
+      37,
+      17
+    ],
+    "terminals": {
+      "a_start": [
+        -12,
+        19,
+        1
+      ],
+      "a_finish": [
+        -6,
+        19,
+        1
+      ],
+      "b_start": [
+        0,
+        19,
+        1
+      ],
+      "b_finish": [
+        6,
+        19,
+        1
+      ],
+      "shield": [
+        12,
+        19,
+        1
+      ]
+    },
+    "properties": {
+      "coil_count": 2,
+      "magnet": "",
+      "dc_resistance_ohms": 0,
+      "conductor_configuration": "Four conductors and shield",
+      "wire_colors": "",
+      "magnetic_polarity": "unspecified",
+      "winding_direction": "unspecified"
+    },
+    "color": "#394454",
+    "variant": "precision-bass"
+  },
+  "tele-bridge-3": {
+    "name": "Tele-style bridge pickup with separate ground",
+    "category": "Pickups",
+    "shape": "pickup",
+    "dimensions": [
+      72,
+      25,
+      17
+    ],
+    "terminals": {
+      "start": [
+        -8,
+        12.5,
+        1
+      ],
+      "finish": [
+        8,
+        12.5,
+        1
+      ],
+      "ground": [
+        0,
+        12.5,
+        1
+      ]
+    },
+    "properties": {
+      "coil_count": 1,
+      "magnet": "",
+      "dc_resistance_ohms": 0,
+      "conductor_configuration": "Two coil conductors and separate metalwork ground",
+      "wire_colors": "",
+      "magnetic_polarity": "unspecified",
+      "winding_direction": "unspecified"
+    },
+    "color": "#394454",
+    "variant": "single"
+  },
+  "tele-neck-3": {
+    "name": "Tele-style neck pickup with separate ground",
+    "category": "Pickups",
+    "shape": "pickup",
+    "dimensions": [
+      67,
+      16,
+      17
+    ],
+    "terminals": {
+      "start": [
+        -8,
+        8,
+        1
+      ],
+      "finish": [
+        8,
+        8,
+        1
+      ],
+      "ground": [
+        0,
+        8.0,
+        1
+      ]
+    },
+    "properties": {
+      "coil_count": 1,
+      "magnet": "",
+      "dc_resistance_ohms": 0,
+      "conductor_configuration": "Two coil conductors and separate metalwork ground",
+      "wire_colors": "",
+      "magnetic_polarity": "unspecified",
+      "winding_direction": "unspecified"
+    },
+    "color": "#394454",
+    "variant": "covered"
+  },
+  "gibson-toggle": {
+    "name": "Three-way pickup toggle",
+    "category": "Switches",
+    "shape": "switch",
+    "dimensions": [
+      36,
+      13,
+      12
+    ],
+    "terminals": {
+      "out": [
+        -7.5,
+        8,
+        2
+      ],
+      "neck": [
+        -2.5,
+        8,
+        2
+      ],
+      "bridge": [
+        2.5,
+        8,
+        2
+      ],
+      "ground": [
+        7.5,
+        8,
+        2
+      ]
+    },
+    "properties": {
+      "position": 1
+    },
+    "color": "#486458",
+    "states": [
+      [
+        [
+          "out",
+          "neck"
+        ]
+      ],
+      [
+        [
+          "out",
+          "neck"
+        ],
+        [
+          "out",
+          "bridge"
+        ]
+      ],
+      [
+        [
+          "out",
+          "bridge"
+        ]
+      ]
+    ],
+    "variant": "gibson-toggle"
+  },
+  "dpdt-center-off": {
+    "name": "DPDT ON-OFF-ON",
+    "category": "Switches",
+    "shape": "switch",
+    "dimensions": [
+      36,
+      13,
+      12
+    ],
+    "terminals": {
+      "a1": [
+        -12.5,
+        8,
+        2
+      ],
+      "c1": [
+        -7.5,
+        8,
+        2
+      ],
+      "b1": [
+        -2.5,
+        8,
+        2
+      ],
+      "a2": [
+        2.5,
+        8,
+        2
+      ],
+      "c2": [
+        7.5,
+        8,
+        2
+      ],
+      "b2": [
+        12.5,
+        8,
+        2
+      ]
+    },
+    "properties": {
+      "position": 1
+    },
+    "color": "#486458",
+    "states": [
+      [
+        [
+          "c1",
+          "a1"
+        ],
+        [
+          "c2",
+          "a2"
+        ]
+      ],
+      [],
+      [
+        [
+          "c1",
+          "b1"
+        ],
+        [
+          "c2",
+          "b2"
+        ]
+      ]
+    ],
+    "variant": "dpdt-center-off"
+  },
+  "tele-blade": {
+    "name": "Tele-style three-way dual-pole blade",
+    "category": "Switches",
+    "shape": "switch",
+    "dimensions": [
+      36,
+      13,
+      12
+    ],
+    "terminals": {
+      "a0": [
+        -17.5,
+        8,
+        2
+      ],
+      "a1": [
+        -12.5,
+        8,
+        2
+      ],
+      "a2": [
+        -7.5,
+        8,
+        2
+      ],
+      "a3": [
+        -2.5,
+        8,
+        2
+      ],
+      "b0": [
+        2.5,
+        8,
+        2
+      ],
+      "b1": [
+        7.5,
+        8,
+        2
+      ],
+      "b2": [
+        12.5,
+        8,
+        2
+      ],
+      "b3": [
+        17.5,
+        8,
+        2
+      ]
+    },
+    "properties": {
+      "position": 1
+    },
+    "color": "#486458",
+    "states": [
+      [
+        [
+          "a0",
+          "a1"
+        ],
+        [
+          "b0",
+          "b1"
+        ]
+      ],
+      [
+        [
+          "a0",
+          "a2"
+        ],
+        [
+          "b0",
+          "b2"
+        ]
+      ],
+      [
+        [
+          "a0",
+          "a3"
+        ],
+        [
+          "b0",
+          "b3"
+        ]
+      ]
+    ],
+    "variant": "tele-blade"
+  },
+  "strat-blade": {
+    "name": "Strat-style five-way dual-pole blade",
+    "category": "Switches",
+    "shape": "switch",
+    "dimensions": [
+      36,
+      13,
+      12
+    ],
+    "terminals": {
+      "a0": [
+        -17.5,
+        8,
+        2
+      ],
+      "a1": [
+        -12.5,
+        8,
+        2
+      ],
+      "a2": [
+        -7.5,
+        8,
+        2
+      ],
+      "a3": [
+        -2.5,
+        8,
+        2
+      ],
+      "b0": [
+        2.5,
+        8,
+        2
+      ],
+      "b1": [
+        7.5,
+        8,
+        2
+      ],
+      "b2": [
+        12.5,
+        8,
+        2
+      ],
+      "b3": [
+        17.5,
+        8,
+        2
+      ]
+    },
+    "properties": {
+      "position": 1
+    },
+    "color": "#486458",
+    "states": [
+      [
+        [
+          "a0",
+          "a1"
+        ],
+        [
+          "b0",
+          "b1"
+        ]
+      ],
+      [
+        [
+          "a0",
+          "a1"
+        ],
+        [
+          "a0",
+          "a2"
+        ],
+        [
+          "b0",
+          "b1"
+        ],
+        [
+          "b0",
+          "b2"
+        ]
+      ],
+      [
+        [
+          "a0",
+          "a2"
+        ],
+        [
+          "b0",
+          "b2"
+        ]
+      ],
+      [
+        [
+          "a0",
+          "a2"
+        ],
+        [
+          "a0",
+          "a3"
+        ],
+        [
+          "b0",
+          "b2"
+        ],
+        [
+          "b0",
+          "b3"
+        ]
+      ],
+      [
+        [
+          "a0",
+          "a3"
+        ],
+        [
+          "b0",
+          "b3"
+        ]
+      ]
+    ],
+    "variant": "strat-blade"
+  },
+  "junction": {
+    "name": "Solder splice",
+    "category": "Wiring",
+    "shape": "junction",
+    "dimensions": [
+      5,
+      5,
+      4
+    ],
+    "terminals": {
+      "splice": [
+        0,
+        0,
+        2
+      ]
+    },
+    "properties": {},
+    "color": "#b4bdc5"
+  },
+  "ground-symbol": {
+    "name": "Ground symbol",
+    "category": "Wiring",
+    "shape": "junction",
+    "variant": "ground-symbol",
+    "dimensions": [10, 10, 2],
+    "terminals": {"ground": [0, -5, 1]},
+    "properties": {},
+    "color": "#b4bdc5"
+  }
+}

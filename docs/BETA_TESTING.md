@@ -4,9 +4,9 @@ Version: **0.9.0-beta.1** (Windows 11 x64). This software is under active develo
 
 ## Install
 
-Only use an installer obtained from the project's [GitHub Releases](https://github.com/Jride-Dev/DIYILC/releases) when a pre-release is published. At the time this guide was written, **no GitHub Release installer has been uploaded**. Repository source ZIP files are not the Windows installer.
+Use the official [0.9.0-beta.1 prerelease](https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.1). Its uploaded installer was downloaded and its SHA256 independently compared with the validated local file. Repository source ZIPs are not Windows installers.
 
-When the beta installer becomes available, verify its checksum. The locally tested installer `DIYILC-Setup-0.9.0-beta.1-x64.exe` has SHA-256:
+Verify the checksum of `DIYILC-Setup-0.9.0-beta.1-x64.exe`:
 
 `B87690B2B43E55C15F1773863EC1EE5F65CD706E2EC822CB001727CC39AB5945`
 

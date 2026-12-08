@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "scope": "Independent real-world evaluation set. No expected net graph is read by recognition code. Raster derivatives preserve appearance; original licensed documentation retained.",
+  "sources": [
+    {
+      "id": "triode_cc0",
+      "genre": "tube amplifier stage",
+      "author": "Chetvorno",
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Triode_demonstration_circuit.svg",
+      "revision": "2013-06-26",
+      "split": "evaluation",
+      "recognition_input": "triode_cc0.png",
+      "modification": "Rendered to PNG for raster recognition; original SVG/PDF retained where supplied",
+      "files": [
+        {
+          "path": "triode_cc0.png",
+          "bytes": 57932,
+          "sha256": "1c30467329febf7b010837f62d880478c3c872d2e15ce183e422628eeb23c11f"
+        },
+        {
+          "path": "triode_cc0.svg",
+          "bytes": 24389,
+          "sha256": "2f971fb4ca550a6d082e765f7c8bb80a4a51dd2bd8cc6c71f1e4a328c462828c"
+        }
+      ]
+    },
+    {
+      "id": "npn_cc0",
+      "genre": "transistor circuit",
+      "author": "Omegatron; optimization by D. Ilyin",
+      "license": "CC0-1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NPN_common_emitter-e.svg",
+      "revision": "2024-12-14",
+      "split": "development-assisted; terminal-mask investigation",
+      "recognition_input": "npn_cc0.png",
+      "modification": "Rendered to PNG for raster recognition; original SVG/PDF retained where supplied",
+      "files": [
+        {
+          "path": "npn_cc0.png",
+          "bytes": 34142,
+          "sha256": "11e124549a13d1e6518147628046a5bb1b0d606c1c45feb07553a9b12b575f7b"
+        },
+        {
+          "path": "npn_cc0.svg",
+          "bytes": 1093,
+          "sha256": "8a7be73d8a7c3d1b70c6c11011e2494de7fa5c542ec1794d129f51c07a8b9d36"
+        }
+      ]
+    },
+    {
+      "id": "guitar_wiring",
+      "genre": "guitar wiring",
+      "author": "Peter Weber, author of the wiring concept and artwork",
+      "license": "CC-BY-SA-3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:LesPaul-TwentyDual.PNG",
+      "revision": "2013-11-17",
+      "split": "evaluation",
+      "recognition_input": "guitar_wiring.png",
+      "modification": "Rendered to PNG for raster recognition; original SVG/PDF retained where supplied",
+      "files": [
+        {
+          "path": "guitar_wiring.png",
+          "bytes": 37609,
+          "sha256": "4d4024a3537b8f4cd51db97d1c9605c025563f9db9dcca9249ad02c963275399"
+        }
+      ]
+    },
+    {
+      "id": "bass_preamp",
+      "genre": "bass guitar tube preamp",
+      "author": "Arnaud Ferraris (a-wai)",
+      "license": "CERN-OHL-1.2",
+      "source_url": "https://github.com/a-wai/fat_bastard/tree/5ce2702733c15aeaf178902faf96b18d567bc65e",
+      "revision": "5ce2702733c15aeaf178902faf96b18d567bc65e",
+      "split": "evaluation",
+      "recognition_input": "bass_preamp.png",
+      "modification": "Rendered to PNG for raster recognition; original SVG/PDF retained where supplied",
+      "files": [
+        {
+          "path": "bass_preamp.pdf",
+          "bytes": 38593,
+          "sha256": "4e39df5fa1642f09994a83d4423cc16e623472a9dfbdc13bce043feb64d0adb6"
+        },
+        {
+          "path": "bass_preamp.png",
+          "bytes": 133688,
+          "sha256": "3f8698ae735a654ae9d2fed9910364f74dc7e97ade916acef9464aa3e2e97ad5"
+        }
+      ]
+    },
+    {
+      "id": "fuzz_pedal",
+      "genre": "effects pedal",
+      "author": "2026 Hayata Yamamoto (Yamamoto Circuit Design)",
+      "license": "CERN-OHL-S-2.0",
+      "source_url": "https://github.com/trope-oshw/anthracite/tree/31e06bbcf3eadfdf86916a535cdcf5c308600310",
+      "revision": "31e06bbcf3eadfdf86916a535cdcf5c308600310",
+      "split": "evaluation",
+      "recognition_input": "fuzz_pedal.png",
+      "modification": "Rendered to PNG for raster recognition; original SVG/PDF retained where supplied",
+      "files": [
+        {
+          "path": "fuzz_pedal.pdf",
+          "bytes": 482969,
+          "sha256": "a64cfe4e1b6a1a5517898b7c1e17af9a0b73b774119b201b70d13f4b3fbb8fab"
+        },
+        {
+          "path": "fuzz_pedal.png",
+          "bytes": 651906,
+          "sha256": "3b632d488082775d707a96735b1f82f93f3905763cca1b806ac531215d3fe2df"
+        }
+      ]
+    }
+  ],
+  "existing_fender": {
+    "path": "src/diyilc/assets/recognition_corpus/fender_tonestack_cc0.png",
+    "genre": "Fender-style amplifier tone stack",
+    "split": "development; existing failed baseline retained",
+    "oracle": "src/diyilc/assets/recognition_corpus/fender_tonestack_cc0.oracle.json"
+  }
+}

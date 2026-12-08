@@ -1,0 +1,90 @@
+{
+  "scope": "Independent source-value text positions in unrotated authored fixtures; baseline source coordinates, not recognizer output. Rotated ownership is not evaluated.",
+  "tolerance_source_units": 12,
+  "pedal": {
+    "B1": [
+      95,
+      78
+    ],
+    "J1": [
+      340,
+      78
+    ],
+    "J2": [
+      585,
+      78
+    ],
+    "C1": [
+      830,
+      78
+    ],
+    "R1": [
+      95,
+      368
+    ],
+    "Q1": [
+      340,
+      368
+    ],
+    "RV1": [
+      585,
+      368
+    ]
+  },
+  "amplifier": {
+    "J1": [
+      95,
+      78
+    ],
+    "V1": [
+      340,
+      78
+    ],
+    "R1": [
+      585,
+      78
+    ],
+    "C1": [
+      830,
+      78
+    ],
+    "C2": [
+      95,
+      368
+    ],
+    "B1": [
+      340,
+      368
+    ],
+    "J2": [
+      585,
+      368
+    ]
+  },
+  "guitar": {
+    "PU1": [
+      95,
+      78
+    ],
+    "PU2": [
+      340,
+      78
+    ],
+    "SW1": [
+      585,
+      78
+    ],
+    "RV1": [
+      830,
+      78
+    ],
+    "C1": [
+      95,
+      368
+    ],
+    "J1": [
+      340,
+      368
+    ]
+  }
+}

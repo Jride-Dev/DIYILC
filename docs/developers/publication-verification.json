@@ -1,0 +1,35 @@
+{
+  "checked_utc": "2026-12-08T13:24:20.733949+00:00",
+  "release_url": "https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.1",
+  "draft": false,
+  "prerelease": true,
+  "tag_source": "eaea73a548b3a13ce4ae3cb4253def0ed2c169c9",
+  "assets": [
+    {
+      "name": "DIYILC-Setup-0.9.0-beta.1-x64.exe",
+      "bytes": 164907379,
+      "digest": "sha256:b87690b2b43e55c15f1773863ec1ee5f65cd706e2ec822cb001727cc39ab5945",
+      "url": "https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.1/DIYILC-Setup-0.9.0-beta.1-x64.exe"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 101,
+      "digest": "sha256:12f58228eb7d3d44a0cb757f01e31a9777b8e1ede4ad2a3896e7face04bf8b1c",
+      "url": "https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.1/SHA256SUMS.txt"
+    },
+    {
+      "name": "v0.9.0-beta.1.md",
+      "bytes": 2391,
+      "digest": "sha256:fb5c9b9fa4103dc22ec9c83ca447b1308ba197ef7b373f73d61328c195b723fd",
+      "url": "https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.1/v0.9.0-beta.1.md"
+    }
+  ],
+  "downloaded_installer_sha256": "b87690b2b43e55c15f1773863ec1ee5f65cd706e2ec822cb001727cc39ab5945",
+  "anonymous_public_http_status": 200,
+  "source_tests": {
+    "passed": 604,
+    "seconds": 292.79,
+    "worker_source": "PYTHONPATH=F:\\DIYILC\\src"
+  },
+  "frozen_inputs_unchanged": 412
+}

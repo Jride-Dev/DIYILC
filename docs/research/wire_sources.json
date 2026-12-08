@@ -1,0 +1,1246 @@
+{
+  "reviewed_date": "2026-12-01",
+  "sources": [
+    {
+      "id": "awg_nominal",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular31.pdf",
+      "type": "government_standard_reference",
+      "verified_fields": [
+        "American Wire Gauge nominal solid diameter progression"
+      ],
+      "limitations": [
+        "Stranded bundle envelope and insulation OD are separate; no ampacity claim"
+      ]
+    },
+    {
+      "id": "belden_8524",
+      "url": "https://www.belden.com/products/cable/electronic-wire-cable/lead-wire-hook-up-wire/8524",
+      "type": "manufacturer",
+      "verified_fields": {
+        "awg": 22,
+        "stranding": "7x30",
+        "conductor_material": "tinned copper",
+        "insulation": "PVC",
+        "nominal_insulated_od_in": 0.064,
+        "nominal_wall_in": 0.017,
+        "minimum_bend_radius_mm": 16
+      },
+      "limitations": [
+        "AWG area-equivalent diameter is not the stranded bundle envelope",
+        "Lay pitch and rendered weave are illustrative"
+      ]
+    },
+    {
+      "id": "gavitt_cloth",
+      "url": "https://www.stewmac.com/electronics/components-and-parts/wires/vintage-stranded-core-push-back-wire---50-feet/",
+      "type": "retailer",
+      "verification": "VERIFIED_SECONDARY_FIELDS",
+      "verified_fields": {
+        "awg": 22,
+        "construction": "tinned stranded",
+        "nominal_outer_diameter_in": 0.07,
+        "covering": "celanese and waxed braided cotton",
+        "listed_colors": [
+          "white",
+          "black",
+          "yellow",
+          "red",
+          "green"
+        ]
+      },
+      "limitations": [
+        "No manufacturer drawing obtained",
+        "No fabric thickness, strand count or bend radius promoted"
+      ]
+    },
+    {
+      "id": "sd_sh4_color_map",
+      "url": "https://www.seymourduncan.com/images/wiring-diagrams/WD_Pickup_Color_Codes.pdf",
+      "type": "manufacturer_electrical_diagram",
+      "verified_fields": {
+        "coil_a_start": "black",
+        "coil_a_finish": "white",
+        "coil_b_start": "green",
+        "coil_b_finish": "red",
+        "shield": "bare"
+      },
+      "scope": "Existing SH-4 four-conductor definition only",
+      "limitations": [
+        "No physical cable gauge/dimensions inferred",
+        "No diagram imagery redistributed",
+        "Not a universal pickup color convention"
+      ]
+    }
+  ],
+  "preset_count": 39,
+  "presets": [
+    {
+      "id": "wire.generic.cloth.black",
+      "name": "22 AWG cloth push-back / Black",
+      "category": "Cloth Push-Back",
+      "specs": [
+        {
+          "awg": 22,
+          "insulation_mm": 1.8,
+          "insulation_material": "cloth",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#25282b",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.gavitt.cloth.black",
+      "name": "Gavitt 22 AWG stranded cloth / Black",
+      "category": "Cloth Push-Back",
+      "specs": [
+        {
+          "awg": 22,
+          "insulation_mm": 1.778,
+          "insulation_material": "cloth",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#25282b",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3,
+          "insulation_source": "https://www.stewmac.com/electronics/components-and-parts/wires/vintage-stranded-core-push-back-wire---50-feet/"
+        }
+      ],
+      "cable": null,
+      "manufacturer": "Gavitt (StewMac listing)",
+      "source_url": "https://www.stewmac.com/electronics/components-and-parts/wires/vintage-stranded-core-push-back-wire---50-feet/",
+      "verification": "VERIFIED_SECONDARY_FIELDS",
+      "notes": "Listing documents 22 AWG, tinned stranded, celanese/waxed cotton, nominal 0.070 inch overall diameter and listed colors. Strand count and fabric thickness unknown.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.cloth.white",
+      "name": "22 AWG cloth push-back / White",
+      "category": "Cloth Push-Back",
+      "specs": [
+        {
+          "awg": 22,
+          "insulation_mm": 1.8,
+          "insulation_material": "cloth",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#eeeeea",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.gavitt.cloth.white",
+      "name": "Gavitt 22 AWG stranded cloth / White",
+      "category": "Cloth Push-Back",
+      "specs": [
+        {
+          "awg": 22,
+          "insulation_mm": 1.778,
+          "insulation_material": "cloth",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#eeeeea",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3,
+          "insulation_source": "https://www.stewmac.com/electronics/components-and-parts/wires/vintage-stranded-core-push-back-wire---50-feet/"
+        }
+      ],
+      "cable": null,
+      "manufacturer": "Gavitt (StewMac listing)",
+      "source_url": "https://www.stewmac.com/electronics/components-and-parts/wires/vintage-stranded-core-push-back-wire---50-feet/",
+      "verification": "VERIFIED_SECONDARY_FIELDS",
+      "notes": "Listing documents 22 AWG, tinned stranded, celanese/waxed cotton, nominal 0.070 inch overall diameter and listed colors. Strand count and fabric thickness unknown.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.cloth.yellow",
+      "name": "22 AWG cloth push-back / Yellow",
+      "category": "Cloth Push-Back",
+      "specs": [
+        {
+          "awg": 22,
+          "insulation_mm": 1.8,
+          "insulation_material": "cloth",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#edca43",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.gavitt.cloth.yellow",
+      "name": "Gavitt 22 AWG stranded cloth / Yellow",
+      "category": "Cloth Push-Back",
+      "specs": [
+        {
+          "awg": 22,
+          "insulation_mm": 1.778,
+          "insulation_material": "cloth",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#edca43",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3,
+          "insulation_source": "https://www.stewmac.com/electronics/components-and-parts/wires/vintage-stranded-core-push-back-wire---50-feet/"
+        }
+      ],
+      "cable": null,
+      "manufacturer": "Gavitt (StewMac listing)",
+      "source_url": "https://www.stewmac.com/electronics/components-and-parts/wires/vintage-stranded-core-push-back-wire---50-feet/",
+      "verification": "VERIFIED_SECONDARY_FIELDS",
+      "notes": "Listing documents 22 AWG, tinned stranded, celanese/waxed cotton, nominal 0.070 inch overall diameter and listed colors. Strand count and fabric thickness unknown.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.cloth.red",
+      "name": "22 AWG cloth push-back / Red",
+      "category": "Cloth Push-Back",
+      "specs": [
+        {
+          "awg": 22,
+          "insulation_mm": 1.8,
+          "insulation_material": "cloth",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#c94643",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.gavitt.cloth.red",
+      "name": "Gavitt 22 AWG stranded cloth / Red",
+      "category": "Cloth Push-Back",
+      "specs": [
+        {
+          "awg": 22,
+          "insulation_mm": 1.778,
+          "insulation_material": "cloth",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#c94643",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3,
+          "insulation_source": "https://www.stewmac.com/electronics/components-and-parts/wires/vintage-stranded-core-push-back-wire---50-feet/"
+        }
+      ],
+      "cable": null,
+      "manufacturer": "Gavitt (StewMac listing)",
+      "source_url": "https://www.stewmac.com/electronics/components-and-parts/wires/vintage-stranded-core-push-back-wire---50-feet/",
+      "verification": "VERIFIED_SECONDARY_FIELDS",
+      "notes": "Listing documents 22 AWG, tinned stranded, celanese/waxed cotton, nominal 0.070 inch overall diameter and listed colors. Strand count and fabric thickness unknown.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.cloth.green",
+      "name": "22 AWG cloth push-back / Green",
+      "category": "Cloth Push-Back",
+      "specs": [
+        {
+          "awg": 22,
+          "insulation_mm": 1.8,
+          "insulation_material": "cloth",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#498f57",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.gavitt.cloth.green",
+      "name": "Gavitt 22 AWG stranded cloth / Green",
+      "category": "Cloth Push-Back",
+      "specs": [
+        {
+          "awg": 22,
+          "insulation_mm": 1.778,
+          "insulation_material": "cloth",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#498f57",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3,
+          "insulation_source": "https://www.stewmac.com/electronics/components-and-parts/wires/vintage-stranded-core-push-back-wire---50-feet/"
+        }
+      ],
+      "cable": null,
+      "manufacturer": "Gavitt (StewMac listing)",
+      "source_url": "https://www.stewmac.com/electronics/components-and-parts/wires/vintage-stranded-core-push-back-wire---50-feet/",
+      "verification": "VERIFIED_SECONDARY_FIELDS",
+      "notes": "Listing documents 22 AWG, tinned stranded, celanese/waxed cotton, nominal 0.070 inch overall diameter and listed colors. Strand count and fabric thickness unknown.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.pvc.18.solid",
+      "name": "PVC 18 AWG / solid",
+      "category": "PVC Hookup",
+      "specs": [
+        {
+          "awg": 18,
+          "insulation_mm": 1.6236873428326524,
+          "insulation_material": "PVC",
+          "construction": "solid",
+          "color": "#c94643",
+          "material": "copper"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.pvc.18.stranded",
+      "name": "PVC 18 AWG / stranded",
+      "category": "PVC Hookup",
+      "specs": [
+        {
+          "awg": 18,
+          "insulation_mm": 1.6236873428326524,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "color": "#c94643",
+          "material": "copper"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.pvc.20.solid",
+      "name": "PVC 20 AWG / solid",
+      "category": "PVC Hookup",
+      "specs": [
+        {
+          "awg": 20,
+          "insulation_mm": 1.4118209703737739,
+          "insulation_material": "PVC",
+          "construction": "solid",
+          "color": "#c94643",
+          "material": "copper"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.pvc.20.stranded",
+      "name": "PVC 20 AWG / stranded",
+      "category": "PVC Hookup",
+      "specs": [
+        {
+          "awg": 20,
+          "insulation_mm": 1.4118209703737739,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "color": "#c94643",
+          "material": "copper"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.pvc.22.solid",
+      "name": "PVC 22 AWG / solid",
+      "category": "PVC Hookup",
+      "specs": [
+        {
+          "awg": 22,
+          "insulation_mm": 1.4,
+          "insulation_material": "PVC",
+          "construction": "solid",
+          "color": "#c94643",
+          "material": "copper"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.pvc.22.stranded",
+      "name": "PVC 22 AWG / stranded",
+      "category": "PVC Hookup",
+      "specs": [
+        {
+          "awg": 22,
+          "insulation_mm": 1.4,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "color": "#c94643",
+          "material": "copper"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.pvc.24.solid",
+      "name": "PVC 24 AWG / solid",
+      "category": "PVC Hookup",
+      "specs": [
+        {
+          "awg": 24,
+          "insulation_mm": 1.4,
+          "insulation_material": "PVC",
+          "construction": "solid",
+          "color": "#c94643",
+          "material": "copper"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.pvc.24.stranded",
+      "name": "PVC 24 AWG / stranded",
+      "category": "PVC Hookup",
+      "specs": [
+        {
+          "awg": 24,
+          "insulation_mm": 1.4,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "color": "#c94643",
+          "material": "copper"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.pvc.26.solid",
+      "name": "PVC 26 AWG / solid",
+      "category": "PVC Hookup",
+      "specs": [
+        {
+          "awg": 26,
+          "insulation_mm": 1.4,
+          "insulation_material": "PVC",
+          "construction": "solid",
+          "color": "#c94643",
+          "material": "copper"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.pvc.26.stranded",
+      "name": "PVC 26 AWG / stranded",
+      "category": "PVC Hookup",
+      "specs": [
+        {
+          "awg": 26,
+          "insulation_mm": 1.4,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "color": "#c94643",
+          "material": "copper"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.pvc.28.solid",
+      "name": "PVC 28 AWG / solid",
+      "category": "PVC Hookup",
+      "specs": [
+        {
+          "awg": 28,
+          "insulation_mm": 1.4,
+          "insulation_material": "PVC",
+          "construction": "solid",
+          "color": "#c94643",
+          "material": "copper"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.pvc.28.stranded",
+      "name": "PVC 28 AWG / stranded",
+      "category": "PVC Hookup",
+      "specs": [
+        {
+          "awg": 28,
+          "insulation_mm": 1.4,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "color": "#c94643",
+          "material": "copper"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.silicone.18",
+      "name": "Silicone 18 AWG",
+      "category": "Silicone",
+      "specs": [
+        {
+          "awg": 18,
+          "insulation_mm": 1.8236873428326523,
+          "insulation_material": "silicone",
+          "construction": "stranded",
+          "color": "#487bc2",
+          "material": "tinned copper"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.silicone.22",
+      "name": "Silicone 22 AWG",
+      "category": "Silicone",
+      "specs": [
+        {
+          "awg": 22,
+          "insulation_mm": 1.6,
+          "insulation_material": "silicone",
+          "construction": "stranded",
+          "color": "#487bc2",
+          "material": "tinned copper"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.silicone.26",
+      "name": "Silicone 26 AWG",
+      "category": "Silicone",
+      "specs": [
+        {
+          "awg": 26,
+          "insulation_mm": 1.6,
+          "insulation_material": "silicone",
+          "construction": "stranded",
+          "color": "#487bc2",
+          "material": "tinned copper"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.bare.copper.solid",
+      "name": "Bare copper / solid",
+      "category": "Bare Conductors",
+      "specs": [
+        {
+          "awg": 22,
+          "insulation_mm": 0.6438032984904795,
+          "insulation_material": "none",
+          "construction": "solid",
+          "material": "copper",
+          "color": "#c48354"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.bare.copper.stranded",
+      "name": "Bare copper / stranded",
+      "category": "Bare Conductors",
+      "specs": [
+        {
+          "awg": 22,
+          "insulation_mm": 0.6438032984904795,
+          "insulation_material": "none",
+          "construction": "stranded",
+          "material": "copper",
+          "color": "#c48354"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.bare.tinned_copper.solid",
+      "name": "Bare tinned copper / solid",
+      "category": "Bare Conductors",
+      "specs": [
+        {
+          "awg": 22,
+          "insulation_mm": 0.6438032984904795,
+          "insulation_material": "none",
+          "construction": "solid",
+          "material": "tinned copper",
+          "color": "#c48354"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.generic.bare.tinned_copper.stranded",
+      "name": "Bare tinned copper / stranded",
+      "category": "Bare Conductors",
+      "specs": [
+        {
+          "awg": 22,
+          "insulation_mm": 0.6438032984904795,
+          "insulation_material": "none",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#c48354"
+        }
+      ],
+      "cable": null,
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic editable external dimensions; no manufacturer thickness or strand-count claim.",
+      "terminal_roles": []
+    },
+    {
+      "id": "wire.belden.8524",
+      "name": "Belden 8524 / 22 AWG 7x30 / black",
+      "category": "PVC Hookup",
+      "specs": [
+        {
+          "awg": 22,
+          "strand_count": 7,
+          "construction": "stranded",
+          "material": "tinned copper",
+          "insulation_material": "PVC",
+          "insulation_mm": 1.6256,
+          "insulation_wall_mm": 0.4318,
+          "color": "#25282b",
+          "minimum_bend_radius_mm": 16,
+          "insulation_source": "https://www.belden.com/products/cable/electronic-wire-cable/lead-wire-hook-up-wire/8524"
+        }
+      ],
+      "cable": null,
+      "manufacturer": "Belden",
+      "source_url": "https://www.belden.com/products/cable/electronic-wire-cable/lead-wire-hook-up-wire/8524",
+      "verification": "VERIFIED_MANUFACTURER_FIELDS",
+      "notes": "8524: 22 AWG 7x30 tinned copper; PVC OD 0.064 inch, nominal wall 0.017 inch; minimum bend radius 16 mm. AWG diameter is area-equivalent, not measured stranded-bundle envelope.",
+      "terminal_roles": []
+    },
+    {
+      "id": "cable.physical.generic.braided",
+      "name": "Generic Braided Shield",
+      "category": "Braided Shield",
+      "specs": [
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#25282b",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        }
+      ],
+      "cable": {
+        "id": "cable.physical.generic.braided",
+        "name": "Generic Braided Shield",
+        "kind": "braided",
+        "conductor_count": 1,
+        "shielded": true,
+        "jacket_diameter_mm": 3.5,
+        "insulation_material": "PVC",
+        "jacket_material": "none",
+        "manufacturer": null,
+        "part_number": null,
+        "source_url": "",
+        "verification": "PROVISIONAL_GENERIC",
+        "minimum_bend_radius_mm": null,
+        "subshield_count": 0
+      },
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic cable; colors are per-conductor choices, not universal manufacturer pickup color assignments. Shield remains a separate electrical conductor.",
+      "terminal_roles": []
+    },
+    {
+      "id": "cable.physical.generic.coaxial",
+      "name": "Generic Single-Conductor Shielded",
+      "category": "Single-Conductor Shielded",
+      "specs": [
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#25282b",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        }
+      ],
+      "cable": {
+        "id": "cable.physical.generic.coaxial",
+        "name": "Generic Single-Conductor Shielded",
+        "kind": "coaxial",
+        "conductor_count": 1,
+        "shielded": true,
+        "jacket_diameter_mm": 3.5,
+        "insulation_material": "PVC",
+        "jacket_material": "PVC",
+        "manufacturer": null,
+        "part_number": null,
+        "source_url": "",
+        "verification": "PROVISIONAL_GENERIC",
+        "minimum_bend_radius_mm": null,
+        "subshield_count": 0
+      },
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic cable; colors are per-conductor choices, not universal manufacturer pickup color assignments. Shield remains a separate electrical conductor.",
+      "terminal_roles": []
+    },
+    {
+      "id": "cable.physical.generic.shielded_single",
+      "name": "Generic Single-Conductor Shielded",
+      "category": "Single-Conductor Shielded",
+      "specs": [
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#25282b",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        }
+      ],
+      "cable": {
+        "id": "cable.physical.generic.shielded_single",
+        "name": "Generic Single-Conductor Shielded",
+        "kind": "shielded_single",
+        "conductor_count": 1,
+        "shielded": true,
+        "jacket_diameter_mm": 3.5,
+        "insulation_material": "PVC",
+        "jacket_material": "PVC",
+        "manufacturer": null,
+        "part_number": null,
+        "source_url": "",
+        "verification": "PROVISIONAL_GENERIC",
+        "minimum_bend_radius_mm": null,
+        "subshield_count": 0
+      },
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic cable; colors are per-conductor choices, not universal manufacturer pickup color assignments. Shield remains a separate electrical conductor.",
+      "terminal_roles": []
+    },
+    {
+      "id": "cable.physical.generic.two_conductor_shielded",
+      "name": "Generic Dual-Conductor Shielded",
+      "category": "Dual-Conductor Shielded",
+      "specs": [
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#25282b",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        },
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#eeeeea",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        }
+      ],
+      "cable": {
+        "id": "cable.physical.generic.two_conductor_shielded",
+        "name": "Generic Dual-Conductor Shielded",
+        "kind": "two_conductor_shielded",
+        "conductor_count": 2,
+        "shielded": true,
+        "jacket_diameter_mm": 3.5,
+        "insulation_material": "PVC",
+        "jacket_material": "PVC",
+        "manufacturer": null,
+        "part_number": null,
+        "source_url": "",
+        "verification": "PROVISIONAL_GENERIC",
+        "minimum_bend_radius_mm": null,
+        "subshield_count": 0
+      },
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic cable; colors are per-conductor choices, not universal manufacturer pickup color assignments. Shield remains a separate electrical conductor.",
+      "terminal_roles": []
+    },
+    {
+      "id": "cable.physical.generic.two_unshielded",
+      "name": "Generic Dual-Conductor Unshielded",
+      "category": "Dual-Conductor Unshielded",
+      "specs": [
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#25282b",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        },
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#eeeeea",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        }
+      ],
+      "cable": {
+        "id": "cable.physical.generic.two_unshielded",
+        "name": "Generic Dual-Conductor Unshielded",
+        "kind": "multi_conductor",
+        "conductor_count": 2,
+        "shielded": false,
+        "jacket_diameter_mm": 3.5,
+        "insulation_material": "PVC",
+        "jacket_material": "PVC",
+        "manufacturer": null,
+        "part_number": null,
+        "source_url": "",
+        "verification": "PROVISIONAL_GENERIC",
+        "minimum_bend_radius_mm": null,
+        "subshield_count": 0
+      },
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic cable; colors are per-conductor choices, not universal manufacturer pickup color assignments. Shield remains a separate electrical conductor.",
+      "terminal_roles": []
+    },
+    {
+      "id": "cable.physical.generic.four_conductor_pickup",
+      "name": "Generic Four-Conductor Pickup Cable",
+      "category": "Four-Conductor Pickup Cable",
+      "specs": [
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#25282b",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        },
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#eeeeea",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        },
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#edca43",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        },
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#c94643",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        }
+      ],
+      "cable": {
+        "id": "cable.physical.generic.four_conductor_pickup",
+        "name": "Generic Four-Conductor Pickup Cable",
+        "kind": "four_conductor_pickup",
+        "conductor_count": 4,
+        "shielded": true,
+        "jacket_diameter_mm": 5.0,
+        "insulation_material": "PVC",
+        "jacket_material": "PVC",
+        "manufacturer": null,
+        "part_number": null,
+        "source_url": "",
+        "verification": "PROVISIONAL_GENERIC",
+        "minimum_bend_radius_mm": null,
+        "subshield_count": 0
+      },
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic cable; colors are per-conductor choices, not universal manufacturer pickup color assignments. Shield remains a separate electrical conductor.",
+      "terminal_roles": []
+    },
+    {
+      "id": "cable.physical.generic.multi_conductor",
+      "name": "Generic Multi-Conductor Cable",
+      "category": "Multi-Conductor Cable",
+      "specs": [
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#25282b",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        },
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#eeeeea",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        },
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#edca43",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        },
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#c94643",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        },
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#498f57",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        },
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#487bc2",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        }
+      ],
+      "cable": {
+        "id": "cable.physical.generic.multi_conductor",
+        "name": "Generic Multi-Conductor Cable",
+        "kind": "multi_conductor",
+        "conductor_count": 6,
+        "shielded": false,
+        "jacket_diameter_mm": 5.0,
+        "insulation_material": "PVC",
+        "jacket_material": "PVC",
+        "manufacturer": null,
+        "part_number": null,
+        "source_url": "",
+        "verification": "PROVISIONAL_GENERIC",
+        "minimum_bend_radius_mm": null,
+        "subshield_count": 0
+      },
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic cable; colors are per-conductor choices, not universal manufacturer pickup color assignments. Shield remains a separate electrical conductor.",
+      "terminal_roles": []
+    },
+    {
+      "id": "cable.physical.generic.custom",
+      "name": "Generic Custom Cable",
+      "category": "Custom Cable",
+      "specs": [
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#25282b",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        },
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#eeeeea",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        },
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#edca43",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        },
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#c94643",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        }
+      ],
+      "cable": {
+        "id": "cable.physical.generic.custom",
+        "name": "Generic Custom Cable",
+        "kind": "multi_conductor",
+        "conductor_count": 4,
+        "shielded": false,
+        "jacket_diameter_mm": 5.0,
+        "insulation_material": "PVC",
+        "jacket_material": "PVC",
+        "manufacturer": null,
+        "part_number": null,
+        "source_url": "",
+        "verification": "PROVISIONAL_GENERIC",
+        "minimum_bend_radius_mm": null,
+        "subshield_count": 0
+      },
+      "manufacturer": null,
+      "source_url": "",
+      "verification": "PROVISIONAL_GENERIC",
+      "notes": "Generic cable; colors are per-conductor choices, not universal manufacturer pickup color assignments. Shield remains a separate electrical conductor.",
+      "terminal_roles": []
+    },
+    {
+      "id": "cable.generic.sd_sh4_colors",
+      "name": "Generic 4-core / SH-4 color convention",
+      "category": "Four-Conductor Pickup Cable",
+      "specs": [
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#171717",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        },
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#ffffff",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        },
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#279b49",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        },
+        {
+          "awg": 24,
+          "insulation_mm": 1.2,
+          "insulation_material": "PVC",
+          "construction": "stranded",
+          "material": "tinned copper",
+          "color": "#df3030",
+          "stripped_start_mm": 3,
+          "stripped_end_mm": 3
+        }
+      ],
+      "cable": {
+        "id": "cable.generic.sd_sh4_colors",
+        "name": "Generic 4-core / SH-4 color convention",
+        "kind": "four_conductor_pickup",
+        "conductor_count": 4,
+        "shielded": true,
+        "jacket_diameter_mm": 5.0,
+        "insulation_material": "unspecified",
+        "jacket_material": "PVC",
+        "manufacturer": null,
+        "part_number": null,
+        "source_url": "https://www.seymourduncan.com/images/wiring-diagrams/WD_Pickup_Color_Codes.pdf",
+        "verification": "PROVISIONAL_GENERIC",
+        "minimum_bend_radius_mm": null,
+        "subshield_count": 0
+      },
+      "manufacturer": "Seymour Duncan (color map only)",
+      "source_url": "https://www.seymourduncan.com/images/wiring-diagrams/WD_Pickup_Color_Codes.pdf",
+      "verification": "VERIFIED_ELECTRICAL_COLORS_ONLY; PROVISIONAL_PHYSICAL",
+      "notes": "Color convention scoped to the existing SH-4 four-conductor definition: black coil A start, white A finish, green B start, red B finish; separate bare shield. Gauge, dimensions, jacket and stranding are generic editable placeholders, not verified SH-4 cable specifications.",
+      "terminal_roles": [
+        "coil_a_start",
+        "coil_a_finish",
+        "coil_b_start",
+        "coil_b_finish",
+        "shield"
+      ]
+    }
+  ],
+  "rights": "Original procedural wire geometry; link-only third-party research."
+}

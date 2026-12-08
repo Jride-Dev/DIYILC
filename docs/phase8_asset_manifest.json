@@ -1,0 +1,2822 @@
+{
+  "target_count": 100,
+  "completed_count": 6,
+  "coordinate_convention": "Body local XY centered, +Z elevation, all source dimensions in mm; GLB exports meters explicitly",
+  "count_policy": "No value-only, color-only or mesh duplicate assets; completed only after all acceptance gates pass",
+  "assets": [
+    {
+      "id": "potentiometer.24_split",
+      "name": "Generic 24 split potentiometer",
+      "category": "potentiometer",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "24 split",
+      "source_ids": [
+        "cts450g",
+        "bourns183",
+        "commons_pots"
+      ],
+      "status": "COMPLETED_GENERIC_REFERENCE",
+      "geometry_completion": "COMPLETE_REFERENCE_BATCH",
+      "material_completion": "COMPLETE_REFERENCE_PRESETS",
+      "terminal_accuracy": "RUNTIME_ANCHORS_AND_PICKING_CHECKED; GENERIC_PROVISIONAL_MECHANICAL_COORDINATES",
+      "dimensional_accuracy": "CAD_EXPORT_SCALE_CHECKED; PROVISIONAL_GENERIC_DIMENSIONS",
+      "electrical_mapping": "INHERITED_FUNCTIONAL_TEMPLATE_CHECKED",
+      "source_verification": "RESEARCH_REVIEWED; NOT_MANUFACTURER_VERIFIED",
+      "application_integration": true,
+      "screenshot_approval": "APPROVED_GENERIC_REFERENCE",
+      "performance_testing": true,
+      "model_file": "src/diyilc/assets/production/potentiometer.24_split.glb",
+      "source_file": "assets/source/potentiometer.24_split.FCStd",
+      "missing_information": [
+        "Manufacturer-specific dimensions, terminal coordinates and finishes are unverified",
+        "Generic reference acceptance does not certify a manufacturer product"
+      ],
+      "base": "pot.standard.single_gang",
+      "body_dimensions_mm": [
+        24,
+        24,
+        10
+      ],
+      "production_batch": "reference_six",
+      "validated_release_sha256": "1D3CBE19073F25DEA0AD647E3F9A73B5CFF920634911197E5AA5D4130BF606FF"
+    },
+    {
+      "id": "potentiometer.16_split",
+      "name": "Generic 16 split potentiometer",
+      "category": "potentiometer",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "16 split",
+      "source_ids": [
+        "cts450g",
+        "bourns183",
+        "commons_pots"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "potentiometer.16_dshaft",
+      "name": "Generic 16 dshaft potentiometer",
+      "category": "potentiometer",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "16 dshaft",
+      "source_ids": [
+        "cts450g",
+        "bourns183",
+        "commons_pots"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "potentiometer.24_solid_635",
+      "name": "Generic 24 solid 635 potentiometer",
+      "category": "potentiometer",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "24 solid 635",
+      "source_ids": [
+        "cts450g",
+        "bourns183",
+        "commons_pots"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "potentiometer.24_long_bushing",
+      "name": "Generic 24 long bushing potentiometer",
+      "category": "potentiometer",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "24 long bushing",
+      "source_ids": [
+        "cts450g",
+        "bourns183",
+        "commons_pots"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "potentiometer.25_split",
+      "name": "Generic 25 split potentiometer",
+      "category": "potentiometer",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "25 split",
+      "source_ids": [
+        "cts450g",
+        "bourns183",
+        "commons_pots"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "potentiometer.28_sealed",
+      "name": "Generic 28 sealed potentiometer",
+      "category": "potentiometer",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "28 sealed",
+      "source_ids": [
+        "cts450g",
+        "bourns183",
+        "commons_pots"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "potentiometer.9_right_angle_pcb",
+      "name": "Generic 9 right angle pcb potentiometer",
+      "category": "potentiometer",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "9 right angle pcb",
+      "source_ids": [
+        "cts450g",
+        "bourns183",
+        "commons_pots"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "potentiometer.12_right_angle_pcb",
+      "name": "Generic 12 right angle pcb potentiometer",
+      "category": "potentiometer",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "12 right angle pcb",
+      "source_ids": [
+        "cts450g",
+        "bourns183",
+        "commons_pots"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "potentiometer.16_push_pull",
+      "name": "Generic 16 push pull potentiometer",
+      "category": "potentiometer",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "16 push pull",
+      "source_ids": [
+        "cts450g",
+        "bourns183",
+        "commons_pots"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "potentiometer.24_push_pull",
+      "name": "Generic 24 push pull potentiometer",
+      "category": "potentiometer",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "24 push pull",
+      "source_ids": [
+        "cts450g",
+        "bourns183",
+        "commons_pots"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "potentiometer.24_push_push",
+      "name": "Generic 24 push push potentiometer",
+      "category": "potentiometer",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "24 push push",
+      "source_ids": [
+        "cts450g",
+        "bourns183",
+        "commons_pots"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "potentiometer.24_concentric",
+      "name": "Generic 24 concentric potentiometer",
+      "category": "potentiometer",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "24 concentric",
+      "source_ids": [
+        "cts450g",
+        "bourns183",
+        "commons_pots"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "potentiometer.24_dual_gang",
+      "name": "Generic 24 dual gang potentiometer",
+      "category": "potentiometer",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "24 dual gang",
+      "source_ids": [
+        "cts450g",
+        "bourns183",
+        "commons_pots"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "potentiometer.24_dual_gang_pcb",
+      "name": "Generic 24 dual gang pcb potentiometer",
+      "category": "potentiometer",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "24 dual gang pcb",
+      "source_ids": [
+        "cts450g",
+        "bourns183",
+        "commons_pots"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.disc_12",
+      "name": "Generic disc 12 capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "disc 12",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "COMPLETED_GENERIC_REFERENCE",
+      "geometry_completion": "COMPLETE_REFERENCE_BATCH",
+      "material_completion": "COMPLETE_REFERENCE_PRESETS",
+      "terminal_accuracy": "RUNTIME_ANCHORS_AND_PICKING_CHECKED; GENERIC_PROVISIONAL_MECHANICAL_COORDINATES",
+      "dimensional_accuracy": "CAD_EXPORT_SCALE_CHECKED; PROVISIONAL_GENERIC_DIMENSIONS",
+      "electrical_mapping": "INHERITED_FUNCTIONAL_TEMPLATE_CHECKED",
+      "source_verification": "RESEARCH_REVIEWED; NOT_MANUFACTURER_VERIFIED",
+      "application_integration": true,
+      "screenshot_approval": "APPROVED_GENERIC_REFERENCE",
+      "performance_testing": true,
+      "model_file": "src/diyilc/assets/production/capacitor.disc_12.glb",
+      "source_file": "assets/source/capacitor.disc_12.FCStd",
+      "missing_information": [
+        "Manufacturer-specific dimensions, terminal coordinates and finishes are unverified",
+        "Generic reference acceptance does not certify a manufacturer product"
+      ],
+      "base": "capacitor.generic.ceramic_disc",
+      "body_dimensions_mm": [
+        12,
+        3,
+        12
+      ],
+      "production_batch": "reference_six",
+      "validated_release_sha256": "1D3CBE19073F25DEA0AD647E3F9A73B5CFF920634911197E5AA5D4130BF606FF"
+    },
+    {
+      "id": "capacitor.disc_5",
+      "name": "Generic disc 5 capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "disc 5",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.disc_10",
+      "name": "Generic disc 10 capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "disc 10",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.disc_15",
+      "name": "Generic disc 15 capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "disc 15",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.multilayer_4x3",
+      "name": "Generic multilayer 4x3 capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "multilayer 4x3",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.polyester_box_7x3",
+      "name": "Generic polyester box 7x3 capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "polyester box 7x3",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.polyester_box_12x6",
+      "name": "Generic polyester box 12x6 capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "polyester box 12x6",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.polypropylene_axial_16x8",
+      "name": "Generic polypropylene axial 16x8 capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "polypropylene axial 16x8",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.polypropylene_axial_25x13",
+      "name": "Generic polypropylene axial 25x13 capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "polypropylene axial 25x13",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.polyester_radial_dip",
+      "name": "Generic polyester radial dip capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "polyester radial dip",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.polypropylene_box_18x9",
+      "name": "Generic polypropylene box 18x9 capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "polypropylene box 18x9",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.paper_oil_axial_25x10",
+      "name": "Generic paper oil axial 25x10 capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "paper oil axial 25x10",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.paper_oil_axial_35x15",
+      "name": "Generic paper oil axial 35x15 capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "paper oil axial 35x15",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.molded_rectangular_vintage",
+      "name": "Generic molded rectangular vintage capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "molded rectangular vintage",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.vintage_tubular_30x8",
+      "name": "Generic vintage tubular 30x8 capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "vintage tubular 30x8",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.electrolytic_radial_5x11",
+      "name": "Generic electrolytic radial 5x11 capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "electrolytic radial 5x11",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.electrolytic_radial_8x16",
+      "name": "Generic electrolytic radial 8x16 capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "electrolytic radial 8x16",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.electrolytic_axial_10x20",
+      "name": "Generic electrolytic axial 10x20 capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "electrolytic axial 10x20",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.tantalum_dipped",
+      "name": "Generic tantalum dipped capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "tantalum dipped",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "capacitor.feedthrough_ceramic",
+      "name": "Generic feedthrough ceramic capacitor",
+      "category": "capacitor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "feedthrough ceramic",
+      "source_ids": [
+        "tedss_caps",
+        "fuzzfaced_caps",
+        "montances_caps"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "resistor.axial_metal_0p25",
+      "name": "Generic axial metal 0p25 resistor",
+      "category": "resistor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "axial metal 0p25",
+      "source_ids": [
+        "vishay_color",
+        "northcoast_resistors"
+      ],
+      "status": "COMPLETED_GENERIC_REFERENCE",
+      "geometry_completion": "COMPLETE_REFERENCE_BATCH",
+      "material_completion": "COMPLETE_REFERENCE_PRESETS",
+      "terminal_accuracy": "RUNTIME_ANCHORS_AND_PICKING_CHECKED; GENERIC_PROVISIONAL_MECHANICAL_COORDINATES",
+      "dimensional_accuracy": "CAD_EXPORT_SCALE_CHECKED; PROVISIONAL_GENERIC_DIMENSIONS",
+      "electrical_mapping": "INHERITED_FUNCTIONAL_TEMPLATE_CHECKED",
+      "source_verification": "RESEARCH_REVIEWED; NOT_MANUFACTURER_VERIFIED",
+      "application_integration": true,
+      "screenshot_approval": "APPROVED_GENERIC_REFERENCE",
+      "performance_testing": true,
+      "model_file": "src/diyilc/assets/production/resistor.axial_metal_0p25.glb",
+      "source_file": "assets/source/resistor.axial_metal_0p25.FCStd",
+      "missing_information": [
+        "Manufacturer-specific dimensions, terminal coordinates and finishes are unverified",
+        "Generic reference acceptance does not certify a manufacturer product"
+      ],
+      "base": "resistor.generic.metal_film",
+      "body_dimensions_mm": [
+        6.3,
+        2.3,
+        2.3
+      ],
+      "production_batch": "reference_six",
+      "validated_release_sha256": "1D3CBE19073F25DEA0AD647E3F9A73B5CFF920634911197E5AA5D4130BF606FF"
+    },
+    {
+      "id": "resistor.carbon_composition_0p25",
+      "name": "Generic carbon composition 0p25 resistor",
+      "category": "resistor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "carbon composition 0p25",
+      "source_ids": [
+        "vishay_color",
+        "northcoast_resistors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "resistor.carbon_composition_0p5",
+      "name": "Generic carbon composition 0p5 resistor",
+      "category": "resistor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "carbon composition 0p5",
+      "source_ids": [
+        "vishay_color",
+        "northcoast_resistors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "resistor.carbon_composition_1w",
+      "name": "Generic carbon composition 1w resistor",
+      "category": "resistor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "carbon composition 1w",
+      "source_ids": [
+        "vishay_color",
+        "northcoast_resistors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "resistor.carbon_film_0p25",
+      "name": "Generic carbon film 0p25 resistor",
+      "category": "resistor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "carbon film 0p25",
+      "source_ids": [
+        "vishay_color",
+        "northcoast_resistors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "resistor.carbon_film_0p5",
+      "name": "Generic carbon film 0p5 resistor",
+      "category": "resistor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "carbon film 0p5",
+      "source_ids": [
+        "vishay_color",
+        "northcoast_resistors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "resistor.metal_film_0p5",
+      "name": "Generic metal film 0p5 resistor",
+      "category": "resistor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "metal film 0p5",
+      "source_ids": [
+        "vishay_color",
+        "northcoast_resistors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "resistor.metal_film_1w",
+      "name": "Generic metal film 1w resistor",
+      "category": "resistor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "metal film 1w",
+      "source_ids": [
+        "vishay_color",
+        "northcoast_resistors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "resistor.metal_oxide_2w",
+      "name": "Generic metal oxide 2w resistor",
+      "category": "resistor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "metal oxide 2w",
+      "source_ids": [
+        "vishay_color",
+        "northcoast_resistors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "resistor.wirewound_3w",
+      "name": "Generic wirewound 3w resistor",
+      "category": "resistor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "wirewound 3w",
+      "source_ids": [
+        "vishay_color",
+        "northcoast_resistors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "resistor.ceramic_power_5w",
+      "name": "Generic ceramic power 5w resistor",
+      "category": "resistor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "ceramic power 5w",
+      "source_ids": [
+        "vishay_color",
+        "northcoast_resistors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "resistor.ceramic_power_10w",
+      "name": "Generic ceramic power 10w resistor",
+      "category": "resistor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "ceramic power 10w",
+      "source_ids": [
+        "vishay_color",
+        "northcoast_resistors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "resistor.smd_0603",
+      "name": "Generic smd 0603 resistor",
+      "category": "resistor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "smd 0603",
+      "source_ids": [
+        "vishay_color",
+        "northcoast_resistors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "resistor.smd_1206",
+      "name": "Generic smd 1206 resistor",
+      "category": "resistor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "smd 1206",
+      "source_ids": [
+        "vishay_color",
+        "northcoast_resistors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "resistor.smd_2512",
+      "name": "Generic smd 2512 resistor",
+      "category": "resistor",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "smd 2512",
+      "source_ids": [
+        "vishay_color",
+        "northcoast_resistors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.traditional_49",
+      "name": "Generic traditional 49 pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "traditional 49",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "COMPLETED_GENERIC_REFERENCE",
+      "geometry_completion": "COMPLETE_REFERENCE_BATCH",
+      "material_completion": "COMPLETE_REFERENCE_PRESETS",
+      "terminal_accuracy": "RUNTIME_ANCHORS_AND_PICKING_CHECKED; GENERIC_PROVISIONAL_MECHANICAL_COORDINATES",
+      "dimensional_accuracy": "CAD_EXPORT_SCALE_CHECKED; PROVISIONAL_GENERIC_DIMENSIONS",
+      "electrical_mapping": "INHERITED_FUNCTIONAL_TEMPLATE_CHECKED",
+      "source_verification": "RESEARCH_REVIEWED; NOT_MANUFACTURER_VERIFIED",
+      "application_integration": true,
+      "screenshot_approval": "APPROVED_GENERIC_REFERENCE",
+      "performance_testing": true,
+      "model_file": "src/diyilc/assets/production/pickup.traditional_49.glb",
+      "source_file": "assets/source/pickup.traditional_49.FCStd",
+      "missing_information": [
+        "Manufacturer-specific dimensions, terminal coordinates and finishes are unverified",
+        "Generic reference acceptance does not certify a manufacturer product"
+      ],
+      "base": "pickup.generic.covered_screw_slug",
+      "body_dimensions_mm": [
+        70,
+        38,
+        17
+      ],
+      "production_batch": "reference_six",
+      "validated_release_sha256": "1D3CBE19073F25DEA0AD647E3F9A73B5CFF920634911197E5AA5D4130BF606FF"
+    },
+    {
+      "id": "pickup.strat_flush",
+      "name": "Generic strat flush pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "strat flush",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.strat_staggered",
+      "name": "Generic strat staggered pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "strat staggered",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.tele_bridge",
+      "name": "Generic tele bridge pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "tele bridge",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.tele_neck",
+      "name": "Generic tele neck pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "tele neck",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.covered_screw_slug",
+      "name": "Generic covered screw slug pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "covered screw slug",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.p90_soapbar",
+      "name": "Generic p90 soapbar pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "p90 soapbar",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.p90_dogear",
+      "name": "Generic p90 dogear pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "p90 dogear",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.jazzmaster",
+      "name": "Generic jazzmaster pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "jazzmaster",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.jaguar_claw",
+      "name": "Generic jaguar claw pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "jaguar claw",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.filtertron",
+      "name": "Generic filtertron pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "filtertron",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.mini_humbucker",
+      "name": "Generic mini humbucker pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "mini humbucker",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.wide_range",
+      "name": "Generic wide range pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "wide range",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.lipstick",
+      "name": "Generic lipstick pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "lipstick",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.single_rail_strat",
+      "name": "Generic single rail strat pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "single rail strat",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.dual_rail_humbucker",
+      "name": "Generic dual rail humbucker pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "dual rail humbucker",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.dual_hex_humbucker",
+      "name": "Generic dual hex humbucker pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "dual hex humbucker",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.dual_screw_humbucker",
+      "name": "Generic dual screw humbucker pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "dual screw humbucker",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.stacked_strat",
+      "name": "Generic stacked strat pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "stacked strat",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.precision_split",
+      "name": "Generic precision split pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "precision split",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.jazz_bass_neck",
+      "name": "Generic jazz bass neck pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "jazz bass neck",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.active_sealed",
+      "name": "Generic active sealed pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "active sealed",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.bass_soapbar",
+      "name": "Generic bass soapbar pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "bass soapbar",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.seven_string_humbucker",
+      "name": "Generic seven string humbucker pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "seven string humbucker",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.p90_seven_string",
+      "name": "Generic p90 seven string pickup",
+      "category": "pickup",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "p90 seven string",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.sd_sh4_standard",
+      "name": "SH-4 / standard / bridge / 4c",
+      "category": "pickup",
+      "manufacturer": "Seymour Duncan",
+      "part_number": "SH-4 / standard / bridge / 4c",
+      "distinct_geometry_basis": "sd sh4 standard",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "REQUIRES_MODEL_SPECIFIC_EVIDENCE",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.dimarzio_dp100_standard",
+      "name": "DP100 / standard",
+      "category": "pickup",
+      "manufacturer": "DiMarzio",
+      "part_number": "DP100 / standard",
+      "distinct_geometry_basis": "dimarzio dp100 standard",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "REQUIRES_MODEL_SPECIFIC_EVIDENCE",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.emg81_solderless",
+      "name": "81 solderless",
+      "category": "pickup",
+      "manufacturer": "EMG",
+      "part_number": "81 solderless",
+      "distinct_geometry_basis": "emg81 solderless",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "REQUIRES_MODEL_SPECIFIC_EVIDENCE",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.fender_texas_neck",
+      "name": "0992111000 neck",
+      "category": "pickup",
+      "manufacturer": "Fender",
+      "part_number": "0992111000 neck",
+      "distinct_geometry_basis": "fender texas neck",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "REQUIRES_MODEL_SPECIFIC_EVIDENCE",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "pickup.sd_shr1_bridge",
+      "name": "SHR-1 bridge",
+      "category": "pickup",
+      "manufacturer": "Seymour Duncan",
+      "part_number": "SHR-1 bridge",
+      "distinct_geometry_basis": "sd shr1 bridge",
+      "source_ids": [
+        "sd_jb",
+        "pickup_database",
+        "commons_pickups"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "REQUIRES_MODEL_SPECIFIC_EVIDENCE",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "switch.blade5_open",
+      "name": "Generic blade5 open switch",
+      "category": "switch",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "blade5 open",
+      "source_ids": [
+        "stewmac_lugs",
+        "electroswitch_selectors"
+      ],
+      "status": "COMPLETED_GENERIC_REFERENCE",
+      "geometry_completion": "COMPLETE_REFERENCE_BATCH",
+      "material_completion": "COMPLETE_REFERENCE_PRESETS",
+      "terminal_accuracy": "RUNTIME_ANCHORS_AND_PICKING_CHECKED; GENERIC_PROVISIONAL_MECHANICAL_COORDINATES",
+      "dimensional_accuracy": "CAD_EXPORT_SCALE_CHECKED; PROVISIONAL_GENERIC_DIMENSIONS",
+      "electrical_mapping": "INHERITED_FUNCTIONAL_TEMPLATE_CHECKED",
+      "source_verification": "RESEARCH_REVIEWED; NOT_MANUFACTURER_VERIFIED",
+      "application_integration": true,
+      "screenshot_approval": "APPROVED_GENERIC_REFERENCE",
+      "performance_testing": true,
+      "model_file": "src/diyilc/assets/production/switch.blade5_open.glb",
+      "source_file": "assets/source/switch.blade5_open.FCStd",
+      "missing_information": [
+        "Manufacturer-specific dimensions, terminal coordinates and finishes are unverified",
+        "Generic reference acceptance does not certify a manufacturer product"
+      ],
+      "base": "switch.blade.5way.strat",
+      "body_dimensions_mm": [
+        40,
+        17,
+        14
+      ],
+      "production_batch": "reference_six",
+      "validated_release_sha256": "1D3CBE19073F25DEA0AD647E3F9A73B5CFF920634911197E5AA5D4130BF606FF"
+    },
+    {
+      "id": "switch.blade3_open",
+      "name": "Generic blade3 open switch",
+      "category": "switch",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "blade3 open",
+      "source_ids": [
+        "stewmac_lugs",
+        "electroswitch_selectors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "switch.blade4_detent",
+      "name": "Generic blade4 detent switch",
+      "category": "switch",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "blade4 detent",
+      "source_ids": [
+        "stewmac_lugs",
+        "electroswitch_selectors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "switch.super4pole5way",
+      "name": "Generic super4pole5way switch",
+      "category": "switch",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "super4pole5way",
+      "source_ids": [
+        "stewmac_lugs",
+        "electroswitch_selectors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "switch.mini_spdt_toggle",
+      "name": "Generic mini spdt toggle switch",
+      "category": "switch",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "mini spdt toggle",
+      "source_ids": [
+        "stewmac_lugs",
+        "electroswitch_selectors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "switch.full_dpdt_toggle",
+      "name": "Generic full dpdt toggle switch",
+      "category": "switch",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "full dpdt toggle",
+      "source_ids": [
+        "stewmac_lugs",
+        "electroswitch_selectors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "switch.submini_dpdt_toggle",
+      "name": "Generic submini dpdt toggle switch",
+      "category": "switch",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "submini dpdt toggle",
+      "source_ids": [
+        "stewmac_lugs",
+        "electroswitch_selectors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "switch.lp_straight_toggle",
+      "name": "Generic lp straight toggle switch",
+      "category": "switch",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "lp straight toggle",
+      "source_ids": [
+        "stewmac_lugs",
+        "electroswitch_selectors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "switch.lp_right_angle_toggle",
+      "name": "Generic lp right angle toggle switch",
+      "category": "switch",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "lp right angle toggle",
+      "source_ids": [
+        "stewmac_lugs",
+        "electroswitch_selectors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "switch.rotary_2p6way",
+      "name": "Generic rotary 2p6way switch",
+      "category": "switch",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "rotary 2p6way",
+      "source_ids": [
+        "stewmac_lugs",
+        "electroswitch_selectors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "switch.slide_dpdt",
+      "name": "Generic slide dpdt switch",
+      "category": "switch",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "slide dpdt",
+      "source_ids": [
+        "stewmac_lugs",
+        "electroswitch_selectors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "switch.enclosed3_blade",
+      "name": "Generic enclosed3 blade switch",
+      "category": "switch",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "enclosed3 blade",
+      "source_ids": [
+        "stewmac_lugs",
+        "electroswitch_selectors"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "jack.open_ts",
+      "name": "Generic open ts jack",
+      "category": "jack",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "open ts",
+      "source_ids": [
+        "switchcraft11"
+      ],
+      "status": "COMPLETED_GENERIC_REFERENCE",
+      "geometry_completion": "COMPLETE_REFERENCE_BATCH",
+      "material_completion": "COMPLETE_REFERENCE_PRESETS",
+      "terminal_accuracy": "RUNTIME_ANCHORS_AND_PICKING_CHECKED; GENERIC_PROVISIONAL_MECHANICAL_COORDINATES",
+      "dimensional_accuracy": "CAD_EXPORT_SCALE_CHECKED; PROVISIONAL_GENERIC_DIMENSIONS",
+      "electrical_mapping": "INHERITED_FUNCTIONAL_TEMPLATE_CHECKED",
+      "source_verification": "RESEARCH_REVIEWED; NOT_MANUFACTURER_VERIFIED",
+      "application_integration": true,
+      "screenshot_approval": "APPROVED_GENERIC_REFERENCE",
+      "performance_testing": true,
+      "model_file": "src/diyilc/assets/production/jack.open_ts.glb",
+      "source_file": "assets/source/jack.open_ts.FCStd",
+      "missing_information": [
+        "Manufacturer-specific dimensions, terminal coordinates and finishes are unverified",
+        "Generic reference acceptance does not certify a manufacturer product"
+      ],
+      "base": "output_jack.switchcraft.11",
+      "body_dimensions_mm": [
+        28,
+        18,
+        18
+      ],
+      "production_batch": "reference_six",
+      "validated_release_sha256": "1D3CBE19073F25DEA0AD647E3F9A73B5CFF920634911197E5AA5D4130BF606FF"
+    },
+    {
+      "id": "jack.open_trs",
+      "name": "Generic open trs jack",
+      "category": "jack",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "open trs",
+      "source_ids": [
+        "switchcraft11"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "jack.open_ts_normal",
+      "name": "Generic open ts normal jack",
+      "category": "jack",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "open ts normal",
+      "source_ids": [
+        "switchcraft11"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "jack.open_trs_longbushing",
+      "name": "Generic open trs longbushing jack",
+      "category": "jack",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "open trs longbushing",
+      "source_ids": [
+        "switchcraft11"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "jack.enclosed_pcb_six_contact",
+      "name": "Generic enclosed pcb six contact jack",
+      "category": "jack",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "enclosed pcb six contact",
+      "source_ids": [
+        "switchcraft11"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "jack.barrel_trs",
+      "name": "Generic barrel trs jack",
+      "category": "jack",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "barrel trs",
+      "source_ids": [
+        "switchcraft11"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "jack.endpin_trs",
+      "name": "Generic endpin trs jack",
+      "category": "jack",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "endpin trs",
+      "source_ids": [
+        "switchcraft11"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    },
+    {
+      "id": "jack.mini_35mm_pcb",
+      "name": "Generic mini 35mm pcb jack",
+      "category": "jack",
+      "manufacturer": null,
+      "part_number": null,
+      "distinct_geometry_basis": "mini 35mm pcb",
+      "source_ids": [
+        "switchcraft11"
+      ],
+      "status": "PLANNED",
+      "geometry_completion": "NOT_STARTED",
+      "material_completion": "NOT_STARTED",
+      "terminal_accuracy": "UNREVIEWED",
+      "dimensional_accuracy": "PROVISIONAL_GENERIC_TARGET",
+      "electrical_mapping": "UNREVIEWED",
+      "source_verification": "RESEARCH_REQUIRED",
+      "application_integration": false,
+      "screenshot_approval": "PENDING",
+      "performance_testing": false,
+      "model_file": null,
+      "source_file": null,
+      "missing_information": [
+        "Model not produced; does not count toward completed assets"
+      ]
+    }
+  ],
+  "manufacturer_verified_count": 0,
+  "remaining_count": 94,
+  "phase_status": "PARTIAL_REFERENCE_BATCH; 100-ASSET_TARGET_NOT_COMPLETE"
+}

@@ -1,0 +1,20 @@
+name: Documentation issue
+description: Report missing, unclear or incorrect documentation.
+title: "[Docs]: "
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Document or Wiki page URL
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Application version (if relevant)
+  - type: textarea
+    id: correction
+    attributes:
+      label: What is wrong or missing, and suggested correction
+    validations:
+      required: true

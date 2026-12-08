@@ -1,0 +1,74 @@
+{
+  "application_version": "0.1.0-alpha.1",
+  "components": {
+    "a053b1b5-ba3b-45ce-b0e7-d6590f96a7fa": {
+      "definition_id": "jack-ts",
+      "id": "a053b1b5-ba3b-45ce-b0e7-d6590f96a7fa",
+      "name": "Mono TS output jack",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        150.0,
+        60.0,
+        0.0
+      ],
+      "properties": {}
+    }
+  },
+  "definitions": {
+    "jack-ts": {
+      "category": "Output Jacks",
+      "color": "#667d91",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        20.0,
+        17.0,
+        18.0
+      ],
+      "name": "Mono TS output jack",
+      "properties": {},
+      "shape": "jack",
+      "states": [],
+      "terminals": {
+        "sleeve": [
+          6.0,
+          9.0,
+          2.0
+        ],
+        "tip": [
+          -7.0,
+          9.0,
+          2.0
+        ]
+      },
+      "variant": ""
+    }
+  },
+  "description": "",
+  "format_version": 1,
+  "id": "1b34005d-0c26-442c-868e-3c7f9139f2cd",
+  "instrument_type": "guitar",
+  "name": "Intentional output short: tip and sleeve must be isolated",
+  "wires": {
+    "5894b4d9-b9dd-4c54-86af-8ece53d8a376": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "a053b1b5-ba3b-45ce-b0e7-d6590f96a7fa",
+        "terminal_id": "sleeve"
+      },
+      "id": "5894b4d9-b9dd-4c54-86af-8ece53d8a376",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "a053b1b5-ba3b-45ce-b0e7-d6590f96a7fa",
+        "terminal_id": "tip"
+      }
+    }
+  }
+}

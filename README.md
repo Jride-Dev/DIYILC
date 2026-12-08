@@ -1,66 +1,73 @@
 # DIYILC — Do-It-Yourself Instrument Layout Creator
 
-**DIYILC** is an offline desktop application for designing and inspecting electronic wiring layouts. It began with guitar and bass electronics and is expanding to effects pedals, amplifiers, and other audio circuits.
+![DIYILC](docs/assets/branding/DIYILC_Logo_1260x640.png)
 
-> **Current status: Windows beta 0.9.0-beta.1.** Electrical and physical layout tools are functional, but automatic recognition of arbitrary schematic images is experimental. This is testing software, not a circuit simulator or electrical safety certification tool.
+An offline electronics schematic and physical layout editor for guitars, bass guitars, effects pedals, amplifiers and general audio electronics. Inspect one editable project in logical schematic, physical 2D and interactive VTK 3D views.
 
-## Features
-
-- Editable electrical wiring projects with linked **schematic**, **physical 2D**, and **interactive 3D** views.
-- Component catalog for pickups, switches, pots, resistors, capacitors, jacks and other electronic parts, with generic and manufacturer-specific entries.
-- Individual electrical terminals, multiple conductors, shields and wire/cable routing.
-- KiCad structured schematic/netlist imports, including connection review and comparison.
-- PDF, SVG, PNG and JPEG schematic import with offline OCR, proposed symbols and paths, and assisted manual correction.
-- Portable `.diyilc` projects; editing and import do not require an online account.
-- Built-in logs and optional user-controlled diagnostics/feedback export.
+**0.9.0-beta.1 · Windows 11 x64 · Unsigned installer · Experimental image recognition.**
 
 ## Beta availability
 
-A **Windows 11 x64** installer named `DIYILC-Setup-0.9.0-beta.1-x64.exe` was built and tested locally on December 8, 2026. **The installer has not yet been published to GitHub Releases.** Do not confuse repository source archives with the installable application.
+**[DOWNLOAD DIYILC BETA](https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.1)** — Windows 11 x64, version 0.9.0-beta.1, unsigned installer. Download the installer and SHA256SUMS.txt from this verified prerelease; source archives are not installers. Schematic recognition remains experimental. See [installation](docs/getting-started/installation.md), [release notes](docs/RELEASE_NOTES.md) and [source publication](docs/developers/publication.md).
 
-Check [Releases](https://github.com/Jride-Dev/DIYILC/releases) for future pre-release downloads. Until an asset appears there, there is no GitHub-hosted installer link.
+## Features
 
-The first installer is unsigned; testers should independently confirm its source and checksum before running it. The validated local installer SHA-256 is:
+- Linked schematic, physical 2D and interactive 3D editing with stable component/terminal identities.
+- Generic and manufacturer-specific component catalog with property-level evidence.
+- Realistic models: **46 accepted GLB assets**, with original CAD preserved. Unresolved packages remain provisional.
+- Individual wires, colors, jackets, shields and independently routed multi-conductor pickup cables.
+- Structured KiCad schematic/netlist import and source-to-layout connectivity comparison.
+- PDF, SVG, PNG and JPG/JPEG import, optional offline OCR and assisted symbol/value/electrical reconstruction.
+- Provisional nets with explicit confirm/reject/split/merge and manual correction.
+- Local .diyilc projects, undo/redo, SVG/PNG export and user-controlled diagnostics.
 
-```text
-B87690B2B43E55C15F1773863EC1EE5F65CD706E2EC822CB001727CC39AB5945
-```
+## Start here
 
-See [Beta testing](docs/BETA_TESTING.md) and [Release notes](docs/RELEASE_NOTES.md).
+1. Follow [installation](docs/getting-started/installation.md) and verify the installer checksum.
+2. Use [quick start](docs/beta/QUICK_START.md) to create a project, place parts and connect terminals.
+3. Inspect schematic, 2D and 3D views; save and reopen your project.
+4. Review imported terminals, crossings and proposed nets before confirming them.
 
-## First steps
+## Actual application views
 
-1. Install from a **verified** installer once an official release asset is available.
-2. Start DIYILC and create or open a `.diyilc` project.
-3. Choose components and connect their terminals using the wiring tools.
-4. Inspect the same project in schematic, 2D, and 3D views.
-5. Save, close, and reopen the project to check persistence.
-6. Use **Help → Report a problem** or **Help → Export diagnostics** when reporting a bug.
+### Logical schematic
 
-For schematic images, verify proposed symbols, terminals, net labels, crossings and connections before trusting generated layouts.
+![Schematic workspace](docs/assets/screenshots/schematic.png)
 
-## Important limitations
+### Physical 2D
 
-- **Unassisted image-to-circuit reconstruction is not complete.** PDF/image recognition provides proposals that require review.
-- Correct connectivity in a diagram **does not** prove a circuit will operate or that a layout is safe to build.
-- Amplifier high-voltage clearances, grounding, insulation and discharge procedures are **not validated**.
-- PCB copper routing/fabrication and electrical circuit simulation are not available.
-- Some generic physical packages, manufacturer details, and component dimensions remain provisional.
-- Windows 10 and broad hardware compatibility have not yet been verified.
-- The current repository default branch is a minimal project entry point; the validated local application source and installer are **not yet synchronized/published here**. A source publication plan is needed before promising reproducible public builds.
+![2D layout](docs/assets/screenshots/layout-2d.png)
 
-## Documentation
+### Physical 3D
 
-- [Beta testing and bug reports](docs/BETA_TESTING.md)
-- [Release notes / known limitations](docs/RELEASE_NOTES.md)
-- [Project roadmap](docs/ROADMAP.md)
-- [Contributing and development workflow](CONTRIBUTING.md)
-- [License](LICENSE)
+![3D guitar wiring](docs/assets/screenshots/layout-3d.png)
 
-## Development status
+### Component catalog and split workspace
 
-The locally validated 0.9.0-beta.1 build passed **604 automated tests** plus installer/upgrade/uninstall, non-elevated user, and clean Windows 11 sandbox acceptance. These results describe that tested build, not a GitHub-hosted artifact or an assurance of compatibility on every PC.
+![Component catalog](docs/assets/screenshots/catalog.png)
 
-**License:** GNU General Public License v3.0; see [LICENSE](LICENSE). Bundled third-party runtime assets also have their own licensing notices.
+### Assisted visual import
 
-This project is actively under development. Please use GitHub Issues for reproducible bugs and feature requests.
+![Source and reconstructed circuit](docs/assets/screenshots/visual-import.png)
+
+[Capture provenance](docs/assets/screenshots/README.md). These are real captures. The authored pedal fixture demonstrates connectivity review rather than circuit operation.
+
+## Limits and testing
+
+Arbitrary scanned schematic reconstruction remains incomplete. OCR, symbol classes, terminals and paths can be wrong. Unknown crossings and gaps need review. Appearance does not establish dimensions or pin numbering.
+
+No circuit simulation, PCB fabrication readiness or high-voltage construction certification is provided. Windows 10 is unverified. The frozen beta passed **604 automated tests** plus installer/upgrade/uninstall, standard-user and clean Windows 11 Sandbox acceptance. This describes the tested build, not every PC. See [known limitations](docs/beta/KNOWN_LIMITATIONS.md).
+
+## Documentation and community
+
+- [Documentation](docs/README.md) · [GitHub Wiki](https://github.com/Jride-Dev/DIYILC/wiki) · [Maintained Wiki sources](docs/wiki-source/Home.md)
+- [Beta testing](docs/BETA_TESTING.md) · [Troubleshooting](docs/troubleshooting/README.md)
+- [Contributing](CONTRIBUTING.md) · [Roadmap](docs/ROADMAP.md) · [Changelog](CHANGELOG.md)
+- [Issues](https://github.com/Jride-Dev/DIYILC/issues/new/choose) · [Security](SECURITY.md) · [Code of conduct](CODE_OF_CONDUCT.md)
+- [Support development](docs/SUPPORT.md) · [Ko-fi](https://ko-fi.com/jride). Donations are optional. PayPal and Stripe remain pending.
+
+## Development and license
+
+Use Python 3.14 on Windows x64 for the validated environment. See [developer setup](docs/developers/README.md). All Windows packages use scripts/build_windows.ps1 and one active dist/DIYILC/DIYILC.exe.
+
+[GNU GPL v3](LICENSE). Third-party works retain their own notices; see [licensing](docs/developers/licensing.md).

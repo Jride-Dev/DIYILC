@@ -1,0 +1,6 @@
+<svg width="89mm" height="130mm" version="1.1" viewBox="0 0 89 130" xmlns="http://www.w3.org/2000/svg">
+ <rect width="89" height="130" fill="#fff"/><path d="m46 101 4-1-1-4 6 7z"/><circle cx="55" cy="16" r="2"/><circle cx="55" cy="62" r="2"/>
+ <g font-family="Times" font-size="10px"><text x="58" y="109">E</text><text x="58" y="79">C</text><text x="23" y="88">B</text>
+ <g font-size="13px" font-style="italic"><text x="64" y="55">V<tspan dy="2" font-size="9px" font-style="normal">out</tspan></text><text x="6" y="84">V<tspan dy="2" font-size="9px" font-style="normal">in</tspan></text><text x="34" y="45">R<tspan dy="2" font-size="8px" font-style="normal">C</tspan></text><text x="49" y="12">V<tspan dy="2" font-size="9px">+</tspan></text></g></g>
+ <g fill="none" stroke="#000"><path d="m46 16h18m-9 46h17m-17-46-1e-6 63-14 8m14 39v-23l-14-8m0-4h-25"/><path d="m46 127h18m-23-46v20" stroke-width="2"/><circle cx="46" cy="91" r="15" stroke-width="2"/>
+ <g fill="#fff"><circle cx="16" cy="91" r="3"/><circle cx="72" cy="62" r="3"/><rect x="51" y="29" width="8" height="20"/></g></g></svg>

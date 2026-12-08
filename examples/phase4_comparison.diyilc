@@ -1,0 +1,2796 @@
+{
+  "application_version": "0.4.0-alpha.1",
+  "components": {
+    "2a0d83e3-54b9-47d9-a266-cb33cddae405": {
+      "definition_id": "switch.blade.4way.tele",
+      "id": "2a0d83e3-54b9-47d9-a266-cb33cddae405",
+      "name": "Tele 4-way [provisional]",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "position": [
+        160.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "position": 1
+      }
+    },
+    "2e078392-f8ce-43f0-ae5a-837d7583216d": {
+      "definition_id": "switch.blade.5way.fender_super_0992251000",
+      "id": "2e078392-f8ce-43f0-ae5a-837d7583216d",
+      "name": "Fender Super [provisional]",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "position": [
+        480.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "position": 1
+      }
+    },
+    "3c83617f-1d20-486b-bb0a-0134d1e0edd3": {
+      "definition_id": "pot.standard.single_gang.custom",
+      "id": "3c83617f-1d20-486b-bb0a-0134d1e0edd3",
+      "name": "21 mm pot",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": {
+        "dimensions": [
+          21.0,
+          21.0,
+          10.0
+        ],
+        "id": "package.pot.round.custom",
+        "mechanical": {
+          "bushing_diameter_mm": 8,
+          "bushing_length_mm": 6,
+          "housing_depth_mm": 10,
+          "housing_diameter_mm": 21,
+          "mounting_standard": "metric",
+          "shaft_diameter_mm": 6,
+          "shaft_length_mm": 15,
+          "shaft_surface": "knurled",
+          "shaft_type": "split",
+          "terminal_depth_mm": 2.5,
+          "terminal_height_mm": 1.3,
+          "terminal_width_mm": 3.2
+        },
+        "model_reference": null,
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "revision": 1,
+        "terminals": {
+          "case_ground": [
+            0.0,
+            -7.35,
+            10.0
+          ],
+          "lug_1": [
+            -5.25,
+            13.5,
+            2.0
+          ],
+          "lug_3": [
+            5.25,
+            13.5,
+            2.0
+          ],
+          "wiper": [
+            0.0,
+            13.5,
+            2.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "position": [
+        640.0,
+        85.0,
+        0.0
+      ],
+      "properties": {
+        "resistance_ohms": 300000,
+        "taper": "audio"
+      }
+    },
+    "4ce016cc-f70f-4062-9a67-ea3f3203673c": {
+      "definition_id": "pot.standard.single_gang.28",
+      "id": "4ce016cc-f70f-4062-9a67-ea3f3203673c",
+      "name": "28 mm pot",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "position": [
+        480.0,
+        85.0,
+        0.0
+      ],
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      }
+    },
+    "55597139-ed0c-41ba-8d8f-2f0d4b740229": {
+      "definition_id": "switch.blade.5way.oak_grigsby_super",
+      "id": "55597139-ed0c-41ba-8d8f-2f0d4b740229",
+      "name": "Oak Super",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "position": [
+        640.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "position": 1
+      }
+    },
+    "5766ffb2-281a-4e69-8197-01591ba4870b": {
+      "definition_id": "switch.blade.3way.conventional",
+      "id": "5766ffb2-281a-4e69-8197-01591ba4870b",
+      "name": "3-way blade",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "position": 1
+      }
+    },
+    "759f452d-c59e-4a3d-9c41-f907ab5aecec": {
+      "definition_id": "switch.blade.5way.strat",
+      "id": "759f452d-c59e-4a3d-9c41-f907ab5aecec",
+      "name": "Strat 5-way",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "position": [
+        320.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "position": 1
+      }
+    },
+    "b9c2e121-a643-40d6-a055-4e11fa35f420": {
+      "definition_id": "pot.standard.single_gang.16",
+      "id": "b9c2e121-a643-40d6-a055-4e11fa35f420",
+      "name": "16 mm pot",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "position": [
+        0.0,
+        85.0,
+        0.0
+      ],
+      "properties": {
+        "resistance_ohms": 1000000,
+        "taper": "audio"
+      }
+    },
+    "c94bfa12-a816-4487-b99c-2714903b1d9f": {
+      "definition_id": "pot.standard.single_gang.25",
+      "id": "c94bfa12-a816-4487-b99c-2714903b1d9f",
+      "name": "25 mm pot",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "position": [
+        320.0,
+        85.0,
+        0.0
+      ],
+      "properties": {
+        "resistance_ohms": 50000,
+        "taper": "audio"
+      }
+    },
+    "cf295366-93d2-48b7-86f0-899dc1bdef1b": {
+      "definition_id": "pot.standard.single_gang",
+      "id": "cf295366-93d2-48b7-86f0-899dc1bdef1b",
+      "name": "24 mm pot",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "position": [
+        160.0,
+        85.0,
+        0.0
+      ],
+      "properties": {
+        "resistance_ohms": 250000,
+        "taper": "audio"
+      }
+    }
+  },
+  "definitions": {
+    "pot.standard.single_gang": {
+      "category": "Potentiometers",
+      "color": "#9b9c91",
+      "definition_id": "pot.standard.single_gang",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        24.0,
+        24.0,
+        10.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "electrical.pot.500k.audio",
+        "revision": 1,
+        "terminal_roles": {
+          "case_ground": "housing",
+          "lug_1": "outer",
+          "lug_3": "outer",
+          "wiper": "wiper"
+        },
+        "values": {
+          "resistance_ohms": 500000,
+          "taper": "audio"
+        },
+        "verification": "unverified"
+      },
+      "manufacturer_product": null,
+      "name": "24 mm potentiometer",
+      "physical_package": {
+        "dimensions": [
+          24.0,
+          24.0,
+          10.0
+        ],
+        "id": "package.pot.round.24mm",
+        "mechanical": {
+          "bushing_diameter_mm": 8,
+          "bushing_length_mm": 6,
+          "housing_depth_mm": 10,
+          "housing_diameter_mm": 24,
+          "mounting_standard": "metric",
+          "shaft_diameter_mm": 6,
+          "shaft_length_mm": 15,
+          "shaft_surface": "knurled",
+          "shaft_type": "split",
+          "terminal_depth_mm": 2.5,
+          "terminal_height_mm": 1.3,
+          "terminal_width_mm": 3.2
+        },
+        "model_reference": null,
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "revision": 1,
+        "terminals": {
+          "case_ground": [
+            0.0,
+            -8.399999999999999,
+            10.0
+          ],
+          "lug_1": [
+            -6.0,
+            15.0,
+            2.0
+          ],
+          "lug_3": [
+            6.0,
+            15.0,
+            2.0
+          ],
+          "wiper": [
+            0.0,
+            15.0,
+            2.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      },
+      "revision": 1,
+      "shape": "pot",
+      "states": [],
+      "terminal_labels": {
+        "case_ground": "Housing ground",
+        "lug_1": "Lug 1",
+        "lug_3": "Lug 3",
+        "wiper": "Wiper (lug 2)"
+      },
+      "terminals": {
+        "case_ground": [
+          0.0,
+          -8.399999999999999,
+          10.0
+        ],
+        "lug_1": [
+          -6.0,
+          15.0,
+          2.0
+        ],
+        "lug_3": [
+          6.0,
+          15.0,
+          2.0
+        ],
+        "wiper": [
+          0.0,
+          15.0,
+          2.0
+        ]
+      },
+      "type_id": "potentiometer",
+      "variant": "phase4-pot"
+    },
+    "pot.standard.single_gang.16": {
+      "category": "Potentiometers",
+      "color": "#9b9c91",
+      "definition_id": "pot.standard.single_gang.16",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        16.0,
+        16.0,
+        10.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "electrical.pot.500k.audio",
+        "revision": 1,
+        "terminal_roles": {
+          "case_ground": "housing",
+          "lug_1": "outer",
+          "lug_3": "outer",
+          "wiper": "wiper"
+        },
+        "values": {
+          "resistance_ohms": 500000,
+          "taper": "audio"
+        },
+        "verification": "unverified"
+      },
+      "manufacturer_product": null,
+      "name": "16 mm potentiometer",
+      "physical_package": {
+        "dimensions": [
+          16.0,
+          16.0,
+          10.0
+        ],
+        "id": "package.pot.round.16mm",
+        "mechanical": {
+          "bushing_diameter_mm": 8,
+          "bushing_length_mm": 6,
+          "housing_depth_mm": 10,
+          "housing_diameter_mm": 16,
+          "mounting_standard": "metric",
+          "shaft_diameter_mm": 6,
+          "shaft_length_mm": 15,
+          "shaft_surface": "knurled",
+          "shaft_type": "split",
+          "terminal_depth_mm": 2.5,
+          "terminal_height_mm": 1.3,
+          "terminal_width_mm": 3.2
+        },
+        "model_reference": null,
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "revision": 1,
+        "terminals": {
+          "case_ground": [
+            0.0,
+            -5.6,
+            10.0
+          ],
+          "lug_1": [
+            -4.0,
+            11.0,
+            2.0
+          ],
+          "lug_3": [
+            4.0,
+            11.0,
+            2.0
+          ],
+          "wiper": [
+            0.0,
+            11.0,
+            2.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      },
+      "revision": 1,
+      "shape": "pot",
+      "states": [],
+      "terminal_labels": {
+        "case_ground": "Housing ground",
+        "lug_1": "Lug 1",
+        "lug_3": "Lug 3",
+        "wiper": "Wiper (lug 2)"
+      },
+      "terminals": {
+        "case_ground": [
+          0.0,
+          -5.6,
+          10.0
+        ],
+        "lug_1": [
+          -4.0,
+          11.0,
+          2.0
+        ],
+        "lug_3": [
+          4.0,
+          11.0,
+          2.0
+        ],
+        "wiper": [
+          0.0,
+          11.0,
+          2.0
+        ]
+      },
+      "type_id": "potentiometer",
+      "variant": "phase4-pot"
+    },
+    "pot.standard.single_gang.25": {
+      "category": "Potentiometers",
+      "color": "#9b9c91",
+      "definition_id": "pot.standard.single_gang.25",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        25.0,
+        25.0,
+        10.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "electrical.pot.500k.audio",
+        "revision": 1,
+        "terminal_roles": {
+          "case_ground": "housing",
+          "lug_1": "outer",
+          "lug_3": "outer",
+          "wiper": "wiper"
+        },
+        "values": {
+          "resistance_ohms": 500000,
+          "taper": "audio"
+        },
+        "verification": "unverified"
+      },
+      "manufacturer_product": null,
+      "name": "25 mm potentiometer",
+      "physical_package": {
+        "dimensions": [
+          25.0,
+          25.0,
+          10.0
+        ],
+        "id": "package.pot.round.25mm",
+        "mechanical": {
+          "bushing_diameter_mm": 8,
+          "bushing_length_mm": 6,
+          "housing_depth_mm": 10,
+          "housing_diameter_mm": 25,
+          "mounting_standard": "metric",
+          "shaft_diameter_mm": 6,
+          "shaft_length_mm": 15,
+          "shaft_surface": "knurled",
+          "shaft_type": "split",
+          "terminal_depth_mm": 2.5,
+          "terminal_height_mm": 1.3,
+          "terminal_width_mm": 3.2
+        },
+        "model_reference": null,
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "revision": 1,
+        "terminals": {
+          "case_ground": [
+            0.0,
+            -8.75,
+            10.0
+          ],
+          "lug_1": [
+            -6.25,
+            15.5,
+            2.0
+          ],
+          "lug_3": [
+            6.25,
+            15.5,
+            2.0
+          ],
+          "wiper": [
+            0.0,
+            15.5,
+            2.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      },
+      "revision": 1,
+      "shape": "pot",
+      "states": [],
+      "terminal_labels": {
+        "case_ground": "Housing ground",
+        "lug_1": "Lug 1",
+        "lug_3": "Lug 3",
+        "wiper": "Wiper (lug 2)"
+      },
+      "terminals": {
+        "case_ground": [
+          0.0,
+          -8.75,
+          10.0
+        ],
+        "lug_1": [
+          -6.25,
+          15.5,
+          2.0
+        ],
+        "lug_3": [
+          6.25,
+          15.5,
+          2.0
+        ],
+        "wiper": [
+          0.0,
+          15.5,
+          2.0
+        ]
+      },
+      "type_id": "potentiometer",
+      "variant": "phase4-pot"
+    },
+    "pot.standard.single_gang.28": {
+      "category": "Potentiometers",
+      "color": "#9b9c91",
+      "definition_id": "pot.standard.single_gang.28",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        28.0,
+        28.0,
+        10.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "electrical.pot.500k.audio",
+        "revision": 1,
+        "terminal_roles": {
+          "case_ground": "housing",
+          "lug_1": "outer",
+          "lug_3": "outer",
+          "wiper": "wiper"
+        },
+        "values": {
+          "resistance_ohms": 500000,
+          "taper": "audio"
+        },
+        "verification": "unverified"
+      },
+      "manufacturer_product": null,
+      "name": "28 mm potentiometer",
+      "physical_package": {
+        "dimensions": [
+          28.0,
+          28.0,
+          10.0
+        ],
+        "id": "package.pot.round.28mm",
+        "mechanical": {
+          "bushing_diameter_mm": 8,
+          "bushing_length_mm": 6,
+          "housing_depth_mm": 10,
+          "housing_diameter_mm": 28,
+          "mounting_standard": "metric",
+          "shaft_diameter_mm": 6,
+          "shaft_length_mm": 15,
+          "shaft_surface": "knurled",
+          "shaft_type": "split",
+          "terminal_depth_mm": 2.5,
+          "terminal_height_mm": 1.3,
+          "terminal_width_mm": 3.2
+        },
+        "model_reference": null,
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "revision": 1,
+        "terminals": {
+          "case_ground": [
+            0.0,
+            -9.799999999999999,
+            10.0
+          ],
+          "lug_1": [
+            -7.0,
+            17.0,
+            2.0
+          ],
+          "lug_3": [
+            7.0,
+            17.0,
+            2.0
+          ],
+          "wiper": [
+            0.0,
+            17.0,
+            2.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      },
+      "revision": 1,
+      "shape": "pot",
+      "states": [],
+      "terminal_labels": {
+        "case_ground": "Housing ground",
+        "lug_1": "Lug 1",
+        "lug_3": "Lug 3",
+        "wiper": "Wiper (lug 2)"
+      },
+      "terminals": {
+        "case_ground": [
+          0.0,
+          -9.799999999999999,
+          10.0
+        ],
+        "lug_1": [
+          -7.0,
+          17.0,
+          2.0
+        ],
+        "lug_3": [
+          7.0,
+          17.0,
+          2.0
+        ],
+        "wiper": [
+          0.0,
+          17.0,
+          2.0
+        ]
+      },
+      "type_id": "potentiometer",
+      "variant": "phase4-pot"
+    },
+    "pot.standard.single_gang.custom": {
+      "category": "Potentiometers",
+      "color": "#9b9c91",
+      "definition_id": "pot.standard.single_gang.custom",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        24.0,
+        24.0,
+        10.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "electrical.pot.500k.audio",
+        "revision": 1,
+        "terminal_roles": {
+          "case_ground": "housing",
+          "lug_1": "outer",
+          "lug_3": "outer",
+          "wiper": "wiper"
+        },
+        "values": {
+          "resistance_ohms": 500000,
+          "taper": "audio"
+        },
+        "verification": "unverified"
+      },
+      "manufacturer_product": null,
+      "name": "Custom potentiometer",
+      "physical_package": {
+        "dimensions": [
+          24.0,
+          24.0,
+          10.0
+        ],
+        "id": "package.pot.round.custom",
+        "mechanical": {
+          "bushing_diameter_mm": 8,
+          "bushing_length_mm": 6,
+          "housing_depth_mm": 10,
+          "housing_diameter_mm": 24,
+          "mounting_standard": "metric",
+          "shaft_diameter_mm": 6,
+          "shaft_length_mm": 15,
+          "shaft_surface": "knurled",
+          "shaft_type": "split",
+          "terminal_depth_mm": 2.5,
+          "terminal_height_mm": 1.3,
+          "terminal_width_mm": 3.2
+        },
+        "model_reference": null,
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "revision": 1,
+        "terminals": {
+          "case_ground": [
+            0.0,
+            -8.399999999999999,
+            10.0
+          ],
+          "lug_1": [
+            -6.0,
+            15.0,
+            2.0
+          ],
+          "lug_3": [
+            6.0,
+            15.0,
+            2.0
+          ],
+          "wiper": [
+            0.0,
+            15.0,
+            2.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      },
+      "revision": 1,
+      "shape": "pot",
+      "states": [],
+      "terminal_labels": {
+        "case_ground": "Housing ground",
+        "lug_1": "Lug 1",
+        "lug_3": "Lug 3",
+        "wiper": "Wiper (lug 2)"
+      },
+      "terminals": {
+        "case_ground": [
+          0.0,
+          -8.399999999999999,
+          10.0
+        ],
+        "lug_1": [
+          -6.0,
+          15.0,
+          2.0
+        ],
+        "lug_3": [
+          6.0,
+          15.0,
+          2.0
+        ],
+        "wiper": [
+          0.0,
+          15.0,
+          2.0
+        ]
+      },
+      "type_id": "potentiometer",
+      "variant": "phase4-pot"
+    },
+    "switch.blade.3way.conventional": {
+      "category": "Switches/Blade Switches/3-Way",
+      "color": "#486458",
+      "definition_id": "switch.blade.3way.conventional",
+      "dimension_source": "Provisional footprint; verify physical lug order and lever orientation with continuity meter",
+      "dimensions": [
+        40.0,
+        17.0,
+        14.0
+      ],
+      "documentation": [
+        {
+          "contact_verification": "verified",
+          "lever_position_1": "Diagram 9 arrows numbered 1; physical front/back installation reference not established",
+          "manufacturer": "CRL reference design",
+          "mechanical_verification": "provisional",
+          "part_number": "StewMac #3191",
+          "physical_order_verification": "verified diagram topology; metric locations provisional",
+          "pole_assignments": "Upper row A, lower row B; commons independent",
+          "reviewed_on": "2026-11-24",
+          "revision": "I-4000_6; date unspecified",
+          "source_title": "Understanding Guitar Wiring, Part 5: Selector Switches, Diagram 9",
+          "source_url": "https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-5-selector-switches/",
+          "unresolved": "Metric dimensions, exact solder-lug shape, mounting orientation and physical lever direction require drawing or meter check",
+          "viewing_orientation": "Diagram 9 lug-side view: upper row throws 1,2,3,C; lower row C,1,2,3. Local +X follows left-to-right diagram; +Y follows downward."
+        }
+      ],
+      "electrical_specification": {
+        "contact_matrix": [
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_1"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_1"
+            ]
+          ],
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_2"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_2"
+            ]
+          ],
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_3"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_3"
+            ]
+          ]
+        ],
+        "id": "electrical.switch.blade.3way.conventional",
+        "revision": 1,
+        "terminal_roles": {
+          "pole_a_common": "pole_a:common",
+          "pole_a_throw_1": "pole_a:throw_1",
+          "pole_a_throw_2": "pole_a:throw_2",
+          "pole_a_throw_3": "pole_a:throw_3",
+          "pole_b_common": "pole_b:common",
+          "pole_b_throw_1": "pole_b:throw_1",
+          "pole_b_throw_2": "pole_b:throw_2",
+          "pole_b_throw_3": "pole_b:throw_3"
+        },
+        "values": {},
+        "verification": "verified"
+      },
+      "manufacturer_product": null,
+      "name": "Conventional 3-way blade",
+      "physical_package": {
+        "dimensions": [
+          40.0,
+          17.0,
+          14.0
+        ],
+        "id": "package.switch.blade.3way.conventional",
+        "mechanical": {
+          "terminal_depth_mm": 2.5,
+          "terminal_height_mm": 1.3,
+          "terminal_width_mm": 3.2
+        },
+        "model_reference": null,
+        "orientation": "Diagram 9 lug-side view: upper row throws 1,2,3,C; lower row C,1,2,3. Local +X follows left-to-right diagram; +Y follows downward.",
+        "revision": 1,
+        "terminals": {
+          "pole_a_common": [
+            7.5,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_1": [
+            -7.5,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_2": [
+            -2.5,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_3": [
+            2.5,
+            -11.0,
+            3.0
+          ],
+          "pole_b_common": [
+            -7.5,
+            11.0,
+            3.0
+          ],
+          "pole_b_throw_1": [
+            -2.5,
+            11.0,
+            3.0
+          ],
+          "pole_b_throw_2": [
+            2.5,
+            11.0,
+            3.0
+          ],
+          "pole_b_throw_3": [
+            7.5,
+            11.0,
+            3.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {
+        "position": 1
+      },
+      "revision": 1,
+      "shape": "switch",
+      "states": [
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_1"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_1"
+          ]
+        ],
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_2"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_2"
+          ]
+        ],
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_3"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_3"
+          ]
+        ]
+      ],
+      "terminal_labels": {
+        "pole_a_common": "A C (common)",
+        "pole_a_throw_1": "A throw 1",
+        "pole_a_throw_2": "A throw 2",
+        "pole_a_throw_3": "A throw 3",
+        "pole_b_common": "B C (common)",
+        "pole_b_throw_1": "B throw 1",
+        "pole_b_throw_2": "B throw 2",
+        "pole_b_throw_3": "B throw 3"
+      },
+      "terminals": {
+        "pole_a_common": [
+          7.5,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_1": [
+          -7.5,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_2": [
+          -2.5,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_3": [
+          2.5,
+          -11.0,
+          3.0
+        ],
+        "pole_b_common": [
+          -7.5,
+          11.0,
+          3.0
+        ],
+        "pole_b_throw_1": [
+          -2.5,
+          11.0,
+          3.0
+        ],
+        "pole_b_throw_2": [
+          2.5,
+          11.0,
+          3.0
+        ],
+        "pole_b_throw_3": [
+          7.5,
+          11.0,
+          3.0
+        ]
+      },
+      "type_id": "switch",
+      "variant": "phase4-blade"
+    },
+    "switch.blade.4way.tele": {
+      "category": "Switches/Blade Switches/4-Way",
+      "color": "#486458",
+      "definition_id": "switch.blade.4way.tele",
+      "dimension_source": "Provisional footprint; verify physical lug order and lever orientation with continuity meter",
+      "dimensions": [
+        40.0,
+        17.0,
+        14.0
+      ],
+      "documentation": [
+        {
+          "contact_verification": "unverified",
+          "lever_position_1": "Instruction position 1 is bridge-only in supplied wiring; mapping to modeled terminals unresolved",
+          "manufacturer": "Oak Grigsby",
+          "mechanical_verification": "provisional",
+          "part_number": "51973 (manufacturer selection guide); StewMac #2002",
+          "physical_order_verification": "unverified",
+          "pole_assignments": "Two independent modeled poles A/B, common plus four throws each; mapping to source requires meter check",
+          "reviewed_on": "2026-11-24",
+          "revision": "I-2002; date unspecified",
+          "source_title": "Oak Grigsby 4-way 2-pole Lever Switch Instructions",
+          "source_url": "https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/oak-grigsby-4-way-2-pole-lever-switch-instructions/",
+          "unresolved": "Ten-terminal model and per-detent sequence are provisional, not a verified reproduction. Do not wire hardware from this model until lug identity, count and continuity are checked.",
+          "viewing_orientation": "Provisional lug-side two-row view, local +X left-to-right; row A above row B"
+        }
+      ],
+      "electrical_specification": {
+        "contact_matrix": [
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_1"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_1"
+            ]
+          ],
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_2"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_2"
+            ]
+          ],
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_3"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_3"
+            ]
+          ],
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_4"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_4"
+            ]
+          ]
+        ],
+        "id": "electrical.switch.blade.4way.tele",
+        "revision": 1,
+        "terminal_roles": {
+          "pole_a_common": "pole_a:common",
+          "pole_a_throw_1": "pole_a:throw_1",
+          "pole_a_throw_2": "pole_a:throw_2",
+          "pole_a_throw_3": "pole_a:throw_3",
+          "pole_a_throw_4": "pole_a:throw_4",
+          "pole_b_common": "pole_b:common",
+          "pole_b_throw_1": "pole_b:throw_1",
+          "pole_b_throw_2": "pole_b:throw_2",
+          "pole_b_throw_3": "pole_b:throw_3",
+          "pole_b_throw_4": "pole_b:throw_4"
+        },
+        "values": {},
+        "verification": "unverified"
+      },
+      "manufacturer_product": null,
+      "name": "Tele 4-way blade (provisional)",
+      "physical_package": {
+        "dimensions": [
+          40.0,
+          17.0,
+          14.0
+        ],
+        "id": "package.switch.blade.4way.tele",
+        "mechanical": {
+          "terminal_depth_mm": 2.5,
+          "terminal_height_mm": 1.3,
+          "terminal_width_mm": 3.2
+        },
+        "model_reference": null,
+        "orientation": "Provisional lug-side two-row view, local +X left-to-right; row A above row B",
+        "revision": 1,
+        "terminals": {
+          "pole_a_common": [
+            10.0,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_1": [
+            -10.0,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_2": [
+            -5.0,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_3": [
+            0.0,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_4": [
+            5.0,
+            -11.0,
+            3.0
+          ],
+          "pole_b_common": [
+            -10.0,
+            11.0,
+            3.0
+          ],
+          "pole_b_throw_1": [
+            -5.0,
+            11.0,
+            3.0
+          ],
+          "pole_b_throw_2": [
+            0.0,
+            11.0,
+            3.0
+          ],
+          "pole_b_throw_3": [
+            5.0,
+            11.0,
+            3.0
+          ],
+          "pole_b_throw_4": [
+            10.0,
+            11.0,
+            3.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {
+        "position": 1
+      },
+      "revision": 1,
+      "shape": "switch",
+      "states": [
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_1"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_1"
+          ]
+        ],
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_2"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_2"
+          ]
+        ],
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_3"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_3"
+          ]
+        ],
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_4"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_4"
+          ]
+        ]
+      ],
+      "terminal_labels": {
+        "pole_a_common": "A C (common)",
+        "pole_a_throw_1": "A throw 1",
+        "pole_a_throw_2": "A throw 2",
+        "pole_a_throw_3": "A throw 3",
+        "pole_a_throw_4": "A throw 4",
+        "pole_b_common": "B C (common)",
+        "pole_b_throw_1": "B throw 1",
+        "pole_b_throw_2": "B throw 2",
+        "pole_b_throw_3": "B throw 3",
+        "pole_b_throw_4": "B throw 4"
+      },
+      "terminals": {
+        "pole_a_common": [
+          10.0,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_1": [
+          -10.0,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_2": [
+          -5.0,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_3": [
+          0.0,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_4": [
+          5.0,
+          -11.0,
+          3.0
+        ],
+        "pole_b_common": [
+          -10.0,
+          11.0,
+          3.0
+        ],
+        "pole_b_throw_1": [
+          -5.0,
+          11.0,
+          3.0
+        ],
+        "pole_b_throw_2": [
+          0.0,
+          11.0,
+          3.0
+        ],
+        "pole_b_throw_3": [
+          5.0,
+          11.0,
+          3.0
+        ],
+        "pole_b_throw_4": [
+          10.0,
+          11.0,
+          3.0
+        ]
+      },
+      "type_id": "switch",
+      "variant": "phase4-blade"
+    },
+    "switch.blade.5way.fender_super_0992251000": {
+      "category": "Switches/Blade Switches/Super Switches",
+      "color": "#486458",
+      "definition_id": "switch.blade.5way.fender_super_0992251000",
+      "dimension_source": "Provisional footprint; verify physical lug order and lever orientation with continuity meter",
+      "dimensions": [
+        66.0,
+        17.0,
+        14.0
+      ],
+      "documentation": [
+        {
+          "contact_verification": "provisional",
+          "lever_position_1": "Modeled common-to-throw-1; physical lever reference unresolved",
+          "manufacturer": "Fender",
+          "mechanical_verification": "provisional",
+          "part_number": "0992251000",
+          "physical_order_verification": "unverified",
+          "pole_assignments": "Modeled four isolated poles A/B/C/D; manufacturer mapping unresolved",
+          "reviewed_on": "2026-11-24",
+          "revision": "Rev B, February 21 2018; wiring page marked Rev A",
+          "source_title": "Deluxe Stratocaster 014-7100/014-7102 Service Manual",
+          "source_url": "https://www.fmicassets.com/Damroot/Original/10001/Fender%20Deluxe%20Stratocaster%20SSS%200147100XXX%20SM%20Rev%20B%2002-21-2018.pdf",
+          "unresolved": "Manufacturer service manual confirms part identity; exact physical lug mapping and individual detent continuity still require verification",
+          "viewing_orientation": "Provisional lug-side four-pole model; modeled order follows generic Super Switch map, not verified Fender order"
+        }
+      ],
+      "electrical_specification": {
+        "contact_matrix": [
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_1"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_1"
+            ],
+            [
+              "pole_c_common",
+              "pole_c_throw_1"
+            ],
+            [
+              "pole_d_common",
+              "pole_d_throw_1"
+            ]
+          ],
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_2"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_2"
+            ],
+            [
+              "pole_c_common",
+              "pole_c_throw_2"
+            ],
+            [
+              "pole_d_common",
+              "pole_d_throw_2"
+            ]
+          ],
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_3"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_3"
+            ],
+            [
+              "pole_c_common",
+              "pole_c_throw_3"
+            ],
+            [
+              "pole_d_common",
+              "pole_d_throw_3"
+            ]
+          ],
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_4"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_4"
+            ],
+            [
+              "pole_c_common",
+              "pole_c_throw_4"
+            ],
+            [
+              "pole_d_common",
+              "pole_d_throw_4"
+            ]
+          ],
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_5"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_5"
+            ],
+            [
+              "pole_c_common",
+              "pole_c_throw_5"
+            ],
+            [
+              "pole_d_common",
+              "pole_d_throw_5"
+            ]
+          ]
+        ],
+        "id": "electrical.switch.blade.5way.fender_super_0992251000",
+        "revision": 1,
+        "terminal_roles": {
+          "pole_a_common": "pole_a:common",
+          "pole_a_throw_1": "pole_a:throw_1",
+          "pole_a_throw_2": "pole_a:throw_2",
+          "pole_a_throw_3": "pole_a:throw_3",
+          "pole_a_throw_4": "pole_a:throw_4",
+          "pole_a_throw_5": "pole_a:throw_5",
+          "pole_b_common": "pole_b:common",
+          "pole_b_throw_1": "pole_b:throw_1",
+          "pole_b_throw_2": "pole_b:throw_2",
+          "pole_b_throw_3": "pole_b:throw_3",
+          "pole_b_throw_4": "pole_b:throw_4",
+          "pole_b_throw_5": "pole_b:throw_5",
+          "pole_c_common": "pole_c:common",
+          "pole_c_throw_1": "pole_c:throw_1",
+          "pole_c_throw_2": "pole_c:throw_2",
+          "pole_c_throw_3": "pole_c:throw_3",
+          "pole_c_throw_4": "pole_c:throw_4",
+          "pole_c_throw_5": "pole_c:throw_5",
+          "pole_d_common": "pole_d:common",
+          "pole_d_throw_1": "pole_d:throw_1",
+          "pole_d_throw_2": "pole_d:throw_2",
+          "pole_d_throw_3": "pole_d:throw_3",
+          "pole_d_throw_4": "pole_d:throw_4",
+          "pole_d_throw_5": "pole_d:throw_5"
+        },
+        "values": {},
+        "verification": "provisional"
+      },
+      "manufacturer_product": null,
+      "name": "Fender Super Switch 0992251000 (provisional footprint)",
+      "physical_package": {
+        "dimensions": [
+          66.0,
+          17.0,
+          14.0
+        ],
+        "id": "package.switch.blade.5way.fender_super_0992251000",
+        "mechanical": {
+          "terminal_depth_mm": 2.5,
+          "terminal_height_mm": 1.3,
+          "terminal_width_mm": 3.2
+        },
+        "model_reference": null,
+        "orientation": "Provisional lug-side four-pole model; modeled order follows generic Super Switch map, not verified Fender order",
+        "revision": 1,
+        "terminals": {
+          "pole_a_common": [
+            -29.5,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_1": [
+            -4.5,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_2": [
+            -9.5,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_3": [
+            -14.5,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_4": [
+            -19.5,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_5": [
+            -24.5,
+            -11.0,
+            3.0
+          ],
+          "pole_b_common": [
+            29.5,
+            -11.0,
+            3.0
+          ],
+          "pole_b_throw_1": [
+            24.5,
+            -11.0,
+            3.0
+          ],
+          "pole_b_throw_2": [
+            19.5,
+            -11.0,
+            3.0
+          ],
+          "pole_b_throw_3": [
+            14.5,
+            -11.0,
+            3.0
+          ],
+          "pole_b_throw_4": [
+            9.5,
+            -11.0,
+            3.0
+          ],
+          "pole_b_throw_5": [
+            4.5,
+            -11.0,
+            3.0
+          ],
+          "pole_c_common": [
+            -29.5,
+            11.0,
+            3.0
+          ],
+          "pole_c_throw_1": [
+            -4.5,
+            11.0,
+            3.0
+          ],
+          "pole_c_throw_2": [
+            -9.5,
+            11.0,
+            3.0
+          ],
+          "pole_c_throw_3": [
+            -14.5,
+            11.0,
+            3.0
+          ],
+          "pole_c_throw_4": [
+            -19.5,
+            11.0,
+            3.0
+          ],
+          "pole_c_throw_5": [
+            -24.5,
+            11.0,
+            3.0
+          ],
+          "pole_d_common": [
+            29.5,
+            11.0,
+            3.0
+          ],
+          "pole_d_throw_1": [
+            24.5,
+            11.0,
+            3.0
+          ],
+          "pole_d_throw_2": [
+            19.5,
+            11.0,
+            3.0
+          ],
+          "pole_d_throw_3": [
+            14.5,
+            11.0,
+            3.0
+          ],
+          "pole_d_throw_4": [
+            9.5,
+            11.0,
+            3.0
+          ],
+          "pole_d_throw_5": [
+            4.5,
+            11.0,
+            3.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {
+        "position": 1
+      },
+      "revision": 1,
+      "shape": "switch",
+      "states": [
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_1"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_1"
+          ],
+          [
+            "pole_c_common",
+            "pole_c_throw_1"
+          ],
+          [
+            "pole_d_common",
+            "pole_d_throw_1"
+          ]
+        ],
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_2"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_2"
+          ],
+          [
+            "pole_c_common",
+            "pole_c_throw_2"
+          ],
+          [
+            "pole_d_common",
+            "pole_d_throw_2"
+          ]
+        ],
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_3"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_3"
+          ],
+          [
+            "pole_c_common",
+            "pole_c_throw_3"
+          ],
+          [
+            "pole_d_common",
+            "pole_d_throw_3"
+          ]
+        ],
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_4"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_4"
+          ],
+          [
+            "pole_c_common",
+            "pole_c_throw_4"
+          ],
+          [
+            "pole_d_common",
+            "pole_d_throw_4"
+          ]
+        ],
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_5"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_5"
+          ],
+          [
+            "pole_c_common",
+            "pole_c_throw_5"
+          ],
+          [
+            "pole_d_common",
+            "pole_d_throw_5"
+          ]
+        ]
+      ],
+      "terminal_labels": {
+        "pole_a_common": "A C (common)",
+        "pole_a_throw_1": "A throw 1",
+        "pole_a_throw_2": "A throw 2",
+        "pole_a_throw_3": "A throw 3",
+        "pole_a_throw_4": "A throw 4",
+        "pole_a_throw_5": "A throw 5",
+        "pole_b_common": "B C (common)",
+        "pole_b_throw_1": "B throw 1",
+        "pole_b_throw_2": "B throw 2",
+        "pole_b_throw_3": "B throw 3",
+        "pole_b_throw_4": "B throw 4",
+        "pole_b_throw_5": "B throw 5",
+        "pole_c_common": "C C (common)",
+        "pole_c_throw_1": "C throw 1",
+        "pole_c_throw_2": "C throw 2",
+        "pole_c_throw_3": "C throw 3",
+        "pole_c_throw_4": "C throw 4",
+        "pole_c_throw_5": "C throw 5",
+        "pole_d_common": "D C (common)",
+        "pole_d_throw_1": "D throw 1",
+        "pole_d_throw_2": "D throw 2",
+        "pole_d_throw_3": "D throw 3",
+        "pole_d_throw_4": "D throw 4",
+        "pole_d_throw_5": "D throw 5"
+      },
+      "terminals": {
+        "pole_a_common": [
+          -29.5,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_1": [
+          -4.5,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_2": [
+          -9.5,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_3": [
+          -14.5,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_4": [
+          -19.5,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_5": [
+          -24.5,
+          -11.0,
+          3.0
+        ],
+        "pole_b_common": [
+          29.5,
+          -11.0,
+          3.0
+        ],
+        "pole_b_throw_1": [
+          24.5,
+          -11.0,
+          3.0
+        ],
+        "pole_b_throw_2": [
+          19.5,
+          -11.0,
+          3.0
+        ],
+        "pole_b_throw_3": [
+          14.5,
+          -11.0,
+          3.0
+        ],
+        "pole_b_throw_4": [
+          9.5,
+          -11.0,
+          3.0
+        ],
+        "pole_b_throw_5": [
+          4.5,
+          -11.0,
+          3.0
+        ],
+        "pole_c_common": [
+          -29.5,
+          11.0,
+          3.0
+        ],
+        "pole_c_throw_1": [
+          -4.5,
+          11.0,
+          3.0
+        ],
+        "pole_c_throw_2": [
+          -9.5,
+          11.0,
+          3.0
+        ],
+        "pole_c_throw_3": [
+          -14.5,
+          11.0,
+          3.0
+        ],
+        "pole_c_throw_4": [
+          -19.5,
+          11.0,
+          3.0
+        ],
+        "pole_c_throw_5": [
+          -24.5,
+          11.0,
+          3.0
+        ],
+        "pole_d_common": [
+          29.5,
+          11.0,
+          3.0
+        ],
+        "pole_d_throw_1": [
+          24.5,
+          11.0,
+          3.0
+        ],
+        "pole_d_throw_2": [
+          19.5,
+          11.0,
+          3.0
+        ],
+        "pole_d_throw_3": [
+          14.5,
+          11.0,
+          3.0
+        ],
+        "pole_d_throw_4": [
+          9.5,
+          11.0,
+          3.0
+        ],
+        "pole_d_throw_5": [
+          4.5,
+          11.0,
+          3.0
+        ]
+      },
+      "type_id": "switch",
+      "variant": "phase4-blade"
+    },
+    "switch.blade.5way.oak_grigsby_super": {
+      "category": "Switches/Blade Switches/Super Switches",
+      "color": "#486458",
+      "definition_id": "switch.blade.5way.oak_grigsby_super",
+      "dimension_source": "Provisional footprint; verify physical lug order and lever orientation with continuity meter",
+      "dimensions": [
+        66.0,
+        17.0,
+        14.0
+      ],
+      "documentation": [
+        {
+          "contact_verification": "verified",
+          "lever_position_1": "Instruction diagram Position 1; physical neck/bridge lever direction requires installation check",
+          "manufacturer": "Oak Grigsby",
+          "mechanical_verification": "provisional",
+          "part_number": "No specific model selected; manufacturer 51970 is a documented 4-pole example",
+          "physical_order_verification": "verified diagram topology; exact metric coordinates provisional",
+          "pole_assignments": "A/B upper bank, C/D lower bank; four isolated commons",
+          "reviewed_on": "2026-11-24",
+          "revision": "I-3200; date unspecified",
+          "source_title": "Super Switch: Installation and Wiring, terminal maps positions 1-5",
+          "source_url": "https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/super-switch-installation-and-wiring/",
+          "unresolved": "Exact part-number match, lug metric coordinates, housing geometry and lever direction require drawing/meter check",
+          "viewing_orientation": "Lug-side diagram: top poles A/B, bottom C/D; each bank left 0,5,4,3,2,1 and right 5,4,3,2,1,0; local +X right, +Y down"
+        }
+      ],
+      "electrical_specification": {
+        "contact_matrix": [
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_1"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_1"
+            ],
+            [
+              "pole_c_common",
+              "pole_c_throw_1"
+            ],
+            [
+              "pole_d_common",
+              "pole_d_throw_1"
+            ]
+          ],
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_2"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_2"
+            ],
+            [
+              "pole_c_common",
+              "pole_c_throw_2"
+            ],
+            [
+              "pole_d_common",
+              "pole_d_throw_2"
+            ]
+          ],
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_3"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_3"
+            ],
+            [
+              "pole_c_common",
+              "pole_c_throw_3"
+            ],
+            [
+              "pole_d_common",
+              "pole_d_throw_3"
+            ]
+          ],
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_4"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_4"
+            ],
+            [
+              "pole_c_common",
+              "pole_c_throw_4"
+            ],
+            [
+              "pole_d_common",
+              "pole_d_throw_4"
+            ]
+          ],
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_5"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_5"
+            ],
+            [
+              "pole_c_common",
+              "pole_c_throw_5"
+            ],
+            [
+              "pole_d_common",
+              "pole_d_throw_5"
+            ]
+          ]
+        ],
+        "id": "electrical.switch.blade.5way.oak_grigsby_super",
+        "revision": 1,
+        "terminal_roles": {
+          "pole_a_common": "pole_a:common",
+          "pole_a_throw_1": "pole_a:throw_1",
+          "pole_a_throw_2": "pole_a:throw_2",
+          "pole_a_throw_3": "pole_a:throw_3",
+          "pole_a_throw_4": "pole_a:throw_4",
+          "pole_a_throw_5": "pole_a:throw_5",
+          "pole_b_common": "pole_b:common",
+          "pole_b_throw_1": "pole_b:throw_1",
+          "pole_b_throw_2": "pole_b:throw_2",
+          "pole_b_throw_3": "pole_b:throw_3",
+          "pole_b_throw_4": "pole_b:throw_4",
+          "pole_b_throw_5": "pole_b:throw_5",
+          "pole_c_common": "pole_c:common",
+          "pole_c_throw_1": "pole_c:throw_1",
+          "pole_c_throw_2": "pole_c:throw_2",
+          "pole_c_throw_3": "pole_c:throw_3",
+          "pole_c_throw_4": "pole_c:throw_4",
+          "pole_c_throw_5": "pole_c:throw_5",
+          "pole_d_common": "pole_d:common",
+          "pole_d_throw_1": "pole_d:throw_1",
+          "pole_d_throw_2": "pole_d:throw_2",
+          "pole_d_throw_3": "pole_d:throw_3",
+          "pole_d_throw_4": "pole_d:throw_4",
+          "pole_d_throw_5": "pole_d:throw_5"
+        },
+        "values": {},
+        "verification": "verified"
+      },
+      "manufacturer_product": null,
+      "name": "Oak Grigsby 4-pole Super Switch (provisional footprint)",
+      "physical_package": {
+        "dimensions": [
+          66.0,
+          17.0,
+          14.0
+        ],
+        "id": "package.switch.blade.5way.oak_grigsby_super",
+        "mechanical": {
+          "terminal_depth_mm": 2.5,
+          "terminal_height_mm": 1.3,
+          "terminal_width_mm": 3.2
+        },
+        "model_reference": null,
+        "orientation": "Lug-side diagram: top poles A/B, bottom C/D; each bank left 0,5,4,3,2,1 and right 5,4,3,2,1,0; local +X right, +Y down",
+        "revision": 1,
+        "terminals": {
+          "pole_a_common": [
+            -29.5,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_1": [
+            -4.5,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_2": [
+            -9.5,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_3": [
+            -14.5,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_4": [
+            -19.5,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_5": [
+            -24.5,
+            -11.0,
+            3.0
+          ],
+          "pole_b_common": [
+            29.5,
+            -11.0,
+            3.0
+          ],
+          "pole_b_throw_1": [
+            24.5,
+            -11.0,
+            3.0
+          ],
+          "pole_b_throw_2": [
+            19.5,
+            -11.0,
+            3.0
+          ],
+          "pole_b_throw_3": [
+            14.5,
+            -11.0,
+            3.0
+          ],
+          "pole_b_throw_4": [
+            9.5,
+            -11.0,
+            3.0
+          ],
+          "pole_b_throw_5": [
+            4.5,
+            -11.0,
+            3.0
+          ],
+          "pole_c_common": [
+            -29.5,
+            11.0,
+            3.0
+          ],
+          "pole_c_throw_1": [
+            -4.5,
+            11.0,
+            3.0
+          ],
+          "pole_c_throw_2": [
+            -9.5,
+            11.0,
+            3.0
+          ],
+          "pole_c_throw_3": [
+            -14.5,
+            11.0,
+            3.0
+          ],
+          "pole_c_throw_4": [
+            -19.5,
+            11.0,
+            3.0
+          ],
+          "pole_c_throw_5": [
+            -24.5,
+            11.0,
+            3.0
+          ],
+          "pole_d_common": [
+            29.5,
+            11.0,
+            3.0
+          ],
+          "pole_d_throw_1": [
+            24.5,
+            11.0,
+            3.0
+          ],
+          "pole_d_throw_2": [
+            19.5,
+            11.0,
+            3.0
+          ],
+          "pole_d_throw_3": [
+            14.5,
+            11.0,
+            3.0
+          ],
+          "pole_d_throw_4": [
+            9.5,
+            11.0,
+            3.0
+          ],
+          "pole_d_throw_5": [
+            4.5,
+            11.0,
+            3.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {
+        "position": 1
+      },
+      "revision": 1,
+      "shape": "switch",
+      "states": [
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_1"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_1"
+          ],
+          [
+            "pole_c_common",
+            "pole_c_throw_1"
+          ],
+          [
+            "pole_d_common",
+            "pole_d_throw_1"
+          ]
+        ],
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_2"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_2"
+          ],
+          [
+            "pole_c_common",
+            "pole_c_throw_2"
+          ],
+          [
+            "pole_d_common",
+            "pole_d_throw_2"
+          ]
+        ],
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_3"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_3"
+          ],
+          [
+            "pole_c_common",
+            "pole_c_throw_3"
+          ],
+          [
+            "pole_d_common",
+            "pole_d_throw_3"
+          ]
+        ],
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_4"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_4"
+          ],
+          [
+            "pole_c_common",
+            "pole_c_throw_4"
+          ],
+          [
+            "pole_d_common",
+            "pole_d_throw_4"
+          ]
+        ],
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_5"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_5"
+          ],
+          [
+            "pole_c_common",
+            "pole_c_throw_5"
+          ],
+          [
+            "pole_d_common",
+            "pole_d_throw_5"
+          ]
+        ]
+      ],
+      "terminal_labels": {
+        "pole_a_common": "A C (common)",
+        "pole_a_throw_1": "A throw 1",
+        "pole_a_throw_2": "A throw 2",
+        "pole_a_throw_3": "A throw 3",
+        "pole_a_throw_4": "A throw 4",
+        "pole_a_throw_5": "A throw 5",
+        "pole_b_common": "B C (common)",
+        "pole_b_throw_1": "B throw 1",
+        "pole_b_throw_2": "B throw 2",
+        "pole_b_throw_3": "B throw 3",
+        "pole_b_throw_4": "B throw 4",
+        "pole_b_throw_5": "B throw 5",
+        "pole_c_common": "C C (common)",
+        "pole_c_throw_1": "C throw 1",
+        "pole_c_throw_2": "C throw 2",
+        "pole_c_throw_3": "C throw 3",
+        "pole_c_throw_4": "C throw 4",
+        "pole_c_throw_5": "C throw 5",
+        "pole_d_common": "D C (common)",
+        "pole_d_throw_1": "D throw 1",
+        "pole_d_throw_2": "D throw 2",
+        "pole_d_throw_3": "D throw 3",
+        "pole_d_throw_4": "D throw 4",
+        "pole_d_throw_5": "D throw 5"
+      },
+      "terminals": {
+        "pole_a_common": [
+          -29.5,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_1": [
+          -4.5,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_2": [
+          -9.5,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_3": [
+          -14.5,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_4": [
+          -19.5,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_5": [
+          -24.5,
+          -11.0,
+          3.0
+        ],
+        "pole_b_common": [
+          29.5,
+          -11.0,
+          3.0
+        ],
+        "pole_b_throw_1": [
+          24.5,
+          -11.0,
+          3.0
+        ],
+        "pole_b_throw_2": [
+          19.5,
+          -11.0,
+          3.0
+        ],
+        "pole_b_throw_3": [
+          14.5,
+          -11.0,
+          3.0
+        ],
+        "pole_b_throw_4": [
+          9.5,
+          -11.0,
+          3.0
+        ],
+        "pole_b_throw_5": [
+          4.5,
+          -11.0,
+          3.0
+        ],
+        "pole_c_common": [
+          -29.5,
+          11.0,
+          3.0
+        ],
+        "pole_c_throw_1": [
+          -4.5,
+          11.0,
+          3.0
+        ],
+        "pole_c_throw_2": [
+          -9.5,
+          11.0,
+          3.0
+        ],
+        "pole_c_throw_3": [
+          -14.5,
+          11.0,
+          3.0
+        ],
+        "pole_c_throw_4": [
+          -19.5,
+          11.0,
+          3.0
+        ],
+        "pole_c_throw_5": [
+          -24.5,
+          11.0,
+          3.0
+        ],
+        "pole_d_common": [
+          29.5,
+          11.0,
+          3.0
+        ],
+        "pole_d_throw_1": [
+          24.5,
+          11.0,
+          3.0
+        ],
+        "pole_d_throw_2": [
+          19.5,
+          11.0,
+          3.0
+        ],
+        "pole_d_throw_3": [
+          14.5,
+          11.0,
+          3.0
+        ],
+        "pole_d_throw_4": [
+          9.5,
+          11.0,
+          3.0
+        ],
+        "pole_d_throw_5": [
+          4.5,
+          11.0,
+          3.0
+        ]
+      },
+      "type_id": "switch",
+      "variant": "phase4-blade"
+    },
+    "switch.blade.5way.strat": {
+      "category": "Switches/Blade Switches/5-Way",
+      "color": "#486458",
+      "definition_id": "switch.blade.5way.strat",
+      "dimension_source": "Provisional footprint; verify physical lug order and lever orientation with continuity meter",
+      "dimensions": [
+        40.0,
+        17.0,
+        14.0
+      ],
+      "documentation": [
+        {
+          "contact_verification": "verified",
+          "lever_position_1": "Diagram 9 arrows numbered 1; physical front/back installation reference not established",
+          "manufacturer": "CRL reference design",
+          "mechanical_verification": "provisional",
+          "part_number": "StewMac #3192",
+          "physical_order_verification": "verified diagram topology; metric locations provisional",
+          "pole_assignments": "Upper row A, lower row B; commons independent",
+          "reviewed_on": "2026-11-24",
+          "revision": "I-4000_6; date unspecified",
+          "source_title": "Understanding Guitar Wiring, Part 5: Selector Switches, Diagram 9",
+          "source_url": "https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-5-selector-switches/",
+          "unresolved": "Metric dimensions, exact solder-lug shape, mounting orientation and physical lever direction require drawing or meter check",
+          "viewing_orientation": "Diagram 9 lug-side view: upper row throws 1,2,3,C; lower row C,1,2,3. Local +X follows left-to-right diagram; +Y follows downward."
+        }
+      ],
+      "electrical_specification": {
+        "contact_matrix": [
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_1"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_1"
+            ]
+          ],
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_1"
+            ],
+            [
+              "pole_a_common",
+              "pole_a_throw_2"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_1"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_2"
+            ]
+          ],
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_2"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_2"
+            ]
+          ],
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_2"
+            ],
+            [
+              "pole_a_common",
+              "pole_a_throw_3"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_2"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_3"
+            ]
+          ],
+          [
+            [
+              "pole_a_common",
+              "pole_a_throw_3"
+            ],
+            [
+              "pole_b_common",
+              "pole_b_throw_3"
+            ]
+          ]
+        ],
+        "id": "electrical.switch.blade.5way.strat",
+        "revision": 1,
+        "terminal_roles": {
+          "pole_a_common": "pole_a:common",
+          "pole_a_throw_1": "pole_a:throw_1",
+          "pole_a_throw_2": "pole_a:throw_2",
+          "pole_a_throw_3": "pole_a:throw_3",
+          "pole_b_common": "pole_b:common",
+          "pole_b_throw_1": "pole_b:throw_1",
+          "pole_b_throw_2": "pole_b:throw_2",
+          "pole_b_throw_3": "pole_b:throw_3"
+        },
+        "values": {},
+        "verification": "verified"
+      },
+      "manufacturer_product": null,
+      "name": "Conventional Strat 5-way blade",
+      "physical_package": {
+        "dimensions": [
+          40.0,
+          17.0,
+          14.0
+        ],
+        "id": "package.switch.blade.5way.strat",
+        "mechanical": {
+          "terminal_depth_mm": 2.5,
+          "terminal_height_mm": 1.3,
+          "terminal_width_mm": 3.2
+        },
+        "model_reference": null,
+        "orientation": "Diagram 9 lug-side view: upper row throws 1,2,3,C; lower row C,1,2,3. Local +X follows left-to-right diagram; +Y follows downward.",
+        "revision": 1,
+        "terminals": {
+          "pole_a_common": [
+            7.5,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_1": [
+            -7.5,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_2": [
+            -2.5,
+            -11.0,
+            3.0
+          ],
+          "pole_a_throw_3": [
+            2.5,
+            -11.0,
+            3.0
+          ],
+          "pole_b_common": [
+            -7.5,
+            11.0,
+            3.0
+          ],
+          "pole_b_throw_1": [
+            -2.5,
+            11.0,
+            3.0
+          ],
+          "pole_b_throw_2": [
+            2.5,
+            11.0,
+            3.0
+          ],
+          "pole_b_throw_3": [
+            7.5,
+            11.0,
+            3.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {
+        "position": 1
+      },
+      "revision": 1,
+      "shape": "switch",
+      "states": [
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_1"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_1"
+          ]
+        ],
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_1"
+          ],
+          [
+            "pole_a_common",
+            "pole_a_throw_2"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_1"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_2"
+          ]
+        ],
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_2"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_2"
+          ]
+        ],
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_2"
+          ],
+          [
+            "pole_a_common",
+            "pole_a_throw_3"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_2"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_3"
+          ]
+        ],
+        [
+          [
+            "pole_a_common",
+            "pole_a_throw_3"
+          ],
+          [
+            "pole_b_common",
+            "pole_b_throw_3"
+          ]
+        ]
+      ],
+      "terminal_labels": {
+        "pole_a_common": "A C (common)",
+        "pole_a_throw_1": "A throw 1",
+        "pole_a_throw_2": "A throw 2",
+        "pole_a_throw_3": "A throw 3",
+        "pole_b_common": "B C (common)",
+        "pole_b_throw_1": "B throw 1",
+        "pole_b_throw_2": "B throw 2",
+        "pole_b_throw_3": "B throw 3"
+      },
+      "terminals": {
+        "pole_a_common": [
+          7.5,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_1": [
+          -7.5,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_2": [
+          -2.5,
+          -11.0,
+          3.0
+        ],
+        "pole_a_throw_3": [
+          2.5,
+          -11.0,
+          3.0
+        ],
+        "pole_b_common": [
+          -7.5,
+          11.0,
+          3.0
+        ],
+        "pole_b_throw_1": [
+          -2.5,
+          11.0,
+          3.0
+        ],
+        "pole_b_throw_2": [
+          2.5,
+          11.0,
+          3.0
+        ],
+        "pole_b_throw_3": [
+          7.5,
+          11.0,
+          3.0
+        ]
+      },
+      "type_id": "switch",
+      "variant": "phase4-blade"
+    }
+  },
+  "description": "Lug labels enabled from View. Mechanical dimensions are provisional. Four-way and Fender-specific contact mapping requires continuity-meter verification.",
+  "format_version": 2,
+  "id": "7103f7d7-3b15-47d7-90da-14d7651b876e",
+  "instrument_type": "guitar",
+  "name": "Phase 4 switch and potentiometer comparison",
+  "wires": {
+    "0af5595d-fc10-4738-9cd9-652d49edea97": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "cf295366-93d2-48b7-86f0-899dc1bdef1b",
+        "terminal_id": "wiper"
+      },
+      "id": "0af5595d-fc10-4738-9cd9-652d49edea97",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "2a0d83e3-54b9-47d9-a266-cb33cddae405",
+        "terminal_id": "pole_a_common"
+      }
+    },
+    "61f74be0-f890-4603-a438-16a143b95b22": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "3c83617f-1d20-486b-bb0a-0134d1e0edd3",
+        "terminal_id": "wiper"
+      },
+      "id": "61f74be0-f890-4603-a438-16a143b95b22",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "55597139-ed0c-41ba-8d8f-2f0d4b740229",
+        "terminal_id": "pole_a_common"
+      }
+    },
+    "a6011d75-cdfb-4ea8-851c-1565e5e4b509": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "4ce016cc-f70f-4062-9a67-ea3f3203673c",
+        "terminal_id": "wiper"
+      },
+      "id": "a6011d75-cdfb-4ea8-851c-1565e5e4b509",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "2e078392-f8ce-43f0-ae5a-837d7583216d",
+        "terminal_id": "pole_a_common"
+      }
+    },
+    "cf51df0b-b41b-4f4a-8f30-3da486632d70": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "b9c2e121-a643-40d6-a055-4e11fa35f420",
+        "terminal_id": "wiper"
+      },
+      "id": "cf51df0b-b41b-4f4a-8f30-3da486632d70",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "5766ffb2-281a-4e69-8197-01591ba4870b",
+        "terminal_id": "pole_a_common"
+      }
+    },
+    "ddd8a429-b6a1-4052-8b0b-7474c6a78742": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "c94bfa12-a816-4487-b99c-2714903b1d9f",
+        "terminal_id": "wiper"
+      },
+      "id": "ddd8a429-b6a1-4052-8b0b-7474c6a78742",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "759f452d-c59e-4a3d-9c41-f907ab5aecec",
+        "terminal_id": "pole_a_common"
+      }
+    }
+  }
+}

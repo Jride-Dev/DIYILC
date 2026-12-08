@@ -17,7 +17,17 @@ Electrical correctness bugs are high priority: distinguish **source schematic**,
 5. Open a PR explaining what changed, why it is safe, how it was tested, and any remaining limitations.
 6. Keep screenshots/evidence free of customer data and unlicensed manufacturer material.
 
-**Repository synchronization note:** The GitHub default branch presently has only a minimal repository skeleton. The locally validated full application source has not yet been published here. Maintainers must first synchronize the source before external code PRs can be reviewed against the real codebase. Documentation and issues can proceed meanwhile.
+**Source publication:** See the current [publication record](docs/developers/publication.md). Local validation and public source/release availability are separate claims.
+
+## Development environment and evidence
+
+Follow [developer setup](docs/developers/README.md) for Python 3.14, PySide6 and VTK dependencies, source structure and commands. Use a focused `codex/` or feature branch rather than developing directly on main. Preserve the maintainer's F:\DIYILC root.
+
+Run focused regression tests, then `.venv\Scripts\python.exe -m pytest -q` for release. The frozen beta baseline is 604 tests. Use actual Qt mouse/key interactions for UI changes, independent expected nets/terminal mappings for electrical changes and property-level manufacturer evidence/original CAD for geometry. Photographs establish appearance, not dimensions. Match surrounding Python conventions and avoid unrelated refactors.
+
+The workflow is issue → development branch → implementation → tests → draft PR → review → merge → release. Include compatibility impact, actual screenshots and remaining limitations. Stable component/terminal IDs and legacy project loading must survive changes.
+
+Use semantic pre-release versions such as 0.9.0-beta.1 and source-provenance tags such as v0.9.0-beta.1. All Windows packages use scripts/build_windows.ps1, staging, asset checks, candidate/active smoke tests and rollback. Keep one active executable. Documentation changes do not require rebuilding the frozen installer.
 
 ## Release hygiene
 

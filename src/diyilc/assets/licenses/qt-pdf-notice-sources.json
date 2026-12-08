@@ -1,0 +1,42 @@
+[
+  {
+    "file": "qtpdf-3rdparty-abseil.txt",
+    "source": "https://doc-snapshots.qt.io/qtpdf/qtpdf-3rdparty-abseil.html"
+  },
+  {
+    "file": "qtpdf-3rdparty-anti-grain-geometry.txt",
+    "source": "https://doc-snapshots.qt.io/qtpdf/qtpdf-3rdparty-anti-grain-geometry.html"
+  },
+  {
+    "file": "qtpdf-3rdparty-fast-float.txt",
+    "source": "https://doc-snapshots.qt.io/qtpdf/qtpdf-3rdparty-fast-float.html"
+  },
+  {
+    "file": "qtpdf-3rdparty-freetype.txt",
+    "source": "https://doc-snapshots.qt.io/qtpdf/qtpdf-3rdparty-freetype.html"
+  },
+  {
+    "file": "qtpdf-3rdparty-icu.txt",
+    "source": "https://doc-snapshots.qt.io/qtpdf/qtpdf-3rdparty-icu.html"
+  },
+  {
+    "file": "qtpdf-3rdparty-libjpeg-turbo.txt",
+    "source": "https://doc-snapshots.qt.io/qtpdf/qtpdf-3rdparty-libjpeg-turbo.html"
+  },
+  {
+    "file": "qtpdf-3rdparty-little-cms.txt",
+    "source": "https://doc-snapshots.qt.io/qtpdf/qtpdf-3rdparty-little-cms.html"
+  },
+  {
+    "file": "qtpdf-3rdparty-pdfium.txt",
+    "source": "https://doc-snapshots.qt.io/qtpdf/qtpdf-3rdparty-pdfium.html"
+  },
+  {
+    "file": "qtpdf-3rdparty-the-chromium-project.txt",
+    "source": "https://doc-snapshots.qt.io/qtpdf/qtpdf-3rdparty-the-chromium-project.html"
+  },
+  {
+    "file": "qtpdf-3rdparty-zlib.txt",
+    "source": "https://doc-snapshots.qt.io/qtpdf/qtpdf-3rdparty-zlib.html"
+  }
+]

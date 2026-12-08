@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a reproducible beta defect.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Do not upload private customer information, credentials or unlicensed schematics. Review diagnostics before attaching. Project files are optional. Read SECURITY.md for vulnerabilities."
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [Crash, Electrical correctness, Wiring tools, Component geometry, Schematic recognition, Installation, Documentation, Other defect]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: DIYILC version
+      description: See Help > About DIYILC.
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and architecture
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics adapter and driver (if known)
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Optional screenshots, reviewed diagnostics or minimal project
+      description: Help > Export diagnostics creates a local ZIP. Redact private paths/customer data. Share only material you have permission to publish.

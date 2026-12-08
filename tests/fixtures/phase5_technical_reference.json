@@ -1,0 +1,45 @@
+{
+  "source_notes": "Independent factual transcriptions from manufacturer documents; no drawings or photographs redistributed.",
+  "dimarzio": {
+    "product_source": "https://www.dimarzio.com/pickups/high-power/super-distortion",
+    "drawing_source": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/2023-05/DP100%20style.PDF",
+    "standard_pole_span_inches": 1.92,
+    "f_spaced_pole_span_inches": 2.01,
+    "resistance_ohms": 13680,
+    "body_width_inches": 2.70,
+    "body_depth_inches": 1.46,
+    "wire_source": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/diagrams/4Conductor_43.pdf",
+    "series_link_colors": ["black", "white"],
+    "hot_color": "red",
+    "return_color": "green"
+  },
+  "fender_texas_neck": {
+    "source": "https://www.fmicassets.com/Damroot/Original/10001/Pickup_Output_Meter_Texas_Special_Strat_Set_0992111000.pdf",
+    "set_number": "0992111000",
+    "resistance_ohms": 6200,
+    "inductance_h": 2.4
+  },
+  "neutrik_nmj6hcd2": {
+    "source": "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3",
+    "orientation": "PCB component side, original panel reference X=0; X toward panel",
+    "pad_reference_x_mm": {"tip": -16.7, "ring": -10.35, "sleeve": -4.0},
+    "pad_row_separation_mm": 16.23,
+    "body_length_mm": 20.61,
+    "circuit_source": "https://www.neutrik.com/media/8557/download/jacks---circuits.pdf?v=1",
+    "removed_pairs": [["tip", "tip_normal"], ["ring", "ring_normal"], ["sleeve", "sleeve_normal"]],
+    "inserted_pairs": []
+  },
+  "awg": {
+    "source": "https://learn.adafruit.com/wires-and-connections/wire-gauges",
+    "24": {"diameter_mm": 0.511, "area_mm2": 0.205},
+    "30": {"diameter_mm": 0.255, "area_mm2": 0.0509},
+    "10": {"diameter_mm": 2.588, "area_mm2": 5.26}
+  },
+  "resistor_markings": {
+    "source": "https://www.vishay.com/docs/49411/resistor_color_code_calculator.pdf",
+    "four_band_560000_5percent": ["green", "blue", "yellow", "gold"],
+    "five_band_237_1percent": ["red", "orange", "violet", "black", "brown"],
+    "tcr_source": "https://www.vishay.com/docs/20020/smdmark.pdf",
+    "six_band_4700_1percent_100ppm": ["yellow", "violet", "black", "brown", "brown", "brown"]
+  }
+}

@@ -1,0 +1,27 @@
+DIYILC visual import dependencies (unmodified upstream libraries)
+
+pypdf 7.3.0: BSD-3-Clause. Copyright and terms: pypdf-BSD.txt.
+Source: https://github.com/py-pdf/pypdf/tree/7.3.0
+
+opencv-python-headless 5.1.0.95: Python packaging MIT; OpenCV Apache-2.0
+and bundled third-party notices are in opencv-python-MIT.txt and
+opencv-third-party.txt. No recognition models or OCR data are bundled.
+Sources: https://github.com/opencv/opencv-python and https://github.com/opencv/opencv
+
+Qt PDF / PySide6-Pdf 6.12.0.140: LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+per installed wheel metadata; official Qt PDF licensing also offers LGPLv3.
+This distribution uses dynamically linked, replaceable Qt/PySide libraries in
+_internal/PySide6. Compatible unmodified replacement builds can be substituted
+there. No restriction on replacement or debugging modifications is imposed.
+LGPL-3.0.txt, GPL-3.0.txt and qtpdf-3rdparty-*.txt contain license texts.
+Qt PDF includes PDFium; its notices and the other module third-party notices
+are retained with their upstream source URLs in qt-pdf-notice-sources.json.
+Corresponding upstream source and build instructions:
+https://code.qt.io/cgit/qt/qtwebengine.git/ (Qt PDF 6.140 branch)
+https://code.qt.io/cgit/pyside/pyside-setup.git/ (Qt for Python 6.12 branch)
+https://doc.qt.io/qtpdf/qtpdf-licensing.html
+
+PyMuPDF was evaluated but is not included. It requires AGPLv3 compliance or
+a commercial license, which this implementation does not introduce.
+ReportLab and Pillow are development fixture/report generation tools only;
+they are not required by the visual importer runtime.

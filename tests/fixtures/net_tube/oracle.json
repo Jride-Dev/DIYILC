@@ -1,0 +1,33 @@
+{
+  "independently_authored": true,
+  "nets": [
+    [
+      "P1:positive",
+      "R1:upper"
+    ],
+    [
+      "P1:negative",
+      "J1:sleeve",
+      "R2:lower",
+      "J2:sleeve",
+      "G1:node"
+    ],
+    [
+      "J1:tip",
+      "V1:grid"
+    ],
+    [
+      "R1:lower",
+      "V1:plate",
+      "C1:left"
+    ],
+    [
+      "V1:cathode",
+      "R2:upper"
+    ],
+    [
+      "C1:right",
+      "J2:tip"
+    ]
+  ]
+}

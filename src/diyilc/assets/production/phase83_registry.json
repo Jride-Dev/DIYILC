@@ -1,0 +1,5285 @@
+{
+  "revision": 1,
+  "source_units": "mm",
+  "export_units": "m",
+  "assets": [
+    {
+      "id": "pickup.sd_sp90_1n",
+      "file": "phase83.pickup.sd_sp90_1n.glb",
+      "triangles": 35620,
+      "parts": 29,
+      "bytes": 1059776,
+      "sha256": "bc3e32ab17e579794f49571597fada1675e0aef2a924a64086317f4bd21969fe",
+      "geometry_hash": "f5c949d2bb3c14398691b2be53ea8c0122f22e5439e9200954348a580c4da749",
+      "cad_bounds_mm": [
+        -42.75,
+        42.75,
+        -17.15,
+        31.509780697726875,
+        -0.6,
+        17.3
+      ],
+      "source_bounds_mm": [
+        -42.74879618166805,
+        42.74969886405129,
+        -17.14518182482069,
+        31.50780978142025,
+        -0.6,
+        17.3
+      ],
+      "source_file": "assets/source/phase83.pickup.sd_sp90_1n.FCStd",
+      "materials": [
+        "braid_silver",
+        "cloth_cream",
+        "lead_black",
+        "nickel",
+        "phenolic",
+        "pickup_black",
+        "pole_nickel",
+        "pvc",
+        "rubber",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase83.pickup.sd_sp90_1n.png",
+      "name": "Seymour Duncan SP90-1n Vintage P90 / black soapbar",
+      "manufacturer": "Seymour Duncan",
+      "part_number": "SP90-1n",
+      "kind": "soapbar",
+      "body_dimensions_mm": [
+        85.5,
+        34.3,
+        17
+      ],
+      "construction": "p90",
+      "pole_style": "slotted_screw",
+      "source_url": "https://www.seymourduncan.com/single-product/vintage-p90",
+      "resistance": 8000,
+      "coil_count": 1,
+      "leads": "braided",
+      "pitch": 9.8,
+      "mounts": [
+        [
+          -15,
+          -6,
+          17
+        ],
+        [
+          15,
+          6,
+          17
+        ]
+      ],
+      "drawing": "https://www.seymourduncan.com/wp-content/uploads/2019/08/SP90-1.gif",
+      "facts": {
+        "coil_count": 1,
+        "dc_resistance_ohms": 8000,
+        "magnet_type": "Alnico 5",
+        "cable_construction": "1c braided shield"
+      },
+      "dimension_facts": {},
+      "terminals": {
+        "hot": [
+          -2.0,
+          31.15,
+          2
+        ],
+        "return": [
+          2.0,
+          31.15,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.sd_sp90_1n",
+      "limitations": [
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "batch": "phase83",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_FINE_GEOMETRY",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY cover center, underside z=0; split pair uses assembly center",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z, Component.transform",
+        "mounting_plane": "underside z=0; specific cover/bushing mounting surfaces in part bounds"
+      },
+      "license": "Original DIYILC CAD; third-party drawings and photos linked only",
+      "part_bounds_mm": {
+        "molded soapbar cover": [
+          -42.75,
+          42.75,
+          -17.15,
+          17.15,
+          1.0,
+          17.0
+        ],
+        "stamped baseplate": [
+          -42.25,
+          42.25,
+          -16.65,
+          16.65,
+          0.0,
+          0.8
+        ],
+        "visible lower bobbin lip": [
+          -40.75,
+          40.75,
+          -15.149999999999999,
+          15.149999999999999,
+          0.8,
+          1.4500000000000002
+        ],
+        "adjustable pole screw 0": [
+          -26.5,
+          -22.5,
+          -2.0,
+          2.0,
+          16.5,
+          17.3
+        ],
+        "adjustable pole screw 1": [
+          -16.700000000000003,
+          -12.700000000000001,
+          -2.0,
+          2.0,
+          16.5,
+          17.3
+        ],
+        "adjustable pole screw 2": [
+          -6.9,
+          -2.9000000000000004,
+          -2.0,
+          2.0,
+          16.5,
+          17.3
+        ],
+        "adjustable pole screw 3": [
+          2.9000000000000004,
+          6.9,
+          -2.0,
+          2.0,
+          16.5,
+          17.3
+        ],
+        "adjustable pole screw 4": [
+          12.700000000000001,
+          16.700000000000003,
+          -2.0,
+          2.0,
+          16.5,
+          17.3
+        ],
+        "adjustable pole screw 5": [
+          22.5,
+          26.5,
+          -2.0,
+          2.0,
+          16.5,
+          17.3
+        ],
+        "underside retaining screw -25.65": [
+          -27.049999999999997,
+          -24.25,
+          -1.399564854801143,
+          1.3995648548011426,
+          -0.6,
+          0.20000000000000007
+        ],
+        "underside retaining screw 25.65": [
+          24.25,
+          27.049999999999997,
+          -1.399564854801143,
+          1.3995648548011426,
+          -0.6,
+          0.20000000000000007
+        ],
+        "flexible cable exit grommet": [
+          21.94,
+          25.94,
+          11.034621635998366,
+          15.033378364001631,
+          2.3,
+          3.9
+        ],
+        "shared insulated cable jacket": [
+          -0.28080242412163064,
+          24.974320977683828,
+          12.166428610935574,
+          24.470473399431967,
+          0.9499999999999997,
+          3.65
+        ],
+        "fanned insulated lead hot": [
+          -2.4198694564403427,
+          0.3499896318149865,
+          22.915298461373897,
+          29.15,
+          1.58,
+          2.7184235653630835
+        ],
+        "stripped conductor hot": [
+          -2.249922295500204,
+          -1.750077704499796,
+          29.15,
+          31.15,
+          1.75,
+          2.25
+        ],
+        "terminal:hot": [
+          -2.3597806977268743,
+          -1.640111894479706,
+          30.790219302273123,
+          31.509780697726875,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead return": [
+          -0.3499896318149865,
+          2.4198694564403427,
+          22.915298461373897,
+          29.15,
+          1.58,
+          2.7184235653630835
+        ],
+        "stripped conductor return": [
+          1.750077704499796,
+          2.249922295500204,
+          29.15,
+          31.15,
+          1.75,
+          2.25
+        ],
+        "terminal:return": [
+          1.6402193022731255,
+          2.359888105520294,
+          30.790219302273123,
+          31.509780697726875,
+          1.6400000000000001,
+          2.36
+        ],
+        "woven braid strand 0": [
+          -1.4002651603155194,
+          1.4771826172957379,
+          17.081300195764456,
+          23.218695786990118,
+          1.0119362284515554,
+          3.759920627384075
+        ],
+        "woven braid strand 1": [
+          -1.4236005557022966,
+          1.1985911308240838,
+          17.081279144120046,
+          23.218736096987712,
+          0.8305420375633972,
+          3.739629500795436
+        ],
+        "woven braid strand 2": [
+          -1.4481534308443151,
+          1.0121185104121713,
+          17.08126383035761,
+          23.218714011960035,
+          0.8213507255440539,
+          3.7124276543591535
+        ],
+        "woven braid strand 3": [
+          -1.4657818322050384,
+          1.4463379367386395,
+          17.081296434455666,
+          23.2187357987845,
+          0.8205192550782029,
+          3.7030384871238877
+        ],
+        "woven braid strand 4": [
+          -1.4763952197281347,
+          1.4300365238525272,
+          17.08127212944658,
+          23.218723871488802,
+          0.8267728436485308,
+          3.1861731961073754
+        ],
+        "woven braid strand 5": [
+          -1.4771826172957379,
+          1.400266830122748,
+          17.081300195764456,
+          23.218695786990118,
+          0.8400793726159247,
+          3.5880637715484442
+        ],
+        "woven braid strand 6": [
+          -1.1985911308240838,
+          1.4236614730003871,
+          17.081279144120046,
+          23.218736096987712,
+          0.8603704992045637,
+          3.7694579624366025
+        ],
+        "woven braid strand 7": [
+          -1.012118510412171,
+          1.4482143481424057,
+          17.08126383035761,
+          23.218714011960035,
+          0.8875723456408463,
+          3.778649274455946
+        ],
+        "woven braid strand 8": [
+          -1.4463379367386393,
+          1.4658427495031288,
+          17.081296434455666,
+          23.2187357987845,
+          0.8969615128761121,
+          3.779480744921797
+        ],
+        "woven braid strand 9": [
+          -1.4299756065544367,
+          1.4764561370262255,
+          17.08127212944658,
+          23.218723871488802,
+          1.4138268038926238,
+          3.773227156351469
+        ]
+      }
+    },
+    {
+      "id": "pickup.sd_antiquity_dogear_n",
+      "file": "phase83.pickup.sd_antiquity_dogear_n.glb",
+      "triangles": 35490,
+      "parts": 31,
+      "bytes": 1076584,
+      "sha256": "68af890af742a4c986b6cfec2b29633b896a27cc7c39381c4551a52947b7a1b1",
+      "geometry_hash": "0d7dcdc1b86e7ea43eb8e2dcc3dc9060ae2f9192fb4b759565d3052cd4f9b2b5",
+      "cad_bounds_mm": [
+        -59.055,
+        59.055,
+        -20.447,
+        34.80678069772688,
+        -0.6,
+        13.660400000000001
+      ],
+      "source_bounds_mm": [
+        -59.054516063313415,
+        59.054516063313415,
+        -20.427585444299833,
+        34.806561529046775,
+        -0.6,
+        13.660400000000001
+      ],
+      "source_file": "assets/source/phase83.pickup.sd_antiquity_dogear_n.FCStd",
+      "materials": [
+        "braid_silver",
+        "cloth_cream",
+        "lead_black",
+        "nickel",
+        "phenolic",
+        "pickup_black",
+        "pole_nickel",
+        "pvc",
+        "rubber",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase83.pickup.sd_antiquity_dogear_n.png",
+      "name": "Seymour Duncan Antiquity P90 Dog Ear neck / aged black",
+      "manufacturer": "Seymour Duncan",
+      "part_number": "Antiquity P90 Dog Ear neck",
+      "kind": "dogear",
+      "body_dimensions_mm": [
+        97.79,
+        40.894,
+        13.3604
+      ],
+      "construction": "p90",
+      "pole_style": "slotted_screw",
+      "source_url": "https://www.seymourduncan.com/single-product/antiquity-p90-dog-ear",
+      "resistance": 7800,
+      "coil_count": 1,
+      "leads": "braided",
+      "pitch": 9.8044,
+      "mounts": [
+        [
+          -55,
+          0,
+          2
+        ],
+        [
+          55,
+          0,
+          2
+        ]
+      ],
+      "drawing": "https://www.seymourduncan.com/wp-content/uploads/2019/08/P-90-Dogear-Envelope-Dimensions.pdf",
+      "facts": {
+        "coil_count": 1,
+        "dc_resistance_ohms": 7800,
+        "magnet_type": "Alnico 2",
+        "cable_construction": "1c braided shield"
+      },
+      "dimension_facts": {
+        "cover_length_mm": 97.79,
+        "cover_width_mm": 40.894,
+        "pole_pitch_mm": 9.8044,
+        "overall_ear_length_mm": 118.11
+      },
+      "limitations": [
+        "Generic P90 dogear envelope drawing linked by the product; exact Antiquity aging and cover-to-base vertical datum remain provisional",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "hot": [
+          -2.0,
+          34.447,
+          2
+        ],
+        "return": [
+          2.0,
+          34.447,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.sd_antiquity_dogear_n",
+      "batch": "phase83",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_FINE_GEOMETRY",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY cover center, underside z=0; split pair uses assembly center",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z, Component.transform",
+        "mounting_plane": "underside z=0; specific cover/bushing mounting surfaces in part bounds"
+      },
+      "license": "Original DIYILC CAD; third-party drawings and photos linked only",
+      "part_bounds_mm": {
+        "molded dogear cover": [
+          -48.895,
+          48.895,
+          -20.447,
+          20.447,
+          1.0,
+          13.3604
+        ],
+        "tapered dogear mounting wing -1": [
+          -59.055,
+          -46.895,
+          -8.803030842242737,
+          8.80303084224274,
+          0.9999999999999999,
+          3.0
+        ],
+        "tapered dogear mounting wing 1": [
+          46.895,
+          59.055,
+          -8.803030842242737,
+          8.80303084224274,
+          0.9999999999999999,
+          3.0
+        ],
+        "stamped baseplate": [
+          -48.395,
+          48.395,
+          -19.947,
+          19.947,
+          0.0,
+          0.8
+        ],
+        "visible lower bobbin lip": [
+          -46.895,
+          46.895,
+          -18.447,
+          18.447,
+          0.8,
+          1.4500000000000002
+        ],
+        "adjustable pole screw 0": [
+          -26.511,
+          -22.511,
+          -2.0,
+          2.0,
+          12.8604,
+          13.660400000000001
+        ],
+        "adjustable pole screw 1": [
+          -16.706599999999998,
+          -12.706599999999998,
+          -2.0,
+          2.0,
+          12.8604,
+          13.660400000000001
+        ],
+        "adjustable pole screw 2": [
+          -6.9022,
+          -2.9021999999999997,
+          -2.0,
+          2.0,
+          12.8604,
+          13.660400000000001
+        ],
+        "adjustable pole screw 3": [
+          2.9021999999999997,
+          6.9022,
+          -2.0,
+          2.0,
+          12.8604,
+          13.660400000000001
+        ],
+        "adjustable pole screw 4": [
+          12.706599999999998,
+          16.706599999999998,
+          -2.0,
+          2.0,
+          12.8604,
+          13.660400000000001
+        ],
+        "adjustable pole screw 5": [
+          22.511,
+          26.511,
+          -2.0,
+          2.0,
+          12.8604,
+          13.660400000000001
+        ],
+        "underside retaining screw -29.337": [
+          -30.737,
+          -27.937,
+          -1.399564854801143,
+          1.3995648548011426,
+          -0.6,
+          0.20000000000000007
+        ],
+        "underside retaining screw 29.337": [
+          27.937,
+          30.737,
+          -1.399564854801143,
+          1.3995648548011426,
+          -0.6,
+          0.20000000000000007
+        ],
+        "flexible cable exit grommet": [
+          25.381200000000003,
+          29.381200000000003,
+          13.540341635998367,
+          17.53909836400163,
+          2.3,
+          3.9
+        ],
+        "shared insulated cable jacket": [
+          -0.24677259073976207,
+          28.410096468516812,
+          14.665722255681608,
+          27.774254040664253,
+          0.9499999999999997,
+          3.65
+        ],
+        "fanned insulated lead hot": [
+          -2.4198694564403427,
+          0.3499896318149865,
+          26.212298461373898,
+          32.447,
+          1.58,
+          2.7184235653630835
+        ],
+        "stripped conductor hot": [
+          -2.249922295500204,
+          -1.750077704499796,
+          32.447,
+          34.447,
+          1.75,
+          2.25
+        ],
+        "terminal:hot": [
+          -2.3597806977268743,
+          -1.640111894479706,
+          34.08721930227313,
+          34.80678069772688,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead return": [
+          -0.3499896318149865,
+          2.4198694564403427,
+          26.212298461373898,
+          32.447,
+          1.58,
+          2.7184235653630835
+        ],
+        "stripped conductor return": [
+          1.750077704499796,
+          2.249922295500204,
+          32.447,
+          34.447,
+          1.75,
+          2.25
+        ],
+        "terminal:return": [
+          1.6402193022731255,
+          2.359888105520294,
+          34.08721930227313,
+          34.80678069772688,
+          1.6400000000000001,
+          2.36
+        ],
+        "woven braid strand 0": [
+          -1.4002651603155194,
+          1.4771826172957379,
+          20.378300195764457,
+          26.51569578699012,
+          1.0119362284515554,
+          3.759920627384075
+        ],
+        "woven braid strand 1": [
+          -1.4236005557022966,
+          1.1985911308240838,
+          20.378279144120047,
+          26.515736096987713,
+          0.8305420375633972,
+          3.739629500795436
+        ],
+        "woven braid strand 2": [
+          -1.4481534308443151,
+          1.0121185104121713,
+          20.37826383035761,
+          26.515714011960036,
+          0.8213507255440539,
+          3.7124276543591535
+        ],
+        "woven braid strand 3": [
+          -1.4657818322050384,
+          1.4463379367386395,
+          20.378296434455667,
+          26.515735798784497,
+          0.8205192550782029,
+          3.7030384871238877
+        ],
+        "woven braid strand 4": [
+          -1.4763952197281347,
+          1.4300365238525272,
+          20.378272129446582,
+          26.515723871488802,
+          0.8267728436485308,
+          3.1861731961073754
+        ],
+        "woven braid strand 5": [
+          -1.4771826172957379,
+          1.400266830122748,
+          20.378300195764457,
+          26.51569578699012,
+          0.8400793726159247,
+          3.5880637715484442
+        ],
+        "woven braid strand 6": [
+          -1.1985911308240838,
+          1.4236614730003871,
+          20.378279144120047,
+          26.515736096987713,
+          0.8603704992045637,
+          3.7694579624366025
+        ],
+        "woven braid strand 7": [
+          -1.012118510412171,
+          1.4482143481424057,
+          20.37826383035761,
+          26.515714011960036,
+          0.8875723456408463,
+          3.778649274455946
+        ],
+        "woven braid strand 8": [
+          -1.4463379367386393,
+          1.4658427495031288,
+          20.378296434455667,
+          26.515735798784497,
+          0.8969615128761121,
+          3.779480744921797
+        ],
+        "woven braid strand 9": [
+          -1.4299756065544367,
+          1.4764561370262255,
+          20.378272129446582,
+          26.515723871488802,
+          1.4138268038926238,
+          3.773227156351469
+        ]
+      }
+    },
+    {
+      "id": "pickup.tv_classic_neck",
+      "file": "phase83.pickup.tv_classic_neck.glb",
+      "triangles": 35560,
+      "parts": 35,
+      "bytes": 994540,
+      "sha256": "3c26bb002ae455875931977a1be5b6d6f405caa36b97b92ad031b58891ef691f",
+      "geometry_hash": "fde6ed1252f7840a899499ecad2125a6969761b0cb16130efc641cf021319f1b",
+      "cad_bounds_mm": [
+        -35.712,
+        35.712,
+        -17.4625,
+        31.822280697726875,
+        -0.6,
+        16.175
+      ],
+      "source_bounds_mm": [
+        -35.705977281025866,
+        35.7092941274912,
+        -17.46219886405129,
+        31.822280697726875,
+        -0.6,
+        16.175
+      ],
+      "source_file": "assets/source/phase83.pickup.tv_classic_neck.FCStd",
+      "materials": [
+        "brass",
+        "cloth_cream",
+        "lead_black",
+        "lead_green",
+        "lead_white",
+        "nickel_cover",
+        "pickup_black",
+        "pole_nickel",
+        "pvc",
+        "rubber",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase83.pickup.tv_classic_neck.png",
+      "name": "TV Jones TV Classic neck / nickel NE wood-screw mount",
+      "manufacturer": "TV Jones",
+      "part_number": "TV Classic neck NE nickel",
+      "kind": "filtertron",
+      "body_dimensions_mm": [
+        71.424,
+        34.925,
+        15.875
+      ],
+      "construction": "humbucker",
+      "pole_style": "slotted_screw",
+      "source_url": "https://www.kandashokai.co.jp/flos/tv_jones/pickups/tv_classic.html",
+      "resistance": 4000,
+      "coil_count": 2,
+      "leads": "four_unknown",
+      "pitch": 9.652,
+      "mounts": [
+        [
+          -31.3,
+          0,
+          1
+        ],
+        [
+          31.3,
+          0,
+          1
+        ]
+      ],
+      "drawing": "https://www.kandashokai.co.jp/flos/tv_jones/technical_specs/pickup_dimension_filtertron.jpg",
+      "spacing_source": "https://www.kandashokai.co.jp/flos/tv_jones/technical_specs/pole_spacing_ft.jpg",
+      "facts": {
+        "coil_count": 2,
+        "dc_resistance_ohms": 4000,
+        "conductor_count": 4
+      },
+      "dimension_facts": {
+        "cover_length_mm": 71.424,
+        "cover_width_mm": 34.925,
+        "cover_height_mm": 15.875,
+        "pole_pitch_mm": 9.652
+      },
+      "limitations": [
+        "NE mounting chosen explicitly; wood-screw center spacing, pole row separation and detailed opening outlines provisional",
+        "Official regional pages disagree on inductance; value left unknown",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "coil_a_start": [
+          -8.0,
+          31.4625,
+          2
+        ],
+        "coil_a_finish": [
+          -4.0,
+          31.4625,
+          2
+        ],
+        "coil_b_start": [
+          0.0,
+          31.4625,
+          2
+        ],
+        "coil_b_finish": [
+          4.0,
+          31.4625,
+          2
+        ],
+        "shield": [
+          8.0,
+          31.4625,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.tv_classic_neck",
+      "batch": "phase83",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_FINE_GEOMETRY",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY cover center, underside z=0; split pair uses assembly center",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z, Component.transform",
+        "mounting_plane": "underside z=0; specific cover/bushing mounting surfaces in part bounds"
+      },
+      "license": "Original DIYILC CAD; third-party drawings and photos linked only",
+      "part_bounds_mm": {
+        "NE plated FilterTron cover with two openings": [
+          -35.712,
+          35.712,
+          -17.4625,
+          17.4625,
+          1.0,
+          15.875
+        ],
+        "NE wood screw mounting baseplate": [
+          -35.212,
+          35.212,
+          -16.9625,
+          16.9625,
+          0.0,
+          0.8
+        ],
+        "exposed bobbin top 0": [
+          -30.0,
+          30.0,
+          -12.4,
+          -4.4,
+          14.375,
+          15.275
+        ],
+        "row 0 fillister pole 0": [
+          -26.18,
+          -22.08,
+          -10.45,
+          -6.3500000000000005,
+          15.375,
+          16.175
+        ],
+        "row 0 fillister pole 1": [
+          -16.528,
+          -12.427999999999997,
+          -10.45,
+          -6.3500000000000005,
+          15.375,
+          16.175
+        ],
+        "row 0 fillister pole 2": [
+          -6.8759999999999994,
+          -2.776,
+          -10.45,
+          -6.3500000000000005,
+          15.375,
+          16.175
+        ],
+        "row 0 fillister pole 3": [
+          2.776,
+          6.8759999999999994,
+          -10.45,
+          -6.3500000000000005,
+          15.375,
+          16.175
+        ],
+        "row 0 fillister pole 4": [
+          12.427999999999997,
+          16.528,
+          -10.45,
+          -6.3500000000000005,
+          15.375,
+          16.175
+        ],
+        "row 0 fillister pole 5": [
+          22.08,
+          26.18,
+          -10.45,
+          -6.3500000000000005,
+          15.375,
+          16.175
+        ],
+        "exposed bobbin top 1": [
+          -30.0,
+          30.0,
+          4.4,
+          12.4,
+          14.375,
+          15.275
+        ],
+        "row 1 fillister pole 0": [
+          -26.18,
+          -22.08,
+          6.3500000000000005,
+          10.45,
+          15.375,
+          16.175
+        ],
+        "row 1 fillister pole 1": [
+          -16.528,
+          -12.427999999999997,
+          6.3500000000000005,
+          10.45,
+          15.375,
+          16.175
+        ],
+        "row 1 fillister pole 2": [
+          -6.8759999999999994,
+          -2.7759999999999994,
+          6.3500000000000005,
+          10.45,
+          15.375,
+          16.175
+        ],
+        "row 1 fillister pole 3": [
+          2.776,
+          6.8759999999999994,
+          6.3500000000000005,
+          10.45,
+          15.375,
+          16.175
+        ],
+        "row 1 fillister pole 4": [
+          12.427999999999997,
+          16.528,
+          6.3500000000000005,
+          10.45,
+          15.375,
+          16.175
+        ],
+        "row 1 fillister pole 5": [
+          22.08,
+          26.18,
+          6.3500000000000005,
+          10.45,
+          15.375,
+          16.175
+        ],
+        "baseplate retaining screw -22": [
+          -23.4,
+          -20.6,
+          -1.399564854801143,
+          1.3995648548011426,
+          -0.6,
+          0.20000000000000007
+        ],
+        "baseplate retaining screw 22": [
+          20.6,
+          23.4,
+          -1.399564854801143,
+          1.3995648548011426,
+          -0.6,
+          0.20000000000000007
+        ],
+        "flexible cable exit grommet": [
+          17.998720000000002,
+          21.998720000000002,
+          11.272121635998367,
+          15.270878364001632,
+          2.3,
+          3.9
+        ],
+        "shared insulated cable jacket": [
+          -0.3330370461954326,
+          21.108732900170484,
+          12.50314372752276,
+          24.77077608931044,
+          0.9499999999999997,
+          3.65
+        ],
+        "fanned insulated lead coil_a_start": [
+          -8.419869456440344,
+          0.14811303265831968,
+          23.069241745421,
+          29.4625,
+          1.58,
+          2.7196108718804224
+        ],
+        "stripped conductor coil_a_start": [
+          -8.249922295500204,
+          -7.750077704499796,
+          29.4625,
+          31.4625,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_a_start": [
+          -8.359780697726874,
+          -7.640111894479706,
+          31.102719302273123,
+          31.822280697726875,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead coil_a_finish": [
+          -4.419869456440343,
+          0.25275143978767983,
+          23.126165357632996,
+          29.4625,
+          1.58,
+          2.719115725881833
+        ],
+        "stripped conductor coil_a_finish": [
+          -4.2499222955002045,
+          -3.750077704499796,
+          29.4625,
+          31.4625,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_a_finish": [
+          -4.359780697726874,
+          -3.640111894479706,
+          31.102719302273123,
+          31.822280697726875,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead coil_b_start": [
+          -0.4198694564403429,
+          0.4198694564403429,
+          23.42070843801118,
+          29.4625,
+          1.58,
+          2.717915619888195
+        ],
+        "stripped conductor coil_b_start": [
+          -0.24992229550020412,
+          0.24992229550020406,
+          29.4625,
+          31.4625,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_b_start": [
+          -0.3597806977268745,
+          0.35988810552029393,
+          31.102719302273123,
+          31.822280697726875,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead coil_b_finish": [
+          -0.25275143978767994,
+          4.419869456440343,
+          23.126165357632996,
+          29.4625,
+          1.58,
+          2.719115725881833
+        ],
+        "stripped conductor coil_b_finish": [
+          3.750077704499796,
+          4.249922295500204,
+          29.4625,
+          31.4625,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_b_finish": [
+          3.6402193022731257,
+          4.359888105520294,
+          31.102719302273123,
+          31.822280697726875,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead shield": [
+          -0.14811303265831968,
+          8.419869456440344,
+          23.069241745421,
+          29.4625,
+          1.58,
+          2.7196108718804224
+        ],
+        "stripped conductor shield": [
+          7.7500777044997955,
+          8.249922295500204,
+          29.4625,
+          31.4625,
+          1.75,
+          2.25
+        ],
+        "terminal:shield": [
+          7.640219302273126,
+          8.359888105520294,
+          31.102719302273123,
+          31.822280697726875,
+          1.6400000000000001,
+          2.36
+        ]
+      }
+    },
+    {
+      "id": "pickup.tv_classic_bridge",
+      "file": "phase83.pickup.tv_classic_bridge.glb",
+      "triangles": 35560,
+      "parts": 35,
+      "bytes": 994564,
+      "sha256": "8347502dabe925f527f13f2d91c2a722eb67de38ebfc15be32826e4dff7b89d7",
+      "geometry_hash": "5fa195ac7b61085a90d3b6e20956c91177cc7e43b98b5c4c6938e7ba602ddd4c",
+      "cad_bounds_mm": [
+        -35.712,
+        35.712,
+        -17.4625,
+        31.822280697726875,
+        -0.6,
+        19.35
+      ],
+      "source_bounds_mm": [
+        -35.71169886405129,
+        35.705977281025866,
+        -17.459794127491193,
+        31.822280697726875,
+        -0.6,
+        19.35
+      ],
+      "source_file": "assets/source/phase83.pickup.tv_classic_bridge.FCStd",
+      "materials": [
+        "brass",
+        "cloth_cream",
+        "lead_black",
+        "lead_green",
+        "lead_white",
+        "nickel_cover",
+        "pickup_black",
+        "pole_nickel",
+        "pvc",
+        "rubber",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase83.pickup.tv_classic_bridge.png",
+      "name": "TV Jones TV Classic bridge / nickel NE wood-screw mount",
+      "manufacturer": "TV Jones",
+      "part_number": "TV Classic bridge NE nickel",
+      "kind": "filtertron",
+      "body_dimensions_mm": [
+        71.424,
+        34.925,
+        19.05
+      ],
+      "construction": "humbucker",
+      "pole_style": "slotted_screw",
+      "source_url": "https://www.kandashokai.co.jp/flos/tv_jones/pickups/tv_classic.html",
+      "resistance": 4800,
+      "coil_count": 2,
+      "leads": "four_unknown",
+      "pitch": 10.3124,
+      "mounts": [
+        [
+          -31.3,
+          0,
+          1
+        ],
+        [
+          31.3,
+          0,
+          1
+        ]
+      ],
+      "drawing": "https://www.kandashokai.co.jp/flos/tv_jones/technical_specs/pickup_dimension_filtertron.jpg",
+      "spacing_source": "https://www.kandashokai.co.jp/flos/tv_jones/technical_specs/pole_spacing_ft.jpg",
+      "facts": {
+        "coil_count": 2,
+        "dc_resistance_ohms": 4800,
+        "conductor_count": 4
+      },
+      "dimension_facts": {
+        "cover_length_mm": 71.424,
+        "cover_width_mm": 34.925,
+        "cover_height_mm": 19.05,
+        "pole_pitch_mm": 10.3124
+      },
+      "limitations": [
+        "NE mounting chosen explicitly; wood-screw center spacing, pole row separation and detailed opening outlines provisional",
+        "Official regional pages disagree on inductance; value left unknown",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "coil_a_start": [
+          -8.0,
+          31.4625,
+          2
+        ],
+        "coil_a_finish": [
+          -4.0,
+          31.4625,
+          2
+        ],
+        "coil_b_start": [
+          0.0,
+          31.4625,
+          2
+        ],
+        "coil_b_finish": [
+          4.0,
+          31.4625,
+          2
+        ],
+        "shield": [
+          8.0,
+          31.4625,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.tv_classic_bridge",
+      "batch": "phase83",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_FINE_GEOMETRY",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY cover center, underside z=0; split pair uses assembly center",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z, Component.transform",
+        "mounting_plane": "underside z=0; specific cover/bushing mounting surfaces in part bounds"
+      },
+      "license": "Original DIYILC CAD; third-party drawings and photos linked only",
+      "part_bounds_mm": {
+        "NE plated FilterTron cover with two openings": [
+          -35.712,
+          35.712,
+          -17.4625,
+          17.4625,
+          1.0,
+          19.05
+        ],
+        "NE wood screw mounting baseplate": [
+          -35.212,
+          35.212,
+          -16.9625,
+          16.9625,
+          0.0,
+          0.8
+        ],
+        "exposed bobbin top 0": [
+          -30.0,
+          30.0,
+          -12.4,
+          -4.4,
+          17.55,
+          18.45
+        ],
+        "row 0 fillister pole 0": [
+          -27.831,
+          -23.730999999999998,
+          -10.45,
+          -6.3500000000000005,
+          18.55,
+          19.35
+        ],
+        "row 0 fillister pole 1": [
+          -17.5186,
+          -13.418600000000001,
+          -10.45,
+          -6.3500000000000005,
+          18.55,
+          19.35
+        ],
+        "row 0 fillister pole 2": [
+          -7.2062,
+          -3.1062000000000003,
+          -10.45,
+          -6.3500000000000005,
+          18.55,
+          19.35
+        ],
+        "row 0 fillister pole 3": [
+          3.1062000000000003,
+          7.2062,
+          -10.45,
+          -6.3500000000000005,
+          18.55,
+          19.35
+        ],
+        "row 0 fillister pole 4": [
+          13.418600000000001,
+          17.5186,
+          -10.45,
+          -6.3500000000000005,
+          18.55,
+          19.35
+        ],
+        "row 0 fillister pole 5": [
+          23.730999999999998,
+          27.831,
+          -10.45,
+          -6.3500000000000005,
+          18.55,
+          19.35
+        ],
+        "exposed bobbin top 1": [
+          -30.0,
+          30.0,
+          4.4,
+          12.4,
+          17.55,
+          18.45
+        ],
+        "row 1 fillister pole 0": [
+          -27.831,
+          -23.730999999999998,
+          6.3500000000000005,
+          10.45,
+          18.55,
+          19.35
+        ],
+        "row 1 fillister pole 1": [
+          -17.5186,
+          -13.418600000000001,
+          6.3500000000000005,
+          10.45,
+          18.55,
+          19.35
+        ],
+        "row 1 fillister pole 2": [
+          -7.2062,
+          -3.1062,
+          6.3500000000000005,
+          10.45,
+          18.55,
+          19.35
+        ],
+        "row 1 fillister pole 3": [
+          3.1062000000000003,
+          7.2062,
+          6.3500000000000005,
+          10.45,
+          18.55,
+          19.35
+        ],
+        "row 1 fillister pole 4": [
+          13.418600000000001,
+          17.5186,
+          6.3500000000000005,
+          10.45,
+          18.55,
+          19.35
+        ],
+        "row 1 fillister pole 5": [
+          23.730999999999998,
+          27.831,
+          6.3500000000000005,
+          10.45,
+          18.55,
+          19.35
+        ],
+        "baseplate retaining screw -22": [
+          -23.4,
+          -20.6,
+          -1.399564854801143,
+          1.3995648548011426,
+          -0.6,
+          0.20000000000000007
+        ],
+        "baseplate retaining screw 22": [
+          20.6,
+          23.4,
+          -1.399564854801143,
+          1.3995648548011426,
+          -0.6,
+          0.20000000000000007
+        ],
+        "flexible cable exit grommet": [
+          17.998720000000002,
+          21.998720000000002,
+          11.272121635998367,
+          15.270878364001632,
+          2.3,
+          3.9
+        ],
+        "shared insulated cable jacket": [
+          -0.3330370461954326,
+          21.108732900170484,
+          12.50314372752276,
+          24.77077608931044,
+          0.9499999999999997,
+          3.65
+        ],
+        "fanned insulated lead coil_a_start": [
+          -8.419869456440344,
+          0.14811303265831968,
+          23.069241745421,
+          29.4625,
+          1.58,
+          2.7196108718804224
+        ],
+        "stripped conductor coil_a_start": [
+          -8.249922295500204,
+          -7.750077704499796,
+          29.4625,
+          31.4625,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_a_start": [
+          -8.359780697726874,
+          -7.640111894479706,
+          31.102719302273123,
+          31.822280697726875,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead coil_a_finish": [
+          -4.419869456440343,
+          0.25275143978767983,
+          23.126165357632996,
+          29.4625,
+          1.58,
+          2.719115725881833
+        ],
+        "stripped conductor coil_a_finish": [
+          -4.2499222955002045,
+          -3.750077704499796,
+          29.4625,
+          31.4625,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_a_finish": [
+          -4.359780697726874,
+          -3.640111894479706,
+          31.102719302273123,
+          31.822280697726875,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead coil_b_start": [
+          -0.4198694564403429,
+          0.4198694564403429,
+          23.42070843801118,
+          29.4625,
+          1.58,
+          2.717915619888195
+        ],
+        "stripped conductor coil_b_start": [
+          -0.24992229550020412,
+          0.24992229550020406,
+          29.4625,
+          31.4625,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_b_start": [
+          -0.3597806977268745,
+          0.35988810552029393,
+          31.102719302273123,
+          31.822280697726875,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead coil_b_finish": [
+          -0.25275143978767994,
+          4.419869456440343,
+          23.126165357632996,
+          29.4625,
+          1.58,
+          2.719115725881833
+        ],
+        "stripped conductor coil_b_finish": [
+          3.750077704499796,
+          4.249922295500204,
+          29.4625,
+          31.4625,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_b_finish": [
+          3.6402193022731257,
+          4.359888105520294,
+          31.102719302273123,
+          31.822280697726875,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead shield": [
+          -0.14811303265831968,
+          8.419869456440344,
+          23.069241745421,
+          29.4625,
+          1.58,
+          2.7196108718804224
+        ],
+        "stripped conductor shield": [
+          7.7500777044997955,
+          8.249922295500204,
+          29.4625,
+          31.4625,
+          1.75,
+          2.25
+        ],
+        "terminal:shield": [
+          7.640219302273126,
+          8.359888105520294,
+          31.102719302273123,
+          31.822280697726875,
+          1.6400000000000001,
+          2.36
+        ]
+      }
+    },
+    {
+      "id": "pickup.fender_pv65_jazzmaster_n",
+      "file": "phase83.pickup.fender_pv65_jazzmaster_n.glb",
+      "triangles": 34988,
+      "parts": 16,
+      "bytes": 934428,
+      "sha256": "31185484f63166dcb0362f0c6967e0f6ebf05d2581615d7ccb9725feb9e6a38a",
+      "geometry_hash": "df3aa7347f9bc9d45a136c8aed6e7775baaf76edc4d95609b7da25c4271b5f6a",
+      "cad_bounds_mm": [
+        -46.0,
+        46.0,
+        -19.5,
+        33.859780697726876,
+        0.5,
+        12.0
+      ],
+      "source_bounds_mm": [
+        -45.99879618166805,
+        45.99518182482069,
+        -19.5,
+        33.859780697726876,
+        0.5,
+        12.0
+      ],
+      "source_file": "assets/source/phase83.pickup.fender_pv65_jazzmaster_n.FCStd",
+      "materials": [
+        "cloth_cream",
+        "cream_plastic",
+        "grey_fiber",
+        "lead_black",
+        "pole_nickel",
+        "pvc",
+        "rubber",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase83.pickup.fender_pv65_jazzmaster_n.png",
+      "name": "Fender Pure Vintage 65 Jazzmaster neck / vintage white",
+      "manufacturer": "Fender",
+      "part_number": "0992239000 neck",
+      "kind": "jazzmaster",
+      "body_dimensions_mm": [
+        92,
+        39,
+        12
+      ],
+      "construction": "single_coil",
+      "pole_style": "flush",
+      "source_url": "https://www.fender.com/products/pure-vintage-65-jazzmaster-pickup-set",
+      "coil_count": 1,
+      "leads": "cloth",
+      "pitch": 10.4,
+      "mounts": [
+        [
+          -42,
+          -13,
+          1
+        ],
+        [
+          -42,
+          13,
+          1
+        ],
+        [
+          42,
+          -13,
+          1
+        ],
+        [
+          42,
+          13,
+          1
+        ]
+      ],
+      "facts": {},
+      "dimension_facts": {},
+      "limitations": [
+        "Exact product page unavailable during review; product identity retained but dimensions, winding specification and colors not promoted from retailer descriptions",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "hot": [
+          -2.0,
+          33.5,
+          2
+        ],
+        "return": [
+          2.0,
+          33.5,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.fender_pv65_jazzmaster_n",
+      "batch": "phase83",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_FINE_GEOMETRY",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY cover center, underside z=0; split pair uses assembly center",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z, Component.transform",
+        "mounting_plane": "underside z=0; specific cover/bushing mounting surfaces in part bounds"
+      },
+      "license": "Original DIYILC CAD; third-party drawings and photos linked only",
+      "part_bounds_mm": {
+        "wide shallow Jazzmaster cover": [
+          -46.0,
+          46.0,
+          -19.5,
+          19.5,
+          2.0,
+          12.0
+        ],
+        "fiber lower flatwork": [
+          -45.5,
+          45.5,
+          -19.0,
+          19.0,
+          0.5,
+          1.7
+        ],
+        "flush magnetic rod 0": [
+          -28.5,
+          -23.5,
+          -2.499222955002041,
+          2.4992229550020406,
+          11.4,
+          11.9
+        ],
+        "flush magnetic rod 1": [
+          -18.1,
+          -13.100000000000001,
+          -2.499222955002041,
+          2.4992229550020406,
+          11.4,
+          11.9
+        ],
+        "flush magnetic rod 2": [
+          -7.7,
+          -2.7,
+          -2.499222955002041,
+          2.4992229550020406,
+          11.4,
+          11.9
+        ],
+        "flush magnetic rod 3": [
+          2.7,
+          7.7,
+          -2.499222955002041,
+          2.4992229550020406,
+          11.4,
+          11.9
+        ],
+        "flush magnetic rod 4": [
+          13.100000000000001,
+          18.1,
+          -2.499222955002041,
+          2.4992229550020406,
+          11.4,
+          11.9
+        ],
+        "flush magnetic rod 5": [
+          23.5,
+          28.5,
+          -2.499222955002041,
+          2.4992229550020406,
+          11.4,
+          11.9
+        ],
+        "flexible cable exit grommet": [
+          23.76,
+          27.76,
+          12.820621635998368,
+          16.819378364001633,
+          2.3,
+          3.9
+        ],
+        "shared insulated cable jacket": [
+          -0.26173606197258287,
+          26.800665319599418,
+          13.96004901733701,
+          26.82438447358125,
+          0.9499999999999997,
+          3.65
+        ],
+        "fanned insulated lead hot": [
+          -2.4198694564403427,
+          0.3499896318149865,
+          25.2652984613739,
+          31.5,
+          1.58,
+          2.7184235653630835
+        ],
+        "stripped conductor hot": [
+          -2.249922295500204,
+          -1.750077704499796,
+          31.5,
+          33.5,
+          1.75,
+          2.25
+        ],
+        "terminal:hot": [
+          -2.3597806977268743,
+          -1.640111894479706,
+          33.140219302273124,
+          33.859780697726876,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead return": [
+          -0.3499896318149865,
+          2.4198694564403427,
+          25.2652984613739,
+          31.5,
+          1.58,
+          2.7184235653630835
+        ],
+        "stripped conductor return": [
+          1.750077704499796,
+          2.249922295500204,
+          31.5,
+          33.5,
+          1.75,
+          2.25
+        ],
+        "terminal:return": [
+          1.6402193022731255,
+          2.359888105520294,
+          33.140219302273124,
+          33.859780697726876,
+          1.6400000000000001,
+          2.36
+        ]
+      }
+    },
+    {
+      "id": "pickup.fender_pv65_jaguar_n",
+      "file": "phase83.pickup.fender_pv65_jaguar_n.glb",
+      "triangles": 35190,
+      "parts": 20,
+      "bytes": 943928,
+      "sha256": "3556849f3a896dc0b7b342b995344ecd54c69192c1246950fc24b57c19c11060",
+      "geometry_hash": "3f88fed0a542e0558de5ebcd4dafa9969ef10bf628946c863c9624ceb445c90a",
+      "cad_bounds_mm": [
+        -42.5,
+        42.5,
+        -10.25,
+        23.609780697726876,
+        0.0,
+        16.0
+      ],
+      "source_bounds_mm": [
+        -42.497590912410345,
+        42.497590912410345,
+        -10.25,
+        23.609780697726876,
+        0.0,
+        16.0
+      ],
+      "source_file": "assets/source/phase83.pickup.fender_pv65_jaguar_n.FCStd",
+      "materials": [
+        "cloth_cream",
+        "cream_plastic",
+        "grey_fiber",
+        "lead_black",
+        "nickel",
+        "pole_nickel",
+        "pvc",
+        "rubber",
+        "tinned_copper"
+      ],
+      "cad_notes": [
+        "Some fillet edges omitted by CAD kernel"
+      ],
+      "thumbnail": "phase83.pickup.fender_pv65_jaguar_n.png",
+      "name": "Fender Pure Vintage 65 Jaguar neck / vintage white with claw",
+      "manufacturer": "Fender",
+      "part_number": "0992238000 neck",
+      "kind": "jaguar",
+      "body_dimensions_mm": [
+        70,
+        18.5,
+        16
+      ],
+      "construction": "single_coil",
+      "pole_style": "flush",
+      "source_url": "https://www.fender.com/products/pure-vintage-65-jaguar-pickup-set",
+      "resistance": 6800,
+      "coil_count": 1,
+      "leads": "claw",
+      "pitch": 10,
+      "mounts": [
+        [
+          -38,
+          0,
+          2
+        ],
+        [
+          38,
+          0,
+          2
+        ]
+      ],
+      "facts": {
+        "coil_count": 1,
+        "dc_resistance_ohms": 6800,
+        "inductance_h": 3.8,
+        "magnet_type": "Alnico 5",
+        "pole_style": "flush",
+        "cable_construction": "cloth covered"
+      },
+      "dimension_facts": {},
+      "terminals": {
+        "hot": [
+          -4.0,
+          23.25,
+          2
+        ],
+        "return": [
+          0.0,
+          23.25,
+          2
+        ],
+        "claw_ground": [
+          0,
+          -9.65,
+          0.4
+        ]
+      },
+      "definition_id": "production83.pickup.fender_pv65_jaguar_n",
+      "limitations": [
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "batch": "phase83",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_FINE_GEOMETRY",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY cover center, underside z=0; split pair uses assembly center",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z, Component.transform",
+        "mounting_plane": "underside z=0; specific cover/bushing mounting surfaces in part bounds"
+      },
+      "license": "Original DIYILC CAD; third-party drawings and photos linked only",
+      "part_bounds_mm": {
+        "narrow Jaguar cover": [
+          -35.0,
+          35.0,
+          -9.25,
+          9.25,
+          2.0,
+          16.0
+        ],
+        "fiber lower flatwork": [
+          -34.5,
+          34.5,
+          -8.75,
+          8.75,
+          0.5,
+          1.7
+        ],
+        "flush magnetic rod 0": [
+          -27.5,
+          -22.5,
+          -2.499222955002041,
+          2.4992229550020406,
+          15.4,
+          15.9
+        ],
+        "flush magnetic rod 1": [
+          -17.5,
+          -12.5,
+          -2.499222955002041,
+          2.4992229550020406,
+          15.4,
+          15.9
+        ],
+        "flush magnetic rod 2": [
+          -7.5,
+          -2.5,
+          -2.499222955002041,
+          2.4992229550020406,
+          15.4,
+          15.9
+        ],
+        "flush magnetic rod 3": [
+          2.5,
+          7.5,
+          -2.499222955002041,
+          2.4992229550020406,
+          15.4,
+          15.9
+        ],
+        "flush magnetic rod 4": [
+          12.5,
+          17.5,
+          -2.499222955002041,
+          2.4992229550020406,
+          15.4,
+          15.9
+        ],
+        "flush magnetic rod 5": [
+          22.5,
+          27.5,
+          -2.499222955002041,
+          2.4992229550020406,
+          15.4,
+          15.9
+        ],
+        "formed seven tooth grounded claw": [
+          -36.0,
+          36.0,
+          -10.25,
+          10.25,
+          0.0,
+          4.4
+        ],
+        "mounting ear with through hole 0": [
+          -42.5,
+          -33.5,
+          -3.5000000000000004,
+          3.5000000000000004,
+          0.2,
+          1.3
+        ],
+        "mounting ear with through hole 1": [
+          33.5,
+          42.5,
+          -3.5000000000000004,
+          3.5000000000000004,
+          0.2,
+          1.3
+        ],
+        "flexible cable exit grommet": [
+          17.6,
+          21.6,
+          5.030621635998367,
+          9.029378364001634,
+          2.3,
+          3.9
+        ],
+        "shared insulated cable jacket": [
+          -0.3393877919332412,
+          20.556858899837493,
+          6.077675976465056,
+          16.55664299894297,
+          0.9499999999999997,
+          3.65
+        ],
+        "fanned insulated lead hot": [
+          -4.419869456440343,
+          0.25275143978767983,
+          14.913665357632995,
+          21.25,
+          1.58,
+          2.719115725881833
+        ],
+        "stripped conductor hot": [
+          -4.2499222955002045,
+          -3.750077704499796,
+          21.25,
+          23.25,
+          1.75,
+          2.25
+        ],
+        "terminal:hot": [
+          -4.359780697726874,
+          -3.640111894479706,
+          22.890219302273124,
+          23.609780697726876,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead return": [
+          -0.4198694564403429,
+          0.4198694564403429,
+          15.20820843801118,
+          21.25,
+          1.58,
+          2.717915619888195
+        ],
+        "stripped conductor return": [
+          -0.24992229550020412,
+          0.24992229550020406,
+          21.25,
+          23.25,
+          1.75,
+          2.25
+        ],
+        "terminal:return": [
+          -0.3597806977268745,
+          0.35988810552029393,
+          22.890219302273124,
+          23.609780697726876,
+          1.6400000000000001,
+          2.36
+        ],
+        "terminal:claw_ground": [
+          -0.39975633080763834,
+          0.3998756728003266,
+          -10.04975633080764,
+          -9.250243669192361,
+          0.0,
+          0.8
+        ]
+      }
+    },
+    {
+      "id": "pickup.fender_pv64_tele_bridge",
+      "file": "phase83.pickup.fender_pv64_tele_bridge.glb",
+      "triangles": 34984,
+      "parts": 19,
+      "bytes": 911816,
+      "sha256": "4dd7e0c74b4f62a7ee1514710d03656958ea77cf077ec8ed72cc8ba3939d3f9b",
+      "geometry_hash": "02d28418c25e0d9f85a5c968747dccac3e0a8fda4beb7ca84260f68de1387332",
+      "cad_bounds_mm": [
+        -35.0,
+        35.0,
+        -12.0,
+        26.359780697726876,
+        0.0,
+        19.5
+      ],
+      "source_bounds_mm": [
+        -35.0,
+        35.0,
+        -12.0,
+        26.359780697726876,
+        0.0,
+        19.5
+      ],
+      "source_file": "assets/source/phase83.pickup.fender_pv64_tele_bridge.FCStd",
+      "materials": [
+        "cloth_cream",
+        "coil_wrap",
+        "copper",
+        "grey_fiber",
+        "lead_black",
+        "pole_nickel",
+        "pvc",
+        "rubber",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase83.pickup.fender_pv64_tele_bridge.png",
+      "name": "Fender Pure Vintage 64 Telecaster bridge / copper baseplate",
+      "manufacturer": "Fender",
+      "part_number": "0992234000 bridge",
+      "kind": "tele_bridge",
+      "body_dimensions_mm": [
+        70,
+        24,
+        18
+      ],
+      "construction": "single_coil",
+      "pole_style": "staggered",
+      "source_url": "https://www.fender.com/products/pure-vintage-64-telecaster-pickup-set",
+      "resistance": 6000,
+      "coil_count": 1,
+      "leads": "baseplate",
+      "pitch": 10.5,
+      "mounts": [
+        [
+          -29,
+          -10,
+          1
+        ],
+        [
+          29,
+          -10,
+          1
+        ],
+        [
+          0,
+          15,
+          1
+        ]
+      ],
+      "facts": {
+        "coil_count": 1,
+        "dc_resistance_ohms": 6000,
+        "magnet_type": "Alnico 5",
+        "cover_finish": "none",
+        "baseplate_construction": "copper shielding plate"
+      },
+      "dimension_facts": {},
+      "limitations": [
+        "Cover/baseplate ground is separately addressable; no assumed coil-return bond. Factory bond and lead colors require selected-variant wiring verification",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "hot": [
+          -4.0,
+          26.0,
+          2
+        ],
+        "return": [
+          0.0,
+          26.0,
+          2
+        ],
+        "baseplate_ground": [
+          0,
+          -11.0,
+          0.4
+        ]
+      },
+      "definition_id": "production83.pickup.fender_pv64_tele_bridge",
+      "batch": "phase83",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_FINE_GEOMETRY",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY cover center, underside z=0; split pair uses assembly center",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z, Component.transform",
+        "mounting_plane": "underside z=0; specific cover/bushing mounting surfaces in part bounds"
+      },
+      "license": "Original DIYILC CAD; third-party drawings and photos linked only",
+      "part_bounds_mm": {
+        "copper shielding baseplate": [
+          -35.0,
+          35.0,
+          -12.0,
+          18.0,
+          0.0,
+          0.8
+        ],
+        "exposed black top flatwork": [
+          -34.0,
+          34.0,
+          -8.5,
+          8.5,
+          17.0,
+          18.0
+        ],
+        "bottom fiber flatwork": [
+          -33.5,
+          33.5,
+          -9.5,
+          9.5,
+          1.0,
+          2.0
+        ],
+        "wrapped visible coil": [
+          -31.5,
+          31.5,
+          -7.000000000000001,
+          7.000000000000001,
+          2.0,
+          17.0
+        ],
+        "staggered bridge magnetic rod 0": [
+          -28.65,
+          -23.85,
+          -2.3992540368019593,
+          2.399254036801959,
+          17.5,
+          18.5
+        ],
+        "staggered bridge magnetic rod 1": [
+          -18.15,
+          -13.35,
+          -2.3992540368019593,
+          2.399254036801959,
+          17.8,
+          18.8
+        ],
+        "staggered bridge magnetic rod 2": [
+          -7.65,
+          -2.85,
+          -2.3992540368019593,
+          2.399254036801959,
+          18.4,
+          19.4
+        ],
+        "staggered bridge magnetic rod 3": [
+          2.85,
+          7.65,
+          -2.3992540368019593,
+          2.399254036801959,
+          18.5,
+          19.5
+        ],
+        "staggered bridge magnetic rod 4": [
+          13.35,
+          18.15,
+          -2.3992540368019593,
+          2.399254036801959,
+          17.85,
+          18.85
+        ],
+        "staggered bridge magnetic rod 5": [
+          23.85,
+          28.65,
+          -2.3992540368019593,
+          2.399254036801959,
+          17.6,
+          18.6
+        ],
+        "flexible cable exit grommet": [
+          17.6,
+          21.6,
+          7.1206216359983685,
+          11.119378364001633,
+          2.3,
+          3.9
+        ],
+        "shared insulated cable jacket": [
+          -0.3393877919332412,
+          20.623218240814406,
+          8.239361350118749,
+          19.30664299894297,
+          0.9499999999999997,
+          3.65
+        ],
+        "fanned insulated lead hot": [
+          -4.419869456440343,
+          0.25275143978767983,
+          17.663665357632997,
+          24.0,
+          1.58,
+          2.719115725881833
+        ],
+        "stripped conductor hot": [
+          -4.2499222955002045,
+          -3.750077704499796,
+          24.0,
+          26.0,
+          1.75,
+          2.25
+        ],
+        "terminal:hot": [
+          -4.359780697726874,
+          -3.640111894479706,
+          25.640219302273124,
+          26.359780697726876,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead return": [
+          -0.4198694564403429,
+          0.4198694564403429,
+          17.95820843801118,
+          24.0,
+          1.58,
+          2.717915619888195
+        ],
+        "stripped conductor return": [
+          -0.24992229550020412,
+          0.24992229550020406,
+          24.0,
+          26.0,
+          1.75,
+          2.25
+        ],
+        "terminal:return": [
+          -0.3597806977268745,
+          0.35988810552029393,
+          25.640219302273124,
+          26.359780697726876,
+          1.6400000000000001,
+          2.36
+        ],
+        "terminal:baseplate_ground": [
+          -0.39975633080763834,
+          0.3998756728003266,
+          -11.399756330807639,
+          -10.600243669192361,
+          0.0,
+          0.8
+        ]
+      }
+    },
+    {
+      "id": "pickup.fender_pv64_tele_neck",
+      "file": "phase83.pickup.fender_pv64_tele_neck.glb",
+      "triangles": 34996,
+      "parts": 13,
+      "bytes": 921092,
+      "sha256": "ed792f32a7444f8dcd0a8c08d112dcb0095f12d28a8dd432d68fff7274444eb7",
+      "geometry_hash": "8de6b1448bf4e63861e643ca98749d48fe83d7268b295ea7a5add536939c51e0",
+      "cad_bounds_mm": [
+        -39.5,
+        39.5,
+        -8.29975633080764,
+        22.259780697726875,
+        0.0,
+        17.0
+      ],
+      "source_bounds_mm": [
+        -39.497590912410345,
+        39.497590912410345,
+        -8.29975633080764,
+        22.259780697726875,
+        0.0,
+        17.0
+      ],
+      "source_file": "assets/source/phase83.pickup.fender_pv64_tele_neck.FCStd",
+      "materials": [
+        "chrome_cover",
+        "cloth_cream",
+        "grey_fiber",
+        "lead_black",
+        "nickel",
+        "pvc",
+        "rubber",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase83.pickup.fender_pv64_tele_neck.png",
+      "name": "Fender Pure Vintage 64 Telecaster neck / chrome cover",
+      "manufacturer": "Fender",
+      "part_number": "0992234000 neck",
+      "kind": "tele_neck",
+      "body_dimensions_mm": [
+        63,
+        15.8,
+        17
+      ],
+      "construction": "single_coil",
+      "pole_style": "covered",
+      "source_url": "https://www.fender.com/products/pure-vintage-64-telecaster-pickup-set",
+      "resistance": 7400,
+      "coil_count": 1,
+      "leads": "cover",
+      "pitch": 10.5,
+      "mounts": [
+        [
+          -35,
+          0,
+          1
+        ],
+        [
+          35,
+          0,
+          1
+        ]
+      ],
+      "facts": {
+        "coil_count": 1,
+        "dc_resistance_ohms": 7400,
+        "magnet_type": "Alnico 5",
+        "cover_finish": "chrome"
+      },
+      "dimension_facts": {},
+      "limitations": [
+        "Cover/baseplate ground is separately addressable; no assumed coil-return bond. Factory bond and lead colors require selected-variant wiring verification",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "hot": [
+          -4.0,
+          21.9,
+          2
+        ],
+        "return": [
+          0.0,
+          21.9,
+          2
+        ],
+        "cover_ground": [
+          0,
+          -7.9,
+          8.5
+        ]
+      },
+      "definition_id": "production83.pickup.fender_pv64_tele_neck",
+      "batch": "phase83",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_FINE_GEOMETRY",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY cover center, underside z=0; split pair uses assembly center",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z, Component.transform",
+        "mounting_plane": "underside z=0; specific cover/bushing mounting surfaces in part bounds"
+      },
+      "license": "Original DIYILC CAD; third-party drawings and photos linked only",
+      "part_bounds_mm": {
+        "closed chrome drawn neck cover": [
+          -31.5,
+          31.5,
+          -7.900000000000001,
+          7.9,
+          1.0,
+          17.0
+        ],
+        "neck fiber base": [
+          -31.0,
+          31.0,
+          -7.400000000000001,
+          7.400000000000001,
+          0.0,
+          1.0
+        ],
+        "mounting ear with through hole 0": [
+          -39.5,
+          -30.5,
+          -3.5000000000000004,
+          3.5000000000000004,
+          0.2,
+          1.3
+        ],
+        "mounting ear with through hole 1": [
+          30.5,
+          39.5,
+          -3.5000000000000004,
+          3.5000000000000004,
+          0.2,
+          1.3
+        ],
+        "flexible cable exit grommet": [
+          15.64,
+          19.64,
+          4.004621635998367,
+          8.003378364001634,
+          2.3,
+          3.9
+        ],
+        "shared insulated cable jacket": [
+          -0.37433301921523,
+          18.60890938689786,
+          5.063939044539551,
+          15.197063911580772,
+          0.9499999999999997,
+          3.65
+        ],
+        "fanned insulated lead hot": [
+          -4.419869456440343,
+          0.2527514397876797,
+          13.563665357632996,
+          19.9,
+          1.58,
+          2.719115725881833
+        ],
+        "stripped conductor hot": [
+          -4.2499222955002045,
+          -3.750077704499796,
+          19.9,
+          21.9,
+          1.75,
+          2.25
+        ],
+        "terminal:hot": [
+          -4.359780697726874,
+          -3.640111894479706,
+          21.540219302273123,
+          22.259780697726875,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead return": [
+          -0.4198694564403429,
+          0.4198694564403429,
+          13.85820843801118,
+          19.9,
+          1.58,
+          2.717915619888195
+        ],
+        "stripped conductor return": [
+          -0.24992229550020412,
+          0.24992229550020406,
+          19.9,
+          21.9,
+          1.75,
+          2.25
+        ],
+        "terminal:return": [
+          -0.3597806977268745,
+          0.35988810552029393,
+          21.540219302273123,
+          22.259780697726875,
+          1.6400000000000001,
+          2.36
+        ],
+        "terminal:cover_ground": [
+          -0.39975633080763834,
+          0.3998756728003266,
+          -8.29975633080764,
+          -7.500243669192362,
+          8.1,
+          8.9
+        ]
+      }
+    },
+    {
+      "id": "pickup.dm_dp122",
+      "file": "phase83.pickup.dm_dp122.glb",
+      "triangles": 35564,
+      "parts": 31,
+      "bytes": 1011256,
+      "sha256": "0c57c40e3e553215c491de609898cb05975193ebdcbd0d880d8ac660477be931",
+      "geometry_hash": "5eb15d781b2ab1577a6528f470ea0ea143760fa7ef3ad9a791ed7b05ca8fcbc9",
+      "cad_bounds_mm": [
+        -58.607,
+        58.607,
+        -28.97,
+        43.859780697726876,
+        0.3,
+        17.168000000000003
+      ],
+      "source_bounds_mm": [
+        -58.60218182482069,
+        58.60218182482069,
+        -28.969698864051292,
+        43.85956152904677,
+        0.3,
+        17.168000000000003
+      ],
+      "source_file": "assets/source/phase83.pickup.dm_dp122.FCStd",
+      "materials": [
+        "dark_pole",
+        "epoxy_black",
+        "lead_black",
+        "lead_green",
+        "lead_red",
+        "lead_white",
+        "pickup_black",
+        "pvc",
+        "rubber",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase83.pickup.dm_dp122.png",
+      "name": "DiMarzio Model P DP122 / black split pair",
+      "manufacturer": "DiMarzio",
+      "part_number": "DP122BK",
+      "kind": "precision",
+      "body_dimensions_mm": [
+        106,
+        59,
+        17.018
+      ],
+      "construction": "precision_split_coil",
+      "pole_style": "hex_screw",
+      "source_url": "https://www.dimarzio.com/pickups/p-bass-hum-canceling/dimarzio-model-p",
+      "resistance": 11540,
+      "coil_count": 2,
+      "leads": "dm_four",
+      "pitch": 9.652,
+      "mounts": [
+        [
+          -55.607,
+          -15,
+          2
+        ],
+        [
+          5.607,
+          -15,
+          2
+        ],
+        [
+          -5.607,
+          15,
+          2
+        ],
+        [
+          55.607,
+          15,
+          2
+        ]
+      ],
+      "drawing": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/diagrams/pbcovdim_3.pdf",
+      "facts": {
+        "coil_count": 2,
+        "dc_resistance_ohms": 11540,
+        "magnet_type": "Ceramic",
+        "conductor_count": 4
+      },
+      "dimension_facts": {
+        "half_cover_length_mm": 56.642,
+        "half_cover_width_mm": 27.94,
+        "half_height_mm": 17.018,
+        "half_mount_pitch_mm": 61.214,
+        "pole_pitch_mm": 9.652
+      },
+      "limitations": [
+        "Two-half relative installation offset is an explicit provisional layout choice; each half dimensions documented independently",
+        "Selected four-conductor diagram does not establish an additional bare shield; none is invented",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "wiring_source": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/2023-08/Model%20P%20Wiring%208_23.pdf",
+      "terminals": {
+        "coil_a_start": [
+          -8.0,
+          43.5,
+          2
+        ],
+        "coil_a_finish": [
+          -4.0,
+          43.5,
+          2
+        ],
+        "coil_b_start": [
+          0.0,
+          43.5,
+          2
+        ],
+        "coil_b_finish": [
+          4.0,
+          43.5,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.dm_dp122",
+      "batch": "phase83",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_FINE_GEOMETRY",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY cover center, underside z=0; split pair uses assembly center",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z, Component.transform",
+        "mounting_plane": "underside z=0; specific cover/bushing mounting surfaces in part bounds"
+      },
+      "license": "Original DIYILC CAD; third-party drawings and photos linked only",
+      "part_bounds_mm": {
+        "separate split half cover 0": [
+          -53.321,
+          3.321000000000005,
+          -28.97,
+          -1.0299999999999976,
+          3.175,
+          17.018
+        ],
+        "split half lower encapsulation 0": [
+          -52.821,
+          2.821000000000005,
+          -28.47,
+          -1.5299999999999974,
+          0.3,
+          3.0
+        ],
+        "half 0 mounting ear -1": [
+          -58.607,
+          -48.607,
+          -20.842,
+          -9.157999999999998,
+          3.175,
+          14.097000000000001
+        ],
+        "half 0 mounting ear 1": [
+          -1.3930000000000016,
+          8.607,
+          -20.842,
+          -9.157999999999998,
+          3.175,
+          14.097000000000001
+        ],
+        "half 0 adjustable hex pole 0": [
+          -41.577999999999996,
+          -37.37799999999999,
+          -17.099347282201716,
+          -12.900652717798286,
+          16.368000000000002,
+          17.168000000000003
+        ],
+        "half 0 adjustable hex pole 1": [
+          -31.926000000000002,
+          -27.726,
+          -17.099347282201716,
+          -12.900652717798286,
+          16.368000000000002,
+          17.168000000000003
+        ],
+        "half 0 adjustable hex pole 2": [
+          -22.274,
+          -18.073999999999998,
+          -17.099347282201716,
+          -12.900652717798286,
+          16.368000000000002,
+          17.168000000000003
+        ],
+        "half 0 adjustable hex pole 3": [
+          -12.622000000000002,
+          -8.422000000000002,
+          -17.099347282201716,
+          -12.900652717798286,
+          16.368000000000002,
+          17.168000000000003
+        ],
+        "separate split half cover 1": [
+          -3.3210000000000015,
+          53.321,
+          1.0299999999999994,
+          28.97,
+          3.175,
+          17.018
+        ],
+        "split half lower encapsulation 1": [
+          -2.8210000000000015,
+          52.821,
+          1.5299999999999991,
+          28.47,
+          0.3,
+          3.0
+        ],
+        "half 1 mounting ear -1": [
+          -8.607,
+          1.3930000000000016,
+          9.158000000000001,
+          20.842,
+          3.175,
+          14.097000000000001
+        ],
+        "half 1 mounting ear 1": [
+          48.607,
+          58.607,
+          9.158000000000001,
+          20.842,
+          3.175,
+          14.097000000000001
+        ],
+        "half 1 adjustable hex pole 0": [
+          8.422000000000002,
+          12.622000000000002,
+          12.900652717798286,
+          17.099347282201713,
+          16.368000000000002,
+          17.168000000000003
+        ],
+        "half 1 adjustable hex pole 1": [
+          18.073999999999998,
+          22.274,
+          12.900652717798286,
+          17.099347282201713,
+          16.368000000000002,
+          17.168000000000003
+        ],
+        "half 1 adjustable hex pole 2": [
+          27.726,
+          31.926000000000002,
+          12.900652717798286,
+          17.099347282201713,
+          16.368000000000002,
+          17.168000000000003
+        ],
+        "half 1 adjustable hex pole 3": [
+          37.37799999999999,
+          41.577999999999996,
+          12.900652717798286,
+          17.099347282201713,
+          16.368000000000002,
+          17.168000000000003
+        ],
+        "flexible cable exit grommet": [
+          27.680000000000003,
+          31.680000000000003,
+          20.42062163599837,
+          24.419378364001634,
+          2.3,
+          3.9
+        ],
+        "separate half cable jacket 0": [
+          -4.882522608121828,
+          -2.100279736199265,
+          -15.0,
+          35.676504521624366,
+          1.4,
+          3.1999999999999997
+        ],
+        "fanned insulated lead coil_a_start": [
+          -8.419869456440344,
+          -3.74724856021232,
+          35.16366535763299,
+          41.5,
+          1.58,
+          2.719115725881833
+        ],
+        "stripped conductor coil_a_start": [
+          -8.249922295500204,
+          -7.750077704499796,
+          41.5,
+          43.5,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_a_start": [
+          -8.359780697726874,
+          -7.640111894479706,
+          43.140219302273124,
+          43.859780697726876,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead coil_a_finish": [
+          -4.419869456440343,
+          -3.5801305435596573,
+          35.458208438011184,
+          41.5,
+          1.58,
+          2.717915619888195
+        ],
+        "stripped conductor coil_a_finish": [
+          -4.2499222955002045,
+          -3.750077704499796,
+          41.5,
+          43.5,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_a_finish": [
+          -4.359780697726874,
+          -3.640111894479706,
+          43.140219302273124,
+          43.859780697726876,
+          1.6400000000000001,
+          2.36
+        ],
+        "separate half cable jacket 1": [
+          3.896049227642892,
+          47.89972026380074,
+          15.0,
+          36.39397664227113,
+          1.4,
+          3.1999999999999997
+        ],
+        "fanned insulated lead coil_b_start": [
+          -0.4198694564403429,
+          4.25275143978768,
+          35.16366535763299,
+          41.5,
+          1.58,
+          2.719115725881833
+        ],
+        "stripped conductor coil_b_start": [
+          -0.24992229550020412,
+          0.24992229550020406,
+          41.5,
+          43.5,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_b_start": [
+          -0.3597806977268745,
+          0.35988810552029393,
+          43.140219302273124,
+          43.859780697726876,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead coil_b_finish": [
+          3.5801305435596573,
+          4.419869456440343,
+          35.458208438011184,
+          41.5,
+          1.58,
+          2.717915619888195
+        ],
+        "stripped conductor coil_b_finish": [
+          3.750077704499796,
+          4.249922295500204,
+          41.5,
+          43.5,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_b_finish": [
+          3.6402193022731257,
+          4.359888105520294,
+          43.140219302273124,
+          43.859780697726876,
+          1.6400000000000001,
+          2.36
+        ]
+      }
+    },
+    {
+      "id": "pickup.sd_sjb1_neck",
+      "file": "phase83.pickup.sd_sjb1_neck.glb",
+      "triangles": 35252,
+      "parts": 22,
+      "bytes": 941416,
+      "sha256": "41bcbc6550d403b7821b38bafb8b0e309c7b39301dbd7d28b489ed54d567e688",
+      "geometry_hash": "14d6a677b587b3d11afe4480d6d80cefa3d9f593917a11ec0d44acaa77b94bf2",
+      "cad_bounds_mm": [
+        -45.72,
+        45.72,
+        -13.5,
+        23.452980697726876,
+        0.3,
+        20.099999999999998
+      ],
+      "source_bounds_mm": [
+        -45.717290139193075,
+        45.717590912410344,
+        -13.5,
+        23.452980697726876,
+        0.3,
+        20.099999999999998
+      ],
+      "source_file": "assets/source/phase83.pickup.sd_sjb1_neck.FCStd",
+      "materials": [
+        "cloth_cream",
+        "grey_fiber",
+        "lead_black",
+        "pickup_black",
+        "pole_nickel",
+        "pvc",
+        "rubber",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase83.pickup.sd_sjb1_neck.png",
+      "name": "Seymour Duncan SJB-1 neck / black",
+      "manufacturer": "Seymour Duncan",
+      "part_number": "SJB-1n",
+      "kind": "jazz",
+      "body_dimensions_mm": [
+        91.44,
+        18.1864,
+        20
+      ],
+      "construction": "jazz_single_coil",
+      "pole_style": "magnetic_rod",
+      "source_url": "https://www.seymourduncan.com/single-product/vintage-jazz-bass",
+      "resistance": 9300,
+      "coil_count": 1,
+      "leads": "cloth",
+      "pitch": 18.719799999999996,
+      "mounts": [
+        [
+          -18.9865,
+          -10,
+          2
+        ],
+        [
+          -18.9865,
+          10,
+          2
+        ],
+        [
+          18.9865,
+          -10,
+          2
+        ],
+        [
+          18.9865,
+          10,
+          2
+        ]
+      ],
+      "drawing": "https://www.seymourduncan.com/wp-content/uploads/2019/08/SJB-12n.pdf",
+      "facts": {
+        "coil_count": 1,
+        "dc_resistance_ohms": 9300,
+        "magnet_type": "Alnico 5",
+        "cable_construction": "cloth push-back"
+      },
+      "dimension_facts": {
+        "cover_length_mm": 91.44,
+        "cover_width_mm": 18.1864,
+        "mounting_longitudinal_pitch_mm": 37.973,
+        "outer_string_span_mm": 56.15939999999999
+      },
+      "limitations": [
+        "Mount lateral spacing, paired-rod spacing and exposed pole heights provisional; string-span callout is not outermost rod span",
+        "Vertical envelope uses provisional 20 mm; uninspected 1.120 drawing callout is not treated as verified height",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "hot": [
+          -2.0,
+          23.0932,
+          2
+        ],
+        "return": [
+          2.0,
+          23.0932,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.sd_sjb1_neck",
+      "batch": "phase83",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_FINE_GEOMETRY",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY cover center, underside z=0; split pair uses assembly center",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z, Component.transform",
+        "mounting_plane": "underside z=0; specific cover/bushing mounting surfaces in part bounds"
+      },
+      "license": "Original DIYILC CAD; third-party drawings and photos linked only",
+      "part_bounds_mm": {
+        "long Jazz Bass molded cover": [
+          -45.72,
+          45.72,
+          -9.0932,
+          9.0932,
+          2.0,
+          20.0
+        ],
+        "integral raised mounting boss 0": [
+          -23.4865,
+          -14.4865,
+          -13.5,
+          -6.5,
+          1.0,
+          13.0
+        ],
+        "integral raised mounting boss 1": [
+          -23.4865,
+          -14.4865,
+          6.5,
+          13.5,
+          1.0,
+          13.0
+        ],
+        "integral raised mounting boss 2": [
+          14.4865,
+          23.4865,
+          -13.5,
+          -6.5,
+          1.0,
+          13.0
+        ],
+        "integral raised mounting boss 3": [
+          14.4865,
+          23.4865,
+          6.5,
+          13.5,
+          1.0,
+          13.0
+        ],
+        "Jazz Bass fiber lower flatwork": [
+          -44.72,
+          44.72,
+          -8.0932,
+          8.0932,
+          0.3,
+          1.8
+        ],
+        "string 0 paired rod -1": [
+          -32.229699999999994,
+          -28.729699999999994,
+          -1.7494560685014289,
+          1.7494560685014284,
+          19.4,
+          20.099999999999998
+        ],
+        "string 0 paired rod 1": [
+          -27.429699999999997,
+          -23.929699999999997,
+          -1.7494560685014289,
+          1.7494560685014284,
+          19.4,
+          20.099999999999998
+        ],
+        "string 1 paired rod -1": [
+          -13.509899999999998,
+          -10.009899999999998,
+          -1.7494560685014289,
+          1.7494560685014284,
+          19.4,
+          20.099999999999998
+        ],
+        "string 1 paired rod 1": [
+          -8.709899999999998,
+          -5.2098999999999975,
+          -1.7494560685014289,
+          1.7494560685014284,
+          19.4,
+          20.099999999999998
+        ],
+        "string 2 paired rod -1": [
+          5.2098999999999975,
+          8.709899999999998,
+          -1.7494560685014289,
+          1.7494560685014284,
+          19.4,
+          20.099999999999998
+        ],
+        "string 2 paired rod 1": [
+          10.009899999999998,
+          13.509899999999998,
+          -1.7494560685014289,
+          1.7494560685014284,
+          19.4,
+          20.099999999999998
+        ],
+        "string 3 paired rod -1": [
+          23.929699999999997,
+          27.429699999999997,
+          -1.7494560685014289,
+          1.7494560685014284,
+          19.4,
+          20.099999999999998
+        ],
+        "string 3 paired rod 1": [
+          28.729699999999994,
+          32.229699999999994,
+          -1.7494560685014289,
+          1.7494560685014284,
+          19.4,
+          20.099999999999998
+        ],
+        "flexible cable exit grommet": [
+          23.6032,
+          27.6032,
+          4.911453635998367,
+          8.910210364001632,
+          2.3,
+          3.9
+        ],
+        "shared insulated cable jacket": [
+          -0.263278208923164,
+          26.421637353884798,
+          5.8372118168038885,
+          16.417278768316375,
+          0.9499999999999997,
+          3.65
+        ],
+        "fanned insulated lead hot": [
+          -2.4198694564403427,
+          0.3499896318149865,
+          14.858498461373898,
+          21.0932,
+          1.58,
+          2.7184235653630835
+        ],
+        "stripped conductor hot": [
+          -2.249922295500204,
+          -1.750077704499796,
+          21.0932,
+          23.0932,
+          1.75,
+          2.25
+        ],
+        "terminal:hot": [
+          -2.3597806977268743,
+          -1.640111894479706,
+          22.733419302273123,
+          23.452980697726876,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead return": [
+          -0.3499896318149865,
+          2.4198694564403427,
+          14.858498461373898,
+          21.0932,
+          1.58,
+          2.7184235653630835
+        ],
+        "stripped conductor return": [
+          1.750077704499796,
+          2.249922295500204,
+          21.0932,
+          23.0932,
+          1.75,
+          2.25
+        ],
+        "terminal:return": [
+          1.6402193022731255,
+          2.359888105520294,
+          22.733419302273123,
+          23.452980697726876,
+          1.6400000000000001,
+          2.36
+        ]
+      }
+    },
+    {
+      "id": "pickup.sd_sjb1_bridge",
+      "file": "phase83.pickup.sd_sjb1_bridge.glb",
+      "triangles": 35252,
+      "parts": 22,
+      "bytes": 940704,
+      "sha256": "f26dfa28796d82ef830bcc6920170f2a6e05b122056e8cefa9bed84169c43c9e",
+      "geometry_hash": "fb33849ca4fe462bb33e2e407973050ab2eb362b18079c96c90b9e7b9f53adc5",
+      "cad_bounds_mm": [
+        -47.0535,
+        47.0535,
+        -13.5,
+        23.452980697726876,
+        0.3,
+        20.099999999999998
+      ],
+      "source_bounds_mm": [
+        -47.051090912410345,
+        47.051090912410345,
+        -13.497590912410345,
+        23.452980697726876,
+        0.3,
+        20.099999999999998
+      ],
+      "source_file": "assets/source/phase83.pickup.sd_sjb1_bridge.FCStd",
+      "materials": [
+        "cloth_cream",
+        "grey_fiber",
+        "lead_black",
+        "pickup_black",
+        "pole_nickel",
+        "pvc",
+        "rubber",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase83.pickup.sd_sjb1_bridge.png",
+      "name": "Seymour Duncan SJB-1 bridge / black",
+      "manufacturer": "Seymour Duncan",
+      "part_number": "SJB-1b",
+      "kind": "jazz",
+      "body_dimensions_mm": [
+        94.107,
+        18.1864,
+        20
+      ],
+      "construction": "jazz_single_coil",
+      "pole_style": "magnetic_rod",
+      "source_url": "https://www.seymourduncan.com/single-product/vintage-jazz-bass",
+      "resistance": 9200,
+      "coil_count": 1,
+      "leads": "cloth",
+      "pitch": 19.634199999999996,
+      "mounts": [
+        [
+          -19.8882,
+          -10,
+          2
+        ],
+        [
+          -19.8882,
+          10,
+          2
+        ],
+        [
+          19.8882,
+          -10,
+          2
+        ],
+        [
+          19.8882,
+          10,
+          2
+        ]
+      ],
+      "drawing": "https://www.seymourduncan.com/wp-content/uploads/2019/08/SJB-12b.pdf",
+      "facts": {
+        "coil_count": 1,
+        "dc_resistance_ohms": 9200,
+        "magnet_type": "Alnico 5",
+        "cable_construction": "cloth push-back"
+      },
+      "dimension_facts": {
+        "cover_length_mm": 94.107,
+        "cover_width_mm": 18.1864,
+        "mounting_longitudinal_pitch_mm": 39.7764,
+        "outer_string_span_mm": 58.90259999999999
+      },
+      "limitations": [
+        "Mount lateral spacing, paired-rod spacing and exposed pole heights provisional; string-span callout is not outermost rod span",
+        "Vertical envelope uses provisional 20 mm; uninspected 1.120 drawing callout is not treated as verified height",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "hot": [
+          -2.0,
+          23.0932,
+          2
+        ],
+        "return": [
+          2.0,
+          23.0932,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.sd_sjb1_bridge",
+      "batch": "phase83",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_FINE_GEOMETRY",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY cover center, underside z=0; split pair uses assembly center",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z, Component.transform",
+        "mounting_plane": "underside z=0; specific cover/bushing mounting surfaces in part bounds"
+      },
+      "license": "Original DIYILC CAD; third-party drawings and photos linked only",
+      "part_bounds_mm": {
+        "long Jazz Bass molded cover": [
+          -47.0535,
+          47.0535,
+          -9.0932,
+          9.0932,
+          2.0,
+          20.0
+        ],
+        "integral raised mounting boss 0": [
+          -24.3882,
+          -15.388200000000001,
+          -13.5,
+          -6.5,
+          1.0,
+          13.0
+        ],
+        "integral raised mounting boss 1": [
+          -24.3882,
+          -15.388200000000001,
+          6.5,
+          13.5,
+          1.0,
+          13.0
+        ],
+        "integral raised mounting boss 2": [
+          15.388200000000001,
+          24.3882,
+          -13.5,
+          -6.5,
+          1.0,
+          13.0
+        ],
+        "integral raised mounting boss 3": [
+          15.388200000000001,
+          24.3882,
+          6.5,
+          13.5,
+          1.0,
+          13.0
+        ],
+        "Jazz Bass fiber lower flatwork": [
+          -46.0535,
+          46.0535,
+          -8.0932,
+          8.0932,
+          0.3,
+          1.8
+        ],
+        "string 0 paired rod -1": [
+          -33.601299999999995,
+          -30.101299999999995,
+          -1.7494560685014289,
+          1.7494560685014284,
+          19.4,
+          20.099999999999998
+        ],
+        "string 0 paired rod 1": [
+          -28.801299999999998,
+          -25.301299999999998,
+          -1.7494560685014289,
+          1.7494560685014284,
+          19.4,
+          20.099999999999998
+        ],
+        "string 1 paired rod -1": [
+          -13.967099999999999,
+          -10.467099999999999,
+          -1.7494560685014289,
+          1.7494560685014284,
+          19.4,
+          20.099999999999998
+        ],
+        "string 1 paired rod 1": [
+          -9.167099999999998,
+          -5.667099999999998,
+          -1.7494560685014289,
+          1.7494560685014284,
+          19.4,
+          20.099999999999998
+        ],
+        "string 2 paired rod -1": [
+          5.667099999999998,
+          9.167099999999998,
+          -1.7494560685014289,
+          1.7494560685014284,
+          19.4,
+          20.099999999999998
+        ],
+        "string 2 paired rod 1": [
+          10.467099999999999,
+          13.967099999999999,
+          -1.7494560685014289,
+          1.7494560685014284,
+          19.4,
+          20.099999999999998
+        ],
+        "string 3 paired rod -1": [
+          25.301299999999998,
+          28.801299999999998,
+          -1.7494560685014289,
+          1.7494560685014284,
+          19.4,
+          20.099999999999998
+        ],
+        "string 3 paired rod 1": [
+          30.101299999999995,
+          33.601299999999995,
+          -1.7494560685014289,
+          1.7494560685014284,
+          19.4,
+          20.099999999999998
+        ],
+        "flexible cable exit grommet": [
+          24.349960000000003,
+          28.349960000000003,
+          4.911453635998367,
+          8.910210364001632,
+          2.3,
+          3.9
+        ],
+        "shared insulated cable jacket": [
+          -0.25608914544915595,
+          27.153496682643254,
+          5.826014596172666,
+          16.418687966593104,
+          0.9499999999999997,
+          3.65
+        ],
+        "fanned insulated lead hot": [
+          -2.4198694564403427,
+          0.3499896318149865,
+          14.858498461373898,
+          21.0932,
+          1.58,
+          2.7184235653630835
+        ],
+        "stripped conductor hot": [
+          -2.249922295500204,
+          -1.750077704499796,
+          21.0932,
+          23.0932,
+          1.75,
+          2.25
+        ],
+        "terminal:hot": [
+          -2.3597806977268743,
+          -1.640111894479706,
+          22.733419302273123,
+          23.452980697726876,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead return": [
+          -0.3499896318149865,
+          2.4198694564403427,
+          14.858498461373898,
+          21.0932,
+          1.58,
+          2.7184235653630835
+        ],
+        "stripped conductor return": [
+          1.750077704499796,
+          2.249922295500204,
+          21.0932,
+          23.0932,
+          1.75,
+          2.25
+        ],
+        "terminal:return": [
+          1.6402193022731255,
+          2.359888105520294,
+          22.733419302273123,
+          23.452980697726876,
+          1.6400000000000001,
+          2.36
+        ]
+      }
+    },
+    {
+      "id": "pickup.sd_sm1n",
+      "file": "phase83.pickup.sd_sm1n.glb",
+      "triangles": 35492,
+      "parts": 24,
+      "bytes": 1010124,
+      "sha256": "74e7bc555c5d268253b082c664170aa25f3c4ca8d71072794bede22f697b5399",
+      "geometry_hash": "9fc87eced1f0ca92d7fc6bba7120f20534d3ea4733047f3f705e770f37b80e8d",
+      "cad_bounds_mm": [
+        -41.6348,
+        41.6348,
+        -13.9065,
+        28.266280697726877,
+        -0.5,
+        14.859
+      ],
+      "source_bounds_mm": [
+        -41.632390912410344,
+        41.632390912410344,
+        -13.9065,
+        28.266280697726877,
+        -0.5,
+        14.859
+      ],
+      "source_file": "assets/source/phase83.pickup.sd_sm1n.FCStd",
+      "materials": [
+        "braid_silver",
+        "cloth_cream",
+        "lead_black",
+        "nickel",
+        "nickel_cover",
+        "pole_nickel",
+        "pvc",
+        "rubber",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase83.pickup.sd_sm1n.png",
+      "name": "Seymour Duncan SM-1n Vintage Mini Humbucker / nickel Firebird construction",
+      "manufacturer": "Seymour Duncan",
+      "part_number": "SM-1n",
+      "kind": "mini",
+      "body_dimensions_mm": [
+        65.786,
+        27.813,
+        14.859
+      ],
+      "construction": "humbucker",
+      "pole_style": "concealed",
+      "source_url": "https://www.seymourduncan.com/single-product/vintage-mini-humbucker",
+      "coil_count": 2,
+      "leads": "braided",
+      "pitch": 0,
+      "mounts": [
+        [
+          -37.1348,
+          0,
+          1
+        ],
+        [
+          37.1348,
+          0,
+          1
+        ]
+      ],
+      "drawing": "https://www.seymourduncan.com/wp-content/uploads/2019/08/Mini-HB-6-String-Non-Adjustable.pdf",
+      "facts": {
+        "coil_count": 2,
+        "cable_construction": "1c braided shield",
+        "pole_style": "concealed"
+      },
+      "dimension_facts": {},
+      "limitations": [
+        "Product-linked non-adjustable drawing labels SF-1B; model association unresolved, so complete geometry including dimensions stays provisional. SM-1 uses concealed Firebird construction, not an invented adjustable screw row",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "hot": [
+          -2.0,
+          27.9065,
+          2
+        ],
+        "return": [
+          2.0,
+          27.9065,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.sd_sm1n",
+      "batch": "phase83",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_FINE_GEOMETRY",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY cover center, underside z=0; split pair uses assembly center",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z, Component.transform",
+        "mounting_plane": "underside z=0; specific cover/bushing mounting surfaces in part bounds"
+      },
+      "license": "Original DIYILC CAD; third-party drawings and photos linked only",
+      "part_bounds_mm": {
+        "closed Firebird non adjustable plated cover": [
+          -32.893,
+          32.893,
+          -13.9065,
+          13.9065,
+          1.0,
+          14.859
+        ],
+        "mini dedicated baseplate": [
+          -33.893,
+          33.893,
+          -13.9065,
+          13.9065,
+          0.0,
+          0.8
+        ],
+        "mounting ear with through hole 0": [
+          -41.6348,
+          -32.6348,
+          -3.5000000000000004,
+          3.5000000000000004,
+          0.2,
+          1.3
+        ],
+        "mounting ear with through hole 1": [
+          32.6348,
+          41.6348,
+          -3.5000000000000004,
+          3.5000000000000004,
+          0.2,
+          1.3
+        ],
+        "underside concealed pole retaining screw -20": [
+          -21.3,
+          -18.7,
+          -1.299603959129557,
+          1.299603959129557,
+          -0.5,
+          0.30000000000000004
+        ],
+        "underside concealed pole retaining screw 20": [
+          18.7,
+          21.3,
+          -1.299603959129557,
+          1.299603959129557,
+          -0.5,
+          0.30000000000000004
+        ],
+        "flexible cable exit grommet": [
+          16.420080000000002,
+          20.420080000000002,
+          8.569561635998367,
+          12.568318364001632,
+          2.3,
+          3.9
+        ],
+        "shared insulated cable jacket": [
+          -0.3596282459705004,
+          19.505522673148864,
+          9.766248151712343,
+          21.207717708417842,
+          0.9499999999999997,
+          3.65
+        ],
+        "fanned insulated lead hot": [
+          -2.4198694564403427,
+          0.3499896318149865,
+          19.6717984613739,
+          25.9065,
+          1.58,
+          2.7184235653630835
+        ],
+        "stripped conductor hot": [
+          -2.249922295500204,
+          -1.750077704499796,
+          25.9065,
+          27.9065,
+          1.75,
+          2.25
+        ],
+        "terminal:hot": [
+          -2.3597806977268743,
+          -1.640111894479706,
+          27.546719302273125,
+          28.266280697726877,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead return": [
+          -0.3499896318149865,
+          2.4198694564403427,
+          19.6717984613739,
+          25.9065,
+          1.58,
+          2.7184235653630835
+        ],
+        "stripped conductor return": [
+          1.750077704499796,
+          2.249922295500204,
+          25.9065,
+          27.9065,
+          1.75,
+          2.25
+        ],
+        "terminal:return": [
+          1.6402193022731255,
+          2.359888105520294,
+          27.546719302273125,
+          28.266280697726877,
+          1.6400000000000001,
+          2.36
+        ],
+        "woven braid strand 0": [
+          -1.4002651603155194,
+          1.4771826172957379,
+          13.837800195764459,
+          19.97519578699012,
+          1.0119362284515554,
+          3.759920627384075
+        ],
+        "woven braid strand 1": [
+          -1.4236005557022966,
+          1.1985911308240838,
+          13.837779144120049,
+          19.975236096987715,
+          0.8305420375633972,
+          3.739629500795436
+        ],
+        "woven braid strand 2": [
+          -1.4481534308443151,
+          1.0121185104121713,
+          13.837763830357611,
+          19.975214011960038,
+          0.8213507255440539,
+          3.7124276543591535
+        ],
+        "woven braid strand 3": [
+          -1.4657818322050384,
+          1.4463379367386395,
+          13.837796434455667,
+          19.975235798784503,
+          0.8205192550782029,
+          3.7030384871238877
+        ],
+        "woven braid strand 4": [
+          -1.4763952197281347,
+          1.4300365238525272,
+          13.837772129446584,
+          19.975223871488804,
+          0.8267728436485308,
+          3.1861731961073754
+        ],
+        "woven braid strand 5": [
+          -1.4771826172957379,
+          1.400266830122748,
+          13.837800195764459,
+          19.97519578699012,
+          0.8400793726159247,
+          3.5880637715484442
+        ],
+        "woven braid strand 6": [
+          -1.1985911308240838,
+          1.4236614730003871,
+          13.837779144120049,
+          19.975236096987715,
+          0.8603704992045637,
+          3.7694579624366025
+        ],
+        "woven braid strand 7": [
+          -1.012118510412171,
+          1.4482143481424057,
+          13.837763830357611,
+          19.975214011960038,
+          0.8875723456408463,
+          3.778649274455946
+        ],
+        "woven braid strand 8": [
+          -1.4463379367386393,
+          1.4658427495031288,
+          13.837796434455667,
+          19.975235798784503,
+          0.8969615128761121,
+          3.779480744921797
+        ],
+        "woven braid strand 9": [
+          -1.4299756065544367,
+          1.4764561370262255,
+          13.837772129446584,
+          19.975223871488804,
+          1.4138268038926238,
+          3.773227156351469
+        ]
+      }
+    },
+    {
+      "id": "pickup.sd_sls1n",
+      "file": "phase83.pickup.sd_sls1n.glb",
+      "triangles": 35016,
+      "parts": 19,
+      "bytes": 920788,
+      "sha256": "ce0b22b4b9686e06f46cdd657dc87edb34968924a16c6c806597c05809e18847",
+      "geometry_hash": "e08db46a0ba1aa2e9703a62467159bce1cbd41d3364c17492326a645c50e2634",
+      "cad_bounds_mm": [
+        -42.5,
+        42.5,
+        -7.877550754166432,
+        22.359780697726876,
+        0.2,
+        17.68
+      ],
+      "source_bounds_mm": [
+        -42.497590912410345,
+        42.497590912410345,
+        -7.877550754166432,
+        22.359780697726876,
+        0.2,
+        17.68
+      ],
+      "source_file": "assets/source/phase83.pickup.sd_sls1n.FCStd",
+      "materials": [
+        "chrome_cover",
+        "cloth_cream",
+        "lead_black",
+        "nickel",
+        "pvc",
+        "rubber",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase83.pickup.sd_sls1n.png",
+      "name": "Seymour Duncan SLS-1n Lipstick Tube Strat / chrome",
+      "manufacturer": "Seymour Duncan",
+      "part_number": "SLS-1n",
+      "kind": "lipstick",
+      "body_dimensions_mm": [
+        69,
+        16,
+        16
+      ],
+      "construction": "single_coil",
+      "pole_style": "concealed",
+      "source_url": "https://www.seymourduncan.com/single-product/lipstick-tube-strat",
+      "resistance": 3400,
+      "coil_count": 1,
+      "leads": "shielded_two",
+      "pitch": 0,
+      "mounts": [
+        [
+          -38,
+          0,
+          1
+        ],
+        [
+          38,
+          0,
+          1
+        ]
+      ],
+      "drawing": "https://www.seymourduncan.com/wp-content/uploads/2019/08/Lipstick-Tube-for-Strat-Flat-Bottom-Plate.gif",
+      "facts": {
+        "coil_count": 1,
+        "dc_resistance_ohms": 3400,
+        "magnet_type": "Alnico 5",
+        "cable_construction": "2c shielded",
+        "mounting_style": "Strat mounting bracket"
+      },
+      "dimension_facts": {},
+      "terminals": {
+        "hot": [
+          -4.0,
+          22.0,
+          2
+        ],
+        "return": [
+          0.0,
+          22.0,
+          2
+        ],
+        "shield": [
+          4.0,
+          22.0,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.sd_sls1n",
+      "limitations": [
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "batch": "phase83",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_FINE_GEOMETRY",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY cover center, underside z=0; split pair uses assembly center",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z, Component.transform",
+        "mounting_plane": "underside z=0; specific cover/bushing mounting surfaces in part bounds"
+      },
+      "license": "Original DIYILC CAD; third-party drawings and photos linked only",
+      "part_bounds_mm": {
+        "rolled tubular chrome cover": [
+          -33.5,
+          33.5,
+          -7.797575619606366,
+          7.797575619606368,
+          2.000000000000001,
+          17.6
+        ],
+        "closed domed tube end -1": [
+          -33.7,
+          -33.0,
+          -7.797575619606366,
+          7.797575619606368,
+          2.000000000000001,
+          17.6
+        ],
+        "rolled end seam -1": [
+          -33.3,
+          -33.0,
+          -7.877550754166432,
+          7.877550754166434,
+          1.9200000000000008,
+          17.68
+        ],
+        "closed domed tube end 1": [
+          33.7,
+          34.400000000000006,
+          -7.797575619606366,
+          7.797575619606368,
+          2.000000000000001,
+          17.6
+        ],
+        "rolled end seam 1": [
+          33.3,
+          33.599999999999994,
+          -7.877550754166432,
+          7.877550754166434,
+          1.9200000000000008,
+          17.68
+        ],
+        "Strat specific folded mounting cradle": [
+          -37.5,
+          37.5,
+          -4.5,
+          4.5,
+          0.2,
+          4.0
+        ],
+        "mounting ear with through hole 0": [
+          -42.5,
+          -33.5,
+          -3.5000000000000004,
+          3.5000000000000004,
+          0.2,
+          1.3
+        ],
+        "mounting ear with through hole 1": [
+          33.5,
+          42.5,
+          -3.5000000000000004,
+          3.5000000000000004,
+          0.2,
+          1.3
+        ],
+        "flexible cable exit grommet": [
+          17.32,
+          21.32,
+          4.080621635998368,
+          8.079378364001633,
+          2.3,
+          3.9
+        ],
+        "shared insulated cable jacket": [
+          -0.34398923878821647,
+          20.248192532277955,
+          5.09971502968604,
+          15.305439161201281,
+          0.9499999999999997,
+          3.65
+        ],
+        "fanned insulated lead hot": [
+          -4.419869456440343,
+          0.25275143978767983,
+          13.663665357632995,
+          20.0,
+          1.58,
+          2.719115725881833
+        ],
+        "stripped conductor hot": [
+          -4.2499222955002045,
+          -3.750077704499796,
+          20.0,
+          22.0,
+          1.75,
+          2.25
+        ],
+        "terminal:hot": [
+          -4.359780697726874,
+          -3.640111894479706,
+          21.640219302273124,
+          22.359780697726876,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead return": [
+          -0.4198694564403429,
+          0.4198694564403429,
+          13.95820843801118,
+          20.0,
+          1.58,
+          2.717915619888195
+        ],
+        "stripped conductor return": [
+          -0.24992229550020412,
+          0.24992229550020406,
+          20.0,
+          22.0,
+          1.75,
+          2.25
+        ],
+        "terminal:return": [
+          -0.3597806977268745,
+          0.35988810552029393,
+          21.640219302273124,
+          22.359780697726876,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead shield": [
+          -0.25275143978767994,
+          4.419869456440343,
+          13.663665357632995,
+          20.0,
+          1.58,
+          2.719115725881833
+        ],
+        "stripped conductor shield": [
+          3.750077704499796,
+          4.249922295500204,
+          20.0,
+          22.0,
+          1.75,
+          2.25
+        ],
+        "terminal:shield": [
+          3.6402193022731257,
+          4.359888105520294,
+          21.640219302273124,
+          22.359780697726876,
+          1.6400000000000001,
+          2.36
+        ]
+      }
+    },
+    {
+      "id": "pickup.sd_shr1b",
+      "file": "phase83.pickup.sd_shr1b.glb",
+      "triangles": 34988,
+      "parts": 23,
+      "bytes": 957492,
+      "sha256": "ef9cbf19bf315a3afd6b3ae6906ea1f4a7ba552758e90595c52c787819914710",
+      "geometry_hash": "d3113c5bae44a0da9c5e5802708126d19033040a3b8092a4541cfd4432262af6",
+      "cad_bounds_mm": [
+        -42.5,
+        42.5,
+        -11.0,
+        22.859780697726876,
+        0.2,
+        20.599999999999998
+      ],
+      "source_bounds_mm": [
+        -42.497590912410345,
+        42.497590912410345,
+        -10.995181824820689,
+        22.859780697726876,
+        0.2,
+        20.599999999999998
+      ],
+      "source_file": "assets/source/phase83.pickup.sd_shr1b.FCStd",
+      "materials": [
+        "grey_fiber",
+        "lead_black",
+        "lead_green",
+        "lead_red",
+        "lead_white",
+        "pickup_black",
+        "pole_nickel",
+        "pvc",
+        "rubber",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase83.pickup.sd_shr1b.png",
+      "name": "Seymour Duncan SHR-1b Hot Rails / black",
+      "manufacturer": "Seymour Duncan",
+      "part_number": "SHR-1b",
+      "kind": "rails",
+      "body_dimensions_mm": [
+        68,
+        17,
+        20
+      ],
+      "construction": "single_coil_sized_humbucker",
+      "pole_style": "dual_blades",
+      "source_url": "https://www.seymourduncan.com/single-product/hot-rails-strat",
+      "coil_count": 2,
+      "leads": "sd_four",
+      "pitch": 0,
+      "mounts": [
+        [
+          -38,
+          0,
+          1
+        ],
+        [
+          38,
+          0,
+          1
+        ]
+      ],
+      "base": "pickup.seymour_duncan.shr1.bridge",
+      "facts": {
+        "coil_count": 2,
+        "pole_style": "dual_blades",
+        "conductor_count": 4
+      },
+      "dimension_facts": {},
+      "terminals": {
+        "coil_a_start": [
+          -8.0,
+          22.5,
+          2
+        ],
+        "coil_a_finish": [
+          -4.0,
+          22.5,
+          2
+        ],
+        "coil_b_start": [
+          0.0,
+          22.5,
+          2
+        ],
+        "coil_b_finish": [
+          4.0,
+          22.5,
+          2
+        ],
+        "shield": [
+          8.0,
+          22.5,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.sd_shr1b",
+      "limitations": [
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "batch": "phase83",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_FINE_GEOMETRY",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY cover center, underside z=0; split pair uses assembly center",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z, Component.transform",
+        "mounting_plane": "underside z=0; specific cover/bushing mounting surfaces in part bounds"
+      },
+      "license": "Original DIYILC CAD; third-party drawings and photos linked only",
+      "part_bounds_mm": {
+        "Hot Rails molded dual slot cover": [
+          -34.0,
+          34.0,
+          -8.5,
+          8.5,
+          2.0,
+          20.0
+        ],
+        "mounting ear with through hole 0": [
+          -42.5,
+          -33.5,
+          -3.5000000000000004,
+          3.5000000000000004,
+          0.2,
+          1.3
+        ],
+        "mounting ear with through hole 1": [
+          33.5,
+          42.5,
+          -3.5000000000000004,
+          3.5000000000000004,
+          0.2,
+          1.3
+        ],
+        "lower fiber mounting flatwork": [
+          -39.0,
+          39.0,
+          -11.0,
+          11.0,
+          0.3,
+          1.3
+        ],
+        "continuous steel rail 0": [
+          -27.0,
+          27.0,
+          -4.4,
+          -2.6000000000000005,
+          19.4,
+          20.599999999999998
+        ],
+        "continuous steel rail 1": [
+          -27.0,
+          27.0,
+          2.6,
+          4.4,
+          19.4,
+          20.599999999999998
+        ],
+        "flexible cable exit grommet": [
+          17.040000000000003,
+          21.040000000000003,
+          4.460621635998367,
+          8.459378364001633,
+          2.3,
+          3.9
+        ],
+        "shared insulated cable jacket": [
+          -0.348712665527215,
+          19.989880195257996,
+          5.500715050333511,
+          15.804185369071783,
+          0.9499999999999997,
+          3.65
+        ],
+        "fanned insulated lead coil_a_start": [
+          -8.419869456440344,
+          0.14811303265831968,
+          14.106741745421001,
+          20.5,
+          1.58,
+          2.7196108718804224
+        ],
+        "stripped conductor coil_a_start": [
+          -8.249922295500204,
+          -7.750077704499796,
+          20.5,
+          22.5,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_a_start": [
+          -8.359780697726874,
+          -7.640111894479706,
+          22.140219302273124,
+          22.859780697726876,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead coil_a_finish": [
+          -4.419869456440343,
+          0.25275143978767983,
+          14.163665357632995,
+          20.5,
+          1.58,
+          2.719115725881833
+        ],
+        "stripped conductor coil_a_finish": [
+          -4.2499222955002045,
+          -3.750077704499796,
+          20.5,
+          22.5,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_a_finish": [
+          -4.359780697726874,
+          -3.640111894479706,
+          22.140219302273124,
+          22.859780697726876,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead coil_b_start": [
+          -0.4198694564403429,
+          0.4198694564403429,
+          14.45820843801118,
+          20.5,
+          1.58,
+          2.717915619888195
+        ],
+        "stripped conductor coil_b_start": [
+          -0.24992229550020412,
+          0.24992229550020406,
+          20.5,
+          22.5,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_b_start": [
+          -0.3597806977268745,
+          0.35988810552029393,
+          22.140219302273124,
+          22.859780697726876,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead coil_b_finish": [
+          -0.25275143978767994,
+          4.419869456440343,
+          14.163665357632995,
+          20.5,
+          1.58,
+          2.719115725881833
+        ],
+        "stripped conductor coil_b_finish": [
+          3.750077704499796,
+          4.249922295500204,
+          20.5,
+          22.5,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_b_finish": [
+          3.6402193022731257,
+          4.359888105520294,
+          22.140219302273124,
+          22.859780697726876,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead shield": [
+          -0.14811303265831968,
+          8.419869456440344,
+          14.106741745421001,
+          20.5,
+          1.58,
+          2.7196108718804224
+        ],
+        "stripped conductor shield": [
+          7.7500777044997955,
+          8.249922295500204,
+          20.5,
+          22.5,
+          1.75,
+          2.25
+        ],
+        "terminal:shield": [
+          7.640219302273126,
+          8.359888105520294,
+          22.140219302273124,
+          22.859780697726876,
+          1.6400000000000001,
+          2.36
+        ]
+      }
+    },
+    {
+      "id": "pickup.dm_dp415",
+      "file": "phase83.pickup.dm_dp415.glb",
+      "triangles": 35164,
+      "parts": 25,
+      "bytes": 958300,
+      "sha256": "52d0f5c7974046e4b825b98133ff1c70901cb1993463264f4a9e4b8e439ec8c3",
+      "geometry_hash": "6ec580c43ab96dcd9a3796f9d609d80e60fb585ee630dbb6581f69bf6138593c",
+      "cad_bounds_mm": [
+        -42.6,
+        42.6,
+        -12.065000000000001,
+        23.503780697726874,
+        0.2,
+        21.693
+      ],
+      "source_bounds_mm": [
+        -42.59759091241035,
+        42.59759091241035,
+        -12.065000000000001,
+        23.503780697726874,
+        0.2,
+        21.693
+      ],
+      "source_file": "assets/source/phase83.pickup.dm_dp415.FCStd",
+      "materials": [
+        "cream_plastic",
+        "epoxy_black",
+        "grey_fiber",
+        "lead_black",
+        "lead_green",
+        "lead_red",
+        "lead_white",
+        "pole_nickel",
+        "pvc",
+        "rubber",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase83.pickup.dm_dp415.png",
+      "name": "DiMarzio Area 58 DP415 / aged white stacked",
+      "manufacturer": "DiMarzio",
+      "part_number": "DP415AW",
+      "kind": "stack",
+      "body_dimensions_mm": [
+        70.358,
+        18.288,
+        20.193
+      ],
+      "construction": "stacked_hum_canceling",
+      "pole_style": "staggered",
+      "source_url": "https://www.dimarzio.com/pickups/stacked-hum-canceling-strat/area-58",
+      "resistance": 6150,
+      "coil_count": 2,
+      "leads": "dm_four",
+      "pitch": 10.2108,
+      "mounts": [
+        [
+          -38.1,
+          0,
+          1
+        ],
+        [
+          38.1,
+          0,
+          1
+        ]
+      ],
+      "facts": {
+        "coil_count": 2,
+        "dc_resistance_ohms": 6150,
+        "magnet_type": "Alnico 2",
+        "conductor_count": 4
+      },
+      "dimension_facts": {
+        "cover_length_mm": 70.358,
+        "cover_width_mm": 18.288,
+        "cover_height_mm": 18.415,
+        "mounting_pitch_mm": 76.2,
+        "outer_pole_span_mm": 51.054,
+        "pole_pitch_mm": 10.2108,
+        "flatwork_length_mm": 82.804
+      },
+      "drawing": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/diagrams/vvdimensions_0.pdf",
+      "wiring_source": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/diagrams/virtual_area_hs_0.pdf",
+      "terminals": {
+        "coil_a_start": [
+          -8.0,
+          23.144,
+          2
+        ],
+        "coil_a_finish": [
+          -4.0,
+          23.144,
+          2
+        ],
+        "coil_b_start": [
+          0.0,
+          23.144,
+          2
+        ],
+        "coil_b_finish": [
+          4.0,
+          23.144,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.dm_dp415",
+      "limitations": [
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "batch": "phase83",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_FINE_GEOMETRY",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY cover center, underside z=0; split pair uses assembly center",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z, Component.transform",
+        "mounting_plane": "underside z=0; specific cover/bushing mounting surfaces in part bounds"
+      },
+      "license": "Original DIYILC CAD; third-party drawings and photos linked only",
+      "part_bounds_mm": {
+        "Area 58 staggered top cover": [
+          -35.179,
+          35.179,
+          -9.144000000000002,
+          9.144,
+          2.0,
+          20.193
+        ],
+        "mounting ear with through hole 0": [
+          -42.6,
+          -33.6,
+          -3.5000000000000004,
+          3.5000000000000004,
+          0.2,
+          1.3
+        ],
+        "mounting ear with through hole 1": [
+          33.6,
+          42.6,
+          -3.5000000000000004,
+          3.5000000000000004,
+          0.2,
+          1.3
+        ],
+        "lower fiber mounting flatwork": [
+          -41.402,
+          41.402,
+          -12.065000000000001,
+          12.065000000000001,
+          0.3,
+          1.3
+        ],
+        "visible lower encapsulation": [
+          -33.179,
+          33.179,
+          -7.644000000000001,
+          7.644000000000001,
+          1.0,
+          2.4
+        ],
+        "top staggered magnetic rod 0": [
+          -28.027,
+          -23.027,
+          -2.499222955002041,
+          2.4992229550020406,
+          19.593,
+          20.393
+        ],
+        "top staggered magnetic rod 1": [
+          -17.816200000000002,
+          -12.816200000000002,
+          -2.499222955002041,
+          2.4992229550020406,
+          19.993,
+          20.793
+        ],
+        "top staggered magnetic rod 2": [
+          -7.6054,
+          -2.6054000000000004,
+          -2.499222955002041,
+          2.4992229550020406,
+          20.693,
+          21.493000000000002
+        ],
+        "top staggered magnetic rod 3": [
+          2.6054000000000004,
+          7.6054,
+          -2.499222955002041,
+          2.4992229550020406,
+          20.893,
+          21.693
+        ],
+        "top staggered magnetic rod 4": [
+          12.816200000000002,
+          17.816200000000002,
+          -2.499222955002041,
+          2.4992229550020406,
+          19.993,
+          20.793
+        ],
+        "top staggered magnetic rod 5": [
+          23.027,
+          28.027,
+          -2.499222955002041,
+          2.4992229550020406,
+          19.693,
+          20.493000000000002
+        ],
+        "flexible cable exit grommet": [
+          17.700240000000004,
+          21.700240000000004,
+          4.950061635998367,
+          8.948818364001632,
+          2.3,
+          3.9
+        ],
+        "shared insulated cable jacket": [
+          -0.33776925985448186,
+          20.651775870438392,
+          5.991797327982374,
+          16.45106232716629,
+          0.9499999999999997,
+          3.65
+        ],
+        "fanned insulated lead coil_a_start": [
+          -8.419869456440344,
+          0.14811303265831963,
+          14.750741745421001,
+          21.144,
+          1.58,
+          2.7196108718804224
+        ],
+        "stripped conductor coil_a_start": [
+          -8.249922295500204,
+          -7.750077704499796,
+          21.144,
+          23.144,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_a_start": [
+          -8.359780697726874,
+          -7.640111894479706,
+          22.784219302273122,
+          23.503780697726874,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead coil_a_finish": [
+          -4.419869456440343,
+          0.2527514397876797,
+          14.807665357632995,
+          21.144,
+          1.58,
+          2.719115725881833
+        ],
+        "stripped conductor coil_a_finish": [
+          -4.2499222955002045,
+          -3.750077704499796,
+          21.144,
+          23.144,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_a_finish": [
+          -4.359780697726874,
+          -3.640111894479706,
+          22.784219302273122,
+          23.503780697726874,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead coil_b_start": [
+          -0.4198694564403429,
+          0.4198694564403429,
+          15.10220843801118,
+          21.144,
+          1.58,
+          2.717915619888195
+        ],
+        "stripped conductor coil_b_start": [
+          -0.24992229550020412,
+          0.24992229550020406,
+          21.144,
+          23.144,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_b_start": [
+          -0.3597806977268745,
+          0.35988810552029393,
+          22.784219302273122,
+          23.503780697726874,
+          1.6400000000000001,
+          2.36
+        ],
+        "fanned insulated lead coil_b_finish": [
+          -0.2527514397876799,
+          4.419869456440343,
+          14.807665357632995,
+          21.144,
+          1.58,
+          2.719115725881833
+        ],
+        "stripped conductor coil_b_finish": [
+          3.750077704499796,
+          4.249922295500204,
+          21.144,
+          23.144,
+          1.75,
+          2.25
+        ],
+        "terminal:coil_b_finish": [
+          3.6402193022731257,
+          4.359888105520294,
+          22.784219302273122,
+          23.503780697726874,
+          1.6400000000000001,
+          2.36
+        ]
+      }
+    },
+    {
+      "id": "switch.switchcraft12010x",
+      "file": "phase83.switch.switchcraft12010x.glb",
+      "triangles": 40198,
+      "parts": 61,
+      "bytes": 1615160,
+      "sha256": "6bdde4b613cd39cd790c4914cc97a7168b3c07451cfee1d001eea8c5579d6186",
+      "geometry_hash": "7d1b0363106d9629030fd034288e3851242349b9cbfd6017796cb5b0f4c7d4db",
+      "cad_bounds_mm": [
+        -9.45,
+        9.45,
+        -7.997513456006532,
+        8.35,
+        -0.5,
+        55.0
+      ],
+      "source_bounds_mm": [
+        -9.45,
+        9.45,
+        -7.977630377449436,
+        8.35,
+        -0.49981931843077587,
+        54.99879545620517
+      ],
+      "source_file": "assets/source/phase83.switch.switchcraft12010x.FCStd",
+      "materials": [
+        "cream_plastic",
+        "nickel",
+        "phenolic",
+        "pole_nickel",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase83.switch.switchcraft12010x.png",
+      "name": "Switchcraft 12010X / long Les Paul three-way",
+      "manufacturer": "Switchcraft",
+      "part_number": "12010X",
+      "kind": "toggle",
+      "body_dimensions_mm": [
+        18.9,
+        18,
+        38.8
+      ],
+      "source_url": "https://www.switchcraft.com/assets/1/24/12010X_CD.pdf",
+      "facts": {
+        "contact_matrix": [
+          [
+            [
+              "output",
+              "neck"
+            ]
+          ],
+          [
+            [
+              "output",
+              "neck"
+            ],
+            [
+              "output",
+              "bridge"
+            ]
+          ],
+          [
+            [
+              "output",
+              "bridge"
+            ]
+          ]
+        ],
+        "frame_material": "nickel plated copper alloy",
+        "spacer_material": "phenolic"
+      },
+      "dimension_facts": {
+        "bushing_thread": "15/32-32",
+        "minimum_full_thread_mm": 6.4
+      },
+      "mounts": [],
+      "coil_count": 0,
+      "leads": "toggle",
+      "limitations": [
+        "Fine spring profiles, lug coordinates, frame envelope and lever rest angle provisional; customer drawing linked only, not redistributed",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "neck": [
+          -7.5,
+          8,
+          2
+        ],
+        "output": [
+          -2.5,
+          8,
+          2
+        ],
+        "bridge": [
+          2.5,
+          8,
+          2
+        ],
+        "frame_ground": [
+          7.5,
+          8,
+          2
+        ]
+      },
+      "definition_id": "production83.switch.switchcraft12010x",
+      "batch": "phase83",
+      "verification": "PARTIAL_FIELD_EVIDENCE; PROVISIONAL_FINE_GEOMETRY",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY cover center, underside z=0; split pair uses assembly center",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z, Component.transform",
+        "mounting_plane": "underside z=0; specific cover/bushing mounting surfaces in part bounds"
+      },
+      "license": "Original DIYILC CAD; third-party drawings and photos linked only",
+      "part_bounds_mm": {
+        "phenolic contact wafer -5.5": [
+          -9.0,
+          9.0,
+          -6.5,
+          -4.5,
+          3.0,
+          23.0
+        ],
+        "wafer compression rivet (-6, -5.5)": [
+          -6.999689182000816,
+          -5.000310817999184,
+          -7.0,
+          -4.0,
+          11.0,
+          13.0
+        ],
+        "wafer compression rivet (6, -5.5)": [
+          5.000310817999184,
+          6.999689182000816,
+          -7.0,
+          -4.0,
+          11.0,
+          13.0
+        ],
+        "phenolic contact wafer 5.5": [
+          -9.0,
+          9.0,
+          4.5,
+          6.5,
+          3.0,
+          23.0
+        ],
+        "wafer compression rivet (-6, 5.5)": [
+          -6.999689182000816,
+          -5.000310817999184,
+          4.0,
+          7.0,
+          11.0,
+          13.0
+        ],
+        "wafer compression rivet (6, 5.5)": [
+          5.000310817999184,
+          6.999689182000816,
+          4.0,
+          7.0,
+          11.0,
+          13.0
+        ],
+        "long locking metal frame": [
+          -9.45,
+          9.45,
+          -7.5,
+          7.0,
+          8.0,
+          33.0
+        ],
+        "independent flat contact leaf spring 0": [
+          -4.0,
+          -3.2,
+          -1.0,
+          0.35,
+          3.0,
+          24.0
+        ],
+        "silver contact button 0": [
+          -4.9,
+          -3.1,
+          -0.8997202638007349,
+          0.8997202638007347,
+          22.0,
+          22.5
+        ],
+        "independent flat contact leaf spring 1": [
+          -1.4,
+          -0.5999999999999999,
+          -1.0,
+          0.35,
+          3.0,
+          24.0
+        ],
+        "silver contact button 1": [
+          -2.3,
+          -0.4999999999999999,
+          -0.8997202638007349,
+          0.8997202638007347,
+          22.0,
+          22.5
+        ],
+        "independent flat contact leaf spring 2": [
+          1.4,
+          2.2,
+          -1.0,
+          0.35,
+          3.0,
+          24.0
+        ],
+        "silver contact button 2": [
+          0.4999999999999999,
+          2.3,
+          -0.8997202638007349,
+          0.8997202638007347,
+          22.0,
+          22.5
+        ],
+        "independent flat contact leaf spring 3": [
+          4.0,
+          4.8,
+          -1.0,
+          0.35,
+          3.0,
+          24.0
+        ],
+        "silver contact button 3": [
+          3.1,
+          4.9,
+          -0.8997202638007349,
+          0.8997202638007347,
+          22.0,
+          22.5
+        ],
+        "threaded mounting bushing": [
+          -5.953,
+          5.953,
+          -5.951149700450861,
+          5.951149700450859,
+          33.0,
+          39.4
+        ],
+        "bushing helical thread": [
+          -6.082992388691814,
+          6.0830000000000055,
+          -6.0829431905838565,
+          6.0829931556554895,
+          32.97005767946953,
+          39.32998663869123
+        ],
+        "mounting washer": [
+          -8.0,
+          8.0,
+          -7.997513456006532,
+          7.99751345600653,
+          33.0,
+          33.5
+        ],
+        "knurled mounting nut": [
+          -7.8,
+          7.8,
+          -7.797575619606368,
+          7.797575619606366,
+          34.0,
+          36.0
+        ],
+        "nut knurl 0": [
+          7.63,
+          7.97,
+          -0.16994716094013881,
+          0.1699471609401388,
+          34.1,
+          35.9
+        ],
+        "nut knurl 1": [
+          7.480125187145197,
+          7.820125187145197,
+          1.3517573507856615,
+          1.6916516726659392,
+          34.1,
+          35.9
+        ],
+        "nut knurl 2": [
+          7.036260353588037,
+          7.3762603535880364,
+          2.8149836115075617,
+          3.154877933387839,
+          34.1,
+          35.9
+        ],
+        "nut knurl 3": [
+          6.315462975959853,
+          6.6554629759598525,
+          4.163500656612758,
+          4.503394978493036,
+          34.1,
+          35.9
+        ],
+        "nut knurl 4": [
+          5.345432893255071,
+          5.685432893255071,
+          5.345485732314932,
+          5.68538005419521,
+          34.1,
+          35.9
+        ],
+        "nut knurl 5": [
+          4.163447817552898,
+          4.503447817552898,
+          6.3155158150197135,
+          6.655410136899992,
+          34.1,
+          35.9
+        ],
+        "nut knurl 6": [
+          2.814930772447701,
+          3.1549307724477007,
+          7.0363131926478975,
+          7.376207514528176,
+          34.1,
+          35.9
+        ],
+        "nut knurl 7": [
+          1.351704511725801,
+          1.691704511725801,
+          7.480178026205058,
+          7.820072348085336,
+          34.1,
+          35.9
+        ],
+        "nut knurl 8": [
+          -0.16999999999999954,
+          0.17000000000000048,
+          7.630052839059861,
+          7.969947160940139,
+          34.1,
+          35.9
+        ],
+        "nut knurl 9": [
+          -1.6917045117257998,
+          -1.3517045117258,
+          7.480178026205058,
+          7.820072348085336,
+          34.1,
+          35.9
+        ],
+        "nut knurl 10": [
+          -3.1549307724477,
+          -2.8149307724477,
+          7.0363131926478975,
+          7.376207514528176,
+          34.1,
+          35.9
+        ],
+        "nut knurl 11": [
+          -4.503447817552895,
+          -4.163447817552895,
+          6.315515815019714,
+          6.6554101368999925,
+          34.1,
+          35.9
+        ],
+        "nut knurl 12": [
+          -5.68543289325507,
+          -5.3454328932550705,
+          5.345485732314932,
+          5.68538005419521,
+          34.1,
+          35.9
+        ],
+        "nut knurl 13": [
+          -6.655462975959853,
+          -6.3154629759598535,
+          4.163500656612758,
+          4.503394978493036,
+          34.1,
+          35.9
+        ],
+        "nut knurl 14": [
+          -7.3762603535880364,
+          -7.036260353588037,
+          2.8149836115075626,
+          3.15487793338784,
+          34.1,
+          35.9
+        ],
+        "nut knurl 15": [
+          -7.820125187145197,
+          -7.480125187145197,
+          1.3517573507856642,
+          1.6916516726659419,
+          34.1,
+          35.9
+        ],
+        "nut knurl 16": [
+          -7.97,
+          -7.63,
+          -0.16994716094013787,
+          0.16994716094013973,
+          34.1,
+          35.9
+        ],
+        "nut knurl 17": [
+          -7.820125187145197,
+          -7.480125187145197,
+          -1.69165167266594,
+          -1.3517573507856624,
+          34.1,
+          35.9
+        ],
+        "nut knurl 18": [
+          -7.376260353588037,
+          -7.0362603535880375,
+          -3.154877933387838,
+          -2.814983611507561,
+          34.1,
+          35.9
+        ],
+        "nut knurl 19": [
+          -6.655462975959854,
+          -6.315462975959854,
+          -4.503394978493034,
+          -4.163500656612756,
+          34.1,
+          35.9
+        ],
+        "nut knurl 20": [
+          -5.685432893255072,
+          -5.345432893255072,
+          -5.6853800541952095,
+          -5.345485732314931,
+          34.1,
+          35.9
+        ],
+        "nut knurl 21": [
+          -4.503447817552897,
+          -4.163447817552897,
+          -6.655410136899992,
+          -6.3155158150197135,
+          34.1,
+          35.9
+        ],
+        "nut knurl 22": [
+          -3.1549307724477047,
+          -2.814930772447705,
+          -7.376207514528174,
+          -7.036313192647896,
+          34.1,
+          35.9
+        ],
+        "nut knurl 23": [
+          -1.6917045117258034,
+          -1.3517045117258035,
+          -7.820072348085335,
+          -7.480178026205057,
+          34.1,
+          35.9
+        ],
+        "nut knurl 24": [
+          -0.17000000000000146,
+          0.16999999999999857,
+          -7.969947160940139,
+          -7.630052839059861,
+          34.1,
+          35.9
+        ],
+        "nut knurl 25": [
+          1.3517045117258009,
+          1.6917045117258007,
+          -7.820072348085336,
+          -7.480178026205058,
+          34.1,
+          35.9
+        ],
+        "nut knurl 26": [
+          2.814930772447702,
+          3.154930772447702,
+          -7.376207514528175,
+          -7.036313192647897,
+          34.1,
+          35.9
+        ],
+        "nut knurl 27": [
+          4.163447817552894,
+          4.503447817552894,
+          -6.655410136899993,
+          -6.315515815019715,
+          34.1,
+          35.9
+        ],
+        "nut knurl 28": [
+          5.34543289325507,
+          5.6854328932550695,
+          -5.685380054195211,
+          -5.345485732314933,
+          34.1,
+          35.9
+        ],
+        "nut knurl 29": [
+          6.315462975959853,
+          6.6554629759598525,
+          -4.503394978493036,
+          -4.163500656612758,
+          34.1,
+          35.9
+        ],
+        "nut knurl 30": [
+          7.036260353588035,
+          7.376260353588035,
+          -3.1548779333878434,
+          -2.814983611507566,
+          34.1,
+          35.9
+        ],
+        "nut knurl 31": [
+          7.480125187145196,
+          7.820125187145196,
+          -1.6916516726659427,
+          -1.351757350785665,
+          34.1,
+          35.9
+        ],
+        "neutral lever blade": [
+          -2.5,
+          2.5,
+          -2.499222955002041,
+          2.4992229550020406,
+          36.0,
+          48.0
+        ],
+        "molded lever tip": [
+          -3.5,
+          3.5,
+          -3.4989121370028577,
+          3.498912137002857,
+          46.0,
+          55.0
+        ],
+        "terminal:neck": [
+          -9.0,
+          -6.0,
+          7.65,
+          8.35,
+          -0.5,
+          4.5
+        ],
+        "contact to solder strap neck": [
+          -8.25,
+          -6.75,
+          0.5,
+          7.5,
+          1.0,
+          1.5
+        ],
+        "terminal:output": [
+          -4.0,
+          -0.9999999999999999,
+          7.65,
+          8.35,
+          -0.5,
+          4.5
+        ],
+        "contact to solder strap output": [
+          -3.25,
+          -1.75,
+          0.5,
+          7.5,
+          1.0,
+          1.5
+        ],
+        "terminal:bridge": [
+          0.9999999999999999,
+          4.0,
+          7.65,
+          8.35,
+          -0.5,
+          4.5
+        ],
+        "contact to solder strap bridge": [
+          1.75,
+          3.25,
+          0.5,
+          7.5,
+          1.0,
+          1.5
+        ],
+        "terminal:frame_ground": [
+          6.0,
+          9.0,
+          7.65,
+          8.35,
+          -0.5,
+          4.5
+        ],
+        "contact to solder strap frame_ground": [
+          6.75,
+          8.25,
+          0.5,
+          7.5,
+          1.0,
+          1.5
+        ]
+      }
+    }
+  ]
+}

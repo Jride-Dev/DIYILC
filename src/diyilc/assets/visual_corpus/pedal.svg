@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720">
+<text x="30" y="30" font-size="14">PEDAL — authored connectivity exercise; not a proven working circuit</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="95,122 73,122"/>
+<text x="58" y="117" font-size="14">1</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="155,122 177,122"/>
+<text x="162" y="117" font-size="14">2</text>
+<text x="95" y="60" font-size="14">B1</text>
+<text x="95" y="78" font-size="14">9V</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="120,105 120,155"/>
+<polyline fill="none" stroke="black" stroke-width="2" points="130,115 130,145"/>
+<text x="97" y="105" font-size="14">+</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="340,122 318,122"/>
+<text x="303" y="117" font-size="14">1</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="400,122 422,122"/>
+<text x="407" y="117" font-size="14">2</text>
+<text x="340" y="60" font-size="14">J1</text>
+<text x="340" y="78" font-size="14">Input</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="340,100 400,100 400,160 340,160 340,100"/>
+<text x="345" y="133" font-size="14">mono_jac</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="585,122 563,122"/>
+<text x="548" y="117" font-size="14">1</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="645,122 667,122"/>
+<text x="652" y="117" font-size="14">2</text>
+<text x="585" y="60" font-size="14">J2</text>
+<text x="585" y="78" font-size="14">Output</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="585,100 645,100 645,160 585,160 585,100"/>
+<text x="590" y="133" font-size="14">mono_jac</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="830,122 808,122"/>
+<text x="793" y="117" font-size="14">1</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="890,122 912,122"/>
+<text x="897" y="117" font-size="14">2</text>
+<text x="830" y="60" font-size="14">C1</text>
+<text x="830" y="78" font-size="14">100nF</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="855,107 855,153"/>
+<polyline fill="none" stroke="black" stroke-width="2" points="865,107 865,153"/>
+<polyline fill="none" stroke="black" stroke-width="2" points="830,130 855,130"/>
+<polyline fill="none" stroke="black" stroke-width="2" points="865,130 890,130"/>
+<polyline fill="none" stroke="black" stroke-width="2" points="95,412 73,412"/>
+<text x="58" y="407" font-size="14">1</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="155,412 177,412"/>
+<text x="162" y="407" font-size="14">2</text>
+<text x="95" y="350" font-size="14">R1</text>
+<text x="95" y="368" font-size="14">4k7</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="95,420 105,420 110,410 120,430 130,410 140,430 145,420 155,420"/>
+<polyline fill="none" stroke="black" stroke-width="2" points="340,412 318,412"/>
+<text x="303" y="407" font-size="14">11</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="400,412 422,412"/>
+<text x="407" y="407" font-size="14">22</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="340,428 318,428"/>
+<text x="303" y="423" font-size="14">33</text>
+<text x="340" y="350" font-size="14">Q1</text>
+<text x="340" y="368" font-size="14">2N3904</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="340,390 400,390 400,450 340,450 340,390"/>
+<text x="345" y="423" font-size="14">npn</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="585,412 563,412"/>
+<text x="548" y="407" font-size="14">1</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="645,412 667,412"/>
+<text x="652" y="407" font-size="14">2</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="585,428 563,428"/>
+<text x="548" y="423" font-size="14">3</text>
+<text x="585" y="350" font-size="14">RV1</text>
+<text x="585" y="368" font-size="14">100k</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="585,390 645,390 645,450 585,450 585,390"/>
+<text x="590" y="423" font-size="14">potentio</text>
+<text x="63" y="145" font-size="14">+9V</text>
+<text x="63" y="435" font-size="14">+9V</text>
+<text x="308" y="145" font-size="14">INPUT</text>
+<text x="798" y="145" font-size="14">INPUT</text>
+<text x="902" y="145" font-size="14">BASE</text>
+<text x="308" y="435" font-size="14">BASE</text>
+<text x="167" y="435" font-size="14">COLLECTOR</text>
+<text x="412" y="435" font-size="14">COLLECTOR</text>
+<text x="553" y="435" font-size="14">COLLECTOR</text>
+<text x="657" y="435" font-size="14">OUTPUT</text>
+<text x="553" y="145" font-size="14">OUTPUT</text>
+<text x="167" y="145" font-size="14">GND</text>
+<text x="412" y="145" font-size="14">GND</text>
+<text x="657" y="145" font-size="14">GND</text>
+<text x="308" y="451" font-size="14">GND</text>
+<text x="553" y="451" font-size="14">GND</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="40,615 190,615"/>
+<polyline fill="none" stroke="black" stroke-width="2" points="115,570 115,660"/>
+<text x="30" y="690" font-size="14">Crossing shown without a dot: UNKNOWN until reviewed; net labels above are explicit references.</text>
+</svg>

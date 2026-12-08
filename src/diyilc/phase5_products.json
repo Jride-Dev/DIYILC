@@ -1,0 +1,6863 @@
+{
+  "catalog_revision": 1,
+  "sources": {
+    "sd_jb": {
+      "id": "sd_jb",
+      "title": "JB Model SH-4 product page",
+      "url": "https://www.seymourduncan.com/single-product/jb-model",
+      "revision": "Not stated",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "sd_59": {
+      "id": "sd_59",
+      "title": "59 Model, four-conductor option",
+      "url": "https://www.seymourduncan.com/single-product/59-model",
+      "revision": "Not stated",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "sd_rails": {
+      "id": "sd_rails",
+      "title": "Hot Rails for Strat SHR-1",
+      "url": "https://www.seymourduncan.com/single-product/hot-rails-strat",
+      "revision": "Not stated",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "sd_p": {
+      "id": "sd_p",
+      "title": "Vintage P-Bass SPB-1",
+      "url": "https://www.seymourduncan.com/single-product/vintage-p-bass",
+      "revision": "Not stated",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "sd_j": {
+      "id": "sd_j",
+      "title": "Vintage Jazz Bass SJB-1",
+      "url": "https://www.seymourduncan.com/single-product/vintage-jazz-bass",
+      "revision": "Not stated",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "sd_hb_dims": {
+      "id": "sd_hb_dims",
+      "title": "6-string uncovered humbucker, short magnet, short leg drawing",
+      "url": "https://www.seymourduncan.com/wp-content/uploads/2019/08/HB-6-String-Uncovered-Short-Magnet-Short-Leg-Bottom-Plate.gif",
+      "revision": "Not stated",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "sd_colors": {
+      "id": "sd_colors",
+      "title": "Seymour Duncan humbucker wire color code chart",
+      "url": "https://www.seymourduncan.com/images/wiring-diagrams/WD_Pickup_Color_Codes.pdf",
+      "revision": "Not stated",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "dimarzio_dp100": {
+      "id": "dimarzio_dp100",
+      "title": "Super Distortion DP100 current product specifications",
+      "url": "https://www.dimarzio.com/pickups/high-power/super-distortion",
+      "revision": "Not stated",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "dimarzio_dp102": {
+      "id": "dimarzio_dp102",
+      "title": "X2N DP102 current product specifications",
+      "url": "https://www.dimarzio.com/pickups/high-power/x2n",
+      "revision": "Not stated",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "dimarzio_4c": {
+      "id": "dimarzio_4c",
+      "title": "DiMarzio 4-conductor pickup instructions, side-by-side coils",
+      "url": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/diagrams/4Conductor_43.pdf",
+      "revision": "Not stated",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "dp100_dims": {
+      "id": "dp100_dims",
+      "title": "DP100 standard and F-space dimensional drawing",
+      "url": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/2023-05/DP100%20style.PDF",
+      "revision": "Filename directory 2023-05; drawing revision not stated",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "emg_h": {
+      "id": "emg_h",
+      "title": "EMG H, HA, 58, 60, 60A, 81, 85 installation instructions",
+      "url": "https://www.emgpickups.com/pub/media/Mageants/h/_/h_instructions_0230-0106rh.pdf",
+      "revision": "0230-0106rH; copyright 2020",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "texas": {
+      "id": "texas",
+      "title": "Texas Special Stratocaster set 0992111000 output/specification sheet",
+      "url": "https://www.fmicassets.com/Damroot/Original/10001/Pickup_Output_Meter_Texas_Special_Strat_Set_0992111000.pdf",
+      "revision": "Not stated",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "texas_product": {
+      "id": "texas_product",
+      "title": "Custom Shop Texas Special Strat Pickup Set",
+      "url": "https://www.fender.com/products/custom-shop-texas-special-strat-pickup-set",
+      "revision": "Not stated",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "bourns": {
+      "id": "bourns",
+      "title": "PDB183-GTR guitar potentiometer datasheet",
+      "url": "https://www.bourns.com/docs/Product-Datasheets/PDB183-GTR.pdf",
+      "revision": "Not stated",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "bourns_dpdt": {
+      "id": "bourns_dpdt",
+      "title": "PDB183-GTR push-pull application note",
+      "url": "https://bourns.com/docs/technical-documents/technical-library/anwendungsbeschreibung-gitarren-potentiometer-bourns-pdb183-mit-druck-zug-schalter.pdf?Status=Master&sfvrsn=948bd764_0",
+      "revision": "8/14 e/SC1443",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "switchcraft_12b": {
+      "id": "switchcraft_12b",
+      "title": "12B customer drawing",
+      "url": "https://www.switchcraft.com/assets/1/24/12b_cd.pdf",
+      "revision": "Rev F, CAD redrawn July 17 2026",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "neutrik": {
+      "id": "neutrik",
+      "title": "NMJ6HCD2 technical information",
+      "url": "https://www.neutrik.com/en/product/nmj6hcd2",
+      "revision": "Not stated",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "neutrik_circuit": {
+      "id": "neutrik_circuit",
+      "title": "Neutrik jack circuits list",
+      "url": "https://www.neutrik.com/media/8557/download/jacks---circuits.pdf?v=1",
+      "revision": "2015/09/15",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    },
+    "neutrik_dims": {
+      "id": "neutrik_dims",
+      "title": "NMJ6HCD2 PCB and dimensional drawing",
+      "url": "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3",
+      "revision": "ST-NMJ6HCD2, modified 23.02.2021, approved 26.02.2021",
+      "accessed": "2026-11-24",
+      "kind": "manufacturer"
+    }
+  },
+  "products": [
+    {
+      "definition_id": "pickup.seymour_duncan.sh4.bridge.4c.uncovered",
+      "type_id": "pickup",
+      "name": "JB SH-4 / 6-string standard, uncovered, four-conductor [partial data]",
+      "category": "Pickups/Seymour Duncan",
+      "shape": "pickup",
+      "dimensions": [
+        68.45299999999999,
+        36.5252,
+        19.7104
+      ],
+      "terminals": {
+        "coil_a_start": [
+          -8.0,
+          23.2626,
+          2
+        ],
+        "coil_a_finish": [
+          -4.0,
+          23.2626,
+          2
+        ],
+        "coil_b_start": [
+          0.0,
+          23.2626,
+          2
+        ],
+        "coil_b_finish": [
+          4.0,
+          23.2626,
+          2
+        ],
+        "shield": [
+          8.0,
+          23.2626,
+          2
+        ]
+      },
+      "properties": {
+        "coil_count": 2,
+        "active": false,
+        "magnetic_polarity": "unknown",
+        "winding_direction": "unknown"
+      },
+      "color": "#292e36",
+      "variant": "engineered-pickup",
+      "engineering": {
+        "manufacturer_id": "manufacturer.seymour_duncan",
+        "model": "JB SH-4",
+        "part_number": "SH-4",
+        "product_variant": "6-string standard, uncovered, four-conductor",
+        "source_ids": [
+          "sd_jb",
+          "sd_hb_dims",
+          "sd_colors"
+        ],
+        "properties": {
+          "inductance_h": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "magnetic_polarity": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "winding_direction": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "phase_convention": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cover_material": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cable_exit_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "construction": {
+            "value": "humbucker",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_jb"
+            ],
+            "note": ""
+          },
+          "coil_count": {
+            "value": 2,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_jb"
+            ],
+            "note": ""
+          },
+          "active": {
+            "value": false,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_jb"
+            ],
+            "note": ""
+          },
+          "terminal_roles": {
+            "value": {
+              "coil_a_start": "coil_a_start",
+              "coil_a_finish": "coil_a_finish",
+              "coil_b_start": "coil_b_start",
+              "coil_b_finish": "coil_b_finish",
+              "shield": "shield"
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+          },
+          "dimensions_mm": {
+            "value": [
+              68.45299999999999,
+              36.5252,
+              19.7104
+            ],
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_hb_dims"
+            ],
+            "note": ""
+          },
+          "terminal_positions_mm": {
+            "value": {
+              "coil_a_start": [
+                -8.0,
+                23.2626,
+                2
+              ],
+              "coil_a_finish": [
+                -4.0,
+                23.2626,
+                2
+              ],
+              "coil_b_start": [
+                0.0,
+                23.2626,
+                2
+              ],
+              "coil_b_finish": [
+                4.0,
+                23.2626,
+                2
+              ],
+              "shield": [
+                8.0,
+                23.2626,
+                2
+              ]
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+          },
+          "pole_geometry": {
+            "value": [
+              {
+                "style": "slotted_screw",
+                "position": [
+                  -24.643079999999994,
+                  -6.574535999999999,
+                  19.7104
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "slotted_screw",
+                "position": [
+                  -14.785847999999996,
+                  -6.574535999999999,
+                  19.7104
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "slotted_screw",
+                "position": [
+                  -4.928615999999999,
+                  -6.574535999999999,
+                  19.7104
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "slotted_screw",
+                "position": [
+                  4.928615999999999,
+                  -6.574535999999999,
+                  19.7104
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "slotted_screw",
+                "position": [
+                  14.785847999999996,
+                  -6.574535999999999,
+                  19.7104
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "slotted_screw",
+                "position": [
+                  24.643079999999994,
+                  -6.574535999999999,
+                  19.7104
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "round_slug",
+                "position": [
+                  -24.643079999999994,
+                  6.574535999999999,
+                  19.7104
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "round_slug",
+                "position": [
+                  -14.785847999999996,
+                  6.574535999999999,
+                  19.7104
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "round_slug",
+                "position": [
+                  -4.928615999999999,
+                  6.574535999999999,
+                  19.7104
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "round_slug",
+                "position": [
+                  4.928615999999999,
+                  6.574535999999999,
+                  19.7104
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "round_slug",
+                "position": [
+                  14.785847999999996,
+                  6.574535999999999,
+                  19.7104
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "round_slug",
+                "position": [
+                  24.643079999999994,
+                  6.574535999999999,
+                  19.7104
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              }
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Count/style follows product design; uncalled diameters and offsets remain provisional"
+          },
+          "pole_style": {
+            "value": "mixed_slug_screw",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_jb"
+            ],
+            "note": ""
+          },
+          "coil_terminals": {
+            "value": [
+              {
+                "id": "coil_a",
+                "start": "coil_a_start",
+                "finish": "coil_a_finish"
+              },
+              {
+                "id": "coil_b",
+                "start": "coil_b_start",
+                "finish": "coil_b_finish"
+              }
+            ],
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_colors"
+            ],
+            "note": "Coil A/B are functional identities, not inferred magnetic polarity"
+          },
+          "dc_resistance_ohms": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "conductor_mapping": {
+            "value": {
+              "coil_a_start": "black",
+              "coil_a_finish": "white",
+              "coil_b_start": "green",
+              "coil_b_finish": "red",
+              "shield": "bare"
+            },
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_colors"
+            ],
+            "note": "Applies only to the selected four-conductor side-by-side model variant; not every historical product"
+          },
+          "body_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "terminal_dimensions_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "mounting_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          }
+        },
+        "pickup": {
+          "construction": "humbucker",
+          "pole_style": "mixed_slug_screw",
+          "coils": [
+            {
+              "id": "coil_a",
+              "start": "coil_a_start",
+              "finish": "coil_a_finish"
+            },
+            {
+              "id": "coil_b",
+              "start": "coil_b_start",
+              "finish": "coil_b_finish"
+            }
+          ],
+          "topology": "Two independent exposed coils",
+          "active": false,
+          "conductors": [
+            {
+              "terminal_id": "coil_a_start",
+              "color_name": "black",
+              "color_hex": "#171717",
+              "coil_id": "coil_a",
+              "function": "coil_a_start",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_a_finish",
+              "color_name": "white",
+              "color_hex": "#ffffff",
+              "coil_id": "coil_a",
+              "function": "coil_a_finish",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_b_start",
+              "color_name": "green",
+              "color_hex": "#279b49",
+              "coil_id": "coil_b",
+              "function": "coil_b_start",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_b_finish",
+              "color_name": "red",
+              "color_hex": "#df3030",
+              "coil_id": "coil_b",
+              "function": "coil_b_finish",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "shield",
+              "color_name": "bare",
+              "color_hex": null,
+              "coil_id": null,
+              "function": "shield",
+              "evidence_property": "conductor_mapping"
+            }
+          ],
+          "poles": [
+            {
+              "style": "slotted_screw",
+              "position": [
+                -24.643079999999994,
+                -6.574535999999999,
+                19.7104
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "slotted_screw",
+              "position": [
+                -14.785847999999996,
+                -6.574535999999999,
+                19.7104
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "slotted_screw",
+              "position": [
+                -4.928615999999999,
+                -6.574535999999999,
+                19.7104
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "slotted_screw",
+              "position": [
+                4.928615999999999,
+                -6.574535999999999,
+                19.7104
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "slotted_screw",
+              "position": [
+                14.785847999999996,
+                -6.574535999999999,
+                19.7104
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "slotted_screw",
+              "position": [
+                24.643079999999994,
+                -6.574535999999999,
+                19.7104
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "round_slug",
+              "position": [
+                -24.643079999999994,
+                6.574535999999999,
+                19.7104
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "round_slug",
+              "position": [
+                -14.785847999999996,
+                6.574535999999999,
+                19.7104
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "round_slug",
+              "position": [
+                -4.928615999999999,
+                6.574535999999999,
+                19.7104
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "round_slug",
+              "position": [
+                4.928615999999999,
+                6.574535999999999,
+                19.7104
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "round_slug",
+              "position": [
+                14.785847999999996,
+                6.574535999999999,
+                19.7104
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "round_slug",
+              "position": [
+                24.643079999999994,
+                6.574535999999999,
+                19.7104
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            }
+          ],
+          "spacing_variant": "6-string standard, uncovered, four-conductor"
+        },
+        "limitations": [
+          "Not a fully verified product: inspect per-property evidence.",
+          "Exact lead/header anchors, winding direction and magnetic polarity remain unknown; preview approximations are marked provisional."
+        ]
+      },
+      "dimension_source": "Property-level source record; provisional lead anchors and unverified details are explicitly listed",
+      "physical_package": {
+        "id": "package.pickup.seymour_duncan.sh4.bridge.4c.uncovered",
+        "dimensions": [
+          68.45299999999999,
+          36.5252,
+          19.7104
+        ],
+        "terminals": {
+          "coil_a_start": [
+            -8.0,
+            23.2626,
+            2
+          ],
+          "coil_a_finish": [
+            -4.0,
+            23.2626,
+            2
+          ],
+          "coil_b_start": [
+            0.0,
+            23.2626,
+            2
+          ],
+          "coil_b_finish": [
+            4.0,
+            23.2626,
+            2
+          ],
+          "shield": [
+            8.0,
+            23.2626,
+            2
+          ]
+        },
+        "mechanical": {}
+      },
+      "electrical_specification": {
+        "id": "electrical.pickup.seymour_duncan.sh4.bridge.4c.uncovered",
+        "values": {
+          "coil_count": 2,
+          "active": false,
+          "magnetic_polarity": "unknown",
+          "winding_direction": "unknown"
+        },
+        "terminal_roles": {
+          "coil_a_start": "coil_a_start",
+          "coil_a_finish": "coil_a_finish",
+          "coil_b_start": "coil_b_start",
+          "coil_b_finish": "coil_b_finish",
+          "shield": "shield"
+        }
+      },
+      "manufacturer_product": {
+        "id": "product.pickup.seymour_duncan.sh4.bridge.4c.uncovered",
+        "manufacturer_id": "manufacturer.seymour_duncan",
+        "part_number": "SH-4",
+        "definition_id": "pickup.seymour_duncan.sh4.bridge.4c.uncovered",
+        "package_id": "package.pickup.seymour_duncan.sh4.bridge.4c.uncovered",
+        "electrical_specification_id": "electrical.pickup.seymour_duncan.sh4.bridge.4c.uncovered",
+        "sources": [
+          {
+            "url": "https://www.seymourduncan.com/single-product/jb-model",
+            "title": "JB Model SH-4 product page"
+          }
+        ]
+      }
+    },
+    {
+      "definition_id": "pickup.seymour_duncan.sh1.bridge.4c",
+      "type_id": "pickup",
+      "name": "59 SH-1 bridge / 6-string standard, four-conductor option [partial data]",
+      "category": "Pickups/Seymour Duncan",
+      "shape": "pickup",
+      "dimensions": [
+        69,
+        37,
+        22
+      ],
+      "terminals": {
+        "coil_a_start": [
+          -8.0,
+          23.5,
+          2
+        ],
+        "coil_a_finish": [
+          -4.0,
+          23.5,
+          2
+        ],
+        "coil_b_start": [
+          0.0,
+          23.5,
+          2
+        ],
+        "coil_b_finish": [
+          4.0,
+          23.5,
+          2
+        ],
+        "shield": [
+          8.0,
+          23.5,
+          2
+        ]
+      },
+      "properties": {
+        "coil_count": 2,
+        "active": false,
+        "magnetic_polarity": "unknown",
+        "winding_direction": "unknown"
+      },
+      "color": "#292e36",
+      "variant": "engineered-pickup",
+      "engineering": {
+        "manufacturer_id": "manufacturer.seymour_duncan",
+        "model": "59 SH-1 bridge",
+        "part_number": "SH-1b",
+        "product_variant": "6-string standard, four-conductor option",
+        "source_ids": [
+          "sd_59",
+          "sd_colors"
+        ],
+        "properties": {
+          "inductance_h": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "magnetic_polarity": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "winding_direction": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "phase_convention": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cover_material": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cable_exit_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "construction": {
+            "value": "humbucker",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_59"
+            ],
+            "note": ""
+          },
+          "coil_count": {
+            "value": 2,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_59"
+            ],
+            "note": ""
+          },
+          "active": {
+            "value": false,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_59"
+            ],
+            "note": ""
+          },
+          "terminal_roles": {
+            "value": {
+              "coil_a_start": "coil_a_start",
+              "coil_a_finish": "coil_a_finish",
+              "coil_b_start": "coil_b_start",
+              "coil_b_finish": "coil_b_finish",
+              "shield": "shield"
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+          },
+          "dimensions_mm": {
+            "value": [
+              69,
+              37,
+              22
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Explicit approximate preview envelope, not manufacturer geometry"
+          },
+          "terminal_positions_mm": {
+            "value": {
+              "coil_a_start": [
+                -8.0,
+                23.5,
+                2
+              ],
+              "coil_a_finish": [
+                -4.0,
+                23.5,
+                2
+              ],
+              "coil_b_start": [
+                0.0,
+                23.5,
+                2
+              ],
+              "coil_b_finish": [
+                4.0,
+                23.5,
+                2
+              ],
+              "shield": [
+                8.0,
+                23.5,
+                2
+              ]
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+          },
+          "pole_geometry": {
+            "value": [
+              {
+                "style": "slotted_screw",
+                "position": [
+                  -24.84,
+                  -6.66,
+                  22
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "slotted_screw",
+                "position": [
+                  -14.904,
+                  -6.66,
+                  22
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "slotted_screw",
+                "position": [
+                  -4.968,
+                  -6.66,
+                  22
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "slotted_screw",
+                "position": [
+                  4.968,
+                  -6.66,
+                  22
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "slotted_screw",
+                "position": [
+                  14.904,
+                  -6.66,
+                  22
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "slotted_screw",
+                "position": [
+                  24.84,
+                  -6.66,
+                  22
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "round_slug",
+                "position": [
+                  -24.84,
+                  6.66,
+                  22
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "round_slug",
+                "position": [
+                  -14.904,
+                  6.66,
+                  22
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "round_slug",
+                "position": [
+                  -4.968,
+                  6.66,
+                  22
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "round_slug",
+                "position": [
+                  4.968,
+                  6.66,
+                  22
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "round_slug",
+                "position": [
+                  14.904,
+                  6.66,
+                  22
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "round_slug",
+                "position": [
+                  24.84,
+                  6.66,
+                  22
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              }
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Count/style follows product design; uncalled diameters and offsets remain provisional"
+          },
+          "pole_style": {
+            "value": "mixed_slug_screw",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_59"
+            ],
+            "note": ""
+          },
+          "coil_terminals": {
+            "value": [
+              {
+                "id": "coil_a",
+                "start": "coil_a_start",
+                "finish": "coil_a_finish"
+              },
+              {
+                "id": "coil_b",
+                "start": "coil_b_start",
+                "finish": "coil_b_finish"
+              }
+            ],
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_colors"
+            ],
+            "note": "Coil A/B are functional identities, not inferred magnetic polarity"
+          },
+          "dc_resistance_ohms": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "conductor_mapping": {
+            "value": {
+              "coil_a_start": "black",
+              "coil_a_finish": "white",
+              "coil_b_start": "green",
+              "coil_b_finish": "red",
+              "shield": "bare"
+            },
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_colors"
+            ],
+            "note": "Applies only to the selected four-conductor side-by-side model variant; not every historical product"
+          },
+          "body_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "terminal_dimensions_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "mounting_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          }
+        },
+        "pickup": {
+          "construction": "humbucker",
+          "pole_style": "mixed_slug_screw",
+          "coils": [
+            {
+              "id": "coil_a",
+              "start": "coil_a_start",
+              "finish": "coil_a_finish"
+            },
+            {
+              "id": "coil_b",
+              "start": "coil_b_start",
+              "finish": "coil_b_finish"
+            }
+          ],
+          "topology": "Two independent exposed coils",
+          "active": false,
+          "conductors": [
+            {
+              "terminal_id": "coil_a_start",
+              "color_name": "black",
+              "color_hex": "#171717",
+              "coil_id": "coil_a",
+              "function": "coil_a_start",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_a_finish",
+              "color_name": "white",
+              "color_hex": "#ffffff",
+              "coil_id": "coil_a",
+              "function": "coil_a_finish",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_b_start",
+              "color_name": "green",
+              "color_hex": "#279b49",
+              "coil_id": "coil_b",
+              "function": "coil_b_start",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_b_finish",
+              "color_name": "red",
+              "color_hex": "#df3030",
+              "coil_id": "coil_b",
+              "function": "coil_b_finish",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "shield",
+              "color_name": "bare",
+              "color_hex": null,
+              "coil_id": null,
+              "function": "shield",
+              "evidence_property": "conductor_mapping"
+            }
+          ],
+          "poles": [
+            {
+              "style": "slotted_screw",
+              "position": [
+                -24.84,
+                -6.66,
+                22
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "slotted_screw",
+              "position": [
+                -14.904,
+                -6.66,
+                22
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "slotted_screw",
+              "position": [
+                -4.968,
+                -6.66,
+                22
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "slotted_screw",
+              "position": [
+                4.968,
+                -6.66,
+                22
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "slotted_screw",
+              "position": [
+                14.904,
+                -6.66,
+                22
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "slotted_screw",
+              "position": [
+                24.84,
+                -6.66,
+                22
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "round_slug",
+              "position": [
+                -24.84,
+                6.66,
+                22
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "round_slug",
+              "position": [
+                -14.904,
+                6.66,
+                22
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "round_slug",
+              "position": [
+                -4.968,
+                6.66,
+                22
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "round_slug",
+              "position": [
+                4.968,
+                6.66,
+                22
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "round_slug",
+              "position": [
+                14.904,
+                6.66,
+                22
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "round_slug",
+              "position": [
+                24.84,
+                6.66,
+                22
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            }
+          ],
+          "spacing_variant": "6-string standard, four-conductor option"
+        },
+        "limitations": [
+          "Not a fully verified product: inspect per-property evidence.",
+          "Exact lead/header anchors, winding direction and magnetic polarity remain unknown; preview approximations are marked provisional."
+        ]
+      },
+      "dimension_source": "Property-level source record; provisional lead anchors and unverified details are explicitly listed",
+      "physical_package": {
+        "id": "package.pickup.seymour_duncan.sh1.bridge.4c",
+        "dimensions": [
+          69,
+          37,
+          22
+        ],
+        "terminals": {
+          "coil_a_start": [
+            -8.0,
+            23.5,
+            2
+          ],
+          "coil_a_finish": [
+            -4.0,
+            23.5,
+            2
+          ],
+          "coil_b_start": [
+            0.0,
+            23.5,
+            2
+          ],
+          "coil_b_finish": [
+            4.0,
+            23.5,
+            2
+          ],
+          "shield": [
+            8.0,
+            23.5,
+            2
+          ]
+        },
+        "mechanical": {}
+      },
+      "electrical_specification": {
+        "id": "electrical.pickup.seymour_duncan.sh1.bridge.4c",
+        "values": {
+          "coil_count": 2,
+          "active": false,
+          "magnetic_polarity": "unknown",
+          "winding_direction": "unknown"
+        },
+        "terminal_roles": {
+          "coil_a_start": "coil_a_start",
+          "coil_a_finish": "coil_a_finish",
+          "coil_b_start": "coil_b_start",
+          "coil_b_finish": "coil_b_finish",
+          "shield": "shield"
+        }
+      },
+      "manufacturer_product": {
+        "id": "product.pickup.seymour_duncan.sh1.bridge.4c",
+        "manufacturer_id": "manufacturer.seymour_duncan",
+        "part_number": "SH-1b",
+        "definition_id": "pickup.seymour_duncan.sh1.bridge.4c",
+        "package_id": "package.pickup.seymour_duncan.sh1.bridge.4c",
+        "electrical_specification_id": "electrical.pickup.seymour_duncan.sh1.bridge.4c",
+        "sources": [
+          {
+            "url": "https://www.seymourduncan.com/single-product/59-model",
+            "title": "59 Model, four-conductor option"
+          }
+        ]
+      }
+    },
+    {
+      "definition_id": "pickup.seymour_duncan.shr1.bridge",
+      "type_id": "pickup",
+      "name": "Hot Rails SHR-1 bridge / Strat bridge, four-conductor [partial data]",
+      "category": "Pickups/Seymour Duncan",
+      "shape": "pickup",
+      "dimensions": [
+        70,
+        18,
+        20
+      ],
+      "terminals": {
+        "coil_a_start": [
+          -8.0,
+          14.0,
+          2
+        ],
+        "coil_a_finish": [
+          -4.0,
+          14.0,
+          2
+        ],
+        "coil_b_start": [
+          0.0,
+          14.0,
+          2
+        ],
+        "coil_b_finish": [
+          4.0,
+          14.0,
+          2
+        ],
+        "shield": [
+          8.0,
+          14.0,
+          2
+        ]
+      },
+      "properties": {
+        "coil_count": 2,
+        "active": false,
+        "magnetic_polarity": "unknown",
+        "winding_direction": "unknown"
+      },
+      "color": "#292e36",
+      "variant": "engineered-pickup",
+      "engineering": {
+        "manufacturer_id": "manufacturer.seymour_duncan",
+        "model": "Hot Rails SHR-1 bridge",
+        "part_number": "SHR-1b",
+        "product_variant": "Strat bridge, four-conductor",
+        "source_ids": [
+          "sd_rails",
+          "sd_colors"
+        ],
+        "properties": {
+          "inductance_h": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "magnetic_polarity": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "winding_direction": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "phase_convention": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cover_material": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cable_exit_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "construction": {
+            "value": "single_coil_sized_humbucker",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_rails"
+            ],
+            "note": ""
+          },
+          "coil_count": {
+            "value": 2,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_rails"
+            ],
+            "note": ""
+          },
+          "active": {
+            "value": false,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_rails"
+            ],
+            "note": ""
+          },
+          "terminal_roles": {
+            "value": {
+              "coil_a_start": "coil_a_start",
+              "coil_a_finish": "coil_a_finish",
+              "coil_b_start": "coil_b_start",
+              "coil_b_finish": "coil_b_finish",
+              "shield": "shield"
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+          },
+          "dimensions_mm": {
+            "value": [
+              70,
+              18,
+              20
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Explicit approximate preview envelope, not manufacturer geometry"
+          },
+          "terminal_positions_mm": {
+            "value": {
+              "coil_a_start": [
+                -8.0,
+                14.0,
+                2
+              ],
+              "coil_a_finish": [
+                -4.0,
+                14.0,
+                2
+              ],
+              "coil_b_start": [
+                0.0,
+                14.0,
+                2
+              ],
+              "coil_b_finish": [
+                4.0,
+                14.0,
+                2
+              ],
+              "shield": [
+                8.0,
+                14.0,
+                2
+              ]
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+          },
+          "pole_geometry": {
+            "value": [
+              {
+                "style": "blade",
+                "position": [
+                  0,
+                  -3.6,
+                  20
+                ],
+                "dimensions": [
+                  56.0,
+                  2,
+                  1.2
+                ]
+              },
+              {
+                "style": "blade",
+                "position": [
+                  0,
+                  3.6,
+                  20
+                ],
+                "dimensions": [
+                  56.0,
+                  2,
+                  1.2
+                ]
+              }
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Count/style follows product design; uncalled diameters and offsets remain provisional"
+          },
+          "pole_style": {
+            "value": "dual_blades",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_rails"
+            ],
+            "note": ""
+          },
+          "coil_terminals": {
+            "value": [
+              {
+                "id": "coil_a",
+                "start": "coil_a_start",
+                "finish": "coil_a_finish"
+              },
+              {
+                "id": "coil_b",
+                "start": "coil_b_start",
+                "finish": "coil_b_finish"
+              }
+            ],
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_colors"
+            ],
+            "note": "Coil A/B are functional identities, not inferred magnetic polarity"
+          },
+          "dc_resistance_ohms": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "conductor_mapping": {
+            "value": {
+              "coil_a_start": "black",
+              "coil_a_finish": "white",
+              "coil_b_start": "green",
+              "coil_b_finish": "red",
+              "shield": "bare"
+            },
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_colors"
+            ],
+            "note": "Applies only to the selected four-conductor side-by-side model variant; not every historical product"
+          },
+          "body_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "terminal_dimensions_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "mounting_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          }
+        },
+        "pickup": {
+          "construction": "single_coil_sized_humbucker",
+          "pole_style": "dual_blades",
+          "coils": [
+            {
+              "id": "coil_a",
+              "start": "coil_a_start",
+              "finish": "coil_a_finish"
+            },
+            {
+              "id": "coil_b",
+              "start": "coil_b_start",
+              "finish": "coil_b_finish"
+            }
+          ],
+          "topology": "Two independent exposed coils",
+          "active": false,
+          "conductors": [
+            {
+              "terminal_id": "coil_a_start",
+              "color_name": "black",
+              "color_hex": "#171717",
+              "coil_id": "coil_a",
+              "function": "coil_a_start",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_a_finish",
+              "color_name": "white",
+              "color_hex": "#ffffff",
+              "coil_id": "coil_a",
+              "function": "coil_a_finish",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_b_start",
+              "color_name": "green",
+              "color_hex": "#279b49",
+              "coil_id": "coil_b",
+              "function": "coil_b_start",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_b_finish",
+              "color_name": "red",
+              "color_hex": "#df3030",
+              "coil_id": "coil_b",
+              "function": "coil_b_finish",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "shield",
+              "color_name": "bare",
+              "color_hex": null,
+              "coil_id": null,
+              "function": "shield",
+              "evidence_property": "conductor_mapping"
+            }
+          ],
+          "poles": [
+            {
+              "style": "blade",
+              "position": [
+                0,
+                -3.6,
+                20
+              ],
+              "dimensions": [
+                56.0,
+                2,
+                1.2
+              ]
+            },
+            {
+              "style": "blade",
+              "position": [
+                0,
+                3.6,
+                20
+              ],
+              "dimensions": [
+                56.0,
+                2,
+                1.2
+              ]
+            }
+          ],
+          "spacing_variant": "Strat bridge, four-conductor"
+        },
+        "limitations": [
+          "Not a fully verified product: inspect per-property evidence.",
+          "Exact lead/header anchors, winding direction and magnetic polarity remain unknown; preview approximations are marked provisional."
+        ]
+      },
+      "dimension_source": "Property-level source record; provisional lead anchors and unverified details are explicitly listed",
+      "physical_package": {
+        "id": "package.pickup.seymour_duncan.shr1.bridge",
+        "dimensions": [
+          70,
+          18,
+          20
+        ],
+        "terminals": {
+          "coil_a_start": [
+            -8.0,
+            14.0,
+            2
+          ],
+          "coil_a_finish": [
+            -4.0,
+            14.0,
+            2
+          ],
+          "coil_b_start": [
+            0.0,
+            14.0,
+            2
+          ],
+          "coil_b_finish": [
+            4.0,
+            14.0,
+            2
+          ],
+          "shield": [
+            8.0,
+            14.0,
+            2
+          ]
+        },
+        "mechanical": {}
+      },
+      "electrical_specification": {
+        "id": "electrical.pickup.seymour_duncan.shr1.bridge",
+        "values": {
+          "coil_count": 2,
+          "active": false,
+          "magnetic_polarity": "unknown",
+          "winding_direction": "unknown"
+        },
+        "terminal_roles": {
+          "coil_a_start": "coil_a_start",
+          "coil_a_finish": "coil_a_finish",
+          "coil_b_start": "coil_b_start",
+          "coil_b_finish": "coil_b_finish",
+          "shield": "shield"
+        }
+      },
+      "manufacturer_product": {
+        "id": "product.pickup.seymour_duncan.shr1.bridge",
+        "manufacturer_id": "manufacturer.seymour_duncan",
+        "part_number": "SHR-1b",
+        "definition_id": "pickup.seymour_duncan.shr1.bridge",
+        "package_id": "package.pickup.seymour_duncan.shr1.bridge",
+        "electrical_specification_id": "electrical.pickup.seymour_duncan.shr1.bridge",
+        "sources": [
+          {
+            "url": "https://www.seymourduncan.com/single-product/hot-rails-strat",
+            "title": "Hot Rails for Strat SHR-1"
+          }
+        ]
+      }
+    },
+    {
+      "definition_id": "pickup.seymour_duncan.spb1",
+      "type_id": "pickup",
+      "name": "Vintage P-Bass SPB-1 / 4-string split-coil set [partial data]",
+      "category": "Pickups/Seymour Duncan",
+      "shape": "pickup",
+      "dimensions": [
+        68,
+        37,
+        18
+      ],
+      "terminals": {
+        "hot": [
+          -3,
+          22.5,
+          2
+        ],
+        "return": [
+          3,
+          22.5,
+          2
+        ]
+      },
+      "properties": {
+        "coil_count": 2,
+        "active": false,
+        "magnetic_polarity": "unknown",
+        "winding_direction": "unknown"
+      },
+      "color": "#292e36",
+      "variant": "engineered-pickup",
+      "engineering": {
+        "manufacturer_id": "manufacturer.seymour_duncan",
+        "model": "Vintage P-Bass SPB-1",
+        "part_number": "SPB-1",
+        "product_variant": "4-string split-coil set",
+        "source_ids": [
+          "sd_p"
+        ],
+        "properties": {
+          "inductance_h": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "magnetic_polarity": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "winding_direction": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "phase_convention": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cover_material": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cable_exit_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "construction": {
+            "value": "precision_split_coil",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_p"
+            ],
+            "note": ""
+          },
+          "coil_count": {
+            "value": 2,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_p"
+            ],
+            "note": ""
+          },
+          "active": {
+            "value": false,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_p"
+            ],
+            "note": ""
+          },
+          "terminal_roles": {
+            "value": {
+              "hot": "hot",
+              "return": "return"
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+          },
+          "dimensions_mm": {
+            "value": [
+              68,
+              37,
+              18
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Explicit approximate preview envelope, not manufacturer geometry"
+          },
+          "terminal_positions_mm": {
+            "value": {
+              "hot": [
+                -3,
+                22.5,
+                2
+              ],
+              "return": [
+                3,
+                22.5,
+                2
+              ]
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+          },
+          "pole_geometry": {
+            "value": [
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  -24.5,
+                  -7,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  -17.5,
+                  -7,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  -10.5,
+                  -7,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  -3.5,
+                  -7,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  3.5,
+                  7,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  10.5,
+                  7,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  17.5,
+                  7,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  24.5,
+                  7,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              }
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Count/style follows product design; uncalled diameters and offsets remain provisional"
+          },
+          "pole_style": {
+            "value": "magnetic_rod",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_p"
+            ],
+            "note": ""
+          },
+          "coil_terminals": {
+            "value": [
+              {
+                "id": "coil_a"
+              },
+              {
+                "id": "coil_b"
+              }
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Functional coil references; internal connections may not be exposed"
+          },
+          "dc_resistance_ohms": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "conductor_mapping": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Model-specific colors not verified; use functional terminal labels"
+          },
+          "body_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "terminal_dimensions_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "mounting_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          }
+        },
+        "pickup": {
+          "construction": "precision_split_coil",
+          "pole_style": "magnetic_rod",
+          "coils": [
+            {
+              "id": "coil_a"
+            },
+            {
+              "id": "coil_b"
+            }
+          ],
+          "topology": "Internal topology not completely documented",
+          "active": false,
+          "conductors": [
+            {
+              "terminal_id": "hot",
+              "function": "hot"
+            },
+            {
+              "terminal_id": "return",
+              "function": "return"
+            }
+          ],
+          "poles": [
+            {
+              "style": "magnetic_rod",
+              "position": [
+                -24.5,
+                -7,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                -17.5,
+                -7,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                -10.5,
+                -7,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                -3.5,
+                -7,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                3.5,
+                7,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                10.5,
+                7,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                17.5,
+                7,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                24.5,
+                7,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            }
+          ],
+          "spacing_variant": "4-string split-coil set"
+        },
+        "limitations": [
+          "Not a fully verified product: inspect per-property evidence.",
+          "Exact lead/header anchors, winding direction and magnetic polarity remain unknown; preview approximations are marked provisional."
+        ]
+      },
+      "dimension_source": "Property-level source record; provisional lead anchors and unverified details are explicitly listed",
+      "physical_package": {
+        "id": "package.pickup.seymour_duncan.spb1",
+        "dimensions": [
+          68,
+          37,
+          18
+        ],
+        "terminals": {
+          "hot": [
+            -3,
+            22.5,
+            2
+          ],
+          "return": [
+            3,
+            22.5,
+            2
+          ]
+        },
+        "mechanical": {}
+      },
+      "electrical_specification": {
+        "id": "electrical.pickup.seymour_duncan.spb1",
+        "values": {
+          "coil_count": 2,
+          "active": false,
+          "magnetic_polarity": "unknown",
+          "winding_direction": "unknown"
+        },
+        "terminal_roles": {
+          "hot": "hot",
+          "return": "return"
+        }
+      },
+      "manufacturer_product": {
+        "id": "product.pickup.seymour_duncan.spb1",
+        "manufacturer_id": "manufacturer.seymour_duncan",
+        "part_number": "SPB-1",
+        "definition_id": "pickup.seymour_duncan.spb1",
+        "package_id": "package.pickup.seymour_duncan.spb1",
+        "electrical_specification_id": "electrical.pickup.seymour_duncan.spb1",
+        "sources": [
+          {
+            "url": "https://www.seymourduncan.com/single-product/vintage-p-bass",
+            "title": "Vintage P-Bass SPB-1"
+          }
+        ]
+      }
+    },
+    {
+      "definition_id": "pickup.seymour_duncan.sjb1.neck",
+      "type_id": "pickup",
+      "name": "Vintage Jazz Bass SJB-1 neck / 4-string neck [partial data]",
+      "category": "Pickups/Seymour Duncan",
+      "shape": "pickup",
+      "dimensions": [
+        92,
+        19,
+        18
+      ],
+      "terminals": {
+        "hot": [
+          -3,
+          13.5,
+          2
+        ],
+        "return": [
+          3,
+          13.5,
+          2
+        ]
+      },
+      "properties": {
+        "coil_count": 1,
+        "active": false,
+        "magnetic_polarity": "unknown",
+        "winding_direction": "unknown",
+        "dc_resistance_ohms": 9300
+      },
+      "color": "#292e36",
+      "variant": "engineered-pickup",
+      "engineering": {
+        "manufacturer_id": "manufacturer.seymour_duncan",
+        "model": "Vintage Jazz Bass SJB-1 neck",
+        "part_number": "SJB-1n",
+        "product_variant": "4-string neck",
+        "source_ids": [
+          "sd_j"
+        ],
+        "properties": {
+          "inductance_h": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "magnetic_polarity": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "winding_direction": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "phase_convention": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cover_material": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cable_exit_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "construction": {
+            "value": "jazz_single_coil",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_j"
+            ],
+            "note": ""
+          },
+          "coil_count": {
+            "value": 1,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_j"
+            ],
+            "note": ""
+          },
+          "active": {
+            "value": false,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_j"
+            ],
+            "note": ""
+          },
+          "terminal_roles": {
+            "value": {
+              "hot": "hot",
+              "return": "return"
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+          },
+          "dimensions_mm": {
+            "value": [
+              92,
+              19,
+              18
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Explicit approximate preview envelope, not manufacturer geometry"
+          },
+          "terminal_positions_mm": {
+            "value": {
+              "hot": [
+                -3,
+                13.5,
+                2
+              ],
+              "return": [
+                3,
+                13.5,
+                2
+              ]
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+          },
+          "pole_geometry": {
+            "value": [
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  -33.12,
+                  0,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  -23.657142857142855,
+                  0,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  -14.194285714285712,
+                  0,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  -4.731428571428571,
+                  0,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  4.731428571428571,
+                  0,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  14.194285714285712,
+                  0,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  23.657142857142855,
+                  0,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  33.12,
+                  0,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              }
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Count/style follows product design; uncalled diameters and offsets remain provisional"
+          },
+          "pole_style": {
+            "value": "magnetic_rod",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_j"
+            ],
+            "note": ""
+          },
+          "coil_terminals": {
+            "value": [
+              {
+                "id": "coil_a",
+                "start": "hot",
+                "finish": "return"
+              }
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Functional coil references; internal connections may not be exposed"
+          },
+          "dc_resistance_ohms": {
+            "value": 9300,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "sd_j"
+            ],
+            "note": ""
+          },
+          "conductor_mapping": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Model-specific colors not verified; use functional terminal labels"
+          },
+          "body_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "terminal_dimensions_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "mounting_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          }
+        },
+        "pickup": {
+          "construction": "jazz_single_coil",
+          "pole_style": "magnetic_rod",
+          "coils": [
+            {
+              "id": "coil_a",
+              "start": "hot",
+              "finish": "return"
+            }
+          ],
+          "topology": "Internal topology not completely documented",
+          "active": false,
+          "conductors": [
+            {
+              "terminal_id": "hot",
+              "function": "hot"
+            },
+            {
+              "terminal_id": "return",
+              "function": "return"
+            }
+          ],
+          "poles": [
+            {
+              "style": "magnetic_rod",
+              "position": [
+                -33.12,
+                0,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                -23.657142857142855,
+                0,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                -14.194285714285712,
+                0,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                -4.731428571428571,
+                0,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                4.731428571428571,
+                0,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                14.194285714285712,
+                0,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                23.657142857142855,
+                0,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                33.12,
+                0,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            }
+          ],
+          "spacing_variant": "4-string neck"
+        },
+        "limitations": [
+          "Not a fully verified product: inspect per-property evidence.",
+          "Exact lead/header anchors, winding direction and magnetic polarity remain unknown; preview approximations are marked provisional."
+        ]
+      },
+      "dimension_source": "Property-level source record; provisional lead anchors and unverified details are explicitly listed",
+      "physical_package": {
+        "id": "package.pickup.seymour_duncan.sjb1.neck",
+        "dimensions": [
+          92,
+          19,
+          18
+        ],
+        "terminals": {
+          "hot": [
+            -3,
+            13.5,
+            2
+          ],
+          "return": [
+            3,
+            13.5,
+            2
+          ]
+        },
+        "mechanical": {}
+      },
+      "electrical_specification": {
+        "id": "electrical.pickup.seymour_duncan.sjb1.neck",
+        "values": {
+          "coil_count": 1,
+          "active": false,
+          "magnetic_polarity": "unknown",
+          "winding_direction": "unknown",
+          "dc_resistance_ohms": 9300
+        },
+        "terminal_roles": {
+          "hot": "hot",
+          "return": "return"
+        }
+      },
+      "manufacturer_product": {
+        "id": "product.pickup.seymour_duncan.sjb1.neck",
+        "manufacturer_id": "manufacturer.seymour_duncan",
+        "part_number": "SJB-1n",
+        "definition_id": "pickup.seymour_duncan.sjb1.neck",
+        "package_id": "package.pickup.seymour_duncan.sjb1.neck",
+        "electrical_specification_id": "electrical.pickup.seymour_duncan.sjb1.neck",
+        "sources": [
+          {
+            "url": "https://www.seymourduncan.com/single-product/vintage-jazz-bass",
+            "title": "Vintage Jazz Bass SJB-1"
+          }
+        ]
+      }
+    },
+    {
+      "definition_id": "pickup.dimarzio.dp100.standard",
+      "type_id": "pickup",
+      "name": "Super Distortion / Cream, uncovered, standard [partial data]",
+      "category": "Pickups/Dimarzio",
+      "shape": "pickup",
+      "dimensions": [
+        68.58,
+        37.083999999999996,
+        23.622
+      ],
+      "terminals": {
+        "coil_a_start": [
+          -8.0,
+          23.541999999999998,
+          2
+        ],
+        "coil_a_finish": [
+          -4.0,
+          23.541999999999998,
+          2
+        ],
+        "coil_b_start": [
+          0.0,
+          23.541999999999998,
+          2
+        ],
+        "coil_b_finish": [
+          4.0,
+          23.541999999999998,
+          2
+        ],
+        "shield": [
+          8.0,
+          23.541999999999998,
+          2
+        ]
+      },
+      "properties": {
+        "coil_count": 2,
+        "active": false,
+        "magnetic_polarity": "unknown",
+        "winding_direction": "unknown",
+        "dc_resistance_ohms": 13680
+      },
+      "color": "#292e36",
+      "variant": "engineered-pickup",
+      "engineering": {
+        "manufacturer_id": "manufacturer.dimarzio",
+        "model": "Super Distortion",
+        "part_number": "DP100CR",
+        "product_variant": "Cream, uncovered, standard",
+        "source_ids": [
+          "dimarzio_dp100",
+          "dp100_dims",
+          "dimarzio_4c"
+        ],
+        "properties": {
+          "inductance_h": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "magnetic_polarity": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "winding_direction": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "phase_convention": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cover_material": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cable_exit_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "construction": {
+            "value": "humbucker",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_dp100"
+            ],
+            "note": ""
+          },
+          "coil_count": {
+            "value": 2,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_dp100"
+            ],
+            "note": ""
+          },
+          "active": {
+            "value": false,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_dp100"
+            ],
+            "note": ""
+          },
+          "terminal_roles": {
+            "value": {
+              "coil_a_start": "coil_a_start",
+              "coil_a_finish": "coil_a_finish",
+              "coil_b_start": "coil_b_start",
+              "coil_b_finish": "coil_b_finish",
+              "shield": "shield"
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+          },
+          "dimensions_mm": {
+            "value": [
+              68.58,
+              37.083999999999996,
+              23.622
+            ],
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dp100_dims"
+            ],
+            "note": ""
+          },
+          "terminal_positions_mm": {
+            "value": {
+              "coil_a_start": [
+                -8.0,
+                23.541999999999998,
+                2
+              ],
+              "coil_a_finish": [
+                -4.0,
+                23.541999999999998,
+                2
+              ],
+              "coil_b_start": [
+                0.0,
+                23.541999999999998,
+                2
+              ],
+              "coil_b_finish": [
+                4.0,
+                23.541999999999998,
+                2
+              ],
+              "shield": [
+                8.0,
+                23.541999999999998,
+                2
+              ]
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+          },
+          "pole_geometry": {
+            "value": [
+              {
+                "style": "hex_screw",
+                "position": [
+                  -24.383999999999997,
+                  -6.476999999999999,
+                  23.622
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  -14.630399999999998,
+                  -6.476999999999999,
+                  23.622
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  -4.876799999999999,
+                  -6.476999999999999,
+                  23.622
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  4.876799999999999,
+                  -6.476999999999999,
+                  23.622
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  14.630399999999998,
+                  -6.476999999999999,
+                  23.622
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  24.383999999999997,
+                  -6.476999999999999,
+                  23.622
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  -24.383999999999997,
+                  6.476999999999999,
+                  23.622
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  -14.630399999999998,
+                  6.476999999999999,
+                  23.622
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  -4.876799999999999,
+                  6.476999999999999,
+                  23.622
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  4.876799999999999,
+                  6.476999999999999,
+                  23.622
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  14.630399999999998,
+                  6.476999999999999,
+                  23.622
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  24.383999999999997,
+                  6.476999999999999,
+                  23.622
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              }
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Count/style follows product design; uncalled diameters and offsets remain provisional"
+          },
+          "pole_style": {
+            "value": "dual_hex_rows",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_dp100"
+            ],
+            "note": ""
+          },
+          "coil_terminals": {
+            "value": [
+              {
+                "id": "coil_a",
+                "start": "coil_a_start",
+                "finish": "coil_a_finish"
+              },
+              {
+                "id": "coil_b",
+                "start": "coil_b_start",
+                "finish": "coil_b_finish"
+              }
+            ],
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_4c"
+            ],
+            "note": "Coil A/B are functional identities, not inferred magnetic polarity"
+          },
+          "dc_resistance_ohms": {
+            "value": 13680,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_dp100"
+            ],
+            "note": ""
+          },
+          "conductor_mapping": {
+            "value": {
+              "coil_a_start": "red",
+              "coil_a_finish": "black",
+              "coil_b_start": "green",
+              "coil_b_finish": "white",
+              "shield": "bare"
+            },
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_4c"
+            ],
+            "note": "Applies only to the selected four-conductor side-by-side model variant; not every historical product"
+          },
+          "pole_spacing_mm": {
+            "value": 48.767999999999994,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dp100_dims"
+            ],
+            "note": "Primary inch callout converted at exactly 25.4 mm/in; bracketed metric values rounded"
+          },
+          "body_height_mm": {
+            "value": 16.002,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dp100_dims"
+            ],
+            "note": ""
+          },
+          "mounting_centers_mm": {
+            "value": 78.74,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dp100_dims"
+            ],
+            "note": ""
+          },
+          "body_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "terminal_dimensions_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "mounting_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          }
+        },
+        "pickup": {
+          "construction": "humbucker",
+          "pole_style": "dual_hex_rows",
+          "coils": [
+            {
+              "id": "coil_a",
+              "start": "coil_a_start",
+              "finish": "coil_a_finish"
+            },
+            {
+              "id": "coil_b",
+              "start": "coil_b_start",
+              "finish": "coil_b_finish"
+            }
+          ],
+          "topology": "Two independent exposed coils",
+          "active": false,
+          "conductors": [
+            {
+              "terminal_id": "coil_a_start",
+              "color_name": "red",
+              "color_hex": "#df3030",
+              "coil_id": "coil_a",
+              "function": "coil_a_start",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_a_finish",
+              "color_name": "black",
+              "color_hex": "#171717",
+              "coil_id": "coil_a",
+              "function": "coil_a_finish",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_b_start",
+              "color_name": "green",
+              "color_hex": "#279b49",
+              "coil_id": "coil_b",
+              "function": "coil_b_start",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_b_finish",
+              "color_name": "white",
+              "color_hex": "#ffffff",
+              "coil_id": "coil_b",
+              "function": "coil_b_finish",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "shield",
+              "color_name": "bare",
+              "color_hex": null,
+              "coil_id": null,
+              "function": "shield",
+              "evidence_property": "conductor_mapping"
+            }
+          ],
+          "poles": [
+            {
+              "style": "hex_screw",
+              "position": [
+                -24.383999999999997,
+                -6.476999999999999,
+                23.622
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                -14.630399999999998,
+                -6.476999999999999,
+                23.622
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                -4.876799999999999,
+                -6.476999999999999,
+                23.622
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                4.876799999999999,
+                -6.476999999999999,
+                23.622
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                14.630399999999998,
+                -6.476999999999999,
+                23.622
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                24.383999999999997,
+                -6.476999999999999,
+                23.622
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                -24.383999999999997,
+                6.476999999999999,
+                23.622
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                -14.630399999999998,
+                6.476999999999999,
+                23.622
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                -4.876799999999999,
+                6.476999999999999,
+                23.622
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                4.876799999999999,
+                6.476999999999999,
+                23.622
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                14.630399999999998,
+                6.476999999999999,
+                23.622
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                24.383999999999997,
+                6.476999999999999,
+                23.622
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            }
+          ],
+          "spacing_variant": "Cream, uncovered, standard"
+        },
+        "limitations": [
+          "Not a fully verified product: inspect per-property evidence.",
+          "Exact lead/header anchors, winding direction and magnetic polarity remain unknown; preview approximations are marked provisional."
+        ]
+      },
+      "dimension_source": "Property-level source record; provisional lead anchors and unverified details are explicitly listed",
+      "physical_package": {
+        "id": "package.pickup.dimarzio.dp100.standard",
+        "dimensions": [
+          68.58,
+          37.083999999999996,
+          23.622
+        ],
+        "terminals": {
+          "coil_a_start": [
+            -8.0,
+            23.541999999999998,
+            2
+          ],
+          "coil_a_finish": [
+            -4.0,
+            23.541999999999998,
+            2
+          ],
+          "coil_b_start": [
+            0.0,
+            23.541999999999998,
+            2
+          ],
+          "coil_b_finish": [
+            4.0,
+            23.541999999999998,
+            2
+          ],
+          "shield": [
+            8.0,
+            23.541999999999998,
+            2
+          ]
+        },
+        "mechanical": {}
+      },
+      "electrical_specification": {
+        "id": "electrical.pickup.dimarzio.dp100.standard",
+        "values": {
+          "coil_count": 2,
+          "active": false,
+          "magnetic_polarity": "unknown",
+          "winding_direction": "unknown",
+          "dc_resistance_ohms": 13680
+        },
+        "terminal_roles": {
+          "coil_a_start": "coil_a_start",
+          "coil_a_finish": "coil_a_finish",
+          "coil_b_start": "coil_b_start",
+          "coil_b_finish": "coil_b_finish",
+          "shield": "shield"
+        }
+      },
+      "manufacturer_product": {
+        "id": "product.pickup.dimarzio.dp100.standard",
+        "manufacturer_id": "manufacturer.dimarzio",
+        "part_number": "DP100CR",
+        "definition_id": "pickup.dimarzio.dp100.standard",
+        "package_id": "package.pickup.dimarzio.dp100.standard",
+        "electrical_specification_id": "electrical.pickup.dimarzio.dp100.standard",
+        "sources": [
+          {
+            "url": "https://www.dimarzio.com/pickups/high-power/super-distortion",
+            "title": "Super Distortion DP100 current product specifications"
+          }
+        ]
+      }
+    },
+    {
+      "definition_id": "pickup.dimarzio.dp100.f_spaced",
+      "type_id": "pickup",
+      "name": "Super Distortion / Cream, uncovered, f_spaced [partial data]",
+      "category": "Pickups/Dimarzio",
+      "shape": "pickup",
+      "dimensions": [
+        68.58,
+        37.083999999999996,
+        24.383999999999997
+      ],
+      "terminals": {
+        "coil_a_start": [
+          -8.0,
+          23.541999999999998,
+          2
+        ],
+        "coil_a_finish": [
+          -4.0,
+          23.541999999999998,
+          2
+        ],
+        "coil_b_start": [
+          0.0,
+          23.541999999999998,
+          2
+        ],
+        "coil_b_finish": [
+          4.0,
+          23.541999999999998,
+          2
+        ],
+        "shield": [
+          8.0,
+          23.541999999999998,
+          2
+        ]
+      },
+      "properties": {
+        "coil_count": 2,
+        "active": false,
+        "magnetic_polarity": "unknown",
+        "winding_direction": "unknown",
+        "dc_resistance_ohms": 13680
+      },
+      "color": "#292e36",
+      "variant": "engineered-pickup",
+      "engineering": {
+        "manufacturer_id": "manufacturer.dimarzio",
+        "model": "Super Distortion",
+        "part_number": "DP100",
+        "product_variant": "Cream, uncovered, f_spaced",
+        "source_ids": [
+          "dimarzio_dp100",
+          "dp100_dims",
+          "dimarzio_4c"
+        ],
+        "properties": {
+          "inductance_h": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "magnetic_polarity": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "winding_direction": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "phase_convention": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cover_material": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cable_exit_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "construction": {
+            "value": "humbucker",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_dp100"
+            ],
+            "note": ""
+          },
+          "coil_count": {
+            "value": 2,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_dp100"
+            ],
+            "note": ""
+          },
+          "active": {
+            "value": false,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_dp100"
+            ],
+            "note": ""
+          },
+          "terminal_roles": {
+            "value": {
+              "coil_a_start": "coil_a_start",
+              "coil_a_finish": "coil_a_finish",
+              "coil_b_start": "coil_b_start",
+              "coil_b_finish": "coil_b_finish",
+              "shield": "shield"
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+          },
+          "dimensions_mm": {
+            "value": [
+              68.58,
+              37.083999999999996,
+              24.383999999999997
+            ],
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dp100_dims"
+            ],
+            "note": ""
+          },
+          "terminal_positions_mm": {
+            "value": {
+              "coil_a_start": [
+                -8.0,
+                23.541999999999998,
+                2
+              ],
+              "coil_a_finish": [
+                -4.0,
+                23.541999999999998,
+                2
+              ],
+              "coil_b_start": [
+                0.0,
+                23.541999999999998,
+                2
+              ],
+              "coil_b_finish": [
+                4.0,
+                23.541999999999998,
+                2
+              ],
+              "shield": [
+                8.0,
+                23.541999999999998,
+                2
+              ]
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+          },
+          "pole_geometry": {
+            "value": [
+              {
+                "style": "hex_screw",
+                "position": [
+                  -25.526999999999997,
+                  -6.476999999999999,
+                  24.383999999999997
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  -15.316199999999998,
+                  -6.476999999999999,
+                  24.383999999999997
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  -5.1053999999999995,
+                  -6.476999999999999,
+                  24.383999999999997
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  5.1053999999999995,
+                  -6.476999999999999,
+                  24.383999999999997
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  15.316199999999998,
+                  -6.476999999999999,
+                  24.383999999999997
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  25.526999999999997,
+                  -6.476999999999999,
+                  24.383999999999997
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  -25.526999999999997,
+                  6.476999999999999,
+                  24.383999999999997
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  -15.316199999999998,
+                  6.476999999999999,
+                  24.383999999999997
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  -5.1053999999999995,
+                  6.476999999999999,
+                  24.383999999999997
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  5.1053999999999995,
+                  6.476999999999999,
+                  24.383999999999997
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  15.316199999999998,
+                  6.476999999999999,
+                  24.383999999999997
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "hex_screw",
+                "position": [
+                  25.526999999999997,
+                  6.476999999999999,
+                  24.383999999999997
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              }
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Count/style follows product design; uncalled diameters and offsets remain provisional"
+          },
+          "pole_style": {
+            "value": "dual_hex_rows",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_dp100"
+            ],
+            "note": ""
+          },
+          "coil_terminals": {
+            "value": [
+              {
+                "id": "coil_a",
+                "start": "coil_a_start",
+                "finish": "coil_a_finish"
+              },
+              {
+                "id": "coil_b",
+                "start": "coil_b_start",
+                "finish": "coil_b_finish"
+              }
+            ],
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_4c"
+            ],
+            "note": "Coil A/B are functional identities, not inferred magnetic polarity"
+          },
+          "dc_resistance_ohms": {
+            "value": 13680,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_dp100"
+            ],
+            "note": ""
+          },
+          "conductor_mapping": {
+            "value": {
+              "coil_a_start": "red",
+              "coil_a_finish": "black",
+              "coil_b_start": "green",
+              "coil_b_finish": "white",
+              "shield": "bare"
+            },
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_4c"
+            ],
+            "note": "Applies only to the selected four-conductor side-by-side model variant; not every historical product"
+          },
+          "pole_spacing_mm": {
+            "value": 51.053999999999995,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dp100_dims"
+            ],
+            "note": "Primary inch callout converted at exactly 25.4 mm/in; bracketed metric values rounded"
+          },
+          "body_height_mm": {
+            "value": 16.764,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dp100_dims"
+            ],
+            "note": ""
+          },
+          "mounting_centers_mm": {
+            "value": 78.74,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dp100_dims"
+            ],
+            "note": ""
+          },
+          "ordering_sku": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Model DP100 and F-spaced geometry confirmed; exact color/spacing ordering suffix is not established here."
+          },
+          "body_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "terminal_dimensions_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "mounting_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          }
+        },
+        "pickup": {
+          "construction": "humbucker",
+          "pole_style": "dual_hex_rows",
+          "coils": [
+            {
+              "id": "coil_a",
+              "start": "coil_a_start",
+              "finish": "coil_a_finish"
+            },
+            {
+              "id": "coil_b",
+              "start": "coil_b_start",
+              "finish": "coil_b_finish"
+            }
+          ],
+          "topology": "Two independent exposed coils",
+          "active": false,
+          "conductors": [
+            {
+              "terminal_id": "coil_a_start",
+              "color_name": "red",
+              "color_hex": "#df3030",
+              "coil_id": "coil_a",
+              "function": "coil_a_start",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_a_finish",
+              "color_name": "black",
+              "color_hex": "#171717",
+              "coil_id": "coil_a",
+              "function": "coil_a_finish",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_b_start",
+              "color_name": "green",
+              "color_hex": "#279b49",
+              "coil_id": "coil_b",
+              "function": "coil_b_start",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_b_finish",
+              "color_name": "white",
+              "color_hex": "#ffffff",
+              "coil_id": "coil_b",
+              "function": "coil_b_finish",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "shield",
+              "color_name": "bare",
+              "color_hex": null,
+              "coil_id": null,
+              "function": "shield",
+              "evidence_property": "conductor_mapping"
+            }
+          ],
+          "poles": [
+            {
+              "style": "hex_screw",
+              "position": [
+                -25.526999999999997,
+                -6.476999999999999,
+                24.383999999999997
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                -15.316199999999998,
+                -6.476999999999999,
+                24.383999999999997
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                -5.1053999999999995,
+                -6.476999999999999,
+                24.383999999999997
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                5.1053999999999995,
+                -6.476999999999999,
+                24.383999999999997
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                15.316199999999998,
+                -6.476999999999999,
+                24.383999999999997
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                25.526999999999997,
+                -6.476999999999999,
+                24.383999999999997
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                -25.526999999999997,
+                6.476999999999999,
+                24.383999999999997
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                -15.316199999999998,
+                6.476999999999999,
+                24.383999999999997
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                -5.1053999999999995,
+                6.476999999999999,
+                24.383999999999997
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                5.1053999999999995,
+                6.476999999999999,
+                24.383999999999997
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                15.316199999999998,
+                6.476999999999999,
+                24.383999999999997
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "hex_screw",
+              "position": [
+                25.526999999999997,
+                6.476999999999999,
+                24.383999999999997
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            }
+          ],
+          "spacing_variant": "Cream, uncovered, f_spaced"
+        },
+        "limitations": [
+          "Not a fully verified product: inspect per-property evidence.",
+          "Exact lead/header anchors, winding direction and magnetic polarity remain unknown; preview approximations are marked provisional."
+        ]
+      },
+      "dimension_source": "Property-level source record; provisional lead anchors and unverified details are explicitly listed",
+      "physical_package": {
+        "id": "package.pickup.dimarzio.dp100.f_spaced",
+        "dimensions": [
+          68.58,
+          37.083999999999996,
+          24.383999999999997
+        ],
+        "terminals": {
+          "coil_a_start": [
+            -8.0,
+            23.541999999999998,
+            2
+          ],
+          "coil_a_finish": [
+            -4.0,
+            23.541999999999998,
+            2
+          ],
+          "coil_b_start": [
+            0.0,
+            23.541999999999998,
+            2
+          ],
+          "coil_b_finish": [
+            4.0,
+            23.541999999999998,
+            2
+          ],
+          "shield": [
+            8.0,
+            23.541999999999998,
+            2
+          ]
+        },
+        "mechanical": {}
+      },
+      "electrical_specification": {
+        "id": "electrical.pickup.dimarzio.dp100.f_spaced",
+        "values": {
+          "coil_count": 2,
+          "active": false,
+          "magnetic_polarity": "unknown",
+          "winding_direction": "unknown",
+          "dc_resistance_ohms": 13680
+        },
+        "terminal_roles": {
+          "coil_a_start": "coil_a_start",
+          "coil_a_finish": "coil_a_finish",
+          "coil_b_start": "coil_b_start",
+          "coil_b_finish": "coil_b_finish",
+          "shield": "shield"
+        }
+      },
+      "manufacturer_product": {
+        "id": "product.pickup.dimarzio.dp100.f_spaced",
+        "manufacturer_id": "manufacturer.dimarzio",
+        "part_number": "DP100",
+        "definition_id": "pickup.dimarzio.dp100.f_spaced",
+        "package_id": "package.pickup.dimarzio.dp100.f_spaced",
+        "electrical_specification_id": "electrical.pickup.dimarzio.dp100.f_spaced",
+        "sources": [
+          {
+            "url": "https://www.dimarzio.com/pickups/high-power/super-distortion",
+            "title": "Super Distortion DP100 current product specifications"
+          }
+        ]
+      }
+    },
+    {
+      "definition_id": "pickup.dimarzio.dp102",
+      "type_id": "pickup",
+      "name": "X2N / Cream, universal blade spacing, four-conductor [partial data]",
+      "category": "Pickups/Dimarzio",
+      "shape": "pickup",
+      "dimensions": [
+        69,
+        37,
+        24
+      ],
+      "terminals": {
+        "coil_a_start": [
+          -8.0,
+          23.5,
+          2
+        ],
+        "coil_a_finish": [
+          -4.0,
+          23.5,
+          2
+        ],
+        "coil_b_start": [
+          0.0,
+          23.5,
+          2
+        ],
+        "coil_b_finish": [
+          4.0,
+          23.5,
+          2
+        ],
+        "shield": [
+          8.0,
+          23.5,
+          2
+        ]
+      },
+      "properties": {
+        "coil_count": 2,
+        "active": false,
+        "magnetic_polarity": "unknown",
+        "winding_direction": "unknown",
+        "dc_resistance_ohms": 15830
+      },
+      "color": "#292e36",
+      "variant": "engineered-pickup",
+      "engineering": {
+        "manufacturer_id": "manufacturer.dimarzio",
+        "model": "X2N",
+        "part_number": "DP102CR",
+        "product_variant": "Cream, universal blade spacing, four-conductor",
+        "source_ids": [
+          "dimarzio_dp102",
+          "dimarzio_4c"
+        ],
+        "properties": {
+          "inductance_h": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "magnetic_polarity": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "winding_direction": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "phase_convention": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cover_material": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cable_exit_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "construction": {
+            "value": "dual_rail_humbucker",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_dp102"
+            ],
+            "note": ""
+          },
+          "coil_count": {
+            "value": 2,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_dp102"
+            ],
+            "note": ""
+          },
+          "active": {
+            "value": false,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_dp102"
+            ],
+            "note": ""
+          },
+          "terminal_roles": {
+            "value": {
+              "coil_a_start": "coil_a_start",
+              "coil_a_finish": "coil_a_finish",
+              "coil_b_start": "coil_b_start",
+              "coil_b_finish": "coil_b_finish",
+              "shield": "shield"
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+          },
+          "dimensions_mm": {
+            "value": [
+              69,
+              37,
+              24
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Explicit approximate preview envelope, not manufacturer geometry"
+          },
+          "terminal_positions_mm": {
+            "value": {
+              "coil_a_start": [
+                -8.0,
+                23.5,
+                2
+              ],
+              "coil_a_finish": [
+                -4.0,
+                23.5,
+                2
+              ],
+              "coil_b_start": [
+                0.0,
+                23.5,
+                2
+              ],
+              "coil_b_finish": [
+                4.0,
+                23.5,
+                2
+              ],
+              "shield": [
+                8.0,
+                23.5,
+                2
+              ]
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+          },
+          "pole_geometry": {
+            "value": [
+              {
+                "style": "blade",
+                "position": [
+                  0,
+                  -7.4,
+                  24
+                ],
+                "dimensions": [
+                  55.2,
+                  2,
+                  1.2
+                ]
+              },
+              {
+                "style": "blade",
+                "position": [
+                  0,
+                  7.4,
+                  24
+                ],
+                "dimensions": [
+                  55.2,
+                  2,
+                  1.2
+                ]
+              }
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Count/style follows product design; uncalled diameters and offsets remain provisional"
+          },
+          "pole_style": {
+            "value": "dual_blades",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_dp102"
+            ],
+            "note": ""
+          },
+          "coil_terminals": {
+            "value": [
+              {
+                "id": "coil_a",
+                "start": "coil_a_start",
+                "finish": "coil_a_finish"
+              },
+              {
+                "id": "coil_b",
+                "start": "coil_b_start",
+                "finish": "coil_b_finish"
+              }
+            ],
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_4c"
+            ],
+            "note": "Coil A/B are functional identities, not inferred magnetic polarity"
+          },
+          "dc_resistance_ohms": {
+            "value": 15830,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_dp102"
+            ],
+            "note": ""
+          },
+          "conductor_mapping": {
+            "value": {
+              "coil_a_start": "red",
+              "coil_a_finish": "black",
+              "coil_b_start": "green",
+              "coil_b_finish": "white",
+              "shield": "bare"
+            },
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "dimarzio_4c"
+            ],
+            "note": "Applies only to the selected four-conductor side-by-side model variant; not every historical product"
+          },
+          "body_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "terminal_dimensions_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "mounting_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          }
+        },
+        "pickup": {
+          "construction": "dual_rail_humbucker",
+          "pole_style": "dual_blades",
+          "coils": [
+            {
+              "id": "coil_a",
+              "start": "coil_a_start",
+              "finish": "coil_a_finish"
+            },
+            {
+              "id": "coil_b",
+              "start": "coil_b_start",
+              "finish": "coil_b_finish"
+            }
+          ],
+          "topology": "Two independent exposed coils",
+          "active": false,
+          "conductors": [
+            {
+              "terminal_id": "coil_a_start",
+              "color_name": "red",
+              "color_hex": "#df3030",
+              "coil_id": "coil_a",
+              "function": "coil_a_start",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_a_finish",
+              "color_name": "black",
+              "color_hex": "#171717",
+              "coil_id": "coil_a",
+              "function": "coil_a_finish",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_b_start",
+              "color_name": "green",
+              "color_hex": "#279b49",
+              "coil_id": "coil_b",
+              "function": "coil_b_start",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "coil_b_finish",
+              "color_name": "white",
+              "color_hex": "#ffffff",
+              "coil_id": "coil_b",
+              "function": "coil_b_finish",
+              "evidence_property": "conductor_mapping"
+            },
+            {
+              "terminal_id": "shield",
+              "color_name": "bare",
+              "color_hex": null,
+              "coil_id": null,
+              "function": "shield",
+              "evidence_property": "conductor_mapping"
+            }
+          ],
+          "poles": [
+            {
+              "style": "blade",
+              "position": [
+                0,
+                -7.4,
+                24
+              ],
+              "dimensions": [
+                55.2,
+                2,
+                1.2
+              ]
+            },
+            {
+              "style": "blade",
+              "position": [
+                0,
+                7.4,
+                24
+              ],
+              "dimensions": [
+                55.2,
+                2,
+                1.2
+              ]
+            }
+          ],
+          "spacing_variant": "Cream, universal blade spacing, four-conductor"
+        },
+        "limitations": [
+          "Not a fully verified product: inspect per-property evidence.",
+          "Exact lead/header anchors, winding direction and magnetic polarity remain unknown; preview approximations are marked provisional."
+        ]
+      },
+      "dimension_source": "Property-level source record; provisional lead anchors and unverified details are explicitly listed",
+      "physical_package": {
+        "id": "package.pickup.dimarzio.dp102",
+        "dimensions": [
+          69,
+          37,
+          24
+        ],
+        "terminals": {
+          "coil_a_start": [
+            -8.0,
+            23.5,
+            2
+          ],
+          "coil_a_finish": [
+            -4.0,
+            23.5,
+            2
+          ],
+          "coil_b_start": [
+            0.0,
+            23.5,
+            2
+          ],
+          "coil_b_finish": [
+            4.0,
+            23.5,
+            2
+          ],
+          "shield": [
+            8.0,
+            23.5,
+            2
+          ]
+        },
+        "mechanical": {}
+      },
+      "electrical_specification": {
+        "id": "electrical.pickup.dimarzio.dp102",
+        "values": {
+          "coil_count": 2,
+          "active": false,
+          "magnetic_polarity": "unknown",
+          "winding_direction": "unknown",
+          "dc_resistance_ohms": 15830
+        },
+        "terminal_roles": {
+          "coil_a_start": "coil_a_start",
+          "coil_a_finish": "coil_a_finish",
+          "coil_b_start": "coil_b_start",
+          "coil_b_finish": "coil_b_finish",
+          "shield": "shield"
+        }
+      },
+      "manufacturer_product": {
+        "id": "product.pickup.dimarzio.dp102",
+        "manufacturer_id": "manufacturer.dimarzio",
+        "part_number": "DP102CR",
+        "definition_id": "pickup.dimarzio.dp102",
+        "package_id": "package.pickup.dimarzio.dp102",
+        "electrical_specification_id": "electrical.pickup.dimarzio.dp102",
+        "sources": [
+          {
+            "url": "https://www.dimarzio.com/pickups/high-power/x2n",
+            "title": "X2N DP102 current product specifications"
+          }
+        ]
+      }
+    },
+    {
+      "definition_id": "pickup.emg.81.solderless",
+      "type_id": "pickup",
+      "name": "EMG 81 / Standard covered solderless, not X-series [partial data]",
+      "category": "Pickups/Emg",
+      "shape": "pickup",
+      "dimensions": [
+        69.8,
+        38.1,
+        22.8
+      ],
+      "terminals": {
+        "signal": [
+          -4,
+          23.05,
+          2
+        ],
+        "ground": [
+          0,
+          23.05,
+          2
+        ],
+        "power_positive": [
+          4,
+          23.05,
+          2
+        ]
+      },
+      "properties": {
+        "coil_count": 2,
+        "active": true,
+        "magnetic_polarity": "unknown",
+        "winding_direction": "unknown",
+        "supply_voltage": 9
+      },
+      "color": "#292e36",
+      "variant": "engineered-pickup",
+      "engineering": {
+        "manufacturer_id": "manufacturer.emg",
+        "model": "EMG 81",
+        "part_number": "81",
+        "product_variant": "Standard covered solderless, not X-series",
+        "source_ids": [
+          "emg_h"
+        ],
+        "properties": {
+          "inductance_h": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "magnetic_polarity": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "winding_direction": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "phase_convention": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cover_material": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cable_exit_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "construction": {
+            "value": "active_humbucker",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "emg_h"
+            ],
+            "note": ""
+          },
+          "coil_count": {
+            "value": 2,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "emg_h"
+            ],
+            "note": ""
+          },
+          "active": {
+            "value": true,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "emg_h"
+            ],
+            "note": ""
+          },
+          "terminal_roles": {
+            "value": {
+              "signal": "signal",
+              "ground": "ground",
+              "power_positive": "power_positive"
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+          },
+          "dimensions_mm": {
+            "value": [
+              69.8,
+              38.1,
+              22.8
+            ],
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "emg_h"
+            ],
+            "note": ""
+          },
+          "terminal_positions_mm": {
+            "value": {
+              "signal": [
+                -4,
+                23.05,
+                2
+              ],
+              "ground": [
+                0,
+                23.05,
+                2
+              ],
+              "power_positive": [
+                4,
+                23.05,
+                2
+              ]
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+          },
+          "pole_geometry": {
+            "value": [],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Count/style follows product design; uncalled diameters and offsets remain provisional"
+          },
+          "pole_style": {
+            "value": "concealed",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "emg_h"
+            ],
+            "note": ""
+          },
+          "coil_terminals": {
+            "value": [
+              {
+                "id": "coil_a"
+              },
+              {
+                "id": "coil_b"
+              }
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Functional coil references; internal connections may not be exposed"
+          },
+          "dc_resistance_ohms": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "conductor_mapping": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Model-specific colors not verified; use functional terminal labels"
+          },
+          "power_requirements": {
+            "value": {
+              "nominal_supply_volts": 9,
+              "maximum_supply_volts": 27
+            },
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "emg_h"
+            ],
+            "note": ""
+          },
+          "body_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "terminal_dimensions_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "mounting_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          }
+        },
+        "pickup": {
+          "construction": "active_humbucker",
+          "pole_style": "concealed",
+          "coils": [
+            {
+              "id": "coil_a"
+            },
+            {
+              "id": "coil_b"
+            }
+          ],
+          "topology": "Internal active preamp; coil terminals not exposed",
+          "active": true,
+          "conductors": [
+            {
+              "terminal_id": "signal",
+              "function": "signal"
+            },
+            {
+              "terminal_id": "ground",
+              "function": "ground"
+            },
+            {
+              "terminal_id": "power_positive",
+              "function": "power_positive"
+            }
+          ],
+          "poles": [],
+          "spacing_variant": "Standard covered solderless, not X-series",
+          "supply_voltage": 9,
+          "power_terminals": [
+            "power_positive",
+            "ground"
+          ]
+        },
+        "limitations": [
+          "Not a fully verified product: inspect per-property evidence.",
+          "Exact lead/header anchors, winding direction and magnetic polarity remain unknown; preview approximations are marked provisional."
+        ]
+      },
+      "dimension_source": "Property-level source record; provisional lead anchors and unverified details are explicitly listed",
+      "physical_package": {
+        "id": "package.pickup.emg.81.solderless",
+        "dimensions": [
+          69.8,
+          38.1,
+          22.8
+        ],
+        "terminals": {
+          "signal": [
+            -4,
+            23.05,
+            2
+          ],
+          "ground": [
+            0,
+            23.05,
+            2
+          ],
+          "power_positive": [
+            4,
+            23.05,
+            2
+          ]
+        },
+        "mechanical": {}
+      },
+      "electrical_specification": {
+        "id": "electrical.pickup.emg.81.solderless",
+        "values": {
+          "coil_count": 2,
+          "active": true,
+          "magnetic_polarity": "unknown",
+          "winding_direction": "unknown",
+          "supply_voltage": 9
+        },
+        "terminal_roles": {
+          "signal": "signal",
+          "ground": "ground",
+          "power_positive": "power_positive"
+        }
+      },
+      "manufacturer_product": {
+        "id": "product.pickup.emg.81.solderless",
+        "manufacturer_id": "manufacturer.emg",
+        "part_number": "81",
+        "definition_id": "pickup.emg.81.solderless",
+        "package_id": "package.pickup.emg.81.solderless",
+        "electrical_specification_id": "electrical.pickup.emg.81.solderless",
+        "sources": [
+          {
+            "url": "https://www.emgpickups.com/pub/media/Mageants/h/_/h_instructions_0230-0106rh.pdf",
+            "title": "EMG H, HA, 58, 60, 60A, 81, 85 installation instructions"
+          }
+        ]
+      }
+    },
+    {
+      "definition_id": "pickup.emg.85.solderless",
+      "type_id": "pickup",
+      "name": "EMG 85 / Standard covered solderless, not X-series [partial data]",
+      "category": "Pickups/Emg",
+      "shape": "pickup",
+      "dimensions": [
+        69.8,
+        38.1,
+        22.8
+      ],
+      "terminals": {
+        "signal": [
+          -4,
+          23.05,
+          2
+        ],
+        "ground": [
+          0,
+          23.05,
+          2
+        ],
+        "power_positive": [
+          4,
+          23.05,
+          2
+        ]
+      },
+      "properties": {
+        "coil_count": 2,
+        "active": true,
+        "magnetic_polarity": "unknown",
+        "winding_direction": "unknown",
+        "supply_voltage": 9
+      },
+      "color": "#292e36",
+      "variant": "engineered-pickup",
+      "engineering": {
+        "manufacturer_id": "manufacturer.emg",
+        "model": "EMG 85",
+        "part_number": "85",
+        "product_variant": "Standard covered solderless, not X-series",
+        "source_ids": [
+          "emg_h"
+        ],
+        "properties": {
+          "inductance_h": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "magnetic_polarity": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "winding_direction": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "phase_convention": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cover_material": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cable_exit_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "construction": {
+            "value": "active_humbucker",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "emg_h"
+            ],
+            "note": ""
+          },
+          "coil_count": {
+            "value": 2,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "emg_h"
+            ],
+            "note": ""
+          },
+          "active": {
+            "value": true,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "emg_h"
+            ],
+            "note": ""
+          },
+          "terminal_roles": {
+            "value": {
+              "signal": "signal",
+              "ground": "ground",
+              "power_positive": "power_positive"
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+          },
+          "dimensions_mm": {
+            "value": [
+              69.8,
+              38.1,
+              22.8
+            ],
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "emg_h"
+            ],
+            "note": ""
+          },
+          "terminal_positions_mm": {
+            "value": {
+              "signal": [
+                -4,
+                23.05,
+                2
+              ],
+              "ground": [
+                0,
+                23.05,
+                2
+              ],
+              "power_positive": [
+                4,
+                23.05,
+                2
+              ]
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+          },
+          "pole_geometry": {
+            "value": [],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Count/style follows product design; uncalled diameters and offsets remain provisional"
+          },
+          "pole_style": {
+            "value": "concealed",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "emg_h"
+            ],
+            "note": ""
+          },
+          "coil_terminals": {
+            "value": [
+              {
+                "id": "coil_a"
+              },
+              {
+                "id": "coil_b"
+              }
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Functional coil references; internal connections may not be exposed"
+          },
+          "dc_resistance_ohms": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "conductor_mapping": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Model-specific colors not verified; use functional terminal labels"
+          },
+          "power_requirements": {
+            "value": {
+              "nominal_supply_volts": 9,
+              "maximum_supply_volts": 27
+            },
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "emg_h"
+            ],
+            "note": ""
+          },
+          "body_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "terminal_dimensions_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "mounting_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          }
+        },
+        "pickup": {
+          "construction": "active_humbucker",
+          "pole_style": "concealed",
+          "coils": [
+            {
+              "id": "coil_a"
+            },
+            {
+              "id": "coil_b"
+            }
+          ],
+          "topology": "Internal active preamp; coil terminals not exposed",
+          "active": true,
+          "conductors": [
+            {
+              "terminal_id": "signal",
+              "function": "signal"
+            },
+            {
+              "terminal_id": "ground",
+              "function": "ground"
+            },
+            {
+              "terminal_id": "power_positive",
+              "function": "power_positive"
+            }
+          ],
+          "poles": [],
+          "spacing_variant": "Standard covered solderless, not X-series",
+          "supply_voltage": 9,
+          "power_terminals": [
+            "power_positive",
+            "ground"
+          ]
+        },
+        "limitations": [
+          "Not a fully verified product: inspect per-property evidence.",
+          "Exact lead/header anchors, winding direction and magnetic polarity remain unknown; preview approximations are marked provisional."
+        ]
+      },
+      "dimension_source": "Property-level source record; provisional lead anchors and unverified details are explicitly listed",
+      "physical_package": {
+        "id": "package.pickup.emg.85.solderless",
+        "dimensions": [
+          69.8,
+          38.1,
+          22.8
+        ],
+        "terminals": {
+          "signal": [
+            -4,
+            23.05,
+            2
+          ],
+          "ground": [
+            0,
+            23.05,
+            2
+          ],
+          "power_positive": [
+            4,
+            23.05,
+            2
+          ]
+        },
+        "mechanical": {}
+      },
+      "electrical_specification": {
+        "id": "electrical.pickup.emg.85.solderless",
+        "values": {
+          "coil_count": 2,
+          "active": true,
+          "magnetic_polarity": "unknown",
+          "winding_direction": "unknown",
+          "supply_voltage": 9
+        },
+        "terminal_roles": {
+          "signal": "signal",
+          "ground": "ground",
+          "power_positive": "power_positive"
+        }
+      },
+      "manufacturer_product": {
+        "id": "product.pickup.emg.85.solderless",
+        "manufacturer_id": "manufacturer.emg",
+        "part_number": "85",
+        "definition_id": "pickup.emg.85.solderless",
+        "package_id": "package.pickup.emg.85.solderless",
+        "electrical_specification_id": "electrical.pickup.emg.85.solderless",
+        "sources": [
+          {
+            "url": "https://www.emgpickups.com/pub/media/Mageants/h/_/h_instructions_0230-0106rh.pdf",
+            "title": "EMG H, HA, 58, 60, 60A, 81, 85 installation instructions"
+          }
+        ]
+      }
+    },
+    {
+      "definition_id": "pickup.fender.texas_special.0992111000.neck",
+      "type_id": "pickup",
+      "name": "Texas Special Strat neck / Neck member of three-pickup set [partial data]",
+      "category": "Pickups/Fender",
+      "shape": "pickup",
+      "dimensions": [
+        70,
+        18,
+        18
+      ],
+      "terminals": {
+        "hot": [
+          -3,
+          13.0,
+          2
+        ],
+        "return": [
+          3,
+          13.0,
+          2
+        ]
+      },
+      "properties": {
+        "coil_count": 1,
+        "active": false,
+        "magnetic_polarity": "unknown",
+        "winding_direction": "unknown",
+        "dc_resistance_ohms": 6200
+      },
+      "color": "#292e36",
+      "variant": "engineered-pickup",
+      "engineering": {
+        "manufacturer_id": "manufacturer.fender",
+        "model": "Texas Special Strat neck",
+        "part_number": "0992111000",
+        "product_variant": "Neck member of three-pickup set",
+        "source_ids": [
+          "texas_product",
+          "texas"
+        ],
+        "properties": {
+          "inductance_h": {
+            "value": 2.4,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "texas"
+            ],
+            "note": ""
+          },
+          "magnetic_polarity": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "winding_direction": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "phase_convention": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cover_material": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "cable_exit_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": ""
+          },
+          "construction": {
+            "value": "single_coil",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "texas_product"
+            ],
+            "note": ""
+          },
+          "coil_count": {
+            "value": 1,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "texas_product"
+            ],
+            "note": ""
+          },
+          "active": {
+            "value": false,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "texas_product"
+            ],
+            "note": ""
+          },
+          "terminal_roles": {
+            "value": {
+              "hot": "hot",
+              "return": "return"
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+          },
+          "dimensions_mm": {
+            "value": [
+              70,
+              18,
+              18
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Explicit approximate preview envelope, not manufacturer geometry"
+          },
+          "terminal_positions_mm": {
+            "value": {
+              "hot": [
+                -3,
+                13.0,
+                2
+              ],
+              "return": [
+                3,
+                13.0,
+                2
+              ]
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+          },
+          "pole_geometry": {
+            "value": [
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  -25.2,
+                  0,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  -15.12,
+                  0,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  -5.04,
+                  0,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  5.04,
+                  0,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  15.12,
+                  0,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              },
+              {
+                "style": "magnetic_rod",
+                "position": [
+                  25.2,
+                  0,
+                  18
+                ],
+                "dimensions": [
+                  3.5,
+                  3.5,
+                  1
+                ]
+              }
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Count/style follows product design; uncalled diameters and offsets remain provisional"
+          },
+          "pole_style": {
+            "value": "staggered",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "texas_product"
+            ],
+            "note": ""
+          },
+          "coil_terminals": {
+            "value": [
+              {
+                "id": "coil_a",
+                "start": "hot",
+                "finish": "return"
+              }
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "Functional coil references; internal connections may not be exposed"
+          },
+          "dc_resistance_ohms": {
+            "value": 6200,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "texas"
+            ],
+            "note": ""
+          },
+          "conductor_mapping": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Model-specific colors not verified; use functional terminal labels"
+          },
+          "body_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "terminal_dimensions_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "mounting_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          }
+        },
+        "pickup": {
+          "construction": "single_coil",
+          "pole_style": "staggered",
+          "coils": [
+            {
+              "id": "coil_a",
+              "start": "hot",
+              "finish": "return"
+            }
+          ],
+          "topology": "Internal topology not completely documented",
+          "active": false,
+          "conductors": [
+            {
+              "terminal_id": "hot",
+              "function": "hot"
+            },
+            {
+              "terminal_id": "return",
+              "function": "return"
+            }
+          ],
+          "poles": [
+            {
+              "style": "magnetic_rod",
+              "position": [
+                -25.2,
+                0,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                -15.12,
+                0,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                -5.04,
+                0,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                5.04,
+                0,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                15.12,
+                0,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            },
+            {
+              "style": "magnetic_rod",
+              "position": [
+                25.2,
+                0,
+                18
+              ],
+              "dimensions": [
+                3.5,
+                3.5,
+                1
+              ]
+            }
+          ],
+          "spacing_variant": "Neck member of three-pickup set"
+        },
+        "limitations": [
+          "Not a fully verified product: inspect per-property evidence.",
+          "Exact lead/header anchors, winding direction and magnetic polarity remain unknown; preview approximations are marked provisional."
+        ]
+      },
+      "dimension_source": "Property-level source record; provisional lead anchors and unverified details are explicitly listed",
+      "physical_package": {
+        "id": "package.pickup.fender.texas_special.0992111000.neck",
+        "dimensions": [
+          70,
+          18,
+          18
+        ],
+        "terminals": {
+          "hot": [
+            -3,
+            13.0,
+            2
+          ],
+          "return": [
+            3,
+            13.0,
+            2
+          ]
+        },
+        "mechanical": {}
+      },
+      "electrical_specification": {
+        "id": "electrical.pickup.fender.texas_special.0992111000.neck",
+        "values": {
+          "coil_count": 1,
+          "active": false,
+          "magnetic_polarity": "unknown",
+          "winding_direction": "unknown",
+          "dc_resistance_ohms": 6200
+        },
+        "terminal_roles": {
+          "hot": "hot",
+          "return": "return"
+        }
+      },
+      "manufacturer_product": {
+        "id": "product.pickup.fender.texas_special.0992111000.neck",
+        "manufacturer_id": "manufacturer.fender",
+        "part_number": "0992111000",
+        "definition_id": "pickup.fender.texas_special.0992111000.neck",
+        "package_id": "package.pickup.fender.texas_special.0992111000.neck",
+        "electrical_specification_id": "electrical.pickup.fender.texas_special.0992111000.neck",
+        "sources": [
+          {
+            "url": "https://www.fender.com/products/custom-shop-texas-special-strat-pickup-set",
+            "title": "Custom Shop Texas Special Strat Pickup Set"
+          }
+        ]
+      }
+    },
+    {
+      "engineering": {
+        "manufacturer_id": "manufacturer.bourns",
+        "model": "PDB183-GTR01-504A2",
+        "part_number": "PDB183-GTR01-504A2",
+        "product_variant": "18-tooth solder-lug push-pull",
+        "properties": {
+          "dimensions_mm": {
+            "value": [
+              17,
+              17,
+              26.2
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": "17 mm nominal diameter sourced; full cylinder and body/switch envelope remain approximate"
+          },
+          "terminal_positions_mm": {
+            "value": {
+              "lug_1": [
+                -6.0,
+                15.0,
+                2.0
+              ],
+              "wiper": [
+                0.0,
+                15.0,
+                2.0
+              ],
+              "lug_3": [
+                6.0,
+                15.0,
+                2.0
+              ],
+              "case_ground": [
+                0.0,
+                -8.399999999999999,
+                10.0
+              ],
+              "switch_a_throw_1": [
+                -4,
+                -8,
+                -5
+              ],
+              "switch_a_common": [
+                -4,
+                -4,
+                -5
+              ],
+              "switch_a_throw_2": [
+                -4,
+                0,
+                -5
+              ],
+              "switch_b_throw_1": [
+                4,
+                -8,
+                -5
+              ],
+              "switch_b_common": [
+                4,
+                -4,
+                -5
+              ],
+              "switch_b_throw_2": [
+                4,
+                0,
+                -5
+              ]
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": ""
+          },
+          "terminal_roles": {
+            "value": {
+              "lug_1": "lug_1",
+              "wiper": "wiper",
+              "lug_3": "lug_3",
+              "case_ground": "case_ground",
+              "switch_a_throw_1": "switch_a_throw_1",
+              "switch_a_common": "switch_a_common",
+              "switch_a_throw_2": "switch_a_throw_2",
+              "switch_b_throw_1": "switch_b_throw_1",
+              "switch_b_common": "switch_b_common",
+              "switch_b_throw_2": "switch_b_throw_2"
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": ""
+          },
+          "sections": {
+            "value": [
+              [
+                "lug_1",
+                "wiper",
+                "lug_3"
+              ]
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": ""
+          },
+          "contact_matrix": {
+            "value": [
+              [
+                [
+                  "switch_a_common",
+                  "switch_a_throw_1"
+                ],
+                [
+                  "switch_b_common",
+                  "switch_b_throw_1"
+                ]
+              ],
+              [
+                [
+                  "switch_a_common",
+                  "switch_a_throw_2"
+                ],
+                [
+                  "switch_b_common",
+                  "switch_b_throw_2"
+                ]
+              ]
+            ],
+            "status": "PROVISIONAL",
+            "sources": [
+              "bourns_dpdt"
+            ],
+            "note": "DPDT topology supported; exact actuator/lug mapping not verified"
+          },
+          "housing_diameter_mm": {
+            "value": 17,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "bourns"
+            ],
+            "note": ""
+          },
+          "shaft_diameter_mm": {
+            "value": 6,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "bourns"
+            ],
+            "note": ""
+          },
+          "resistance_ohms": {
+            "value": 500000,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "bourns"
+            ],
+            "note": "Ordering example 504 = 500k ohms"
+          },
+          "switch_type": {
+            "value": "DPDT",
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "bourns",
+              "bourns_dpdt"
+            ],
+            "note": ""
+          },
+          "taper_curve": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "A2 order code retained; curve not interpreted without exact variant chart"
+          },
+          "body_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "terminal_dimensions_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "mounting_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          }
+        },
+        "pickup": null,
+        "renderer_2d": "procedural.v1",
+        "renderer_3d": "vtk.procedural.v1",
+        "limitations": [
+          "Mechanical preview and terminal coordinates are provisional unless individually documented.",
+          "No complete product verification is claimed."
+        ],
+        "source_ids": [
+          "bourns",
+          "bourns_dpdt"
+        ]
+      },
+      "definition_id": "potentiometer.bourns.pdb183_gtr01_504a2",
+      "type_id": "potentiometer",
+      "revision": 1,
+      "catalog_visible": true,
+      "physical_package": {
+        "id": "package.potentiometer.bourns.pdb183_gtr01_504a2",
+        "revision": 1,
+        "dimensions": [
+          17.0,
+          17.0,
+          26.2
+        ],
+        "terminals": {
+          "lug_1": [
+            -6.0,
+            15.0,
+            2.0
+          ],
+          "wiper": [
+            0.0,
+            15.0,
+            2.0
+          ],
+          "lug_3": [
+            6.0,
+            15.0,
+            2.0
+          ],
+          "case_ground": [
+            0.0,
+            -8.399999999999999,
+            10.0
+          ],
+          "switch_a_throw_1": [
+            -4.0,
+            -8.0,
+            -5.0
+          ],
+          "switch_a_common": [
+            -4.0,
+            -4.0,
+            -5.0
+          ],
+          "switch_a_throw_2": [
+            -4.0,
+            0.0,
+            -5.0
+          ],
+          "switch_b_throw_1": [
+            4.0,
+            -8.0,
+            -5.0
+          ],
+          "switch_b_common": [
+            4.0,
+            -4.0,
+            -5.0
+          ],
+          "switch_b_throw_2": [
+            4.0,
+            0.0,
+            -5.0
+          ]
+        },
+        "mechanical": {
+          "housing_diameter_mm": 17,
+          "housing_depth_mm": 8,
+          "shaft_diameter_mm": 6,
+          "shaft_length_mm": 6,
+          "bushing_diameter_mm": 9.525,
+          "bushing_length_mm": 9.5,
+          "shaft_type": "split",
+          "shaft_surface": "knurled",
+          "mounting_standard": "imperial",
+          "thread_specification": "3/8 inch x 0.75 mm pitch"
+        },
+        "verification": "provisional",
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "model_reference": null
+      },
+      "electrical_specification": {
+        "id": "electrical.potentiometer.bourns.pdb183_gtr01_504a2",
+        "revision": 1,
+        "values": {
+          "resistance_ohms": 500000,
+          "taper": "custom",
+          "pot_type": "push_pull",
+          "no_load": false,
+          "at_no_load_stop": false,
+          "position": 1,
+          "taper_code": "A2"
+        },
+        "terminal_roles": {
+          "lug_1": "lug_1",
+          "wiper": "wiper",
+          "lug_3": "lug_3",
+          "case_ground": "case_ground",
+          "switch_a_throw_1": "switch_a_throw_1",
+          "switch_a_common": "switch_a_common",
+          "switch_a_throw_2": "switch_a_throw_2",
+          "switch_b_throw_1": "switch_b_throw_1",
+          "switch_b_common": "switch_b_common",
+          "switch_b_throw_2": "switch_b_throw_2"
+        },
+        "contact_matrix": [
+          [
+            [
+              "switch_a_common",
+              "switch_a_throw_1"
+            ],
+            [
+              "switch_b_common",
+              "switch_b_throw_1"
+            ]
+          ],
+          [
+            [
+              "switch_a_common",
+              "switch_a_throw_2"
+            ],
+            [
+              "switch_b_common",
+              "switch_b_throw_2"
+            ]
+          ]
+        ],
+        "verification": "unverified"
+      },
+      "manufacturer_product": {
+        "id": "product.potentiometer.bourns.pdb183_gtr01_504a2",
+        "manufacturer_id": "manufacturer.bourns",
+        "part_number": "PDB183-GTR01-504A2",
+        "definition_id": "potentiometer.bourns.pdb183_gtr01_504a2",
+        "package_id": "package.potentiometer.bourns.pdb183_gtr01_504a2",
+        "electrical_specification_id": "electrical.potentiometer.bourns.pdb183_gtr01_504a2",
+        "sources": [
+          {
+            "url": "https://www.bourns.com/docs/Product-Datasheets/PDB183-GTR.pdf",
+            "title": "PDB183-GTR guitar potentiometer datasheet"
+          }
+        ]
+      },
+      "terminal_labels": {},
+      "documentation": [],
+      "name": "PDB183-GTR01-504A2 / 18-tooth solder-lug push-pull [partial data]",
+      "category": "Potentiometers/Bourns",
+      "shape": "pot",
+      "dimensions": [
+        17.0,
+        17.0,
+        26.2
+      ],
+      "terminals": {
+        "lug_1": [
+          -6.0,
+          15.0,
+          2.0
+        ],
+        "wiper": [
+          0.0,
+          15.0,
+          2.0
+        ],
+        "lug_3": [
+          6.0,
+          15.0,
+          2.0
+        ],
+        "case_ground": [
+          0.0,
+          -8.399999999999999,
+          10.0
+        ],
+        "switch_a_throw_1": [
+          -4.0,
+          -8.0,
+          -5.0
+        ],
+        "switch_a_common": [
+          -4.0,
+          -4.0,
+          -5.0
+        ],
+        "switch_a_throw_2": [
+          -4.0,
+          0.0,
+          -5.0
+        ],
+        "switch_b_throw_1": [
+          4.0,
+          -8.0,
+          -5.0
+        ],
+        "switch_b_common": [
+          4.0,
+          -4.0,
+          -5.0
+        ],
+        "switch_b_throw_2": [
+          4.0,
+          0.0,
+          -5.0
+        ]
+      },
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "custom",
+        "pot_type": "push_pull",
+        "no_load": false,
+        "at_no_load_stop": false,
+        "position": 1,
+        "taper_code": "A2"
+      },
+      "color": "#9b9c91",
+      "variant": "",
+      "states": [
+        [
+          [
+            "switch_a_common",
+            "switch_a_throw_1"
+          ],
+          [
+            "switch_b_common",
+            "switch_b_throw_1"
+          ]
+        ],
+        [
+          [
+            "switch_a_common",
+            "switch_a_throw_2"
+          ],
+          [
+            "switch_b_common",
+            "switch_b_throw_2"
+          ]
+        ]
+      ],
+      "dimension_source": "Bourns 17 mm nominal housing / 6 mm shaft documented; remaining package and actuator-lug map provisional."
+    },
+    {
+      "engineering": {
+        "manufacturer_id": "manufacturer.switchcraft",
+        "model": "Switchcraft 12B",
+        "part_number": "12B",
+        "product_variant": "Open-frame TRS, unswitched",
+        "properties": {
+          "dimensions_mm": {
+            "value": [
+              30,
+              16,
+              18
+            ],
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": ""
+          },
+          "terminal_positions_mm": {
+            "value": {
+              "tip": [
+                -5,
+                8,
+                2
+              ],
+              "ring": [
+                0,
+                8,
+                2
+              ],
+              "sleeve": [
+                5,
+                8,
+                2
+              ]
+            },
+            "status": "PROVISIONAL",
+            "sources": [],
+            "note": ""
+          },
+          "terminal_roles": {
+            "value": {
+              "tip": "tip",
+              "ring": "ring",
+              "sleeve": "sleeve"
+            },
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "switchcraft_12b"
+            ],
+            "note": ""
+          },
+          "terminal_count": {
+            "value": 3,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "switchcraft_12b"
+            ],
+            "note": ""
+          },
+          "switching_contacts": {
+            "value": 0,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "switchcraft_12b"
+            ],
+            "note": ""
+          },
+          "body_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "terminal_dimensions_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "mounting_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          }
+        },
+        "pickup": null,
+        "renderer_2d": "procedural.v1",
+        "renderer_3d": "vtk.procedural.v1",
+        "limitations": [
+          "Mechanical preview and terminal coordinates are provisional unless individually documented.",
+          "No complete product verification is claimed."
+        ],
+        "source_ids": [
+          "switchcraft_12b"
+        ]
+      },
+      "definition_id": "output_jack.switchcraft.12b",
+      "type_id": "output_jack",
+      "revision": 1,
+      "catalog_visible": true,
+      "physical_package": {
+        "id": "package.output_jack.switchcraft.12b",
+        "revision": 1,
+        "dimensions": [
+          30.0,
+          16.0,
+          18.0
+        ],
+        "terminals": {
+          "tip": [
+            -5.0,
+            8.0,
+            2.0
+          ],
+          "ring": [
+            0.0,
+            8.0,
+            2.0
+          ],
+          "sleeve": [
+            5.0,
+            8.0,
+            2.0
+          ]
+        },
+        "mechanical": {},
+        "verification": "provisional",
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "model_reference": null
+      },
+      "electrical_specification": {
+        "id": "electrical.output_jack.switchcraft.12b",
+        "revision": 1,
+        "values": {
+          "plug_inserted": false
+        },
+        "terminal_roles": {
+          "tip": "tip",
+          "ring": "ring",
+          "sleeve": "sleeve"
+        },
+        "contact_matrix": [],
+        "verification": "unverified"
+      },
+      "manufacturer_product": {
+        "id": "product.output_jack.switchcraft.12b",
+        "manufacturer_id": "manufacturer.switchcraft",
+        "part_number": "12B",
+        "definition_id": "output_jack.switchcraft.12b",
+        "package_id": "package.output_jack.switchcraft.12b",
+        "electrical_specification_id": "electrical.output_jack.switchcraft.12b",
+        "sources": [
+          {
+            "url": "https://www.switchcraft.com/assets/1/24/12b_cd.pdf",
+            "title": "12B customer drawing"
+          }
+        ]
+      },
+      "terminal_labels": {},
+      "documentation": [],
+      "name": "Switchcraft 12B / Open-frame TRS, unswitched [partial data]",
+      "category": "Output Jacks/Switchcraft",
+      "shape": "jack",
+      "dimensions": [
+        30.0,
+        16.0,
+        18.0
+      ],
+      "terminals": {
+        "tip": [
+          -5.0,
+          8.0,
+          2.0
+        ],
+        "ring": [
+          0.0,
+          8.0,
+          2.0
+        ],
+        "sleeve": [
+          5.0,
+          8.0,
+          2.0
+        ]
+      },
+      "properties": {
+        "plug_inserted": false
+      },
+      "color": "#80858d",
+      "variant": "",
+      "states": [],
+      "dimension_source": "Manufacturer-specific record: inspect documented contacts, dimensions and remaining geometry limitations."
+    },
+    {
+      "engineering": {
+        "manufacturer_id": "manufacturer.neutrik",
+        "model": "Neutrik NMJ6HCD2",
+        "part_number": "NMJ6HCD2",
+        "product_variant": "PCB-mount stereo, three normally-closed contacts",
+        "properties": {
+          "dimensions_mm": {
+            "value": [
+              20.61,
+              18.2,
+              15.67
+            ],
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "neutrik_dims"
+            ],
+            "note": "Housing envelope excluding projecting ferrule and PCB pins; contour simplified."
+          },
+          "terminal_positions_mm": {
+            "value": {
+              "tip": [
+                -6.395,
+                -8.115,
+                0
+              ],
+              "tip_normal": [
+                -6.395,
+                8.115,
+                0
+              ],
+              "ring": [
+                -0.045,
+                -8.115,
+                0
+              ],
+              "ring_normal": [
+                -0.045,
+                8.115,
+                0
+              ],
+              "sleeve": [
+                6.305,
+                -8.115,
+                0
+              ],
+              "sleeve_normal": [
+                6.305,
+                8.115,
+                0
+              ]
+            },
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "neutrik_dims"
+            ],
+            "note": "PCB component-side pad centers. Panel reference X shifted by 10.305 mm to center the 20.61 mm housing. Rows separated 16.23 mm."
+          },
+          "terminal_roles": {
+            "value": {
+              "tip": "tip",
+              "tip_normal": "tip_normal",
+              "ring": "ring",
+              "ring_normal": "ring_normal",
+              "sleeve": "sleeve",
+              "sleeve_normal": "sleeve_normal"
+            },
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "neutrik_circuit"
+            ],
+            "note": ""
+          },
+          "terminal_count": {
+            "value": 6,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "neutrik",
+              "neutrik_circuit"
+            ],
+            "note": ""
+          },
+          "contact_matrix": {
+            "value": [
+              [
+                [
+                  "tip",
+                  "tip_normal"
+                ],
+                [
+                  "ring",
+                  "ring_normal"
+                ],
+                [
+                  "sleeve",
+                  "sleeve_normal"
+                ]
+              ],
+              []
+            ],
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "neutrik_circuit"
+            ],
+            "note": "State 1 plug removed; state 2 plug inserted. Functional roles verified, metric pin locations provisional."
+          },
+          "state_labels": {
+            "value": [
+              "Plug removed",
+              "Plug inserted"
+            ],
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "neutrik_circuit"
+            ],
+            "note": ""
+          },
+          "body_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "terminal_dimensions_mm": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          },
+          "mounting_geometry": {
+            "value": null,
+            "status": "UNKNOWN",
+            "sources": [],
+            "note": "Not completely established for this exact product/variant."
+          }
+        },
+        "pickup": null,
+        "renderer_2d": "procedural.v1",
+        "renderer_3d": "vtk.procedural.v1",
+        "limitations": [
+          "Housing contour simplified; exact ferrule/thread details not completely modeled.",
+          "PCB pad centers and normally-closed contact roles are documented, not inferred from appearance."
+        ],
+        "source_ids": [
+          "neutrik",
+          "neutrik_circuit",
+          "neutrik_dims"
+        ]
+      },
+      "definition_id": "output_jack.neutrik.nmj6hcd2",
+      "type_id": "output_jack",
+      "revision": 1,
+      "catalog_visible": true,
+      "physical_package": {
+        "id": "package.output_jack.neutrik.nmj6hcd2",
+        "revision": 1,
+        "dimensions": [
+          20.61,
+          18.2,
+          15.67
+        ],
+        "terminals": {
+          "tip": [
+            -6.395,
+            -8.115,
+            0
+          ],
+          "tip_normal": [
+            -6.395,
+            8.115,
+            0
+          ],
+          "ring": [
+            -0.045,
+            -8.115,
+            0
+          ],
+          "ring_normal": [
+            -0.045,
+            8.115,
+            0
+          ],
+          "sleeve": [
+            6.305,
+            -8.115,
+            0
+          ],
+          "sleeve_normal": [
+            6.305,
+            8.115,
+            0
+          ]
+        },
+        "mechanical": {
+          "terminal_width_mm": 1.2,
+          "terminal_depth_mm": 1.2,
+          "terminal_height_mm": 4,
+          "ferrule_diameter_mm": 11.4,
+          "ferrule_length_mm": 3.74
+        },
+        "verification": "provisional",
+        "orientation": "PCB component-side view; local X toward panel, Y toward normal-contact row, Z above PCB. Origin at housing center in XY, PCB surface Z=0.",
+        "model_reference": null
+      },
+      "electrical_specification": {
+        "id": "electrical.output_jack.neutrik.nmj6hcd2",
+        "revision": 1,
+        "values": {
+          "position": 1
+        },
+        "terminal_roles": {
+          "tip": "tip",
+          "tip_normal": "tip_normal",
+          "ring": "ring",
+          "ring_normal": "ring_normal",
+          "sleeve": "sleeve",
+          "sleeve_normal": "sleeve_normal"
+        },
+        "contact_matrix": [
+          [
+            [
+              "tip",
+              "tip_normal"
+            ],
+            [
+              "ring",
+              "ring_normal"
+            ],
+            [
+              "sleeve",
+              "sleeve_normal"
+            ]
+          ],
+          []
+        ],
+        "verification": "unverified"
+      },
+      "manufacturer_product": {
+        "id": "product.output_jack.neutrik.nmj6hcd2",
+        "manufacturer_id": "manufacturer.neutrik",
+        "part_number": "NMJ6HCD2",
+        "definition_id": "output_jack.neutrik.nmj6hcd2",
+        "package_id": "package.output_jack.neutrik.nmj6hcd2",
+        "electrical_specification_id": "electrical.output_jack.neutrik.nmj6hcd2",
+        "sources": [
+          {
+            "url": "https://www.neutrik.com/en/product/nmj6hcd2",
+            "title": "NMJ6HCD2 technical information"
+          }
+        ]
+      },
+      "terminal_labels": {},
+      "documentation": [],
+      "name": "Neutrik NMJ6HCD2 / PCB-mount stereo, three normally-closed contacts [partial data]",
+      "category": "Output Jacks/Neutrik",
+      "shape": "jack",
+      "dimensions": [
+        20.61,
+        18.2,
+        15.67
+      ],
+      "terminals": {
+        "tip": [
+          -6.395,
+          -8.115,
+          0
+        ],
+        "tip_normal": [
+          -6.395,
+          8.115,
+          0
+        ],
+        "ring": [
+          -0.045,
+          -8.115,
+          0
+        ],
+        "ring_normal": [
+          -0.045,
+          8.115,
+          0
+        ],
+        "sleeve": [
+          6.305,
+          -8.115,
+          0
+        ],
+        "sleeve_normal": [
+          6.305,
+          8.115,
+          0
+        ]
+      },
+      "properties": {
+        "position": 1
+      },
+      "color": "#80858d",
+      "variant": "pcb_enclosed_trs",
+      "states": [
+        [
+          [
+            "tip",
+            "tip_normal"
+          ],
+          [
+            "ring",
+            "ring_normal"
+          ],
+          [
+            "sleeve",
+            "sleeve_normal"
+          ]
+        ],
+        []
+      ],
+      "dimension_source": "Manufacturer-specific record: inspect documented contacts, dimensions and remaining geometry limitations."
+    }
+  ],
+  "scope_note": "First curated subset only; no manufacturer-wide compatibility or full-product verification claim."
+}

@@ -1,0 +1,55 @@
+{
+  "review_date": "2026-12-04",
+  "items": [
+    {
+      "target": "Fender Pure Vintage 65 Jazzmaster",
+      "result": "Exact dimensional drawing, lead exit, mounting and coil specifications not recovered; existing geometry unchanged.",
+      "status": "UNCHANGED_PROVISIONAL_FIELDS"
+    },
+    {
+      "target": "Fender Pure Vintage 65 Jaguar",
+      "result": "Existing named facts retained; claw factory bond, lead coordinates and magnetic polarity unresolved.",
+      "status": "UNCHANGED_PROVISIONAL_FIELDS"
+    },
+    {
+      "target": "Fender Pure Vintage 64 Telecaster neck and bridge",
+      "result": "Existing named facts retained; cover/baseplate factory bond and exact terminal/lead exit coordinates unresolved.",
+      "status": "UNCHANGED_PROVISIONAL_FIELDS"
+    },
+    {
+      "target": "Seymour Duncan SP90-1n",
+      "result": "Primary product identity retained; old dimension GIF inaccessible. No dimensions promoted from photos.",
+      "status": "UNCHANGED_PROVISIONAL_FIELDS"
+    },
+    {
+      "target": "Seymour Duncan SM-1n",
+      "result": "Product-linked drawing labels SF-1B; mismatch prevents dimension promotion. Magnetic/winding claims not inferred.",
+      "status": "UNCHANGED_PROVISIONAL_FIELDS"
+    },
+    {
+      "target": "Seymour Duncan SLS-1n",
+      "result": "Dimension GIF inaccessible; exact outline and lead exit provisional.",
+      "status": "UNCHANGED_PROVISIONAL_FIELDS"
+    },
+    {
+      "target": "TV Jones TV Classic NE neck/bridge",
+      "result": "NEW: official regional installation diagram establishes red/white and black/green coil pairs, red+black negative and white+green positive in parallel, shield ground. Physical row-to-functional A/B correspondence remains unresolved; old visual conductor presets are not certified.",
+      "status": "PARTIAL_NEW_FIELDS"
+    },
+    {
+      "target": "Pickup cover/baseplate/claw grounding",
+      "result": "No inferred internal factory return bond. Separate physical attachment points and unknown bonds retained.",
+      "status": "UNCHANGED_PROVISIONAL_FIELDS"
+    },
+    {
+      "target": "Switchcraft mechanical terminal positions",
+      "result": "12010X/earlier jack coordinates remain provisional. 152B drawing access denied; body, thread and terminal arrangement remain provisional.",
+      "status": "UNCHANGED_PROVISIONAL_FIELDS"
+    },
+    {
+      "target": "Earlier Fender and Telecaster blade switches",
+      "result": "Existing stable IDs, terminal IDs and provisional matrices retained. No factory physical order promoted. New Oak catalog establishes model/pole/position and mounting fields only.",
+      "status": "UNCHANGED_PROVISIONAL_FIELDS"
+    }
+  ]
+}
