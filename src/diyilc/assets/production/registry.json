@@ -1,0 +1,391 @@
+{
+  "revision": 1,
+  "units": "m",
+  "source_units": "mm",
+  "assets": [
+    {
+      "id": "potentiometer.24_split",
+      "file": "potentiometer.24_split.glb",
+      "triangles": 40840,
+      "parts": 21,
+      "bytes": 1000568,
+      "sha256": "535ef28981037597aa6af9f29719cc872ac7ef93659e3de5d4387dcefc51c461",
+      "geometry_hash": "e49755a8931fe5fdb1e59eb81e76c10ca58d957844d3a4125ef98b364cf61614",
+      "source_bounds_mm": [
+        -12.299301445952723,
+        12.299301445952723,
+        -12.299301445952725,
+        14.5,
+        0.0,
+        31.0
+      ],
+      "source_file": "assets/source/potentiometer.24_split.FCStd",
+      "materials": [
+        "brass",
+        "nickel",
+        "phenolic",
+        "steel",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "potentiometer.24_split.png",
+      "base": "pot.standard.single_gang",
+      "body_dimensions_mm": [
+        24,
+        24,
+        10
+      ],
+      "terminals": {
+        "lug_1": [
+          -6,
+          15,
+          2
+        ],
+        "wiper": [
+          0,
+          15,
+          2
+        ],
+        "lug_3": [
+          6,
+          15,
+          2
+        ],
+        "case_ground": [
+          0,
+          -8.4,
+          10
+        ]
+      },
+      "verification": "GENERIC_PROVISIONAL",
+      "license": "Original DIYILC geometry; no third-party geometry/images",
+      "cad_bounds_mm": [
+        -12.299999999999999,
+        12.299999999999999,
+        -12.3,
+        14.5,
+        0.0,
+        31.0
+      ]
+    },
+    {
+      "id": "capacitor.disc_12",
+      "file": "capacitor.disc_12.glb",
+      "triangles": 39998,
+      "parts": 7,
+      "bytes": 968224,
+      "sha256": "bb3f3cb3fd2b9093a7e24c6862ca15dfbfc256fab45afd8d128c79052ca031b7",
+      "geometry_hash": "6a233cce1a7ae2fbf9916425a7d884a867355a3ae008da357f2bdb5ea3b2e30c",
+      "source_bounds_mm": [
+        -5.999999999999999,
+        5.999262651625382,
+        -1.5545234715476024,
+        1.4988901219346054,
+        -0.2,
+        12.0
+      ],
+      "source_file": "assets/source/capacitor.disc_12.FCStd",
+      "materials": [
+        "ceramic",
+        "epoxy",
+        "ink"
+      ],
+      "cad_notes": [],
+      "thumbnail": "capacitor.disc_12.png",
+      "base": "capacitor.generic.ceramic_disc",
+      "body_dimensions_mm": [
+        12,
+        3,
+        12
+      ],
+      "terminals": {
+        "a": [
+          -2.5,
+          0,
+          -2
+        ],
+        "b": [
+          2.5,
+          0,
+          -2
+        ]
+      },
+      "verification": "GENERIC_PROVISIONAL",
+      "license": "Original DIYILC geometry; no third-party geometry/images",
+      "cad_bounds_mm": [
+        -5.999999999999999,
+        5.999262651625382,
+        -1.5545234715476024,
+        1.4988901219346054,
+        -0.2,
+        12.0
+      ]
+    },
+    {
+      "id": "resistor.axial_metal_0p25",
+      "file": "resistor.axial_metal_0p25.glb",
+      "triangles": 18636,
+      "parts": 3,
+      "bytes": 450452,
+      "sha256": "014070dd86abebf1612b9e4040ecac7179bc782672a815fa7fb40e6331f31b43",
+      "geometry_hash": "3b0bb7299255a3c70c7fe16f9a2f764ffe4259334be951e629f48a14fb2d936d",
+      "source_bounds_mm": [
+        -3.15,
+        3.15,
+        -1.149928823380847,
+        1.15,
+        1.5657827614923292e-05,
+        2.2998462324127673
+      ],
+      "source_file": "assets/source/resistor.axial_metal_0p25.FCStd",
+      "materials": [
+        "resistor_coating",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "resistor.axial_metal_0p25.png",
+      "base": "resistor.generic.metal_film",
+      "body_dimensions_mm": [
+        6.3,
+        2.3,
+        2.3
+      ],
+      "terminals": {
+        "a": [
+          -4.8,
+          0,
+          1.15
+        ],
+        "b": [
+          4.8,
+          0,
+          1.15
+        ]
+      },
+      "verification": "GENERIC_PROVISIONAL",
+      "license": "Original DIYILC geometry; no third-party geometry/images",
+      "cad_bounds_mm": [
+        -3.15,
+        3.15,
+        -1.149928823380847,
+        1.15,
+        1.5657827614923292e-05,
+        2.2998462324127673
+      ]
+    },
+    {
+      "id": "pickup.traditional_49",
+      "file": "pickup.traditional_49.glb",
+      "triangles": 39976,
+      "parts": 35,
+      "bytes": 993232,
+      "sha256": "01e910bc7e55910e3068b258031fbe4ed81b93a99c70e44b16f2a54107c29819",
+      "geometry_hash": "c0b4873cec00e3a66f027d2af578c14719ba89e6ace96848767de52b207bfdb5",
+      "source_bounds_mm": [
+        -46.0,
+        46.0,
+        -18.99951818248207,
+        22.91525532377163,
+        -0.09732045528580668,
+        17.2
+      ],
+      "source_file": "assets/source/pickup.traditional_49.FCStd",
+      "materials": [
+        "bobbin_plastic",
+        "nickel",
+        "pvc",
+        "rubber",
+        "winding_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "pickup.traditional_49.png",
+      "base": "pickup.generic.covered_screw_slug",
+      "body_dimensions_mm": [
+        70,
+        38,
+        17
+      ],
+      "terminals": {
+        "coil_a_start": [
+          -8,
+          24,
+          2
+        ],
+        "coil_a_finish": [
+          -4,
+          24,
+          2
+        ],
+        "coil_b_start": [
+          0,
+          24,
+          2
+        ],
+        "coil_b_finish": [
+          4,
+          24,
+          2
+        ],
+        "shield": [
+          8,
+          24,
+          2
+        ]
+      },
+      "verification": "GENERIC_PROVISIONAL",
+      "license": "Original DIYILC geometry; no third-party geometry/images",
+      "cad_bounds_mm": [
+        -46.0,
+        46.0,
+        -19.0,
+        22.91525532377163,
+        -0.10000000000000009,
+        17.2
+      ]
+    },
+    {
+      "id": "switch.blade5_open",
+      "file": "switch.blade5_open.glb",
+      "triangles": 40036,
+      "parts": 30,
+      "bytes": 989520,
+      "sha256": "522881eb2ad0ab072da0c6617c0f3e3b331d47f49ae44052689664310d05d8a0",
+      "geometry_hash": "5edeac0eff0058bd49f76315371d380392643a94bd9ad3ded8b1b20ec2b7ae8c",
+      "source_bounds_mm": [
+        -20.0,
+        20.0,
+        -10.8,
+        10.8,
+        2.8,
+        32.998554547446204
+      ],
+      "source_file": "assets/source/switch.blade5_open.FCStd",
+      "materials": [
+        "abs",
+        "brass",
+        "copper",
+        "phenolic",
+        "steel"
+      ],
+      "cad_notes": [
+        "Some fillet edges omitted by CAD kernel",
+        "Some fillet edges omitted by CAD kernel"
+      ],
+      "thumbnail": "switch.blade5_open.png",
+      "base": "switch.blade.5way.strat",
+      "body_dimensions_mm": [
+        40,
+        17,
+        14
+      ],
+      "terminals": {
+        "pole_a_throw_1": [
+          -7.5,
+          -11,
+          3
+        ],
+        "pole_a_throw_2": [
+          -2.5,
+          -11,
+          3
+        ],
+        "pole_a_throw_3": [
+          2.5,
+          -11,
+          3
+        ],
+        "pole_a_common": [
+          7.5,
+          -11,
+          3
+        ],
+        "pole_b_common": [
+          -7.5,
+          11,
+          3
+        ],
+        "pole_b_throw_1": [
+          -2.5,
+          11,
+          3
+        ],
+        "pole_b_throw_2": [
+          2.5,
+          11,
+          3
+        ],
+        "pole_b_throw_3": [
+          7.5,
+          11,
+          3
+        ]
+      },
+      "verification": "GENERIC_PROVISIONAL",
+      "license": "Original DIYILC geometry; no third-party geometry/images",
+      "cad_bounds_mm": [
+        -20.0,
+        20.0,
+        -10.8,
+        10.8,
+        2.8,
+        33.0
+      ]
+    },
+    {
+      "id": "jack.open_ts",
+      "file": "jack.open_ts.glb",
+      "triangles": 40524,
+      "parts": 11,
+      "bytes": 983156,
+      "sha256": "b1be30a3b78b44495d43e2407bc29f6668e445daae8696c5eee68ae02f824d8c",
+      "geometry_hash": "3221bf5d9dcacdb0771eaf9fe34806abf0aba696e20a8ddd62e83c013aca953c",
+      "source_bounds_mm": [
+        -12.0,
+        15.0,
+        -7.0,
+        7.5,
+        0.29999999999999893,
+        15.0
+      ],
+      "source_file": "assets/source/jack.open_ts.FCStd",
+      "materials": [
+        "nickel",
+        "phenolic",
+        "steel",
+        "tinned_copper"
+      ],
+      "cad_notes": [
+        "Some fillet edges omitted by CAD kernel"
+      ],
+      "thumbnail": "jack.open_ts.png",
+      "base": "output_jack.switchcraft.11",
+      "body_dimensions_mm": [
+        28,
+        18,
+        18
+      ],
+      "terminals": {
+        "tip": [
+          -11,
+          7,
+          3
+        ],
+        "sleeve": [
+          7,
+          7,
+          3
+        ]
+      },
+      "verification": "GENERIC_PROVISIONAL",
+      "license": "Original DIYILC geometry; no third-party geometry/images",
+      "cad_bounds_mm": [
+        -12.0,
+        15.0,
+        -7.0,
+        7.5,
+        0.29999999999999893,
+        15.0
+      ]
+    }
+  ]
+}

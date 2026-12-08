@@ -1,0 +1,535 @@
+{
+  "components": [
+    {
+      "reference": "PU1",
+      "kind": "humbucker",
+      "value": "Two coils",
+      "functions": {
+        "coil_a_start": "coil_a_start",
+        "coil_a_finish": "coil_a_finish",
+        "coil_b_start": "coil_b_start",
+        "coil_b_finish": "coil_b_finish",
+        "shield": "shield"
+      },
+      "package": "production.pickup.traditional_49",
+      "pin_map": {
+        "coil_a_start": "coil_a_start",
+        "coil_a_finish": "coil_a_finish",
+        "coil_b_start": "coil_b_start",
+        "coil_b_finish": "coil_b_finish",
+        "shield": "shield"
+      },
+      "bounds": [
+        60,
+        45,
+        130,
+        130
+      ],
+      "pins": {
+        "coil_a_start": [
+          73,
+          114
+        ],
+        "coil_a_finish": [
+          177,
+          114
+        ],
+        "coil_b_start": [
+          73,
+          130
+        ],
+        "coil_b_finish": [
+          177,
+          130
+        ],
+        "shield": [
+          73,
+          146
+        ]
+      },
+      "page": 0
+    },
+    {
+      "reference": "PU2",
+      "kind": "humbucker",
+      "value": "Two coils",
+      "functions": {
+        "coil_a_start": "coil_a_start",
+        "coil_a_finish": "coil_a_finish",
+        "coil_b_start": "coil_b_start",
+        "coil_b_finish": "coil_b_finish",
+        "shield": "shield"
+      },
+      "package": "production.pickup.traditional_49",
+      "pin_map": {
+        "coil_a_start": "coil_a_start",
+        "coil_a_finish": "coil_a_finish",
+        "coil_b_start": "coil_b_start",
+        "coil_b_finish": "coil_b_finish",
+        "shield": "shield"
+      },
+      "bounds": [
+        305,
+        45,
+        130,
+        130
+      ],
+      "pins": {
+        "coil_a_start": [
+          318,
+          114
+        ],
+        "coil_a_finish": [
+          422,
+          114
+        ],
+        "coil_b_start": [
+          318,
+          130
+        ],
+        "coil_b_finish": [
+          422,
+          130
+        ],
+        "shield": [
+          318,
+          146
+        ]
+      },
+      "page": 0
+    },
+    {
+      "reference": "SW1",
+      "kind": "selector",
+      "value": "Selector",
+      "functions": {
+        "pole_a_throw_1": "pole_a_throw_1",
+        "pole_a_throw_2": "pole_a_throw_2",
+        "pole_a_throw_3": "pole_a_throw_3",
+        "pole_a_common": "pole_a_common",
+        "pole_b_common": "pole_b_common",
+        "pole_b_throw_1": "pole_b_throw_1",
+        "pole_b_throw_2": "pole_b_throw_2",
+        "pole_b_throw_3": "pole_b_throw_3"
+      },
+      "package": "production.switch.blade5_open",
+      "pin_map": {
+        "pole_a_throw_1": "pole_a_throw_1",
+        "pole_a_throw_2": "pole_a_throw_2",
+        "pole_a_throw_3": "pole_a_throw_3",
+        "pole_a_common": "pole_a_common",
+        "pole_b_common": "pole_b_common",
+        "pole_b_throw_1": "pole_b_throw_1",
+        "pole_b_throw_2": "pole_b_throw_2",
+        "pole_b_throw_3": "pole_b_throw_3"
+      },
+      "bounds": [
+        550,
+        45,
+        130,
+        130
+      ],
+      "pins": {
+        "pole_a_throw_1": [
+          563,
+          98
+        ],
+        "pole_a_throw_2": [
+          667,
+          98
+        ],
+        "pole_a_throw_3": [
+          563,
+          114
+        ],
+        "pole_a_common": [
+          667,
+          114
+        ],
+        "pole_b_common": [
+          563,
+          130
+        ],
+        "pole_b_throw_1": [
+          667,
+          130
+        ],
+        "pole_b_throw_2": [
+          563,
+          146
+        ],
+        "pole_b_throw_3": [
+          667,
+          146
+        ]
+      },
+      "page": 0
+    },
+    {
+      "reference": "RV1",
+      "kind": "potentiometer",
+      "value": "250k",
+      "functions": {
+        "1": "lug_1",
+        "2": "wiper",
+        "3": "lug_3",
+        "case": "case_ground"
+      },
+      "package": "pot-250-audio",
+      "pin_map": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "case": "case"
+      },
+      "bounds": [
+        795,
+        45,
+        130,
+        130
+      ],
+      "pins": {
+        "1": [
+          808,
+          114
+        ],
+        "2": [
+          912,
+          114
+        ],
+        "3": [
+          808,
+          130
+        ],
+        "case": [
+          912,
+          130
+        ]
+      },
+      "page": 0
+    },
+    {
+      "reference": "C1",
+      "kind": "capacitor",
+      "value": "47nF",
+      "functions": {
+        "1": "unknown",
+        "2": "unknown"
+      },
+      "package": "cap-47",
+      "pin_map": {
+        "1": "a",
+        "2": "b"
+      },
+      "bounds": [
+        60,
+        335,
+        130,
+        130
+      ],
+      "pins": {
+        "1": [
+          73,
+          412
+        ],
+        "2": [
+          177,
+          412
+        ]
+      },
+      "page": 0
+    },
+    {
+      "reference": "J1",
+      "kind": "mono_jack",
+      "value": "Output",
+      "functions": {
+        "tip": "tip",
+        "sleeve": "sleeve"
+      },
+      "package": "jack-ts",
+      "pin_map": {
+        "tip": "tip",
+        "sleeve": "sleeve"
+      },
+      "bounds": [
+        305,
+        335,
+        130,
+        130
+      ],
+      "pins": {
+        "tip": [
+          318,
+          412
+        ],
+        "sleeve": [
+          422,
+          412
+        ]
+      },
+      "page": 0
+    }
+  ],
+  "routes": [
+    {
+      "endpoints": [
+        "PU1:coil_a_start",
+        "SW1:pole_a_throw_1"
+      ],
+      "points": [
+        [
+          73,
+          114
+        ],
+        [
+          563,
+          98
+        ]
+      ],
+      "name": "NECK",
+      "domain": "signal"
+    },
+    {
+      "endpoints": [
+        "PU2:coil_a_start",
+        "SW1:pole_a_throw_2"
+      ],
+      "points": [
+        [
+          318,
+          114
+        ],
+        [
+          667,
+          98
+        ]
+      ],
+      "name": "BRIDGE",
+      "domain": "signal"
+    },
+    {
+      "endpoints": [
+        "PU1:coil_a_finish",
+        "PU1:coil_b_start"
+      ],
+      "points": [
+        [
+          177,
+          114
+        ],
+        [
+          73,
+          130
+        ]
+      ],
+      "name": "SERIES_N",
+      "domain": "signal"
+    },
+    {
+      "endpoints": [
+        "PU2:coil_a_finish",
+        "PU2:coil_b_start"
+      ],
+      "points": [
+        [
+          422,
+          114
+        ],
+        [
+          318,
+          130
+        ]
+      ],
+      "name": "SERIES_B",
+      "domain": "signal"
+    },
+    {
+      "endpoints": [
+        "SW1:pole_a_common",
+        "RV1:1"
+      ],
+      "points": [
+        [
+          667,
+          114
+        ],
+        [
+          808,
+          114
+        ]
+      ],
+      "name": "VOLUME",
+      "domain": "signal"
+    },
+    {
+      "endpoints": [
+        "RV1:1",
+        "C1:1"
+      ],
+      "points": [
+        [
+          808,
+          114
+        ],
+        [
+          73,
+          412
+        ]
+      ],
+      "name": "VOLUME",
+      "domain": "signal"
+    },
+    {
+      "endpoints": [
+        "RV1:2",
+        "J1:tip"
+      ],
+      "points": [
+        [
+          912,
+          114
+        ],
+        [
+          318,
+          412
+        ]
+      ],
+      "name": "OUT",
+      "domain": "signal"
+    },
+    {
+      "endpoints": [
+        "PU1:coil_b_finish",
+        "PU2:coil_b_finish"
+      ],
+      "points": [
+        [
+          177,
+          130
+        ],
+        [
+          422,
+          130
+        ]
+      ],
+      "name": "GND",
+      "domain": "signal_ground"
+    },
+    {
+      "endpoints": [
+        "PU2:coil_b_finish",
+        "PU1:shield"
+      ],
+      "points": [
+        [
+          422,
+          130
+        ],
+        [
+          73,
+          146
+        ]
+      ],
+      "name": "GND",
+      "domain": "signal_ground"
+    },
+    {
+      "endpoints": [
+        "PU1:shield",
+        "PU2:shield"
+      ],
+      "points": [
+        [
+          73,
+          146
+        ],
+        [
+          318,
+          146
+        ]
+      ],
+      "name": "GND",
+      "domain": "signal_ground"
+    },
+    {
+      "endpoints": [
+        "PU2:shield",
+        "RV1:3"
+      ],
+      "points": [
+        [
+          318,
+          146
+        ],
+        [
+          808,
+          130
+        ]
+      ],
+      "name": "GND",
+      "domain": "signal_ground"
+    },
+    {
+      "endpoints": [
+        "RV1:3",
+        "RV1:case"
+      ],
+      "points": [
+        [
+          808,
+          130
+        ],
+        [
+          912,
+          130
+        ]
+      ],
+      "name": "GND",
+      "domain": "signal_ground"
+    },
+    {
+      "endpoints": [
+        "RV1:case",
+        "C1:2"
+      ],
+      "points": [
+        [
+          912,
+          130
+        ],
+        [
+          177,
+          412
+        ]
+      ],
+      "name": "GND",
+      "domain": "signal_ground"
+    },
+    {
+      "endpoints": [
+        "C1:2",
+        "J1:sleeve"
+      ],
+      "points": [
+        [
+          177,
+          412
+        ],
+        [
+          422,
+          412
+        ]
+      ],
+      "name": "GND",
+      "domain": "signal_ground"
+    }
+  ],
+  "crossing": {
+    "point": [
+      115,
+      615
+    ],
+    "decision": "unconnected"
+  }
+}

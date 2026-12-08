@@ -1,0 +1,10 @@
+{
+  "scope": "Structured-format interpretation and canonical symbol-pin semantics; no new manufacturer geometry or package dimensions claimed",
+  "reviewed_on": "2026-12-07",
+  "sources": [
+    {"url":"https://dev-docs.kicad.org/en/file-formats/sexpr-schematic/","properties":["modern schematic structure","embedded lib_symbols","labels and global labels","junction and no_connect records","multi-unit symbol instances"],"implementation_limit":"Flat sheets only; mirrors, buses, hierarchy and hidden pins require a flattened exported netlist"},
+    {"url":"https://dev-docs.kicad.org/en/file-formats/sexpr-intro/","properties":["embedded symbol units","explicit pin numbers and names","symbol coordinates"],"implementation_limit":"No inference of transistor, IC or connector physical pin order"},
+    {"url":"https://docs.kicad.org/9.0/en/eeschema/eeschema.html","properties":["XML netlist components/libparts/nets","explicit net nodes","netlist export workflow"]},
+    {"url":"https://gitlab.com/kicad/libraries/kicad-symbols/-/raw/9.0.0/Device.kicad_sym","local_research_file":"build/phase85-research/Device.kicad_sym","sha256":"972f851ebf7c10dfe97eefd5d847406154b18ee6158013bd19165477d6364abd","property_locators":{"battery_polarity":"Battery and Battery_Cell pin name + on number 1, - on number 2","polarized_capacitor":"C_Polarized and C_Polarized_Small drawn + at pin 1 side; pin 2 opposite","diode_polarity":"D pin names K and A, explicit pin numbers from source","potentiometer_wiper":"R_Potentiometer explicit pin names 1, 3, 2"},"limitation":"Canonical KiCad symbols only. These are electrical symbol conventions, not manufacturer package pinouts or dimensional evidence."}
+  ]
+}

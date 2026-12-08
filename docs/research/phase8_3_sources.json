@@ -1,0 +1,1196 @@
+{
+  "review_date": "2026-12-04",
+  "rules": [
+    "Original CAD; linked source images and vendor CAD are not bundled",
+    "Photographs establish construction and appearance only; only labeled drawing callouts supply dimensions",
+    "Each fact uses its own product, drawing, spacing or wiring source; absent geometry/electrical fields remain provisional or unknown"
+  ],
+  "audit": {
+    "checkout": "F:/DIYILC",
+    "baseline_source_commit": "3a6b0b6af62e9d5df0957ec92464693b7f48843d",
+    "starting_head": "05de456",
+    "baseline_tests": "272 passed in 35.93s",
+    "existing_batches_inspected": {
+      "original": 6,
+      "phase82": 12
+    },
+    "original_dimensions_preserved": true
+  },
+  "reference_documents": [
+    {
+      "local_research_file": "build\\phase83-research\\area-dim.pdf",
+      "sha256": "cdc7e7dc21e62bb20c756f84976b729baf216bb3ae01806fb3bad5c60c4d5f34",
+      "distribution": "research only; not bundled in app"
+    },
+    {
+      "local_research_file": "build\\phase83-research\\area-wiring.pdf",
+      "sha256": "adbcf37cc796db043ca2fd5a648ff9ea87a7ff1677ddf617b5246775014e2195",
+      "distribution": "research only; not bundled in app"
+    },
+    {
+      "local_research_file": "build\\phase83-research\\jazz.pdf",
+      "sha256": "73e0899ba7742d299dc48804d7a2b5e9544e31be50110ed984cd7f2f054ac1e3",
+      "distribution": "research only; not bundled in app"
+    },
+    {
+      "local_research_file": "build\\phase83-research\\modelp-wiring.pdf",
+      "sha256": "9efe24adf00037838f2611673ca082bfbde6fadbdec7e74201ac3872e63b2cbe",
+      "distribution": "research only; not bundled in app"
+    },
+    {
+      "local_research_file": "build\\phase83-research\\modelp.pdf",
+      "sha256": "c27ec25df51740adb3aa3c7f467be34b8b98fa8c09a03d24b0b915d4b4013b9c",
+      "distribution": "research only; not bundled in app"
+    },
+    {
+      "local_research_file": "build\\phase83-research\\sd-sourcebook.pdf",
+      "sha256": "72a931fe52c469c240244ebe90202fd937790855fd0a3ee692b997ea1558967c",
+      "distribution": "research only; not bundled in app"
+    },
+    {
+      "local_research_file": "build\\phase83-research\\tv-mount.jpg",
+      "sha256": "3601368c817f273b64425a7add13768d39aa020ef89db69435d5e6bdb9235a28",
+      "distribution": "research only; not bundled in app"
+    },
+    {
+      "local_research_file": "build\\phase83-research\\tv-photo.jpg",
+      "sha256": "cf7c5ed0322b75d4145f45f9f94efeb9772a74a7df897b045bc94870ae3a39db",
+      "distribution": "research only; not bundled in app"
+    },
+    {
+      "local_research_file": "build\\phase83-research\\tv-spacing.jpg",
+      "sha256": "8afb7b17a5a80c2e81893348c9e2879804e198630d6231ae4c24990873e737ea",
+      "distribution": "research only; not bundled in app"
+    },
+    {
+      "url": "https://espguitars.co.jp/customer/catalog/pdf/2012/SeymourDuncan_2012_v3.pdf",
+      "reviewed_pages": [
+        7,
+        11,
+        13,
+        22,
+        30
+      ],
+      "use": "Manufacturer sourcebook on official Japanese distributor; photos only, historical electrical specs not substituted for current pages"
+    }
+  ],
+  "access_limits": [
+    "Seymour Duncan direct files return HTTP 403 locally; web-indexed labeled callouts reviewed, full PDFs remain link-only",
+    "SP90-1 soapbar help link points to Silencer stacked drawing; excluded",
+    "SM-1 product-linked non-adjustable drawing labels SF-1B; dimensions not promoted",
+    "Fender selected Jazzmaster product and brochure unavailable; dimensions and unreviewed electrical values provisional/unknown",
+    "SJB 1.120 vertical callout context not visually resolved; do not certify height",
+    "TV regional documentation disagrees on inductance; unknown",
+    "Tele cover/baseplate and Jaguar claw return bonds unverified; separate ground attachment points are functional abstractions, not claims of factory extra leads"
+  ],
+  "components": [
+    {
+      "id": "pickup.sd_sp90_1n",
+      "name": "Seymour Duncan SP90-1n Vintage P90 / black soapbar",
+      "manufacturer": "Seymour Duncan",
+      "part_number": "SP90-1n",
+      "kind": "soapbar",
+      "body_dimensions_mm": [
+        85.5,
+        34.3,
+        17
+      ],
+      "construction": "p90",
+      "pole_style": "slotted_screw",
+      "source_url": "https://www.seymourduncan.com/single-product/vintage-p90",
+      "resistance": 8000,
+      "coil_count": 1,
+      "leads": "braided",
+      "pitch": 9.8,
+      "mounts": [
+        [
+          -15,
+          -6,
+          17
+        ],
+        [
+          15,
+          6,
+          17
+        ]
+      ],
+      "drawing": "https://www.seymourduncan.com/wp-content/uploads/2019/08/SP90-1.gif",
+      "facts": {
+        "coil_count": 1,
+        "dc_resistance_ohms": 8000,
+        "magnet_type": "Alnico 5",
+        "cable_construction": "1c braided shield"
+      },
+      "dimension_facts": {},
+      "terminals": {
+        "hot": [
+          -2.0,
+          31.15,
+          2
+        ],
+        "return": [
+          2.0,
+          31.15,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.sd_sp90_1n",
+      "limitations": [
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ]
+    },
+    {
+      "id": "pickup.sd_antiquity_dogear_n",
+      "name": "Seymour Duncan Antiquity P90 Dog Ear neck / aged black",
+      "manufacturer": "Seymour Duncan",
+      "part_number": "Antiquity P90 Dog Ear neck",
+      "kind": "dogear",
+      "body_dimensions_mm": [
+        97.79,
+        40.894,
+        13.3604
+      ],
+      "construction": "p90",
+      "pole_style": "slotted_screw",
+      "source_url": "https://www.seymourduncan.com/single-product/antiquity-p90-dog-ear",
+      "resistance": 7800,
+      "coil_count": 1,
+      "leads": "braided",
+      "pitch": 9.8044,
+      "mounts": [
+        [
+          -55,
+          0,
+          2
+        ],
+        [
+          55,
+          0,
+          2
+        ]
+      ],
+      "drawing": "https://www.seymourduncan.com/wp-content/uploads/2019/08/P-90-Dogear-Envelope-Dimensions.pdf",
+      "facts": {
+        "coil_count": 1,
+        "dc_resistance_ohms": 7800,
+        "magnet_type": "Alnico 2",
+        "cable_construction": "1c braided shield"
+      },
+      "dimension_facts": {
+        "cover_length_mm": 97.79,
+        "cover_width_mm": 40.894,
+        "pole_pitch_mm": 9.8044,
+        "overall_ear_length_mm": 118.11
+      },
+      "limitations": [
+        "Generic P90 dogear envelope drawing linked by the product; exact Antiquity aging and cover-to-base vertical datum remain provisional",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "hot": [
+          -2.0,
+          34.447,
+          2
+        ],
+        "return": [
+          2.0,
+          34.447,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.sd_antiquity_dogear_n"
+    },
+    {
+      "id": "pickup.tv_classic_neck",
+      "name": "TV Jones TV Classic neck / nickel NE wood-screw mount",
+      "manufacturer": "TV Jones",
+      "part_number": "TV Classic neck NE nickel",
+      "kind": "filtertron",
+      "body_dimensions_mm": [
+        71.424,
+        34.925,
+        15.875
+      ],
+      "construction": "humbucker",
+      "pole_style": "slotted_screw",
+      "source_url": "https://www.kandashokai.co.jp/flos/tv_jones/pickups/tv_classic.html",
+      "resistance": 4000,
+      "coil_count": 2,
+      "leads": "four_unknown",
+      "pitch": 9.652,
+      "mounts": [
+        [
+          -31.3,
+          0,
+          1
+        ],
+        [
+          31.3,
+          0,
+          1
+        ]
+      ],
+      "drawing": "https://www.kandashokai.co.jp/flos/tv_jones/technical_specs/pickup_dimension_filtertron.jpg",
+      "spacing_source": "https://www.kandashokai.co.jp/flos/tv_jones/technical_specs/pole_spacing_ft.jpg",
+      "facts": {
+        "coil_count": 2,
+        "dc_resistance_ohms": 4000,
+        "conductor_count": 4
+      },
+      "dimension_facts": {
+        "cover_length_mm": 71.424,
+        "cover_width_mm": 34.925,
+        "cover_height_mm": 15.875,
+        "pole_pitch_mm": 9.652
+      },
+      "limitations": [
+        "NE mounting chosen explicitly; wood-screw center spacing, pole row separation and detailed opening outlines provisional",
+        "Official regional pages disagree on inductance; value left unknown",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "coil_a_start": [
+          -8.0,
+          31.4625,
+          2
+        ],
+        "coil_a_finish": [
+          -4.0,
+          31.4625,
+          2
+        ],
+        "coil_b_start": [
+          0.0,
+          31.4625,
+          2
+        ],
+        "coil_b_finish": [
+          4.0,
+          31.4625,
+          2
+        ],
+        "shield": [
+          8.0,
+          31.4625,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.tv_classic_neck"
+    },
+    {
+      "id": "pickup.tv_classic_bridge",
+      "name": "TV Jones TV Classic bridge / nickel NE wood-screw mount",
+      "manufacturer": "TV Jones",
+      "part_number": "TV Classic bridge NE nickel",
+      "kind": "filtertron",
+      "body_dimensions_mm": [
+        71.424,
+        34.925,
+        19.05
+      ],
+      "construction": "humbucker",
+      "pole_style": "slotted_screw",
+      "source_url": "https://www.kandashokai.co.jp/flos/tv_jones/pickups/tv_classic.html",
+      "resistance": 4800,
+      "coil_count": 2,
+      "leads": "four_unknown",
+      "pitch": 10.3124,
+      "mounts": [
+        [
+          -31.3,
+          0,
+          1
+        ],
+        [
+          31.3,
+          0,
+          1
+        ]
+      ],
+      "drawing": "https://www.kandashokai.co.jp/flos/tv_jones/technical_specs/pickup_dimension_filtertron.jpg",
+      "spacing_source": "https://www.kandashokai.co.jp/flos/tv_jones/technical_specs/pole_spacing_ft.jpg",
+      "facts": {
+        "coil_count": 2,
+        "dc_resistance_ohms": 4800,
+        "conductor_count": 4
+      },
+      "dimension_facts": {
+        "cover_length_mm": 71.424,
+        "cover_width_mm": 34.925,
+        "cover_height_mm": 19.05,
+        "pole_pitch_mm": 10.3124
+      },
+      "limitations": [
+        "NE mounting chosen explicitly; wood-screw center spacing, pole row separation and detailed opening outlines provisional",
+        "Official regional pages disagree on inductance; value left unknown",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "coil_a_start": [
+          -8.0,
+          31.4625,
+          2
+        ],
+        "coil_a_finish": [
+          -4.0,
+          31.4625,
+          2
+        ],
+        "coil_b_start": [
+          0.0,
+          31.4625,
+          2
+        ],
+        "coil_b_finish": [
+          4.0,
+          31.4625,
+          2
+        ],
+        "shield": [
+          8.0,
+          31.4625,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.tv_classic_bridge"
+    },
+    {
+      "id": "pickup.fender_pv65_jazzmaster_n",
+      "name": "Fender Pure Vintage 65 Jazzmaster neck / vintage white",
+      "manufacturer": "Fender",
+      "part_number": "0992239000 neck",
+      "kind": "jazzmaster",
+      "body_dimensions_mm": [
+        92,
+        39,
+        12
+      ],
+      "construction": "single_coil",
+      "pole_style": "flush",
+      "source_url": "https://www.fender.com/products/pure-vintage-65-jazzmaster-pickup-set",
+      "coil_count": 1,
+      "leads": "cloth",
+      "pitch": 10.4,
+      "mounts": [
+        [
+          -42,
+          -13,
+          1
+        ],
+        [
+          -42,
+          13,
+          1
+        ],
+        [
+          42,
+          -13,
+          1
+        ],
+        [
+          42,
+          13,
+          1
+        ]
+      ],
+      "facts": {},
+      "dimension_facts": {},
+      "limitations": [
+        "Exact product page unavailable during review; product identity retained but dimensions, winding specification and colors not promoted from retailer descriptions",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "hot": [
+          -2.0,
+          33.5,
+          2
+        ],
+        "return": [
+          2.0,
+          33.5,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.fender_pv65_jazzmaster_n"
+    },
+    {
+      "id": "pickup.fender_pv65_jaguar_n",
+      "name": "Fender Pure Vintage 65 Jaguar neck / vintage white with claw",
+      "manufacturer": "Fender",
+      "part_number": "0992238000 neck",
+      "kind": "jaguar",
+      "body_dimensions_mm": [
+        70,
+        18.5,
+        16
+      ],
+      "construction": "single_coil",
+      "pole_style": "flush",
+      "source_url": "https://www.fender.com/products/pure-vintage-65-jaguar-pickup-set",
+      "resistance": 6800,
+      "coil_count": 1,
+      "leads": "claw",
+      "pitch": 10,
+      "mounts": [
+        [
+          -38,
+          0,
+          2
+        ],
+        [
+          38,
+          0,
+          2
+        ]
+      ],
+      "facts": {
+        "coil_count": 1,
+        "dc_resistance_ohms": 6800,
+        "inductance_h": 3.8,
+        "magnet_type": "Alnico 5",
+        "pole_style": "flush",
+        "cable_construction": "cloth covered"
+      },
+      "dimension_facts": {},
+      "terminals": {
+        "hot": [
+          -4.0,
+          23.25,
+          2
+        ],
+        "return": [
+          0.0,
+          23.25,
+          2
+        ],
+        "claw_ground": [
+          0,
+          -9.65,
+          0.4
+        ]
+      },
+      "definition_id": "production83.pickup.fender_pv65_jaguar_n",
+      "limitations": [
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ]
+    },
+    {
+      "id": "pickup.fender_pv64_tele_bridge",
+      "name": "Fender Pure Vintage 64 Telecaster bridge / copper baseplate",
+      "manufacturer": "Fender",
+      "part_number": "0992234000 bridge",
+      "kind": "tele_bridge",
+      "body_dimensions_mm": [
+        70,
+        24,
+        18
+      ],
+      "construction": "single_coil",
+      "pole_style": "staggered",
+      "source_url": "https://www.fender.com/products/pure-vintage-64-telecaster-pickup-set",
+      "resistance": 6000,
+      "coil_count": 1,
+      "leads": "baseplate",
+      "pitch": 10.5,
+      "mounts": [
+        [
+          -29,
+          -10,
+          1
+        ],
+        [
+          29,
+          -10,
+          1
+        ],
+        [
+          0,
+          15,
+          1
+        ]
+      ],
+      "facts": {
+        "coil_count": 1,
+        "dc_resistance_ohms": 6000,
+        "magnet_type": "Alnico 5",
+        "cover_finish": "none",
+        "baseplate_construction": "copper shielding plate"
+      },
+      "dimension_facts": {},
+      "limitations": [
+        "Cover/baseplate ground is separately addressable; no assumed coil-return bond. Factory bond and lead colors require selected-variant wiring verification",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "hot": [
+          -4.0,
+          26.0,
+          2
+        ],
+        "return": [
+          0.0,
+          26.0,
+          2
+        ],
+        "baseplate_ground": [
+          0,
+          -11.0,
+          0.4
+        ]
+      },
+      "definition_id": "production83.pickup.fender_pv64_tele_bridge"
+    },
+    {
+      "id": "pickup.fender_pv64_tele_neck",
+      "name": "Fender Pure Vintage 64 Telecaster neck / chrome cover",
+      "manufacturer": "Fender",
+      "part_number": "0992234000 neck",
+      "kind": "tele_neck",
+      "body_dimensions_mm": [
+        63,
+        15.8,
+        17
+      ],
+      "construction": "single_coil",
+      "pole_style": "covered",
+      "source_url": "https://www.fender.com/products/pure-vintage-64-telecaster-pickup-set",
+      "resistance": 7400,
+      "coil_count": 1,
+      "leads": "cover",
+      "pitch": 10.5,
+      "mounts": [
+        [
+          -35,
+          0,
+          1
+        ],
+        [
+          35,
+          0,
+          1
+        ]
+      ],
+      "facts": {
+        "coil_count": 1,
+        "dc_resistance_ohms": 7400,
+        "magnet_type": "Alnico 5",
+        "cover_finish": "chrome"
+      },
+      "dimension_facts": {},
+      "limitations": [
+        "Cover/baseplate ground is separately addressable; no assumed coil-return bond. Factory bond and lead colors require selected-variant wiring verification",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "hot": [
+          -4.0,
+          21.9,
+          2
+        ],
+        "return": [
+          0.0,
+          21.9,
+          2
+        ],
+        "cover_ground": [
+          0,
+          -7.9,
+          8.5
+        ]
+      },
+      "definition_id": "production83.pickup.fender_pv64_tele_neck"
+    },
+    {
+      "id": "pickup.dm_dp122",
+      "name": "DiMarzio Model P DP122 / black split pair",
+      "manufacturer": "DiMarzio",
+      "part_number": "DP122BK",
+      "kind": "precision",
+      "body_dimensions_mm": [
+        106,
+        59,
+        17.018
+      ],
+      "construction": "precision_split_coil",
+      "pole_style": "hex_screw",
+      "source_url": "https://www.dimarzio.com/pickups/p-bass-hum-canceling/dimarzio-model-p",
+      "resistance": 11540,
+      "coil_count": 2,
+      "leads": "dm_four",
+      "pitch": 9.652,
+      "mounts": [
+        [
+          -55.607,
+          -15,
+          2
+        ],
+        [
+          5.607,
+          -15,
+          2
+        ],
+        [
+          -5.607,
+          15,
+          2
+        ],
+        [
+          55.607,
+          15,
+          2
+        ]
+      ],
+      "drawing": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/diagrams/pbcovdim_3.pdf",
+      "facts": {
+        "coil_count": 2,
+        "dc_resistance_ohms": 11540,
+        "magnet_type": "Ceramic",
+        "conductor_count": 4
+      },
+      "dimension_facts": {
+        "half_cover_length_mm": 56.642,
+        "half_cover_width_mm": 27.94,
+        "half_height_mm": 17.018,
+        "half_mount_pitch_mm": 61.214,
+        "pole_pitch_mm": 9.652
+      },
+      "limitations": [
+        "Two-half relative installation offset is an explicit provisional layout choice; each half dimensions documented independently",
+        "Selected four-conductor diagram does not establish an additional bare shield; none is invented",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "wiring_source": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/2023-08/Model%20P%20Wiring%208_23.pdf",
+      "terminals": {
+        "coil_a_start": [
+          -8.0,
+          43.5,
+          2
+        ],
+        "coil_a_finish": [
+          -4.0,
+          43.5,
+          2
+        ],
+        "coil_b_start": [
+          0.0,
+          43.5,
+          2
+        ],
+        "coil_b_finish": [
+          4.0,
+          43.5,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.dm_dp122"
+    },
+    {
+      "id": "pickup.sd_sjb1_neck",
+      "name": "Seymour Duncan SJB-1 neck / black",
+      "manufacturer": "Seymour Duncan",
+      "part_number": "SJB-1n",
+      "kind": "jazz",
+      "body_dimensions_mm": [
+        91.44,
+        18.1864,
+        20
+      ],
+      "construction": "jazz_single_coil",
+      "pole_style": "magnetic_rod",
+      "source_url": "https://www.seymourduncan.com/single-product/vintage-jazz-bass",
+      "resistance": 9300,
+      "coil_count": 1,
+      "leads": "cloth",
+      "pitch": 18.719799999999996,
+      "mounts": [
+        [
+          -18.9865,
+          -10,
+          2
+        ],
+        [
+          -18.9865,
+          10,
+          2
+        ],
+        [
+          18.9865,
+          -10,
+          2
+        ],
+        [
+          18.9865,
+          10,
+          2
+        ]
+      ],
+      "drawing": "https://www.seymourduncan.com/wp-content/uploads/2019/08/SJB-12n.pdf",
+      "facts": {
+        "coil_count": 1,
+        "dc_resistance_ohms": 9300,
+        "magnet_type": "Alnico 5",
+        "cable_construction": "cloth push-back"
+      },
+      "dimension_facts": {
+        "cover_length_mm": 91.44,
+        "cover_width_mm": 18.1864,
+        "mounting_longitudinal_pitch_mm": 37.973,
+        "outer_string_span_mm": 56.15939999999999
+      },
+      "limitations": [
+        "Mount lateral spacing, paired-rod spacing and exposed pole heights provisional; string-span callout is not outermost rod span",
+        "Vertical envelope uses provisional 20 mm; uninspected 1.120 drawing callout is not treated as verified height",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "hot": [
+          -2.0,
+          23.0932,
+          2
+        ],
+        "return": [
+          2.0,
+          23.0932,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.sd_sjb1_neck"
+    },
+    {
+      "id": "pickup.sd_sjb1_bridge",
+      "name": "Seymour Duncan SJB-1 bridge / black",
+      "manufacturer": "Seymour Duncan",
+      "part_number": "SJB-1b",
+      "kind": "jazz",
+      "body_dimensions_mm": [
+        94.107,
+        18.1864,
+        20
+      ],
+      "construction": "jazz_single_coil",
+      "pole_style": "magnetic_rod",
+      "source_url": "https://www.seymourduncan.com/single-product/vintage-jazz-bass",
+      "resistance": 9200,
+      "coil_count": 1,
+      "leads": "cloth",
+      "pitch": 19.634199999999996,
+      "mounts": [
+        [
+          -19.8882,
+          -10,
+          2
+        ],
+        [
+          -19.8882,
+          10,
+          2
+        ],
+        [
+          19.8882,
+          -10,
+          2
+        ],
+        [
+          19.8882,
+          10,
+          2
+        ]
+      ],
+      "drawing": "https://www.seymourduncan.com/wp-content/uploads/2019/08/SJB-12b.pdf",
+      "facts": {
+        "coil_count": 1,
+        "dc_resistance_ohms": 9200,
+        "magnet_type": "Alnico 5",
+        "cable_construction": "cloth push-back"
+      },
+      "dimension_facts": {
+        "cover_length_mm": 94.107,
+        "cover_width_mm": 18.1864,
+        "mounting_longitudinal_pitch_mm": 39.7764,
+        "outer_string_span_mm": 58.90259999999999
+      },
+      "limitations": [
+        "Mount lateral spacing, paired-rod spacing and exposed pole heights provisional; string-span callout is not outermost rod span",
+        "Vertical envelope uses provisional 20 mm; uninspected 1.120 drawing callout is not treated as verified height",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "hot": [
+          -2.0,
+          23.0932,
+          2
+        ],
+        "return": [
+          2.0,
+          23.0932,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.sd_sjb1_bridge"
+    },
+    {
+      "id": "pickup.sd_sm1n",
+      "name": "Seymour Duncan SM-1n Vintage Mini Humbucker / nickel Firebird construction",
+      "manufacturer": "Seymour Duncan",
+      "part_number": "SM-1n",
+      "kind": "mini",
+      "body_dimensions_mm": [
+        65.786,
+        27.813,
+        14.859
+      ],
+      "construction": "humbucker",
+      "pole_style": "concealed",
+      "source_url": "https://www.seymourduncan.com/single-product/vintage-mini-humbucker",
+      "coil_count": 2,
+      "leads": "braided",
+      "pitch": 0,
+      "mounts": [
+        [
+          -37.1348,
+          0,
+          1
+        ],
+        [
+          37.1348,
+          0,
+          1
+        ]
+      ],
+      "drawing": "https://www.seymourduncan.com/wp-content/uploads/2019/08/Mini-HB-6-String-Non-Adjustable.pdf",
+      "facts": {
+        "coil_count": 2,
+        "cable_construction": "1c braided shield",
+        "pole_style": "concealed"
+      },
+      "dimension_facts": {},
+      "limitations": [
+        "Product-linked non-adjustable drawing labels SF-1B; model association unresolved, so complete geometry including dimensions stays provisional. SM-1 uses concealed Firebird construction, not an invented adjustable screw row",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "hot": [
+          -2.0,
+          27.9065,
+          2
+        ],
+        "return": [
+          2.0,
+          27.9065,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.sd_sm1n"
+    },
+    {
+      "id": "pickup.sd_sls1n",
+      "name": "Seymour Duncan SLS-1n Lipstick Tube Strat / chrome",
+      "manufacturer": "Seymour Duncan",
+      "part_number": "SLS-1n",
+      "kind": "lipstick",
+      "body_dimensions_mm": [
+        69,
+        16,
+        16
+      ],
+      "construction": "single_coil",
+      "pole_style": "concealed",
+      "source_url": "https://www.seymourduncan.com/single-product/lipstick-tube-strat",
+      "resistance": 3400,
+      "coil_count": 1,
+      "leads": "shielded_two",
+      "pitch": 0,
+      "mounts": [
+        [
+          -38,
+          0,
+          1
+        ],
+        [
+          38,
+          0,
+          1
+        ]
+      ],
+      "drawing": "https://www.seymourduncan.com/wp-content/uploads/2019/08/Lipstick-Tube-for-Strat-Flat-Bottom-Plate.gif",
+      "facts": {
+        "coil_count": 1,
+        "dc_resistance_ohms": 3400,
+        "magnet_type": "Alnico 5",
+        "cable_construction": "2c shielded",
+        "mounting_style": "Strat mounting bracket"
+      },
+      "dimension_facts": {},
+      "terminals": {
+        "hot": [
+          -4.0,
+          22.0,
+          2
+        ],
+        "return": [
+          0.0,
+          22.0,
+          2
+        ],
+        "shield": [
+          4.0,
+          22.0,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.sd_sls1n",
+      "limitations": [
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ]
+    },
+    {
+      "id": "pickup.sd_shr1b",
+      "name": "Seymour Duncan SHR-1b Hot Rails / black",
+      "manufacturer": "Seymour Duncan",
+      "part_number": "SHR-1b",
+      "kind": "rails",
+      "body_dimensions_mm": [
+        68,
+        17,
+        20
+      ],
+      "construction": "single_coil_sized_humbucker",
+      "pole_style": "dual_blades",
+      "source_url": "https://www.seymourduncan.com/single-product/hot-rails-strat",
+      "coil_count": 2,
+      "leads": "sd_four",
+      "pitch": 0,
+      "mounts": [
+        [
+          -38,
+          0,
+          1
+        ],
+        [
+          38,
+          0,
+          1
+        ]
+      ],
+      "base": "pickup.seymour_duncan.shr1.bridge",
+      "facts": {
+        "coil_count": 2,
+        "pole_style": "dual_blades",
+        "conductor_count": 4
+      },
+      "dimension_facts": {},
+      "terminals": {
+        "coil_a_start": [
+          -8.0,
+          22.5,
+          2
+        ],
+        "coil_a_finish": [
+          -4.0,
+          22.5,
+          2
+        ],
+        "coil_b_start": [
+          0.0,
+          22.5,
+          2
+        ],
+        "coil_b_finish": [
+          4.0,
+          22.5,
+          2
+        ],
+        "shield": [
+          8.0,
+          22.5,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.sd_shr1b",
+      "limitations": [
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ]
+    },
+    {
+      "id": "pickup.dm_dp415",
+      "name": "DiMarzio Area 58 DP415 / aged white stacked",
+      "manufacturer": "DiMarzio",
+      "part_number": "DP415AW",
+      "kind": "stack",
+      "body_dimensions_mm": [
+        70.358,
+        18.288,
+        20.193
+      ],
+      "construction": "stacked_hum_canceling",
+      "pole_style": "staggered",
+      "source_url": "https://www.dimarzio.com/pickups/stacked-hum-canceling-strat/area-58",
+      "resistance": 6150,
+      "coil_count": 2,
+      "leads": "dm_four",
+      "pitch": 10.2108,
+      "mounts": [
+        [
+          -38.1,
+          0,
+          1
+        ],
+        [
+          38.1,
+          0,
+          1
+        ]
+      ],
+      "facts": {
+        "coil_count": 2,
+        "dc_resistance_ohms": 6150,
+        "magnet_type": "Alnico 2",
+        "conductor_count": 4
+      },
+      "dimension_facts": {
+        "cover_length_mm": 70.358,
+        "cover_width_mm": 18.288,
+        "cover_height_mm": 18.415,
+        "mounting_pitch_mm": 76.2,
+        "outer_pole_span_mm": 51.054,
+        "pole_pitch_mm": 10.2108,
+        "flatwork_length_mm": 82.804
+      },
+      "drawing": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/diagrams/vvdimensions_0.pdf",
+      "wiring_source": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/diagrams/virtual_area_hs_0.pdf",
+      "terminals": {
+        "coil_a_start": [
+          -8.0,
+          23.144,
+          2
+        ],
+        "coil_a_finish": [
+          -4.0,
+          23.144,
+          2
+        ],
+        "coil_b_start": [
+          0.0,
+          23.144,
+          2
+        ],
+        "coil_b_finish": [
+          4.0,
+          23.144,
+          2
+        ]
+      },
+      "definition_id": "production83.pickup.dm_dp415",
+      "limitations": [
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ]
+    },
+    {
+      "id": "switch.switchcraft12010x",
+      "name": "Switchcraft 12010X / long Les Paul three-way",
+      "manufacturer": "Switchcraft",
+      "part_number": "12010X",
+      "kind": "toggle",
+      "body_dimensions_mm": [
+        18.9,
+        18,
+        38.8
+      ],
+      "source_url": "https://www.switchcraft.com/assets/1/24/12010X_CD.pdf",
+      "facts": {
+        "contact_matrix": [
+          [
+            [
+              "output",
+              "neck"
+            ]
+          ],
+          [
+            [
+              "output",
+              "neck"
+            ],
+            [
+              "output",
+              "bridge"
+            ]
+          ],
+          [
+            [
+              "output",
+              "bridge"
+            ]
+          ]
+        ],
+        "frame_material": "nickel plated copper alloy",
+        "spacer_material": "phenolic"
+      },
+      "dimension_facts": {
+        "bushing_thread": "15/32-32",
+        "minimum_full_thread_mm": 6.4
+      },
+      "mounts": [],
+      "coil_count": 0,
+      "leads": "toggle",
+      "limitations": [
+        "Fine spring profiles, lug coordinates, frame envelope and lever rest angle provisional; customer drawing linked only, not redistributed",
+        "Uncalled fine geometry, terminal fan-out, cable exit and finish chemistry are provisional",
+        "Magnetic polarity and winding direction unknown; no inference from visible poles",
+        "No whole-component manufacturer certification"
+      ],
+      "terminals": {
+        "neck": [
+          -7.5,
+          8,
+          2
+        ],
+        "output": [
+          -2.5,
+          8,
+          2
+        ],
+        "bridge": [
+          2.5,
+          8,
+          2
+        ],
+        "frame_ground": [
+          7.5,
+          8,
+          2
+        ]
+      },
+      "definition_id": "production83.switch.switchcraft12010x"
+    }
+  ]
+}

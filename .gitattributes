@@ -1,0 +1,17 @@
+# Visual-source bytes and their SHA256 provenance must survive Windows checkout unchanged.
+src/diyilc/assets/visual_corpus/** -text
+src/diyilc/assets/visual_corpus/*.pdf binary
+
+src/diyilc/assets/recognition_corpus/** -text
+
+tests/fixtures/net_real/** -text
+tests/fixtures/net_real/*.json text eol=lf
+tests/fixtures/net_real/*.txt text eol=lf
+tests/fixtures/net_real/*.toml text eol=lf
+tests/fixtures/net_real/*.svg whitespace=cr-at-eol
+
+# Retain native installer command-line logs verbatim, including emitted trailing spaces.
+docs/beta_validation/*.log whitespace=-blank-at-eol
+
+# The cleanup script verifies this immutable manifest's exact byte hash.
+scripts/cleanup_phase8_6_manifest.json -text

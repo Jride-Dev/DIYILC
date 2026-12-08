@@ -1,0 +1,123 @@
+{
+  "components": {
+    "PU1": {
+      "kind": "humbucker",
+      "value": "Two coils",
+      "pins": [
+        "coil_a_start",
+        "coil_a_finish",
+        "coil_b_start",
+        "coil_b_finish",
+        "shield"
+      ]
+    },
+    "PU2": {
+      "kind": "humbucker",
+      "value": "Two coils",
+      "pins": [
+        "coil_a_start",
+        "coil_a_finish",
+        "coil_b_start",
+        "coil_b_finish",
+        "shield"
+      ]
+    },
+    "SW1": {
+      "kind": "selector",
+      "value": "Selector",
+      "pins": [
+        "pole_a_throw_1",
+        "pole_a_throw_2",
+        "pole_a_throw_3",
+        "pole_a_common",
+        "pole_b_common",
+        "pole_b_throw_1",
+        "pole_b_throw_2",
+        "pole_b_throw_3"
+      ]
+    },
+    "RV1": {
+      "kind": "potentiometer",
+      "value": "250k",
+      "pins": [
+        "1",
+        "2",
+        "3",
+        "case"
+      ]
+    },
+    "C1": {
+      "kind": "capacitor",
+      "value": "47nF",
+      "pins": [
+        "1",
+        "2"
+      ]
+    },
+    "J1": {
+      "kind": "mono_jack",
+      "value": "Output",
+      "pins": [
+        "tip",
+        "sleeve"
+      ]
+    }
+  },
+  "nets": [
+    [
+      "PU1:coil_a_start",
+      "SW1:pole_a_throw_1"
+    ],
+    [
+      "PU2:coil_a_start",
+      "SW1:pole_a_throw_2"
+    ],
+    [
+      "PU1:coil_a_finish",
+      "PU1:coil_b_start"
+    ],
+    [
+      "PU2:coil_a_finish",
+      "PU2:coil_b_start"
+    ],
+    [
+      "SW1:pole_a_common",
+      "RV1:1",
+      "C1:1"
+    ],
+    [
+      "RV1:2",
+      "J1:tip"
+    ],
+    [
+      "PU1:coil_b_finish",
+      "PU2:coil_b_finish",
+      "PU1:shield",
+      "PU2:shield",
+      "RV1:3",
+      "RV1:case",
+      "C1:2",
+      "J1:sleeve"
+    ],
+    [
+      "SW1:pole_a_throw_3"
+    ],
+    [
+      "SW1:pole_b_common"
+    ],
+    [
+      "SW1:pole_b_throw_1"
+    ],
+    [
+      "SW1:pole_b_throw_2"
+    ],
+    [
+      "SW1:pole_b_throw_3"
+    ]
+  ],
+  "junctions": {
+    "unknown_crossing": 1,
+    "connected": 0,
+    "unconnected_after_review": 1
+  }
+}

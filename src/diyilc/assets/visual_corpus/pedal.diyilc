@@ -1,0 +1,3322 @@
+{
+  "application_version": "0.8.5.1-alpha.1",
+  "cable_definitions": {},
+  "cables": {},
+  "components": {
+    "0032fba8-8f3f-4d26-be6c-b04c473c79f6": {
+      "body_color": null,
+      "definition_id": "import:J2",
+      "id": "0032fba8-8f3f-4d26-be6c-b04c473c79f6",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "J2",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        133.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "reviewed_pin_map": "{\"1\": \"tip\", \"2\": \"sleeve\"}",
+        "source_kind": "mono_jack",
+        "source_reference": "J2",
+        "source_value": "Output"
+      }
+    },
+    "0f80cb99-6a07-4723-b16b-3fa7ea5e4dbc": {
+      "body_color": null,
+      "definition_id": "import:C1",
+      "id": "0f80cb99-6a07-4723-b16b-3fa7ea5e4dbc",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "C1",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        199.5,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "capacitance_farads": 1.0000000000000001e-07,
+        "dielectric": "film",
+        "reviewed_pin_map": "{\"1\": \"a\", \"2\": \"b\"}",
+        "source_kind": "capacitor",
+        "source_reference": "C1",
+        "source_value": "100nF",
+        "voltage_rating": 0
+      }
+    },
+    "1bdb768f-dc9c-4cf2-a930-7f04d8a6d4c7": {
+      "body_color": null,
+      "definition_id": "import:RV1",
+      "id": "1bdb768f-dc9c-4cf2-a930-7f04d8a6d4c7",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "RV1",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        66.5,
+        58.0,
+        0.0
+      ],
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "resistance_ohms": 100000.0,
+        "reviewed_pin_map": "{\"1\": \"1\", \"2\": \"2\", \"3\": \"3\"}",
+        "source_kind": "potentiometer",
+        "source_reference": "RV1",
+        "source_value": "100k"
+      }
+    },
+    "523e0fa9-9158-42c5-96e3-2f2c0e9f2d52": {
+      "body_color": null,
+      "definition_id": "import:J1",
+      "id": "523e0fa9-9158-42c5-96e3-2f2c0e9f2d52",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "J1",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        66.5,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "reviewed_pin_map": "{\"1\": \"tip\", \"2\": \"sleeve\"}",
+        "source_kind": "mono_jack",
+        "source_reference": "J1",
+        "source_value": "Input"
+      }
+    },
+    "a2217947-6014-469c-9409-e7fb3d23e2ea": {
+      "body_color": null,
+      "definition_id": "import:R1",
+      "id": "a2217947-6014-469c-9409-e7fb3d23e2ea",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "R1",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        266.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "resistance_ohms": 4700.0,
+        "reviewed_pin_map": "{\"1\": \"a\", \"2\": \"b\"}",
+        "source_kind": "resistor",
+        "source_reference": "R1",
+        "source_value": "4k7",
+        "wattage": 0
+      }
+    },
+    "ab5de6c1-b5aa-43f2-a4d7-4103077f366a": {
+      "body_color": null,
+      "definition_id": "import:Q1",
+      "id": "ab5de6c1-b5aa-43f2-a4d7-4103077f366a",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "Q1",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        0.0,
+        58.0,
+        0.0
+      ],
+      "properties": {
+        "generic_package": "to92",
+        "package_status": "Generic dimensions and orientation provisional; not manufacturer verified",
+        "reviewed_pin_map": "{\"11\": \"1\", \"22\": \"2\", \"33\": \"3\"}",
+        "source_kind": "npn",
+        "source_reference": "Q1",
+        "source_value": "2N3904"
+      }
+    },
+    "edad0c6f-9bfe-46d4-bf24-7e1c5ca56135": {
+      "body_color": null,
+      "definition_id": "import:B1",
+      "id": "edad0c6f-9bfe-46d4-bf24-7e1c5ca56135",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "B1",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "generic_package": "battery_9v",
+        "package_status": "Generic dimensions and orientation provisional; not manufacturer verified",
+        "reviewed_pin_map": "{\"1\": \"+\", \"2\": \"-\"}",
+        "source_kind": "battery",
+        "source_reference": "B1",
+        "source_value": "9V",
+        "voltage_v": 9.0
+      }
+    }
+  },
+  "definitions": {
+    "import:B1": {
+      "catalog_visible": true,
+      "category": "Explicit generic packages",
+      "color": "#272b30",
+      "definition_id": "",
+      "dimension_source": "Explicitly selected generic representation; provisional dimensions, mounting and lead order require physical verification",
+      "dimensions": [
+        26.5,
+        17.5,
+        48.5
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "generic851.battery_9v",
+        "revision": 1,
+        "terminal_roles": {
+          "+": "positive",
+          "-": "negative"
+        },
+        "values": {},
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "9V battery \u2014 generic / provisional",
+      "physical_package": null,
+      "properties": {
+        "generic_package": "battery_9v",
+        "package_status": "Generic dimensions and orientation provisional; not manufacturer verified"
+      },
+      "revision": 1,
+      "shape": "module",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "+": [
+          -6.0,
+          0.0,
+          50.0
+        ],
+        "-": [
+          6.0,
+          0.0,
+          50.0
+        ]
+      },
+      "type_id": "",
+      "variant": "",
+      "visual_asset_id": null
+    },
+    "import:C1": {
+      "catalog_visible": true,
+      "category": "Capacitors/Generic / Custom",
+      "color": "#c96c3e",
+      "definition_id": "cap-47",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        14.0,
+        7.0,
+        9.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "electrical.legacy.cap-47",
+        "revision": 1,
+        "terminal_roles": {
+          "a": "a",
+          "b": "b"
+        },
+        "values": {
+          "capacitance_farads": 4.7e-08,
+          "dielectric": "film",
+          "voltage_rating": 0
+        },
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "47 nF film capacitor",
+      "physical_package": {
+        "dimensions": [
+          14.0,
+          7.0,
+          9.0
+        ],
+        "id": "package.legacy.cap-47",
+        "mechanical": {},
+        "model_reference": null,
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "revision": 1,
+        "terminals": {
+          "a": [
+            -6.0,
+            6.0,
+            1.0
+          ],
+          "b": [
+            6.0,
+            6.0,
+            1.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {
+        "capacitance_farads": 4.7e-08,
+        "dielectric": "film",
+        "voltage_rating": 0
+      },
+      "revision": 1,
+      "shape": "cap",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "a": [
+          -6.0,
+          6.0,
+          1.0
+        ],
+        "b": [
+          6.0,
+          6.0,
+          1.0
+        ]
+      },
+      "type_id": "capacitor",
+      "variant": "",
+      "visual_asset_id": null
+    },
+    "import:J1": {
+      "catalog_visible": true,
+      "category": "Output Jacks",
+      "color": "#667d91",
+      "definition_id": "jack-ts",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        20.0,
+        17.0,
+        18.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "electrical.legacy.jack-ts",
+        "revision": 1,
+        "terminal_roles": {
+          "sleeve": "sleeve",
+          "tip": "tip"
+        },
+        "values": {},
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "Mono TS output jack",
+      "physical_package": {
+        "dimensions": [
+          20.0,
+          17.0,
+          18.0
+        ],
+        "id": "package.legacy.jack-ts",
+        "mechanical": {},
+        "model_reference": null,
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "revision": 1,
+        "terminals": {
+          "sleeve": [
+            6.0,
+            9.0,
+            2.0
+          ],
+          "tip": [
+            -7.0,
+            9.0,
+            2.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {},
+      "revision": 1,
+      "shape": "jack",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "sleeve": [
+          6.0,
+          9.0,
+          2.0
+        ],
+        "tip": [
+          -7.0,
+          9.0,
+          2.0
+        ]
+      },
+      "type_id": "output_jack",
+      "variant": "",
+      "visual_asset_id": null
+    },
+    "import:J2": {
+      "catalog_visible": true,
+      "category": "Output Jacks",
+      "color": "#667d91",
+      "definition_id": "jack-ts",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        20.0,
+        17.0,
+        18.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "electrical.legacy.jack-ts",
+        "revision": 1,
+        "terminal_roles": {
+          "sleeve": "sleeve",
+          "tip": "tip"
+        },
+        "values": {},
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "Mono TS output jack",
+      "physical_package": {
+        "dimensions": [
+          20.0,
+          17.0,
+          18.0
+        ],
+        "id": "package.legacy.jack-ts",
+        "mechanical": {},
+        "model_reference": null,
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "revision": 1,
+        "terminals": {
+          "sleeve": [
+            6.0,
+            9.0,
+            2.0
+          ],
+          "tip": [
+            -7.0,
+            9.0,
+            2.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {},
+      "revision": 1,
+      "shape": "jack",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "sleeve": [
+          6.0,
+          9.0,
+          2.0
+        ],
+        "tip": [
+          -7.0,
+          9.0,
+          2.0
+        ]
+      },
+      "type_id": "output_jack",
+      "variant": "",
+      "visual_asset_id": null
+    },
+    "import:Q1": {
+      "catalog_visible": true,
+      "category": "Explicit generic packages",
+      "color": "#272b30",
+      "definition_id": "",
+      "dimension_source": "Explicitly selected generic representation; provisional dimensions, mounting and lead order require physical verification",
+      "dimensions": [
+        5.0,
+        4.0,
+        5.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "generic851.to92",
+        "revision": 1,
+        "terminal_roles": {
+          "1": "unspecified physical lead",
+          "2": "unspecified physical lead",
+          "3": "unspecified physical lead"
+        },
+        "values": {},
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "TO-92 (lead order unspecified) \u2014 generic / provisional",
+      "physical_package": null,
+      "properties": {
+        "generic_package": "to92",
+        "package_status": "Generic dimensions and orientation provisional; not manufacturer verified"
+      },
+      "revision": 1,
+      "shape": "module",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "1": [
+          -1.27,
+          0.0,
+          -5.0
+        ],
+        "2": [
+          0.0,
+          0.0,
+          -5.0
+        ],
+        "3": [
+          1.27,
+          0.0,
+          -5.0
+        ]
+      },
+      "type_id": "",
+      "variant": "",
+      "visual_asset_id": null
+    },
+    "import:R1": {
+      "catalog_visible": true,
+      "category": "Resistors/Generic / Custom",
+      "color": "#ab885a",
+      "definition_id": "res-4700",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        9.0,
+        4.0,
+        4.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "electrical.legacy.res-4700",
+        "revision": 1,
+        "terminal_roles": {
+          "a": "a",
+          "b": "b"
+        },
+        "values": {
+          "resistance_ohms": 4700,
+          "wattage": 0
+        },
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "4.7 k\u03a9 axial resistor",
+      "physical_package": {
+        "dimensions": [
+          9.0,
+          4.0,
+          4.0
+        ],
+        "id": "package.legacy.res-4700",
+        "mechanical": {},
+        "model_reference": null,
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "revision": 1,
+        "terminals": {
+          "a": [
+            -11.0,
+            0.0,
+            2.0
+          ],
+          "b": [
+            11.0,
+            0.0,
+            2.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {
+        "resistance_ohms": 4700,
+        "wattage": 0
+      },
+      "revision": 1,
+      "shape": "resistor",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "a": [
+          -11.0,
+          0.0,
+          2.0
+        ],
+        "b": [
+          11.0,
+          0.0,
+          2.0
+        ]
+      },
+      "type_id": "resistor",
+      "variant": "",
+      "visual_asset_id": null
+    },
+    "import:RV1": {
+      "catalog_visible": true,
+      "category": "Imported / provisional",
+      "color": "#85858f",
+      "definition_id": "",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        16.0,
+        10.0,
+        6.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "source:RV1",
+        "revision": 1,
+        "terminal_roles": {
+          "1": "lug_1",
+          "2": "wiper",
+          "3": "lug_3"
+        },
+        "values": {},
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "RV1",
+      "physical_package": null,
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "source_kind": "potentiometer"
+      },
+      "revision": 1,
+      "shape": "module",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "1": [
+          -10.0,
+          -2.0,
+          2.0
+        ],
+        "2": [
+          10.0,
+          -2.0,
+          2.0
+        ],
+        "3": [
+          -10.0,
+          2.0,
+          2.0
+        ]
+      },
+      "type_id": "",
+      "variant": "",
+      "visual_asset_id": null
+    }
+  },
+  "description": "",
+  "format_version": 8,
+  "id": "bbe74358-4817-49e6-b4b6-727dbdd84e10",
+  "imported_schematic": {
+    "acknowledged_provisional": true,
+    "component_ids": {
+      "B1": "edad0c6f-9bfe-46d4-bf24-7e1c5ca56135",
+      "C1": "0f80cb99-6a07-4723-b16b-3fa7ea5e4dbc",
+      "J1": "523e0fa9-9158-42c5-96e3-2f2c0e9f2d52",
+      "J2": "0032fba8-8f3f-4d26-be6c-b04c473c79f6",
+      "Q1": "ab5de6c1-b5aa-43f2-a4d7-4103077f366a",
+      "R1": "a2217947-6014-469c-9409-e7fb3d23e2ea",
+      "RV1": "1bdb768f-dc9c-4cf2-a930-7f04d8a6d4c7"
+    },
+    "construction": "point_to_point",
+    "diagram_positions": {
+      "B1": [
+        60.0,
+        45.0
+      ],
+      "C1": [
+        795.0,
+        45.0
+      ],
+      "J1": [
+        305.0,
+        45.0
+      ],
+      "J2": [
+        550.0,
+        45.0
+      ],
+      "Q1": [
+        305.0,
+        335.0
+      ],
+      "R1": [
+        60.0,
+        335.0
+      ],
+      "RV1": [
+        550.0,
+        335.0
+      ]
+    },
+    "generated_wires": {
+      "visual-net-1": [
+        "a2551600-371c-497c-a9ea-81ad436bf5c1"
+      ],
+      "visual-net-2": [
+        "34f00e8f-0d14-4fb5-b27d-9027cc4c43a1",
+        "7747bdaa-13cb-44ca-b739-9c9736aa1a24",
+        "9d740f47-49d1-4659-b7ed-5901f1f865e5",
+        "69c69837-d47f-43ad-afcf-eceec903c999"
+      ],
+      "visual-net-3": [
+        "9a34b4db-510d-4b1a-93e9-738ad00bdec9"
+      ],
+      "visual-net-4": [
+        "7a2334b6-0d2d-4c20-b1b2-95c96987713f"
+      ],
+      "visual-net-5": [
+        "2c744678-df15-4cdc-a1da-e4b573e06e49"
+      ],
+      "visual-net-6": [
+        "bf8cebed-5e68-4105-8a76-2efe9357c9b5",
+        "bfe08b91-e879-451e-95e3-0dcff6b0f0fa"
+      ]
+    },
+    "ir": {
+      "components": {
+        "B1": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "battery",
+          "normalized_unit": "V",
+          "normalized_value": 9.0,
+          "package_choice": "generic851.battery_9v",
+          "pin_map": {
+            "1": "+",
+            "2": "-"
+          },
+          "pins": {
+            "1": {
+              "electrical_type": "unspecified",
+              "function": "positive",
+              "no_connect": false,
+              "number": "1",
+              "unit": "1"
+            },
+            "2": {
+              "electrical_type": "unspecified",
+              "function": "negative",
+              "no_connect": false,
+              "number": "2",
+              "unit": "1"
+            }
+          },
+          "position": [
+            60.0,
+            45.0
+          ],
+          "properties": {
+            "review_status": "SOURCE-REVIEWED; not independently verified",
+            "source_page": "1",
+            "visual_candidate": "ffeaf115-15e4-4622-bbc8-61a12592f98d"
+          },
+          "reference": "B1",
+          "symbol": "visual:battery",
+          "units": [],
+          "value_text": "9V"
+        },
+        "C1": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "capacitor",
+          "normalized_unit": "F",
+          "normalized_value": 1.0000000000000001e-07,
+          "package_choice": "cap-47",
+          "pin_map": {
+            "1": "a",
+            "2": "b"
+          },
+          "pins": {
+            "1": {
+              "electrical_type": "unspecified",
+              "function": "unknown",
+              "no_connect": false,
+              "number": "1",
+              "unit": "1"
+            },
+            "2": {
+              "electrical_type": "unspecified",
+              "function": "unknown",
+              "no_connect": false,
+              "number": "2",
+              "unit": "1"
+            }
+          },
+          "position": [
+            795.0,
+            45.0
+          ],
+          "properties": {
+            "review_status": "SOURCE-REVIEWED; not independently verified",
+            "source_page": "1",
+            "visual_candidate": "e6d85f97-74af-43be-8382-7d9ae01d357c"
+          },
+          "reference": "C1",
+          "symbol": "visual:capacitor",
+          "units": [],
+          "value_text": "100nF"
+        },
+        "J1": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "mono_jack",
+          "normalized_unit": "",
+          "normalized_value": null,
+          "package_choice": "jack-ts",
+          "pin_map": {
+            "1": "tip",
+            "2": "sleeve"
+          },
+          "pins": {
+            "1": {
+              "electrical_type": "unspecified",
+              "function": "tip",
+              "no_connect": false,
+              "number": "1",
+              "unit": "1"
+            },
+            "2": {
+              "electrical_type": "unspecified",
+              "function": "sleeve",
+              "no_connect": false,
+              "number": "2",
+              "unit": "1"
+            }
+          },
+          "position": [
+            305.0,
+            45.0
+          ],
+          "properties": {
+            "review_status": "SOURCE-REVIEWED; not independently verified",
+            "source_page": "1",
+            "visual_candidate": "af544c59-0d36-40b8-9b4f-560fe444d1c5"
+          },
+          "reference": "J1",
+          "symbol": "visual:mono_jack",
+          "units": [],
+          "value_text": "Input"
+        },
+        "J2": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "mono_jack",
+          "normalized_unit": "",
+          "normalized_value": null,
+          "package_choice": "jack-ts",
+          "pin_map": {
+            "1": "tip",
+            "2": "sleeve"
+          },
+          "pins": {
+            "1": {
+              "electrical_type": "unspecified",
+              "function": "tip",
+              "no_connect": false,
+              "number": "1",
+              "unit": "1"
+            },
+            "2": {
+              "electrical_type": "unspecified",
+              "function": "sleeve",
+              "no_connect": false,
+              "number": "2",
+              "unit": "1"
+            }
+          },
+          "position": [
+            550.0,
+            45.0
+          ],
+          "properties": {
+            "review_status": "SOURCE-REVIEWED; not independently verified",
+            "source_page": "1",
+            "visual_candidate": "99c3c433-f8e6-4cea-b383-4c2f3657d07f"
+          },
+          "reference": "J2",
+          "symbol": "visual:mono_jack",
+          "units": [],
+          "value_text": "Output"
+        },
+        "Q1": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "npn",
+          "normalized_unit": "",
+          "normalized_value": null,
+          "package_choice": "generic851.to92",
+          "pin_map": {
+            "11": "1",
+            "22": "2",
+            "33": "3"
+          },
+          "pins": {
+            "11": {
+              "electrical_type": "unspecified",
+              "function": "base",
+              "no_connect": false,
+              "number": "11",
+              "unit": "1"
+            },
+            "22": {
+              "electrical_type": "unspecified",
+              "function": "collector",
+              "no_connect": false,
+              "number": "22",
+              "unit": "1"
+            },
+            "33": {
+              "electrical_type": "unspecified",
+              "function": "emitter",
+              "no_connect": false,
+              "number": "33",
+              "unit": "1"
+            }
+          },
+          "position": [
+            305.0,
+            335.0
+          ],
+          "properties": {
+            "review_status": "SOURCE-REVIEWED; not independently verified",
+            "source_page": "1",
+            "visual_candidate": "feda9287-bf2b-4b42-b8f3-61a68027530f"
+          },
+          "reference": "Q1",
+          "symbol": "visual:npn",
+          "units": [],
+          "value_text": "2N3904"
+        },
+        "R1": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "resistor",
+          "normalized_unit": "\u03a9",
+          "normalized_value": 4700.0,
+          "package_choice": "res-4700",
+          "pin_map": {
+            "1": "a",
+            "2": "b"
+          },
+          "pins": {
+            "1": {
+              "electrical_type": "unspecified",
+              "function": "unknown",
+              "no_connect": false,
+              "number": "1",
+              "unit": "1"
+            },
+            "2": {
+              "electrical_type": "unspecified",
+              "function": "unknown",
+              "no_connect": false,
+              "number": "2",
+              "unit": "1"
+            }
+          },
+          "position": [
+            60.0,
+            335.0
+          ],
+          "properties": {
+            "review_status": "SOURCE-REVIEWED; not independently verified",
+            "source_page": "1",
+            "visual_candidate": "8901c65b-246c-4e75-b1ab-726ef412292a"
+          },
+          "reference": "R1",
+          "symbol": "visual:resistor",
+          "units": [],
+          "value_text": "4k7"
+        },
+        "RV1": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "potentiometer",
+          "normalized_unit": "\u03a9",
+          "normalized_value": 100000.0,
+          "package_choice": "",
+          "pin_map": {},
+          "pins": {
+            "1": {
+              "electrical_type": "unspecified",
+              "function": "lug_1",
+              "no_connect": false,
+              "number": "1",
+              "unit": "1"
+            },
+            "2": {
+              "electrical_type": "unspecified",
+              "function": "wiper",
+              "no_connect": false,
+              "number": "2",
+              "unit": "1"
+            },
+            "3": {
+              "electrical_type": "unspecified",
+              "function": "lug_3",
+              "no_connect": false,
+              "number": "3",
+              "unit": "1"
+            }
+          },
+          "position": [
+            550.0,
+            335.0
+          ],
+          "properties": {
+            "review_status": "SOURCE-REVIEWED; not independently verified",
+            "source_page": "1",
+            "visual_candidate": "0b3da139-e0db-402e-8eab-c7d57472b15d"
+          },
+          "reference": "RV1",
+          "symbol": "visual:potentiometer",
+          "units": [],
+          "value_text": "100k"
+        }
+      },
+      "issues": [],
+      "nets": [
+        {
+          "aliases": [],
+          "domain": "power",
+          "id": "visual-net-1",
+          "name": "+9V",
+          "pins": [
+            {
+              "pin": "1",
+              "reference": "B1"
+            },
+            {
+              "pin": "1",
+              "reference": "R1"
+            }
+          ]
+        },
+        {
+          "aliases": [],
+          "domain": "signal_ground",
+          "id": "visual-net-2",
+          "name": "GND",
+          "pins": [
+            {
+              "pin": "2",
+              "reference": "B1"
+            },
+            {
+              "pin": "2",
+              "reference": "J1"
+            },
+            {
+              "pin": "2",
+              "reference": "J2"
+            },
+            {
+              "pin": "33",
+              "reference": "Q1"
+            },
+            {
+              "pin": "3",
+              "reference": "RV1"
+            }
+          ]
+        },
+        {
+          "aliases": [],
+          "domain": "signal",
+          "id": "visual-net-3",
+          "name": "INPUT",
+          "pins": [
+            {
+              "pin": "1",
+              "reference": "J1"
+            },
+            {
+              "pin": "1",
+              "reference": "C1"
+            }
+          ]
+        },
+        {
+          "aliases": [],
+          "domain": "signal",
+          "id": "visual-net-4",
+          "name": "OUTPUT",
+          "pins": [
+            {
+              "pin": "1",
+              "reference": "J2"
+            },
+            {
+              "pin": "2",
+              "reference": "RV1"
+            }
+          ]
+        },
+        {
+          "aliases": [],
+          "domain": "signal",
+          "id": "visual-net-5",
+          "name": "BASE",
+          "pins": [
+            {
+              "pin": "2",
+              "reference": "C1"
+            },
+            {
+              "pin": "11",
+              "reference": "Q1"
+            }
+          ]
+        },
+        {
+          "aliases": [],
+          "domain": "signal",
+          "id": "visual-net-6",
+          "name": "COLLECTOR",
+          "pins": [
+            {
+              "pin": "2",
+              "reference": "R1"
+            },
+            {
+              "pin": "22",
+              "reference": "Q1"
+            },
+            {
+              "pin": "1",
+              "reference": "RV1"
+            }
+          ]
+        }
+      ],
+      "original_snapshot": {
+        "components": {
+          "B1": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "battery",
+            "normalized_unit": "V",
+            "normalized_value": 9.0,
+            "package_choice": "generic851.battery_9v",
+            "pin_map": {
+              "1": "+",
+              "2": "-"
+            },
+            "pins": {
+              "1": {
+                "electrical_type": "unspecified",
+                "function": "positive",
+                "no_connect": false,
+                "number": "1",
+                "unit": "1"
+              },
+              "2": {
+                "electrical_type": "unspecified",
+                "function": "negative",
+                "no_connect": false,
+                "number": "2",
+                "unit": "1"
+              }
+            },
+            "position": [
+              60.0,
+              45.0
+            ],
+            "properties": {
+              "review_status": "SOURCE-REVIEWED; not independently verified",
+              "source_page": "1",
+              "visual_candidate": "ffeaf115-15e4-4622-bbc8-61a12592f98d"
+            },
+            "reference": "B1",
+            "symbol": "visual:battery",
+            "units": [],
+            "value_text": "9V"
+          },
+          "C1": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "capacitor",
+            "normalized_unit": "F",
+            "normalized_value": 1.0000000000000001e-07,
+            "package_choice": "cap-47",
+            "pin_map": {
+              "1": "a",
+              "2": "b"
+            },
+            "pins": {
+              "1": {
+                "electrical_type": "unspecified",
+                "function": "unknown",
+                "no_connect": false,
+                "number": "1",
+                "unit": "1"
+              },
+              "2": {
+                "electrical_type": "unspecified",
+                "function": "unknown",
+                "no_connect": false,
+                "number": "2",
+                "unit": "1"
+              }
+            },
+            "position": [
+              795.0,
+              45.0
+            ],
+            "properties": {
+              "review_status": "SOURCE-REVIEWED; not independently verified",
+              "source_page": "1",
+              "visual_candidate": "e6d85f97-74af-43be-8382-7d9ae01d357c"
+            },
+            "reference": "C1",
+            "symbol": "visual:capacitor",
+            "units": [],
+            "value_text": "100nF"
+          },
+          "J1": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "mono_jack",
+            "normalized_unit": "",
+            "normalized_value": null,
+            "package_choice": "jack-ts",
+            "pin_map": {
+              "1": "tip",
+              "2": "sleeve"
+            },
+            "pins": {
+              "1": {
+                "electrical_type": "unspecified",
+                "function": "tip",
+                "no_connect": false,
+                "number": "1",
+                "unit": "1"
+              },
+              "2": {
+                "electrical_type": "unspecified",
+                "function": "sleeve",
+                "no_connect": false,
+                "number": "2",
+                "unit": "1"
+              }
+            },
+            "position": [
+              305.0,
+              45.0
+            ],
+            "properties": {
+              "review_status": "SOURCE-REVIEWED; not independently verified",
+              "source_page": "1",
+              "visual_candidate": "af544c59-0d36-40b8-9b4f-560fe444d1c5"
+            },
+            "reference": "J1",
+            "symbol": "visual:mono_jack",
+            "units": [],
+            "value_text": "Input"
+          },
+          "J2": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "mono_jack",
+            "normalized_unit": "",
+            "normalized_value": null,
+            "package_choice": "jack-ts",
+            "pin_map": {
+              "1": "tip",
+              "2": "sleeve"
+            },
+            "pins": {
+              "1": {
+                "electrical_type": "unspecified",
+                "function": "tip",
+                "no_connect": false,
+                "number": "1",
+                "unit": "1"
+              },
+              "2": {
+                "electrical_type": "unspecified",
+                "function": "sleeve",
+                "no_connect": false,
+                "number": "2",
+                "unit": "1"
+              }
+            },
+            "position": [
+              550.0,
+              45.0
+            ],
+            "properties": {
+              "review_status": "SOURCE-REVIEWED; not independently verified",
+              "source_page": "1",
+              "visual_candidate": "99c3c433-f8e6-4cea-b383-4c2f3657d07f"
+            },
+            "reference": "J2",
+            "symbol": "visual:mono_jack",
+            "units": [],
+            "value_text": "Output"
+          },
+          "Q1": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "npn",
+            "normalized_unit": "",
+            "normalized_value": null,
+            "package_choice": "generic851.to92",
+            "pin_map": {
+              "11": "1",
+              "22": "2",
+              "33": "3"
+            },
+            "pins": {
+              "11": {
+                "electrical_type": "unspecified",
+                "function": "base",
+                "no_connect": false,
+                "number": "11",
+                "unit": "1"
+              },
+              "22": {
+                "electrical_type": "unspecified",
+                "function": "collector",
+                "no_connect": false,
+                "number": "22",
+                "unit": "1"
+              },
+              "33": {
+                "electrical_type": "unspecified",
+                "function": "emitter",
+                "no_connect": false,
+                "number": "33",
+                "unit": "1"
+              }
+            },
+            "position": [
+              305.0,
+              335.0
+            ],
+            "properties": {
+              "review_status": "SOURCE-REVIEWED; not independently verified",
+              "source_page": "1",
+              "visual_candidate": "feda9287-bf2b-4b42-b8f3-61a68027530f"
+            },
+            "reference": "Q1",
+            "symbol": "visual:npn",
+            "units": [],
+            "value_text": "2N3904"
+          },
+          "R1": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "resistor",
+            "normalized_unit": "\u03a9",
+            "normalized_value": 4700.0,
+            "package_choice": "res-4700",
+            "pin_map": {
+              "1": "a",
+              "2": "b"
+            },
+            "pins": {
+              "1": {
+                "electrical_type": "unspecified",
+                "function": "unknown",
+                "no_connect": false,
+                "number": "1",
+                "unit": "1"
+              },
+              "2": {
+                "electrical_type": "unspecified",
+                "function": "unknown",
+                "no_connect": false,
+                "number": "2",
+                "unit": "1"
+              }
+            },
+            "position": [
+              60.0,
+              335.0
+            ],
+            "properties": {
+              "review_status": "SOURCE-REVIEWED; not independently verified",
+              "source_page": "1",
+              "visual_candidate": "8901c65b-246c-4e75-b1ab-726ef412292a"
+            },
+            "reference": "R1",
+            "symbol": "visual:resistor",
+            "units": [],
+            "value_text": "4k7"
+          },
+          "RV1": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "potentiometer",
+            "normalized_unit": "\u03a9",
+            "normalized_value": 100000.0,
+            "package_choice": "",
+            "pin_map": {},
+            "pins": {
+              "1": {
+                "electrical_type": "unspecified",
+                "function": "lug_1",
+                "no_connect": false,
+                "number": "1",
+                "unit": "1"
+              },
+              "2": {
+                "electrical_type": "unspecified",
+                "function": "wiper",
+                "no_connect": false,
+                "number": "2",
+                "unit": "1"
+              },
+              "3": {
+                "electrical_type": "unspecified",
+                "function": "lug_3",
+                "no_connect": false,
+                "number": "3",
+                "unit": "1"
+              }
+            },
+            "position": [
+              550.0,
+              335.0
+            ],
+            "properties": {
+              "review_status": "SOURCE-REVIEWED; not independently verified",
+              "source_page": "1",
+              "visual_candidate": "0b3da139-e0db-402e-8eab-c7d57472b15d"
+            },
+            "reference": "RV1",
+            "symbol": "visual:potentiometer",
+            "units": [],
+            "value_text": "100k"
+          }
+        },
+        "nets": [
+          {
+            "aliases": [],
+            "domain": "power",
+            "id": "visual-net-1",
+            "name": "+9V",
+            "pins": [
+              {
+                "pin": "1",
+                "reference": "B1"
+              },
+              {
+                "pin": "1",
+                "reference": "R1"
+              }
+            ]
+          },
+          {
+            "aliases": [],
+            "domain": "signal_ground",
+            "id": "visual-net-2",
+            "name": "GND",
+            "pins": [
+              {
+                "pin": "2",
+                "reference": "B1"
+              },
+              {
+                "pin": "2",
+                "reference": "J1"
+              },
+              {
+                "pin": "2",
+                "reference": "J2"
+              },
+              {
+                "pin": "33",
+                "reference": "Q1"
+              },
+              {
+                "pin": "3",
+                "reference": "RV1"
+              }
+            ]
+          },
+          {
+            "aliases": [],
+            "domain": "signal",
+            "id": "visual-net-3",
+            "name": "INPUT",
+            "pins": [
+              {
+                "pin": "1",
+                "reference": "J1"
+              },
+              {
+                "pin": "1",
+                "reference": "C1"
+              }
+            ]
+          },
+          {
+            "aliases": [],
+            "domain": "signal",
+            "id": "visual-net-4",
+            "name": "OUTPUT",
+            "pins": [
+              {
+                "pin": "1",
+                "reference": "J2"
+              },
+              {
+                "pin": "2",
+                "reference": "RV1"
+              }
+            ]
+          },
+          {
+            "aliases": [],
+            "domain": "signal",
+            "id": "visual-net-5",
+            "name": "BASE",
+            "pins": [
+              {
+                "pin": "2",
+                "reference": "C1"
+              },
+              {
+                "pin": "11",
+                "reference": "Q1"
+              }
+            ]
+          },
+          {
+            "aliases": [],
+            "domain": "signal",
+            "id": "visual-net-6",
+            "name": "COLLECTOR",
+            "pins": [
+              {
+                "pin": "2",
+                "reference": "R1"
+              },
+              {
+                "pin": "22",
+                "reference": "Q1"
+              },
+              {
+                "pin": "1",
+                "reference": "RV1"
+              }
+            ]
+          }
+        ]
+      },
+      "review_notes": [
+        "SOURCE-REVIEWED CONNECTIVITY. Layout comparison is consistency checking, not independent proof of visual-source correctness."
+      ],
+      "source": {
+        "content_base64": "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",
+        "filename": "pedal.png",
+        "format": "png",
+        "recognition": "manual_assisted",
+        "sha256": "6929e691b76af14f54d66a74874c9d819ad58a83cd4ba80fd13ed7d0a7660207"
+      },
+      "visual_review": {
+        "audit": [
+          "Confirmed ffeaf115-15e4-4622-bbc8-61a12592f98d",
+          "Confirmed af544c59-0d36-40b8-9b4f-560fe444d1c5",
+          "Confirmed 99c3c433-f8e6-4cea-b383-4c2f3657d07f",
+          "Confirmed e6d85f97-74af-43be-8382-7d9ae01d357c",
+          "Confirmed 8901c65b-246c-4e75-b1ab-726ef412292a",
+          "Confirmed feda9287-bf2b-4b42-b8f3-61a68027530f",
+          "Confirmed 0b3da139-e0db-402e-8eab-c7d57472b15d",
+          "Confirmed 5a67d6de-2d7e-4193-af67-41b73b7e0660",
+          "Confirmed cddfa659-a806-472b-a14f-b08cc25c5a39",
+          "Confirmed 9e8c769f-f607-4112-9eb6-52fbd47971e2",
+          "Confirmed 262866a4-9710-4a46-8412-cfb60bf8104c",
+          "Confirmed 8785220b-041f-4c90-b65f-89880204676c",
+          "Confirmed cf53f98b-f65b-42e8-a598-903815299d38",
+          "Confirmed bb630081-3c8e-4276-9cf9-3870aa18dc72",
+          "Confirmed ea38480c-0a0f-4d4b-a5b3-07591f000dbe",
+          "Confirmed 3d2a0bd8-dac9-4215-8710-ec2a25d8b8a5",
+          "Confirmed 7c26e8c6-7a6c-439f-905c-406fc3de64eb"
+        ],
+        "candidates": {
+          "0b3da139-e0db-402e-8eab-c7d57472b15d": {
+            "bounds": [
+              550.0,
+              335.0,
+              130.0,
+              130.0
+            ],
+            "category": "component",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed component"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [],
+            "functions": {
+              "1": "lug_1",
+              "2": "wiper",
+              "3": "lug_3"
+            },
+            "id": "0b3da139-e0db-402e-8eab-c7d57472b15d",
+            "kind": "potentiometer",
+            "method": "manual authored reconstruction",
+            "net_name": "",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {
+              "1": [
+                563.0,
+                412.0
+              ],
+              "2": [
+                667.0,
+                412.0
+              ],
+              "3": [
+                563.0,
+                428.0
+              ]
+            },
+            "points": [],
+            "reference": "RV1",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": "100k"
+          },
+          "262866a4-9710-4a46-8412-cfb60bf8104c": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [
+              [
+                "8901c65b-246c-4e75-b1ab-726ef412292a",
+                "2"
+              ],
+              [
+                "feda9287-bf2b-4b42-b8f3-61a68027530f",
+                "22"
+              ]
+            ],
+            "functions": {},
+            "id": "262866a4-9710-4a46-8412-cfb60bf8104c",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "COLLECTOR",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                177.0,
+                412.0
+              ],
+              [
+                422.0,
+                412.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "3d2a0bd8-dac9-4215-8710-ec2a25d8b8a5": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "signal_ground",
+            "endpoints": [
+              [
+                "99c3c433-f8e6-4cea-b383-4c2f3657d07f",
+                "2"
+              ],
+              [
+                "feda9287-bf2b-4b42-b8f3-61a68027530f",
+                "33"
+              ]
+            ],
+            "functions": {},
+            "id": "3d2a0bd8-dac9-4215-8710-ec2a25d8b8a5",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "GND",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                667.0,
+                122.0
+              ],
+              [
+                318.0,
+                428.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "5a67d6de-2d7e-4193-af67-41b73b7e0660": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "power",
+            "endpoints": [
+              [
+                "ffeaf115-15e4-4622-bbc8-61a12592f98d",
+                "1"
+              ],
+              [
+                "8901c65b-246c-4e75-b1ab-726ef412292a",
+                "1"
+              ]
+            ],
+            "functions": {},
+            "id": "5a67d6de-2d7e-4193-af67-41b73b7e0660",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "+9V",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                73.0,
+                122.0
+              ],
+              [
+                73.0,
+                412.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "7c26e8c6-7a6c-439f-905c-406fc3de64eb": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "signal_ground",
+            "endpoints": [
+              [
+                "feda9287-bf2b-4b42-b8f3-61a68027530f",
+                "33"
+              ],
+              [
+                "0b3da139-e0db-402e-8eab-c7d57472b15d",
+                "3"
+              ]
+            ],
+            "functions": {},
+            "id": "7c26e8c6-7a6c-439f-905c-406fc3de64eb",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "GND",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                318.0,
+                428.0
+              ],
+              [
+                563.0,
+                428.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "8785220b-041f-4c90-b65f-89880204676c": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [
+              [
+                "feda9287-bf2b-4b42-b8f3-61a68027530f",
+                "22"
+              ],
+              [
+                "0b3da139-e0db-402e-8eab-c7d57472b15d",
+                "1"
+              ]
+            ],
+            "functions": {},
+            "id": "8785220b-041f-4c90-b65f-89880204676c",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "COLLECTOR",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                422.0,
+                412.0
+              ],
+              [
+                563.0,
+                412.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "8901c65b-246c-4e75-b1ab-726ef412292a": {
+            "bounds": [
+              60.0,
+              335.0,
+              130.0,
+              130.0
+            ],
+            "category": "component",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed component"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [],
+            "functions": {
+              "1": "unknown",
+              "2": "unknown"
+            },
+            "id": "8901c65b-246c-4e75-b1ab-726ef412292a",
+            "kind": "resistor",
+            "method": "manual authored reconstruction",
+            "net_name": "",
+            "package_choice": "res-4700",
+            "page": 0,
+            "pin_map": {
+              "1": "a",
+              "2": "b"
+            },
+            "pins": {
+              "1": [
+                73.0,
+                412.0
+              ],
+              "2": [
+                177.0,
+                412.0
+              ]
+            },
+            "points": [],
+            "reference": "R1",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": "4k7"
+          },
+          "99c3c433-f8e6-4cea-b383-4c2f3657d07f": {
+            "bounds": [
+              550.0,
+              45.0,
+              130.0,
+              130.0
+            ],
+            "category": "component",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed component"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [],
+            "functions": {
+              "1": "tip",
+              "2": "sleeve"
+            },
+            "id": "99c3c433-f8e6-4cea-b383-4c2f3657d07f",
+            "kind": "mono_jack",
+            "method": "manual authored reconstruction",
+            "net_name": "",
+            "package_choice": "jack-ts",
+            "page": 0,
+            "pin_map": {
+              "1": "tip",
+              "2": "sleeve"
+            },
+            "pins": {
+              "1": [
+                563.0,
+                122.0
+              ],
+              "2": [
+                667.0,
+                122.0
+              ]
+            },
+            "points": [],
+            "reference": "J2",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": "Output"
+          },
+          "9e8c769f-f607-4112-9eb6-52fbd47971e2": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [
+              [
+                "e6d85f97-74af-43be-8382-7d9ae01d357c",
+                "2"
+              ],
+              [
+                "feda9287-bf2b-4b42-b8f3-61a68027530f",
+                "11"
+              ]
+            ],
+            "functions": {},
+            "id": "9e8c769f-f607-4112-9eb6-52fbd47971e2",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "BASE",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                912.0,
+                122.0
+              ],
+              [
+                318.0,
+                412.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "af544c59-0d36-40b8-9b4f-560fe444d1c5": {
+            "bounds": [
+              305.0,
+              45.0,
+              130.0,
+              130.0
+            ],
+            "category": "component",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed component"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [],
+            "functions": {
+              "1": "tip",
+              "2": "sleeve"
+            },
+            "id": "af544c59-0d36-40b8-9b4f-560fe444d1c5",
+            "kind": "mono_jack",
+            "method": "manual authored reconstruction",
+            "net_name": "",
+            "package_choice": "jack-ts",
+            "page": 0,
+            "pin_map": {
+              "1": "tip",
+              "2": "sleeve"
+            },
+            "pins": {
+              "1": [
+                318.0,
+                122.0
+              ],
+              "2": [
+                422.0,
+                122.0
+              ]
+            },
+            "points": [],
+            "reference": "J1",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": "Input"
+          },
+          "bb630081-3c8e-4276-9cf9-3870aa18dc72": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "signal_ground",
+            "endpoints": [
+              [
+                "ffeaf115-15e4-4622-bbc8-61a12592f98d",
+                "2"
+              ],
+              [
+                "af544c59-0d36-40b8-9b4f-560fe444d1c5",
+                "2"
+              ]
+            ],
+            "functions": {},
+            "id": "bb630081-3c8e-4276-9cf9-3870aa18dc72",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "GND",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                177.0,
+                122.0
+              ],
+              [
+                422.0,
+                122.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "cddfa659-a806-472b-a14f-b08cc25c5a39": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [
+              [
+                "af544c59-0d36-40b8-9b4f-560fe444d1c5",
+                "1"
+              ],
+              [
+                "e6d85f97-74af-43be-8382-7d9ae01d357c",
+                "1"
+              ]
+            ],
+            "functions": {},
+            "id": "cddfa659-a806-472b-a14f-b08cc25c5a39",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "INPUT",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                318.0,
+                122.0
+              ],
+              [
+                808.0,
+                122.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "cf53f98b-f65b-42e8-a598-903815299d38": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [
+              [
+                "0b3da139-e0db-402e-8eab-c7d57472b15d",
+                "2"
+              ],
+              [
+                "99c3c433-f8e6-4cea-b383-4c2f3657d07f",
+                "1"
+              ]
+            ],
+            "functions": {},
+            "id": "cf53f98b-f65b-42e8-a598-903815299d38",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "OUTPUT",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                667.0,
+                412.0
+              ],
+              [
+                563.0,
+                122.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "e6d85f97-74af-43be-8382-7d9ae01d357c": {
+            "bounds": [
+              795.0,
+              45.0,
+              130.0,
+              130.0
+            ],
+            "category": "component",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed component"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [],
+            "functions": {
+              "1": "unknown",
+              "2": "unknown"
+            },
+            "id": "e6d85f97-74af-43be-8382-7d9ae01d357c",
+            "kind": "capacitor",
+            "method": "manual authored reconstruction",
+            "net_name": "",
+            "package_choice": "cap-47",
+            "page": 0,
+            "pin_map": {
+              "1": "a",
+              "2": "b"
+            },
+            "pins": {
+              "1": [
+                808.0,
+                122.0
+              ],
+              "2": [
+                912.0,
+                122.0
+              ]
+            },
+            "points": [],
+            "reference": "C1",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": "100nF"
+          },
+          "ea38480c-0a0f-4d4b-a5b3-07591f000dbe": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "signal_ground",
+            "endpoints": [
+              [
+                "af544c59-0d36-40b8-9b4f-560fe444d1c5",
+                "2"
+              ],
+              [
+                "99c3c433-f8e6-4cea-b383-4c2f3657d07f",
+                "2"
+              ]
+            ],
+            "functions": {},
+            "id": "ea38480c-0a0f-4d4b-a5b3-07591f000dbe",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "GND",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                422.0,
+                122.0
+              ],
+              [
+                667.0,
+                122.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "feda9287-bf2b-4b42-b8f3-61a68027530f": {
+            "bounds": [
+              305.0,
+              335.0,
+              130.0,
+              130.0
+            ],
+            "category": "component",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed component"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [],
+            "functions": {
+              "11": "base",
+              "22": "collector",
+              "33": "emitter"
+            },
+            "id": "feda9287-bf2b-4b42-b8f3-61a68027530f",
+            "kind": "npn",
+            "method": "manual authored reconstruction",
+            "net_name": "",
+            "package_choice": "generic851.to92",
+            "page": 0,
+            "pin_map": {
+              "11": "1",
+              "22": "2",
+              "33": "3"
+            },
+            "pins": {
+              "11": [
+                318.0,
+                412.0
+              ],
+              "22": [
+                422.0,
+                412.0
+              ],
+              "33": [
+                318.0,
+                428.0
+              ]
+            },
+            "points": [],
+            "reference": "Q1",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": "2N3904"
+          },
+          "ffeaf115-15e4-4622-bbc8-61a12592f98d": {
+            "bounds": [
+              60.0,
+              45.0,
+              130.0,
+              130.0
+            ],
+            "category": "component",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed component"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [],
+            "functions": {
+              "1": "positive",
+              "2": "negative"
+            },
+            "id": "ffeaf115-15e4-4622-bbc8-61a12592f98d",
+            "kind": "battery",
+            "method": "manual authored reconstruction",
+            "net_name": "",
+            "package_choice": "generic851.battery_9v",
+            "page": 0,
+            "pin_map": {
+              "1": "+",
+              "2": "-"
+            },
+            "pins": {
+              "1": [
+                73.0,
+                122.0
+              ],
+              "2": [
+                177.0,
+                122.0
+              ]
+            },
+            "points": [],
+            "reference": "B1",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": "9V"
+          }
+        },
+        "display": {},
+        "pages": {},
+        "provisional": false,
+        "selected_pages": [
+          0
+        ],
+        "version": 1
+      }
+    },
+    "net_ids": {
+      "visual-net-1": "c78339a7-b2b4-42de-9ae3-f9f9cb705f6f",
+      "visual-net-2": "89b41a1a-e2fc-455b-a305-7afc7e9a8c7b",
+      "visual-net-3": "fc5b844d-7604-4c9d-9666-e15718ce4268",
+      "visual-net-4": "005d8666-6f52-465b-90cf-e5df4b0c6c78",
+      "visual-net-5": "76e3d34f-696b-42a6-81ee-77c2836e6acf",
+      "visual-net-6": "e119dcff-5d4c-40ce-8bfa-5fa40c0ca58e"
+    },
+    "package_pin_roles": {
+      "B1": {
+        "+": "positive",
+        "-": "negative"
+      },
+      "C1": {
+        "a": "a",
+        "b": "b"
+      },
+      "J1": {
+        "sleeve": "sleeve",
+        "tip": "tip"
+      },
+      "J2": {
+        "sleeve": "sleeve",
+        "tip": "tip"
+      },
+      "Q1": {
+        "1": "unspecified physical lead",
+        "2": "unspecified physical lead",
+        "3": "unspecified physical lead"
+      },
+      "R1": {
+        "a": "a",
+        "b": "b"
+      },
+      "RV1": {
+        "1": "lug_1",
+        "2": "wiper",
+        "3": "lug_3"
+      }
+    },
+    "pin_maps": {
+      "B1": {
+        "1": "+",
+        "2": "-"
+      },
+      "C1": {
+        "1": "a",
+        "2": "b"
+      },
+      "J1": {
+        "1": "tip",
+        "2": "sleeve"
+      },
+      "J2": {
+        "1": "tip",
+        "2": "sleeve"
+      },
+      "Q1": {
+        "11": "1",
+        "22": "2",
+        "33": "3"
+      },
+      "R1": {
+        "1": "a",
+        "2": "b"
+      },
+      "RV1": {
+        "1": "1",
+        "2": "2",
+        "3": "3"
+      }
+    },
+    "preset": "pedal",
+    "warnings": [
+      "RV1: physical package unresolved; generic envelope",
+      "Point-to-point concept: verify lead exits, routing, mechanical clearances and wire ratings before construction"
+    ]
+  },
+  "instrument_type": "pedal",
+  "model_assets": {},
+  "name": "pedal.png \u2014 imported",
+  "named_nets": {
+    "005d8666-6f52-465b-90cf-e5df4b0c6c78": {
+      "domain": "signal",
+      "id": "005d8666-6f52-465b-90cf-e5df4b0c6c78",
+      "name": "OUTPUT",
+      "scope": "6929e691b76af14f54d66a74874c9d819ad58a83cd4ba80fd13ed7d0a7660207:visual-net-4",
+      "terminals": [
+        {
+          "component_id": "0032fba8-8f3f-4d26-be6c-b04c473c79f6",
+          "terminal_id": "tip"
+        }
+      ]
+    },
+    "76e3d34f-696b-42a6-81ee-77c2836e6acf": {
+      "domain": "signal",
+      "id": "76e3d34f-696b-42a6-81ee-77c2836e6acf",
+      "name": "BASE",
+      "scope": "6929e691b76af14f54d66a74874c9d819ad58a83cd4ba80fd13ed7d0a7660207:visual-net-5",
+      "terminals": [
+        {
+          "component_id": "0f80cb99-6a07-4723-b16b-3fa7ea5e4dbc",
+          "terminal_id": "b"
+        }
+      ]
+    },
+    "89b41a1a-e2fc-455b-a305-7afc7e9a8c7b": {
+      "domain": "signal_ground",
+      "id": "89b41a1a-e2fc-455b-a305-7afc7e9a8c7b",
+      "name": "GND",
+      "scope": "6929e691b76af14f54d66a74874c9d819ad58a83cd4ba80fd13ed7d0a7660207:visual-net-2",
+      "terminals": [
+        {
+          "component_id": "edad0c6f-9bfe-46d4-bf24-7e1c5ca56135",
+          "terminal_id": "-"
+        }
+      ]
+    },
+    "c78339a7-b2b4-42de-9ae3-f9f9cb705f6f": {
+      "domain": "power",
+      "id": "c78339a7-b2b4-42de-9ae3-f9f9cb705f6f",
+      "name": "+9V",
+      "scope": "6929e691b76af14f54d66a74874c9d819ad58a83cd4ba80fd13ed7d0a7660207:visual-net-1",
+      "terminals": [
+        {
+          "component_id": "edad0c6f-9bfe-46d4-bf24-7e1c5ca56135",
+          "terminal_id": "+"
+        }
+      ]
+    },
+    "e119dcff-5d4c-40ce-8bfa-5fa40c0ca58e": {
+      "domain": "signal",
+      "id": "e119dcff-5d4c-40ce-8bfa-5fa40c0ca58e",
+      "name": "COLLECTOR",
+      "scope": "6929e691b76af14f54d66a74874c9d819ad58a83cd4ba80fd13ed7d0a7660207:visual-net-6",
+      "terminals": [
+        {
+          "component_id": "a2217947-6014-469c-9409-e7fb3d23e2ea",
+          "terminal_id": "b"
+        }
+      ]
+    },
+    "fc5b844d-7604-4c9d-9666-e15718ce4268": {
+      "domain": "signal",
+      "id": "fc5b844d-7604-4c9d-9666-e15718ce4268",
+      "name": "INPUT",
+      "scope": "6929e691b76af14f54d66a74874c9d819ad58a83cd4ba80fd13ed7d0a7660207:visual-net-3",
+      "terminals": [
+        {
+          "component_id": "523e0fa9-9158-42c5-96e3-2f2c0e9f2d52",
+          "terminal_id": "tip"
+        }
+      ]
+    }
+  },
+  "wires": {
+    "2c744678-df15-4cdc-a1da-e4b573e06e49": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          214.5,
+          6.0,
+          1.0
+        ],
+        [
+          214.5,
+          6.0,
+          63.5
+        ],
+        [
+          -10.5,
+          58.0,
+          63.5
+        ],
+        [
+          -10.5,
+          58.0,
+          -5.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "ab5de6c1-b5aa-43f2-a4d7-4103077f366a",
+        "terminal_id": "1"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "signal",
+      "id": "2c744678-df15-4cdc-a1da-e4b573e06e49",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "BASE",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "0f80cb99-6a07-4723-b16b-3fa7ea5e4dbc",
+        "terminal_id": "b"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "34f00e8f-0d14-4fb5-b27d-9027cc4c43a1": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          21.25,
+          0.0,
+          50.0
+        ],
+        [
+          21.25,
+          0.0,
+          63.5
+        ],
+        [
+          84.5,
+          9.0,
+          63.5
+        ],
+        [
+          84.5,
+          9.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "523e0fa9-9158-42c5-96e3-2f2c0e9f2d52",
+        "terminal_id": "sleeve"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "ground",
+      "id": "34f00e8f-0d14-4fb5-b27d-9027cc4c43a1",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "GND",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "edad0c6f-9bfe-46d4-bf24-7e1c5ca56135",
+        "terminal_id": "-"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "69c69837-d47f-43ad-afcf-eceec903c999": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          10.5,
+          58.0,
+          -5.0
+        ],
+        [
+          10.5,
+          58.0,
+          63.5
+        ],
+        [
+          50.5,
+          60.0,
+          63.5
+        ],
+        [
+          50.5,
+          60.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "1bdb768f-dc9c-4cf2-a930-7f04d8a6d4c7",
+        "terminal_id": "3"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "ground",
+      "id": "69c69837-d47f-43ad-afcf-eceec903c999",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "GND",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "ab5de6c1-b5aa-43f2-a4d7-4103077f366a",
+        "terminal_id": "3"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "7747bdaa-13cb-44ca-b739-9c9736aa1a24": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          84.5,
+          9.0,
+          2.0
+        ],
+        [
+          84.5,
+          9.0,
+          63.5
+        ],
+        [
+          151.0,
+          9.0,
+          63.5
+        ],
+        [
+          151.0,
+          9.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "0032fba8-8f3f-4d26-be6c-b04c473c79f6",
+        "terminal_id": "sleeve"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "ground",
+      "id": "7747bdaa-13cb-44ca-b739-9c9736aa1a24",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "GND",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "523e0fa9-9158-42c5-96e3-2f2c0e9f2d52",
+        "terminal_id": "sleeve"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "7a2334b6-0d2d-4c20-b1b2-95c96987713f": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          115.0,
+          9.0,
+          2.0
+        ],
+        [
+          115.0,
+          9.0,
+          63.5
+        ],
+        [
+          82.5,
+          56.0,
+          63.5
+        ],
+        [
+          82.5,
+          56.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "1bdb768f-dc9c-4cf2-a930-7f04d8a6d4c7",
+        "terminal_id": "2"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "signal",
+      "id": "7a2334b6-0d2d-4c20-b1b2-95c96987713f",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "OUTPUT",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "0032fba8-8f3f-4d26-be6c-b04c473c79f6",
+        "terminal_id": "tip"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "9a34b4db-510d-4b1a-93e9-738ad00bdec9": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          48.5,
+          9.0,
+          2.0
+        ],
+        [
+          48.5,
+          9.0,
+          63.5
+        ],
+        [
+          184.5,
+          6.0,
+          63.5
+        ],
+        [
+          184.5,
+          6.0,
+          1.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "0f80cb99-6a07-4723-b16b-3fa7ea5e4dbc",
+        "terminal_id": "a"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "signal",
+      "id": "9a34b4db-510d-4b1a-93e9-738ad00bdec9",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "INPUT",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "523e0fa9-9158-42c5-96e3-2f2c0e9f2d52",
+        "terminal_id": "tip"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "9d740f47-49d1-4659-b7ed-5901f1f865e5": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          151.0,
+          9.0,
+          2.0
+        ],
+        [
+          151.0,
+          9.0,
+          63.5
+        ],
+        [
+          10.5,
+          58.0,
+          63.5
+        ],
+        [
+          10.5,
+          58.0,
+          -5.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "ab5de6c1-b5aa-43f2-a4d7-4103077f366a",
+        "terminal_id": "3"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "ground",
+      "id": "9d740f47-49d1-4659-b7ed-5901f1f865e5",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "GND",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "0032fba8-8f3f-4d26-be6c-b04c473c79f6",
+        "terminal_id": "sleeve"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "a2551600-371c-497c-a9ea-81ad436bf5c1": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          -21.25,
+          0.0,
+          50.0
+        ],
+        [
+          -21.25,
+          0.0,
+          63.5
+        ],
+        [
+          253.5,
+          0.0,
+          63.5
+        ],
+        [
+          253.5,
+          0.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "a2217947-6014-469c-9409-e7fb3d23e2ea",
+        "terminal_id": "a"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "power",
+      "id": "a2551600-371c-497c-a9ea-81ad436bf5c1",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "+9V",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "edad0c6f-9bfe-46d4-bf24-7e1c5ca56135",
+        "terminal_id": "+"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "bf8cebed-5e68-4105-8a76-2efe9357c9b5": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          278.5,
+          0.0,
+          2.0
+        ],
+        [
+          278.5,
+          0.0,
+          63.5
+        ],
+        [
+          10.5,
+          58.0,
+          63.5
+        ],
+        [
+          10.5,
+          58.0,
+          -5.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "ab5de6c1-b5aa-43f2-a4d7-4103077f366a",
+        "terminal_id": "2"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "signal",
+      "id": "bf8cebed-5e68-4105-8a76-2efe9357c9b5",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "COLLECTOR",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "a2217947-6014-469c-9409-e7fb3d23e2ea",
+        "terminal_id": "b"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "bfe08b91-e879-451e-95e3-0dcff6b0f0fa": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          10.5,
+          58.0,
+          -5.0
+        ],
+        [
+          10.5,
+          58.0,
+          63.5
+        ],
+        [
+          50.5,
+          56.0,
+          63.5
+        ],
+        [
+          50.5,
+          56.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "1bdb768f-dc9c-4cf2-a930-7f04d8a6d4c7",
+        "terminal_id": "1"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "signal",
+      "id": "bfe08b91-e879-451e-95e3-0dcff6b0f0fa",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "COLLECTOR",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "ab5de6c1-b5aa-43f2-a4d7-4103077f366a",
+        "terminal_id": "2"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    }
+  }
+}

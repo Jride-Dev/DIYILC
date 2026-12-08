@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 20 100 80"><g transform="translate(20 30)"><g transform="scale(2)"><line id="a" x1="0" y1="0" x2="10" y2="5"/><path d="M 0 10 h 10 v 10 z" fill="none" stroke="black"/><circle cx="10" cy="10" r="2"/><text x="2" y="4">R1</text></g></g></svg>

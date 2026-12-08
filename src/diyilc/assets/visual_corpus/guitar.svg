@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720">
+<text x="30" y="30" font-size="14">GUITAR — authored connectivity exercise; not a proven working circuit</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="95,114 73,114"/>
+<text x="58" y="109" font-size="14">coil_a_start</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="155,114 177,114"/>
+<text x="162" y="109" font-size="14">coil_a_finish</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="95,130 73,130"/>
+<text x="58" y="125" font-size="14">coil_b_start</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="155,130 177,130"/>
+<text x="162" y="125" font-size="14">coil_b_finish</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="95,146 73,146"/>
+<text x="58" y="141" font-size="14">shield</text>
+<text x="95" y="60" font-size="14">PU1</text>
+<text x="95" y="78" font-size="14">Two coils</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="95,100 155,100 155,160 95,160 95,100"/>
+<text x="100" y="133" font-size="14">humbucke</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="340,114 318,114"/>
+<text x="303" y="109" font-size="14">coil_a_start</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="400,114 422,114"/>
+<text x="407" y="109" font-size="14">coil_a_finish</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="340,130 318,130"/>
+<text x="303" y="125" font-size="14">coil_b_start</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="400,130 422,130"/>
+<text x="407" y="125" font-size="14">coil_b_finish</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="340,146 318,146"/>
+<text x="303" y="141" font-size="14">shield</text>
+<text x="340" y="60" font-size="14">PU2</text>
+<text x="340" y="78" font-size="14">Two coils</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="340,100 400,100 400,160 340,160 340,100"/>
+<text x="345" y="133" font-size="14">humbucke</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="585,98 563,98"/>
+<text x="548" y="93" font-size="14">pole_a_throw_1</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="645,98 667,98"/>
+<text x="652" y="93" font-size="14">pole_a_throw_2</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="585,114 563,114"/>
+<text x="548" y="109" font-size="14">pole_a_throw_3</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="645,114 667,114"/>
+<text x="652" y="109" font-size="14">pole_a_common</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="585,130 563,130"/>
+<text x="548" y="125" font-size="14">pole_b_common</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="645,130 667,130"/>
+<text x="652" y="125" font-size="14">pole_b_throw_1</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="585,146 563,146"/>
+<text x="548" y="141" font-size="14">pole_b_throw_2</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="645,146 667,146"/>
+<text x="652" y="141" font-size="14">pole_b_throw_3</text>
+<text x="585" y="60" font-size="14">SW1</text>
+<text x="585" y="78" font-size="14">Selector</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="585,100 645,100 645,160 585,160 585,100"/>
+<text x="590" y="133" font-size="14">selector</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="830,114 808,114"/>
+<text x="793" y="109" font-size="14">1</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="890,114 912,114"/>
+<text x="897" y="109" font-size="14">2</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="830,130 808,130"/>
+<text x="793" y="125" font-size="14">3</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="890,130 912,130"/>
+<text x="897" y="125" font-size="14">case</text>
+<text x="830" y="60" font-size="14">RV1</text>
+<text x="830" y="78" font-size="14">250k</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="830,100 890,100 890,160 830,160 830,100"/>
+<text x="835" y="133" font-size="14">potentio</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="95,412 73,412"/>
+<text x="58" y="407" font-size="14">1</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="155,412 177,412"/>
+<text x="162" y="407" font-size="14">2</text>
+<text x="95" y="350" font-size="14">C1</text>
+<text x="95" y="368" font-size="14">47nF</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="120,397 120,443"/>
+<polyline fill="none" stroke="black" stroke-width="2" points="130,397 130,443"/>
+<polyline fill="none" stroke="black" stroke-width="2" points="95,420 120,420"/>
+<polyline fill="none" stroke="black" stroke-width="2" points="130,420 155,420"/>
+<polyline fill="none" stroke="black" stroke-width="2" points="340,412 318,412"/>
+<text x="303" y="407" font-size="14">tip</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="400,412 422,412"/>
+<text x="407" y="407" font-size="14">sleeve</text>
+<text x="340" y="350" font-size="14">J1</text>
+<text x="340" y="368" font-size="14">Output</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="340,390 400,390 400,450 340,450 340,390"/>
+<text x="345" y="423" font-size="14">mono_jac</text>
+<text x="63" y="137" font-size="14">NECK</text>
+<text x="553" y="121" font-size="14">NECK</text>
+<text x="308" y="137" font-size="14">BRIDGE</text>
+<text x="657" y="121" font-size="14">BRIDGE</text>
+<text x="167" y="137" font-size="14">SERIES_N</text>
+<text x="63" y="153" font-size="14">SERIES_N</text>
+<text x="412" y="137" font-size="14">SERIES_B</text>
+<text x="308" y="153" font-size="14">SERIES_B</text>
+<text x="657" y="137" font-size="14">VOLUME</text>
+<text x="798" y="137" font-size="14">VOLUME</text>
+<text x="63" y="435" font-size="14">VOLUME</text>
+<text x="902" y="137" font-size="14">OUT</text>
+<text x="308" y="435" font-size="14">OUT</text>
+<text x="167" y="153" font-size="14">GND</text>
+<text x="412" y="153" font-size="14">GND</text>
+<text x="63" y="169" font-size="14">GND</text>
+<text x="308" y="169" font-size="14">GND</text>
+<text x="798" y="153" font-size="14">GND</text>
+<text x="902" y="153" font-size="14">GND</text>
+<text x="167" y="435" font-size="14">GND</text>
+<text x="412" y="435" font-size="14">GND</text>
+<text x="553" y="137" font-size="14">SPARE</text>
+<text x="553" y="153" font-size="14">B_COMMON</text>
+<text x="657" y="153" font-size="14">B1</text>
+<text x="553" y="169" font-size="14">B2</text>
+<text x="657" y="169" font-size="14">B3</text>
+<polyline fill="none" stroke="black" stroke-width="2" points="40,615 190,615"/>
+<polyline fill="none" stroke="black" stroke-width="2" points="115,570 115,660"/>
+<text x="30" y="690" font-size="14">Crossing shown without a dot: UNKNOWN until reviewed; net labels above are explicit references.</text>
+</svg>

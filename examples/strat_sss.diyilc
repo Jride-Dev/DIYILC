@@ -1,0 +1,762 @@
+{
+  "application_version": "0.1.0-alpha.1",
+  "components": {
+    "2293369c-037f-4908-a3fb-aec649c2f30a": {
+      "definition_id": "strat",
+      "id": "2293369c-037f-4908-a3fb-aec649c2f30a",
+      "name": "Strat-style single-coil",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "properties": {
+        "coil_count": 1,
+        "conductor_configuration": "Two conductors",
+        "dc_resistance_ohms": 0,
+        "magnet": "",
+        "magnetic_polarity": "unspecified",
+        "winding_direction": "unspecified",
+        "wire_colors": ""
+      }
+    },
+    "3cd7dc43-1b61-416a-b465-72b9ebd511cf": {
+      "definition_id": "strat",
+      "id": "3cd7dc43-1b61-416a-b465-72b9ebd511cf",
+      "name": "Strat-style single-coil",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "coil_count": 1,
+        "conductor_configuration": "Two conductors",
+        "dc_resistance_ohms": 0,
+        "magnet": "",
+        "magnetic_polarity": "unspecified",
+        "winding_direction": "unspecified",
+        "wire_colors": ""
+      }
+    },
+    "6ff8c96e-bd32-415c-8987-2f7ed20fc84b": {
+      "definition_id": "strat",
+      "id": "6ff8c96e-bd32-415c-8987-2f7ed20fc84b",
+      "name": "Strat-style single-coil",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        0.0,
+        45.0,
+        0.0
+      ],
+      "properties": {
+        "coil_count": 1,
+        "conductor_configuration": "Two conductors",
+        "dc_resistance_ohms": 0,
+        "magnet": "",
+        "magnetic_polarity": "unspecified",
+        "winding_direction": "unspecified",
+        "wire_colors": ""
+      }
+    },
+    "7abb95b1-38f4-4c9c-8d69-336f6070f6fa": {
+      "definition_id": "strat-blade",
+      "id": "7abb95b1-38f4-4c9c-8d69-336f6070f6fa",
+      "name": "Strat-style five-way dual-pole blade",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        65.0,
+        40.0,
+        0.0
+      ],
+      "properties": {
+        "position": 1
+      }
+    },
+    "80bf6b3b-34aa-475b-95c5-9d42a38269ea": {
+      "definition_id": "pot-250-audio",
+      "id": "80bf6b3b-34aa-475b-95c5-9d42a38269ea",
+      "name": "250 k\u03a9 audio pot",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        115.0,
+        100.0,
+        0.0
+      ],
+      "properties": {
+        "resistance_ohms": 250000,
+        "taper": "audio"
+      }
+    },
+    "ac16d3fd-3748-4b8f-8651-00e992dc90e1": {
+      "definition_id": "jack-ts",
+      "id": "ac16d3fd-3748-4b8f-8651-00e992dc90e1",
+      "name": "Mono TS output jack",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        180.0,
+        40.0,
+        0.0
+      ],
+      "properties": {}
+    },
+    "b5ce4e11-466e-47e4-a9d0-4f04378d5d29": {
+      "definition_id": "pot-250-audio",
+      "id": "b5ce4e11-466e-47e4-a9d0-4f04378d5d29",
+      "name": "250 k\u03a9 audio pot",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        70.0,
+        100.0,
+        0.0
+      ],
+      "properties": {
+        "resistance_ohms": 250000,
+        "taper": "audio"
+      }
+    },
+    "e4304f77-8cfe-43f2-abcb-638892fbe215": {
+      "definition_id": "pot-250-audio",
+      "id": "e4304f77-8cfe-43f2-abcb-638892fbe215",
+      "name": "250 k\u03a9 audio pot",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        120.0,
+        35.0,
+        0.0
+      ],
+      "properties": {
+        "resistance_ohms": 250000,
+        "taper": "audio"
+      }
+    },
+    "e601472e-6530-40a9-9e24-649dacab2628": {
+      "definition_id": "cap-47",
+      "id": "e601472e-6530-40a9-9e24-649dacab2628",
+      "name": "47 nF film capacitor",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        150.0,
+        100.0,
+        0.0
+      ],
+      "properties": {
+        "capacitance_farads": 4.7e-08,
+        "dielectric": "film",
+        "voltage_rating": 0
+      }
+    }
+  },
+  "definitions": {
+    "cap-47": {
+      "category": "Capacitors",
+      "color": "#c96c3e",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        14.0,
+        7.0,
+        9.0
+      ],
+      "name": "47 nF film capacitor",
+      "properties": {
+        "capacitance_farads": 4.7e-08,
+        "dielectric": "film",
+        "voltage_rating": 0
+      },
+      "shape": "cap",
+      "states": [],
+      "terminals": {
+        "a": [
+          -6.0,
+          6.0,
+          1.0
+        ],
+        "b": [
+          6.0,
+          6.0,
+          1.0
+        ]
+      },
+      "variant": ""
+    },
+    "jack-ts": {
+      "category": "Output Jacks",
+      "color": "#667d91",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        20.0,
+        17.0,
+        18.0
+      ],
+      "name": "Mono TS output jack",
+      "properties": {},
+      "shape": "jack",
+      "states": [],
+      "terminals": {
+        "sleeve": [
+          6.0,
+          9.0,
+          2.0
+        ],
+        "tip": [
+          -7.0,
+          9.0,
+          2.0
+        ]
+      },
+      "variant": ""
+    },
+    "pot-250-audio": {
+      "category": "Potentiometers",
+      "color": "#82929e",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        24.0,
+        24.0,
+        12.0
+      ],
+      "name": "250 k\u03a9 audio pot",
+      "properties": {
+        "resistance_ohms": 250000,
+        "taper": "audio"
+      },
+      "shape": "pot",
+      "states": [],
+      "terminals": {
+        "1": [
+          -6.0,
+          15.0,
+          2.0
+        ],
+        "2": [
+          0.0,
+          16.0,
+          2.0
+        ],
+        "3": [
+          6.0,
+          15.0,
+          2.0
+        ],
+        "case": [
+          0.0,
+          -11.0,
+          7.0
+        ]
+      },
+      "variant": ""
+    },
+    "strat": {
+      "category": "Pickups",
+      "color": "#394454",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        70.0,
+        18.0,
+        17.0
+      ],
+      "name": "Strat-style single-coil",
+      "properties": {
+        "coil_count": 1,
+        "conductor_configuration": "Two conductors",
+        "dc_resistance_ohms": 0,
+        "magnet": "",
+        "magnetic_polarity": "unspecified",
+        "winding_direction": "unspecified",
+        "wire_colors": ""
+      },
+      "shape": "pickup",
+      "states": [],
+      "terminals": {
+        "finish": [
+          8.0,
+          9.0,
+          1.0
+        ],
+        "start": [
+          -8.0,
+          9.0,
+          1.0
+        ]
+      },
+      "variant": "single"
+    },
+    "strat-blade": {
+      "category": "Switches",
+      "color": "#486458",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        36.0,
+        13.0,
+        12.0
+      ],
+      "name": "Strat-style five-way dual-pole blade",
+      "properties": {
+        "position": 1
+      },
+      "shape": "switch",
+      "states": [
+        [
+          [
+            "a0",
+            "a1"
+          ],
+          [
+            "b0",
+            "b1"
+          ]
+        ],
+        [
+          [
+            "a0",
+            "a1"
+          ],
+          [
+            "a0",
+            "a2"
+          ],
+          [
+            "b0",
+            "b1"
+          ],
+          [
+            "b0",
+            "b2"
+          ]
+        ],
+        [
+          [
+            "a0",
+            "a2"
+          ],
+          [
+            "b0",
+            "b2"
+          ]
+        ],
+        [
+          [
+            "a0",
+            "a2"
+          ],
+          [
+            "a0",
+            "a3"
+          ],
+          [
+            "b0",
+            "b2"
+          ],
+          [
+            "b0",
+            "b3"
+          ]
+        ],
+        [
+          [
+            "a0",
+            "a3"
+          ],
+          [
+            "b0",
+            "b3"
+          ]
+        ]
+      ],
+      "terminals": {
+        "a0": [
+          -17.5,
+          8.0,
+          2.0
+        ],
+        "a1": [
+          -12.5,
+          8.0,
+          2.0
+        ],
+        "a2": [
+          -7.5,
+          8.0,
+          2.0
+        ],
+        "a3": [
+          -2.5,
+          8.0,
+          2.0
+        ],
+        "b0": [
+          2.5,
+          8.0,
+          2.0
+        ],
+        "b1": [
+          7.5,
+          8.0,
+          2.0
+        ],
+        "b2": [
+          12.5,
+          8.0,
+          2.0
+        ],
+        "b3": [
+          17.5,
+          8.0,
+          2.0
+        ]
+      },
+      "variant": "strat-blade"
+    }
+  },
+  "description": "",
+  "format_version": 1,
+  "id": "503002ef-21b9-4b24-b901-ca9395dd9642",
+  "instrument_type": "guitar",
+  "name": "Strat-style SSS with dual-pole five-way",
+  "wires": {
+    "001b67e8-b070-46f4-9fcf-c21a6c1d6857": {
+      "awg": 24,
+      "color": "#35bdab",
+      "controls": [],
+      "destination": {
+        "component_id": "e601472e-6530-40a9-9e24-649dacab2628",
+        "terminal_id": "a"
+      },
+      "id": "001b67e8-b070-46f4-9fcf-c21a6c1d6857",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "80bf6b3b-34aa-475b-95c5-9d42a38269ea",
+        "terminal_id": "2"
+      }
+    },
+    "004ba619-10ec-4945-88ee-e9dc2f587d78": {
+      "awg": 24,
+      "color": "#a6b1c4",
+      "controls": [],
+      "destination": {
+        "component_id": "ac16d3fd-3748-4b8f-8651-00e992dc90e1",
+        "terminal_id": "sleeve"
+      },
+      "id": "004ba619-10ec-4945-88ee-e9dc2f587d78",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "3cd7dc43-1b61-416a-b465-72b9ebd511cf",
+        "terminal_id": "finish"
+      }
+    },
+    "1955ecfe-7c47-42e0-b595-31177283ea19": {
+      "awg": 24,
+      "color": "#e7a45d",
+      "controls": [],
+      "destination": {
+        "component_id": "ac16d3fd-3748-4b8f-8651-00e992dc90e1",
+        "terminal_id": "tip"
+      },
+      "id": "1955ecfe-7c47-42e0-b595-31177283ea19",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "e4304f77-8cfe-43f2-abcb-638892fbe215",
+        "terminal_id": "2"
+      }
+    },
+    "1b37aa1a-6fb2-4fdb-8504-7966193b1c47": {
+      "awg": 24,
+      "color": "#a6b1c4",
+      "controls": [],
+      "destination": {
+        "component_id": "ac16d3fd-3748-4b8f-8651-00e992dc90e1",
+        "terminal_id": "sleeve"
+      },
+      "id": "1b37aa1a-6fb2-4fdb-8504-7966193b1c47",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "b5ce4e11-466e-47e4-a9d0-4f04378d5d29",
+        "terminal_id": "case"
+      }
+    },
+    "24f0a76e-3999-4af7-8f31-f659ae79950f": {
+      "awg": 24,
+      "color": "#35bdab",
+      "controls": [],
+      "destination": {
+        "component_id": "b5ce4e11-466e-47e4-a9d0-4f04378d5d29",
+        "terminal_id": "1"
+      },
+      "id": "24f0a76e-3999-4af7-8f31-f659ae79950f",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "7abb95b1-38f4-4c9c-8d69-336f6070f6fa",
+        "terminal_id": "b1"
+      }
+    },
+    "44cdc2f7-c325-410c-8811-b7f1a8c0b2b9": {
+      "awg": 24,
+      "color": "#e7a45d",
+      "controls": [],
+      "destination": {
+        "component_id": "e4304f77-8cfe-43f2-abcb-638892fbe215",
+        "terminal_id": "1"
+      },
+      "id": "44cdc2f7-c325-410c-8811-b7f1a8c0b2b9",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "7abb95b1-38f4-4c9c-8d69-336f6070f6fa",
+        "terminal_id": "a0"
+      }
+    },
+    "47df836e-4906-4505-b57c-f12058f90e9b": {
+      "awg": 24,
+      "color": "#a6b1c4",
+      "controls": [],
+      "destination": {
+        "component_id": "ac16d3fd-3748-4b8f-8651-00e992dc90e1",
+        "terminal_id": "sleeve"
+      },
+      "id": "47df836e-4906-4505-b57c-f12058f90e9b",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "2293369c-037f-4908-a3fb-aec649c2f30a",
+        "terminal_id": "finish"
+      }
+    },
+    "52449a91-bc2c-45b7-88d3-25a584105951": {
+      "awg": 24,
+      "color": "#a6b1c4",
+      "controls": [],
+      "destination": {
+        "component_id": "ac16d3fd-3748-4b8f-8651-00e992dc90e1",
+        "terminal_id": "sleeve"
+      },
+      "id": "52449a91-bc2c-45b7-88d3-25a584105951",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "6ff8c96e-bd32-415c-8987-2f7ed20fc84b",
+        "terminal_id": "finish"
+      }
+    },
+    "56ebe719-7efb-47cb-b3ba-1e4c3057fa3e": {
+      "awg": 24,
+      "color": "#e7a45d",
+      "controls": [],
+      "destination": {
+        "component_id": "7abb95b1-38f4-4c9c-8d69-336f6070f6fa",
+        "terminal_id": "a1"
+      },
+      "id": "56ebe719-7efb-47cb-b3ba-1e4c3057fa3e",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "3cd7dc43-1b61-416a-b465-72b9ebd511cf",
+        "terminal_id": "start"
+      }
+    },
+    "8c07bcf6-56ff-4fb5-accd-4dc8699c1e6d": {
+      "awg": 24,
+      "color": "#a6b1c4",
+      "controls": [],
+      "destination": {
+        "component_id": "ac16d3fd-3748-4b8f-8651-00e992dc90e1",
+        "terminal_id": "sleeve"
+      },
+      "id": "8c07bcf6-56ff-4fb5-accd-4dc8699c1e6d",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "e4304f77-8cfe-43f2-abcb-638892fbe215",
+        "terminal_id": "case"
+      }
+    },
+    "91cbfe67-6254-4a78-b801-f77ffad22812": {
+      "awg": 24,
+      "color": "#e7a45d",
+      "controls": [],
+      "destination": {
+        "component_id": "7abb95b1-38f4-4c9c-8d69-336f6070f6fa",
+        "terminal_id": "b0"
+      },
+      "id": "91cbfe67-6254-4a78-b801-f77ffad22812",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "7abb95b1-38f4-4c9c-8d69-336f6070f6fa",
+        "terminal_id": "a0"
+      }
+    },
+    "a91359ba-7e3b-467a-b57e-d6ec7de719d2": {
+      "awg": 24,
+      "color": "#35bdab",
+      "controls": [],
+      "destination": {
+        "component_id": "e601472e-6530-40a9-9e24-649dacab2628",
+        "terminal_id": "a"
+      },
+      "id": "a91359ba-7e3b-467a-b57e-d6ec7de719d2",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "b5ce4e11-466e-47e4-a9d0-4f04378d5d29",
+        "terminal_id": "2"
+      }
+    },
+    "be6fab6b-1ade-49b6-b738-d4ce76a86e56": {
+      "awg": 24,
+      "color": "#35bdab",
+      "controls": [],
+      "destination": {
+        "component_id": "80bf6b3b-34aa-475b-95c5-9d42a38269ea",
+        "terminal_id": "1"
+      },
+      "id": "be6fab6b-1ade-49b6-b738-d4ce76a86e56",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "7abb95b1-38f4-4c9c-8d69-336f6070f6fa",
+        "terminal_id": "b2"
+      }
+    },
+    "d3695525-f7ef-4acb-b22e-2956885daa19": {
+      "awg": 24,
+      "color": "#e7a45d",
+      "controls": [],
+      "destination": {
+        "component_id": "7abb95b1-38f4-4c9c-8d69-336f6070f6fa",
+        "terminal_id": "a2"
+      },
+      "id": "d3695525-f7ef-4acb-b22e-2956885daa19",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "6ff8c96e-bd32-415c-8987-2f7ed20fc84b",
+        "terminal_id": "start"
+      }
+    },
+    "d8895f3c-9aad-4c95-9203-e463e734ef7c": {
+      "awg": 24,
+      "color": "#a6b1c4",
+      "controls": [],
+      "destination": {
+        "component_id": "ac16d3fd-3748-4b8f-8651-00e992dc90e1",
+        "terminal_id": "sleeve"
+      },
+      "id": "d8895f3c-9aad-4c95-9203-e463e734ef7c",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "e601472e-6530-40a9-9e24-649dacab2628",
+        "terminal_id": "b"
+      }
+    },
+    "df25774d-d3bd-44d4-8e12-baa1bd251024": {
+      "awg": 24,
+      "color": "#e7a45d",
+      "controls": [],
+      "destination": {
+        "component_id": "7abb95b1-38f4-4c9c-8d69-336f6070f6fa",
+        "terminal_id": "a3"
+      },
+      "id": "df25774d-d3bd-44d4-8e12-baa1bd251024",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "2293369c-037f-4908-a3fb-aec649c2f30a",
+        "terminal_id": "start"
+      }
+    },
+    "e3bb3011-7fd3-4d10-a3bd-4581604b9a65": {
+      "awg": 24,
+      "color": "#a6b1c4",
+      "controls": [],
+      "destination": {
+        "component_id": "ac16d3fd-3748-4b8f-8651-00e992dc90e1",
+        "terminal_id": "sleeve"
+      },
+      "id": "e3bb3011-7fd3-4d10-a3bd-4581604b9a65",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "80bf6b3b-34aa-475b-95c5-9d42a38269ea",
+        "terminal_id": "case"
+      }
+    },
+    "e71adaa9-2cb9-45e3-bcff-f16834e62e83": {
+      "awg": 24,
+      "color": "#a6b1c4",
+      "controls": [],
+      "destination": {
+        "component_id": "ac16d3fd-3748-4b8f-8651-00e992dc90e1",
+        "terminal_id": "sleeve"
+      },
+      "id": "e71adaa9-2cb9-45e3-bcff-f16834e62e83",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "e4304f77-8cfe-43f2-abcb-638892fbe215",
+        "terminal_id": "3"
+      }
+    }
+  }
+}

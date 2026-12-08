@@ -1,0 +1,206 @@
+{
+  "license": "CC0-1.0",
+  "scope": "Independently authored source regions and functional terminals; supplied as reviewed symbols. No physical socket numbering.",
+  "components": [
+    {
+      "reference": "P1",
+      "kind": "dc_source",
+      "value": "350V",
+      "bounds": [
+        40,
+        50,
+        35,
+        40
+      ],
+      "pins": {
+        "positive": [
+          100,
+          50
+        ],
+        "negative": [
+          40,
+          110
+        ]
+      },
+      "functions": {
+        "positive": "positive",
+        "negative": "negative"
+      }
+    },
+    {
+      "reference": "R1",
+      "kind": "resistor",
+      "value": "100k",
+      "bounds": [
+        320,
+        65,
+        20,
+        50
+      ],
+      "pins": {
+        "upper": [
+          330,
+          50
+        ],
+        "lower": [
+          330,
+          130
+        ]
+      },
+      "functions": {
+        "upper": "unknown",
+        "lower": "unknown"
+      }
+    },
+    {
+      "reference": "R2",
+      "kind": "resistor",
+      "value": "1k5",
+      "bounds": [
+        320,
+        310,
+        20,
+        50
+      ],
+      "pins": {
+        "upper": [
+          330,
+          290
+        ],
+        "lower": [
+          330,
+          380
+        ]
+      },
+      "functions": {
+        "upper": "unknown",
+        "lower": "unknown"
+      }
+    },
+    {
+      "reference": "C1",
+      "kind": "capacitor",
+      "value": "22nF",
+      "bounds": [
+        440,
+        125,
+        20,
+        30
+      ],
+      "pins": {
+        "left": [
+          430,
+          140
+        ],
+        "right": [
+          470,
+          140
+        ]
+      },
+      "functions": {
+        "left": "unknown",
+        "right": "unknown"
+      }
+    },
+    {
+      "reference": "V1",
+      "kind": "tube",
+      "value": "Triode",
+      "bounds": [
+        290,
+        150,
+        80,
+        100
+      ],
+      "pins": {
+        "plate": [
+          330,
+          140
+        ],
+        "grid": [
+          280,
+          200
+        ],
+        "cathode": [
+          330,
+          260
+        ]
+      },
+      "functions": {
+        "plate": "plate",
+        "grid": "grid",
+        "cathode": "cathode"
+      }
+    },
+    {
+      "reference": "J1",
+      "kind": "mono_jack",
+      "value": "Input",
+      "bounds": [
+        60,
+        180,
+        30,
+        35
+      ],
+      "pins": {
+        "tip": [
+          100,
+          200
+        ],
+        "sleeve": [
+          80,
+          230
+        ]
+      },
+      "functions": {
+        "tip": "tip",
+        "sleeve": "sleeve"
+      }
+    },
+    {
+      "reference": "J2",
+      "kind": "mono_jack",
+      "value": "Output",
+      "bounds": [
+        540,
+        125,
+        30,
+        50
+      ],
+      "pins": {
+        "tip": [
+          520,
+          140
+        ],
+        "sleeve": [
+          550,
+          190
+        ]
+      },
+      "functions": {
+        "tip": "tip",
+        "sleeve": "sleeve"
+      }
+    },
+    {
+      "reference": "G1",
+      "kind": "ground",
+      "value": "GND",
+      "bounds": [
+        310,
+        440,
+        40,
+        20
+      ],
+      "pins": {
+        "node": [
+          330,
+          430
+        ]
+      },
+      "functions": {
+        "node": "ground"
+      }
+    }
+  ]
+}

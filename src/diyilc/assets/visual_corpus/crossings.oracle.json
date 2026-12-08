@@ -1,0 +1,26 @@
+{
+  "crossings": [
+    {
+      "point": [
+        50,
+        50
+      ],
+      "electrical_decision": "UNKNOWN"
+    },
+    {
+      "point": [
+        150,
+        50
+      ],
+      "visible_dot": true,
+      "electrical_decision": "Requires explicit conductor review"
+    }
+  ],
+  "ground_labels": [
+    "GND",
+    "CHASSIS",
+    "PE",
+    "VREF"
+  ],
+  "automatic_connections": 0
+}

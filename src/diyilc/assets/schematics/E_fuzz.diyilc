@@ -1,0 +1,1210 @@
+{
+  "application_version": "0.8.5-alpha.1",
+  "cable_definitions": {},
+  "cables": {},
+  "components": {
+    "10048768-ecb4-430c-b11e-1a68e632a130": {
+      "body_color": null,
+      "definition_id": "import:B1",
+      "id": "10048768-ecb4-430c-b11e-1a68e632a130",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "B1",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "reviewed_pin_map": "{\"1\": \"1\", \"2\": \"2\"}",
+        "source_kind": "battery",
+        "source_reference": "B1",
+        "source_value": "9V",
+        "voltage_v": 9.0
+      }
+    },
+    "67286b9e-2215-4236-93a7-219a45344fbb": {
+      "body_color": null,
+      "definition_id": "import:C1",
+      "id": "67286b9e-2215-4236-93a7-219a45344fbb",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "C1",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "capacitance_farads": 2.2e-06,
+        "package_status": "unresolved; generic envelope",
+        "reviewed_pin_map": "{\"1\": \"1\", \"2\": \"2\"}",
+        "source_kind": "capacitor",
+        "source_reference": "C1",
+        "source_value": "2u2"
+      }
+    },
+    "6bd02d35-e064-42bf-a87a-aa42d12158f6": {
+      "body_color": null,
+      "definition_id": "import:R1",
+      "id": "6bd02d35-e064-42bf-a87a-aa42d12158f6",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "R1",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        120.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "resistance_ohms": 1000000.0,
+        "reviewed_pin_map": "{\"1\": \"1\", \"2\": \"2\"}",
+        "source_kind": "resistor",
+        "source_reference": "R1",
+        "source_value": "1M"
+      }
+    },
+    "ada3682c-cd80-41b8-8e1b-4850406f8e7c": {
+      "body_color": null,
+      "definition_id": "import:Q1",
+      "id": "ada3682c-cd80-41b8-8e1b-4850406f8e7c",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "Q1",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        60.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "reviewed_pin_map": "{\"11\": \"11\", \"22\": \"22\", \"33\": \"33\"}",
+        "source_kind": "npn",
+        "source_reference": "Q1",
+        "source_value": "NPN"
+      }
+    }
+  },
+  "definitions": {
+    "import:B1": {
+      "catalog_visible": true,
+      "category": "Imported / provisional",
+      "color": "#85858f",
+      "definition_id": "",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        16.0,
+        10.0,
+        6.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "source:B1",
+        "revision": 1,
+        "terminal_roles": {
+          "1": "positive",
+          "2": "negative"
+        },
+        "values": {},
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "B1",
+      "physical_package": null,
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "source_kind": "battery"
+      },
+      "revision": 1,
+      "shape": "module",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "1": [
+          -10.0,
+          0.0,
+          2.0
+        ],
+        "2": [
+          10.0,
+          0.0,
+          2.0
+        ]
+      },
+      "type_id": "",
+      "variant": "",
+      "visual_asset_id": null
+    },
+    "import:C1": {
+      "catalog_visible": true,
+      "category": "Imported / provisional",
+      "color": "#85858f",
+      "definition_id": "",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        16.0,
+        10.0,
+        6.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "source:C1",
+        "revision": 1,
+        "terminal_roles": {
+          "1": "unknown",
+          "2": "unknown"
+        },
+        "values": {},
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "C1",
+      "physical_package": null,
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "source_kind": "capacitor"
+      },
+      "revision": 1,
+      "shape": "module",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "1": [
+          -10.0,
+          0.0,
+          2.0
+        ],
+        "2": [
+          10.0,
+          0.0,
+          2.0
+        ]
+      },
+      "type_id": "",
+      "variant": "",
+      "visual_asset_id": null
+    },
+    "import:Q1": {
+      "catalog_visible": true,
+      "category": "Imported / provisional",
+      "color": "#85858f",
+      "definition_id": "",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        16.0,
+        10.0,
+        6.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "source:Q1",
+        "revision": 1,
+        "terminal_roles": {
+          "11": "base",
+          "22": "collector",
+          "33": "emitter"
+        },
+        "values": {},
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "Q1",
+      "physical_package": null,
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "source_kind": "npn"
+      },
+      "revision": 1,
+      "shape": "module",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "11": [
+          -10.0,
+          -2.0,
+          2.0
+        ],
+        "22": [
+          10.0,
+          -2.0,
+          2.0
+        ],
+        "33": [
+          -10.0,
+          2.0,
+          2.0
+        ]
+      },
+      "type_id": "",
+      "variant": "",
+      "visual_asset_id": null
+    },
+    "import:R1": {
+      "catalog_visible": true,
+      "category": "Imported / provisional",
+      "color": "#85858f",
+      "definition_id": "",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        16.0,
+        10.0,
+        6.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "source:R1",
+        "revision": 1,
+        "terminal_roles": {
+          "1": "unknown",
+          "2": "unknown"
+        },
+        "values": {},
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "R1",
+      "physical_package": null,
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "source_kind": "resistor"
+      },
+      "revision": 1,
+      "shape": "module",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "1": [
+          -10.0,
+          0.0,
+          2.0
+        ],
+        "2": [
+          10.0,
+          0.0,
+          2.0
+        ]
+      },
+      "type_id": "",
+      "variant": "",
+      "visual_asset_id": null
+    }
+  },
+  "description": "",
+  "format_version": 8,
+  "id": "ad2f79a3-d5d9-4b17-8596-18384dabd580",
+  "imported_schematic": {
+    "acknowledged_provisional": true,
+    "component_ids": {
+      "B1": "10048768-ecb4-430c-b11e-1a68e632a130",
+      "C1": "67286b9e-2215-4236-93a7-219a45344fbb",
+      "Q1": "ada3682c-cd80-41b8-8e1b-4850406f8e7c",
+      "R1": "6bd02d35-e064-42bf-a87a-aa42d12158f6"
+    },
+    "construction": "point_to_point",
+    "diagram_positions": {
+      "B1": [
+        0.0,
+        0.0
+      ],
+      "C1": [
+        540.0,
+        0.0
+      ],
+      "Q1": [
+        180.0,
+        0.0
+      ],
+      "R1": [
+        360.0,
+        0.0
+      ]
+    },
+    "generated_wires": {
+      "1": [
+        "ce311615-41c2-4bfb-839a-6d372694f2f8"
+      ],
+      "2": [
+        "a80196f1-e7af-442e-8737-45b620fc9801",
+        "df0ebaf8-0391-4f1e-8638-e374922fc222"
+      ],
+      "3": [],
+      "4": [],
+      "5": [
+        "57d86266-6a09-4c77-baee-20a251468ef0"
+      ]
+    },
+    "ir": {
+      "components": {
+        "B1": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "battery",
+          "normalized_unit": "V",
+          "normalized_value": 9.0,
+          "package_choice": "",
+          "pin_map": {},
+          "pins": {
+            "1": {
+              "electrical_type": "passive",
+              "function": "positive",
+              "no_connect": false,
+              "number": "1",
+              "unit": "1"
+            },
+            "2": {
+              "electrical_type": "passive",
+              "function": "negative",
+              "no_connect": false,
+              "number": "2",
+              "unit": "1"
+            }
+          },
+          "position": null,
+          "properties": {},
+          "reference": "B1",
+          "symbol": "Device:Battery",
+          "units": [],
+          "value_text": "9V"
+        },
+        "C1": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "capacitor",
+          "normalized_unit": "F",
+          "normalized_value": 2.2e-06,
+          "package_choice": "",
+          "pin_map": {},
+          "pins": {
+            "1": {
+              "electrical_type": "passive",
+              "function": "unknown",
+              "no_connect": false,
+              "number": "1",
+              "unit": "1"
+            },
+            "2": {
+              "electrical_type": "passive",
+              "function": "unknown",
+              "no_connect": false,
+              "number": "2",
+              "unit": "1"
+            }
+          },
+          "position": null,
+          "properties": {},
+          "reference": "C1",
+          "symbol": "Device:C",
+          "units": [],
+          "value_text": "2u2"
+        },
+        "Q1": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "npn",
+          "normalized_unit": "",
+          "normalized_value": null,
+          "package_choice": "",
+          "pin_map": {},
+          "pins": {
+            "11": {
+              "electrical_type": "passive",
+              "function": "base",
+              "no_connect": false,
+              "number": "11",
+              "unit": "1"
+            },
+            "22": {
+              "electrical_type": "passive",
+              "function": "collector",
+              "no_connect": false,
+              "number": "22",
+              "unit": "1"
+            },
+            "33": {
+              "electrical_type": "passive",
+              "function": "emitter",
+              "no_connect": false,
+              "number": "33",
+              "unit": "1"
+            }
+          },
+          "position": null,
+          "properties": {},
+          "reference": "Q1",
+          "symbol": "Transistor_BJT:Authored_NPN",
+          "units": [],
+          "value_text": "NPN"
+        },
+        "R1": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "resistor",
+          "normalized_unit": "\u03a9",
+          "normalized_value": 1000000.0,
+          "package_choice": "",
+          "pin_map": {},
+          "pins": {
+            "1": {
+              "electrical_type": "passive",
+              "function": "unknown",
+              "no_connect": false,
+              "number": "1",
+              "unit": "1"
+            },
+            "2": {
+              "electrical_type": "passive",
+              "function": "unknown",
+              "no_connect": false,
+              "number": "2",
+              "unit": "1"
+            }
+          },
+          "position": null,
+          "properties": {},
+          "reference": "R1",
+          "symbol": "Device:R",
+          "units": [],
+          "value_text": "1M"
+        }
+      },
+      "issues": [],
+      "nets": [
+        {
+          "aliases": [],
+          "domain": "power",
+          "id": "1",
+          "name": "+9V",
+          "pins": [
+            {
+              "pin": "1",
+              "reference": "B1"
+            },
+            {
+              "pin": "1",
+              "reference": "R1"
+            }
+          ]
+        },
+        {
+          "aliases": [],
+          "domain": "signal",
+          "id": "2",
+          "name": "BIAS",
+          "pins": [
+            {
+              "pin": "2",
+              "reference": "R1"
+            },
+            {
+              "pin": "11",
+              "reference": "Q1"
+            },
+            {
+              "pin": "2",
+              "reference": "C1"
+            }
+          ]
+        },
+        {
+          "aliases": [],
+          "domain": "signal",
+          "id": "3",
+          "name": "INPUT",
+          "pins": [
+            {
+              "pin": "1",
+              "reference": "C1"
+            }
+          ]
+        },
+        {
+          "aliases": [],
+          "domain": "signal",
+          "id": "4",
+          "name": "OUTPUT",
+          "pins": [
+            {
+              "pin": "22",
+              "reference": "Q1"
+            }
+          ]
+        },
+        {
+          "aliases": [],
+          "domain": "signal_ground",
+          "id": "5",
+          "name": "GND",
+          "pins": [
+            {
+              "pin": "2",
+              "reference": "B1"
+            },
+            {
+              "pin": "33",
+              "reference": "Q1"
+            }
+          ]
+        }
+      ],
+      "original_snapshot": {
+        "components": {
+          "B1": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "battery",
+            "normalized_unit": "V",
+            "normalized_value": 9.0,
+            "package_choice": "",
+            "pin_map": {},
+            "pins": {
+              "1": {
+                "electrical_type": "passive",
+                "function": "positive",
+                "no_connect": false,
+                "number": "1",
+                "unit": "1"
+              },
+              "2": {
+                "electrical_type": "passive",
+                "function": "negative",
+                "no_connect": false,
+                "number": "2",
+                "unit": "1"
+              }
+            },
+            "position": null,
+            "properties": {},
+            "reference": "B1",
+            "symbol": "Device:Battery",
+            "units": [],
+            "value_text": "9V"
+          },
+          "C1": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "capacitor",
+            "normalized_unit": "F",
+            "normalized_value": 2.2e-06,
+            "package_choice": "",
+            "pin_map": {},
+            "pins": {
+              "1": {
+                "electrical_type": "passive",
+                "function": "unknown",
+                "no_connect": false,
+                "number": "1",
+                "unit": "1"
+              },
+              "2": {
+                "electrical_type": "passive",
+                "function": "unknown",
+                "no_connect": false,
+                "number": "2",
+                "unit": "1"
+              }
+            },
+            "position": null,
+            "properties": {},
+            "reference": "C1",
+            "symbol": "Device:C",
+            "units": [],
+            "value_text": "2u2"
+          },
+          "Q1": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "npn",
+            "normalized_unit": "",
+            "normalized_value": null,
+            "package_choice": "",
+            "pin_map": {},
+            "pins": {
+              "11": {
+                "electrical_type": "passive",
+                "function": "base",
+                "no_connect": false,
+                "number": "11",
+                "unit": "1"
+              },
+              "22": {
+                "electrical_type": "passive",
+                "function": "collector",
+                "no_connect": false,
+                "number": "22",
+                "unit": "1"
+              },
+              "33": {
+                "electrical_type": "passive",
+                "function": "emitter",
+                "no_connect": false,
+                "number": "33",
+                "unit": "1"
+              }
+            },
+            "position": null,
+            "properties": {},
+            "reference": "Q1",
+            "symbol": "Transistor_BJT:Authored_NPN",
+            "units": [],
+            "value_text": "NPN"
+          },
+          "R1": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "resistor",
+            "normalized_unit": "\u03a9",
+            "normalized_value": 1000000.0,
+            "package_choice": "",
+            "pin_map": {},
+            "pins": {
+              "1": {
+                "electrical_type": "passive",
+                "function": "unknown",
+                "no_connect": false,
+                "number": "1",
+                "unit": "1"
+              },
+              "2": {
+                "electrical_type": "passive",
+                "function": "unknown",
+                "no_connect": false,
+                "number": "2",
+                "unit": "1"
+              }
+            },
+            "position": null,
+            "properties": {},
+            "reference": "R1",
+            "symbol": "Device:R",
+            "units": [],
+            "value_text": "1M"
+          }
+        },
+        "nets": [
+          {
+            "aliases": [],
+            "domain": "power",
+            "id": "1",
+            "name": "+9V",
+            "pins": [
+              {
+                "pin": "1",
+                "reference": "B1"
+              },
+              {
+                "pin": "1",
+                "reference": "R1"
+              }
+            ]
+          },
+          {
+            "aliases": [],
+            "domain": "signal",
+            "id": "2",
+            "name": "BIAS",
+            "pins": [
+              {
+                "pin": "2",
+                "reference": "R1"
+              },
+              {
+                "pin": "11",
+                "reference": "Q1"
+              },
+              {
+                "pin": "2",
+                "reference": "C1"
+              }
+            ]
+          },
+          {
+            "aliases": [],
+            "domain": "signal",
+            "id": "3",
+            "name": "INPUT",
+            "pins": [
+              {
+                "pin": "1",
+                "reference": "C1"
+              }
+            ]
+          },
+          {
+            "aliases": [],
+            "domain": "signal",
+            "id": "4",
+            "name": "OUTPUT",
+            "pins": [
+              {
+                "pin": "22",
+                "reference": "Q1"
+              }
+            ]
+          },
+          {
+            "aliases": [],
+            "domain": "signal_ground",
+            "id": "5",
+            "name": "GND",
+            "pins": [
+              {
+                "pin": "2",
+                "reference": "B1"
+              },
+              {
+                "pin": "33",
+                "reference": "Q1"
+              }
+            ]
+          }
+        ]
+      },
+      "review_notes": [],
+      "source": {
+        "content_base64": "PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0ndXRmLTgnPz4KPGV4cG9ydCB2ZXJzaW9uPSJFIj48Y29tcG9uZW50cz48Y29tcCByZWY9IkIxIj48dmFsdWU+OVY8L3ZhbHVlPjxsaWJzb3VyY2UgbGliPSJEZXZpY2UiIHBhcnQ9IkJhdHRlcnkiIC8+PC9jb21wPjxjb21wIHJlZj0iUTEiPjx2YWx1ZT5OUE48L3ZhbHVlPjxsaWJzb3VyY2UgbGliPSJUcmFuc2lzdG9yX0JKVCIgcGFydD0iQXV0aG9yZWRfTlBOIiAvPjwvY29tcD48Y29tcCByZWY9IlIxIj48dmFsdWU+MU08L3ZhbHVlPjxsaWJzb3VyY2UgbGliPSJEZXZpY2UiIHBhcnQ9IlIiIC8+PC9jb21wPjxjb21wIHJlZj0iQzEiPjx2YWx1ZT4ydTI8L3ZhbHVlPjxsaWJzb3VyY2UgbGliPSJEZXZpY2UiIHBhcnQ9IkMiIC8+PC9jb21wPjwvY29tcG9uZW50cz48bGlicGFydHM+PGxpYnBhcnQgbGliPSJEZXZpY2UiIHBhcnQ9IkJhdHRlcnkiPjxkZXNjcmlwdGlvbj5CYXR0ZXJ5PC9kZXNjcmlwdGlvbj48cGlucz48cGluIG51bT0iMSIgbmFtZT0iKyIgdHlwZT0icGFzc2l2ZSIgLz48cGluIG51bT0iMiIgbmFtZT0iLSIgdHlwZT0icGFzc2l2ZSIgLz48L3BpbnM+PC9saWJwYXJ0PjxsaWJwYXJ0IGxpYj0iVHJhbnNpc3Rvcl9CSlQiIHBhcnQ9IkF1dGhvcmVkX05QTiI+PGRlc2NyaXB0aW9uPk5QTiB0cmFuc2lzdG9yOyBmaXh0dXJlIHVzZXMgdW51c3VhbCBleHBsaWNpdCBwaW5zPC9kZXNjcmlwdGlvbj48cGlucz48cGluIG51bT0iMTEiIG5hbWU9IkIiIHR5cGU9InBhc3NpdmUiIC8+PHBpbiBudW09IjIyIiBuYW1lPSJDIiB0eXBlPSJwYXNzaXZlIiAvPjxwaW4gbnVtPSIzMyIgbmFtZT0iRSIgdHlwZT0icGFzc2l2ZSIgLz48L3BpbnM+PC9saWJwYXJ0PjxsaWJwYXJ0IGxpYj0iRGV2aWNlIiBwYXJ0PSJSIj48ZGVzY3JpcHRpb24+UmVzaXN0b3I8L2Rlc2NyaXB0aW9uPjxwaW5zPjxwaW4gbnVtPSIxIiBuYW1lPSJ+IiB0eXBlPSJwYXNzaXZlIiAvPjxwaW4gbnVtPSIyIiBuYW1lPSJ+IiB0eXBlPSJwYXNzaXZlIiAvPjwvcGlucz48L2xpYnBhcnQ+PGxpYnBhcnQgbGliPSJEZXZpY2UiIHBhcnQ9IkMiPjxkZXNjcmlwdGlvbj5DYXBhY2l0b3I8L2Rlc2NyaXB0aW9uPjxwaW5zPjxwaW4gbnVtPSIxIiBuYW1lPSJ+IiB0eXBlPSJwYXNzaXZlIiAvPjxwaW4gbnVtPSIyIiBuYW1lPSJ+IiB0eXBlPSJwYXNzaXZlIiAvPjwvcGlucz48L2xpYnBhcnQ+PC9saWJwYXJ0cz48bmV0cz48bmV0IGNvZGU9IjEiIG5hbWU9Iis5ViI+PG5vZGUgcmVmPSJCMSIgcGluPSIxIiAvPjxub2RlIHJlZj0iUjEiIHBpbj0iMSIgLz48L25ldD48bmV0IGNvZGU9IjIiIG5hbWU9IkJJQVMiPjxub2RlIHJlZj0iUjEiIHBpbj0iMiIgLz48bm9kZSByZWY9IlExIiBwaW49IjExIiAvPjxub2RlIHJlZj0iQzEiIHBpbj0iMiIgLz48L25ldD48bmV0IGNvZGU9IjMiIG5hbWU9IklOUFVUIj48bm9kZSByZWY9IkMxIiBwaW49IjEiIC8+PC9uZXQ+PG5ldCBjb2RlPSI0IiBuYW1lPSJPVVRQVVQiPjxub2RlIHJlZj0iUTEiIHBpbj0iMjIiIC8+PC9uZXQ+PG5ldCBjb2RlPSI1IiBuYW1lPSJHTkQiPjxub2RlIHJlZj0iQjEiIHBpbj0iMiIgLz48bm9kZSByZWY9IlExIiBwaW49IjMzIiAvPjwvbmV0PjwvbmV0cz48L2V4cG9ydD4=",
+        "filename": "E_fuzz.xml",
+        "format": "kicad_xml",
+        "recognition": "structured",
+        "sha256": "8443d88a4106b0fd61b728ea0a5455b8ccb094baeddb7b1cc0118c3e8dc964b2"
+      }
+    },
+    "net_ids": {
+      "1": "9d9bdb46-a3d4-4e21-baa1-75d93025e632",
+      "2": "d6e62860-e092-445e-8361-d56a5edfa301",
+      "3": "35258716-485a-4d33-927e-e931788535d9",
+      "4": "e194c61b-cb00-41e7-ac66-dea11f49fe4a",
+      "5": "5de7d29a-e2df-44a8-bd33-d3ec9a7402cf"
+    },
+    "package_pin_roles": {
+      "B1": {
+        "1": "positive",
+        "2": "negative"
+      },
+      "C1": {
+        "1": "unknown",
+        "2": "unknown"
+      },
+      "Q1": {
+        "11": "base",
+        "22": "collector",
+        "33": "emitter"
+      },
+      "R1": {
+        "1": "unknown",
+        "2": "unknown"
+      }
+    },
+    "pin_maps": {
+      "B1": {
+        "1": "1",
+        "2": "2"
+      },
+      "C1": {
+        "1": "1",
+        "2": "2"
+      },
+      "Q1": {
+        "11": "11",
+        "22": "22",
+        "33": "33"
+      },
+      "R1": {
+        "1": "1",
+        "2": "2"
+      }
+    },
+    "preset": "general",
+    "warnings": [
+      "B1: physical package unresolved; generic envelope",
+      "Q1: physical package unresolved; generic envelope",
+      "R1: physical package unresolved; generic envelope",
+      "C1: physical package unresolved; generic envelope",
+      "Point-to-point concept: verify lead exits, routing, mechanical clearances and wire ratings before construction"
+    ]
+  },
+  "instrument_type": "general",
+  "model_assets": {},
+  "name": "E_fuzz.xml \u2014 imported",
+  "named_nets": {
+    "35258716-485a-4d33-927e-e931788535d9": {
+      "domain": "signal",
+      "id": "35258716-485a-4d33-927e-e931788535d9",
+      "name": "INPUT",
+      "scope": "8443d88a4106b0fd61b728ea0a5455b8ccb094baeddb7b1cc0118c3e8dc964b2:3",
+      "terminals": [
+        {
+          "component_id": "67286b9e-2215-4236-93a7-219a45344fbb",
+          "terminal_id": "1"
+        }
+      ]
+    },
+    "5de7d29a-e2df-44a8-bd33-d3ec9a7402cf": {
+      "domain": "signal_ground",
+      "id": "5de7d29a-e2df-44a8-bd33-d3ec9a7402cf",
+      "name": "GND",
+      "scope": "8443d88a4106b0fd61b728ea0a5455b8ccb094baeddb7b1cc0118c3e8dc964b2:5",
+      "terminals": [
+        {
+          "component_id": "10048768-ecb4-430c-b11e-1a68e632a130",
+          "terminal_id": "2"
+        }
+      ]
+    },
+    "9d9bdb46-a3d4-4e21-baa1-75d93025e632": {
+      "domain": "power",
+      "id": "9d9bdb46-a3d4-4e21-baa1-75d93025e632",
+      "name": "+9V",
+      "scope": "8443d88a4106b0fd61b728ea0a5455b8ccb094baeddb7b1cc0118c3e8dc964b2:1",
+      "terminals": [
+        {
+          "component_id": "10048768-ecb4-430c-b11e-1a68e632a130",
+          "terminal_id": "1"
+        }
+      ]
+    },
+    "d6e62860-e092-445e-8361-d56a5edfa301": {
+      "domain": "signal",
+      "id": "d6e62860-e092-445e-8361-d56a5edfa301",
+      "name": "BIAS",
+      "scope": "8443d88a4106b0fd61b728ea0a5455b8ccb094baeddb7b1cc0118c3e8dc964b2:2",
+      "terminals": [
+        {
+          "component_id": "6bd02d35-e064-42bf-a87a-aa42d12158f6",
+          "terminal_id": "2"
+        }
+      ]
+    },
+    "e194c61b-cb00-41e7-ac66-dea11f49fe4a": {
+      "domain": "signal",
+      "id": "e194c61b-cb00-41e7-ac66-dea11f49fe4a",
+      "name": "OUTPUT",
+      "scope": "8443d88a4106b0fd61b728ea0a5455b8ccb094baeddb7b1cc0118c3e8dc964b2:4",
+      "terminals": [
+        {
+          "component_id": "ada3682c-cd80-41b8-8e1b-4850406f8e7c",
+          "terminal_id": "22"
+        }
+      ]
+    }
+  },
+  "wires": {
+    "57d86266-6a09-4c77-baee-20a251468ef0": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          16.0,
+          0.0,
+          2.0
+        ],
+        [
+          16.0,
+          0.0,
+          21.0
+        ],
+        [
+          44.0,
+          2.0,
+          21.0
+        ],
+        [
+          44.0,
+          2.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "ada3682c-cd80-41b8-8e1b-4850406f8e7c",
+        "terminal_id": "33"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "ground",
+      "id": "57d86266-6a09-4c77-baee-20a251468ef0",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "GND",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "10048768-ecb4-430c-b11e-1a68e632a130",
+        "terminal_id": "2"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "a80196f1-e7af-442e-8737-45b620fc9801": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          136.0,
+          0.0,
+          2.0
+        ],
+        [
+          136.0,
+          0.0,
+          21.0
+        ],
+        [
+          44.0,
+          -2.0,
+          21.0
+        ],
+        [
+          44.0,
+          -2.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "ada3682c-cd80-41b8-8e1b-4850406f8e7c",
+        "terminal_id": "11"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "signal",
+      "id": "a80196f1-e7af-442e-8737-45b620fc9801",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "BIAS",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "6bd02d35-e064-42bf-a87a-aa42d12158f6",
+        "terminal_id": "2"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "ce311615-41c2-4bfb-839a-6d372694f2f8": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          -16.0,
+          0.0,
+          2.0
+        ],
+        [
+          -16.0,
+          0.0,
+          21.0
+        ],
+        [
+          104.0,
+          0.0,
+          21.0
+        ],
+        [
+          104.0,
+          0.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "6bd02d35-e064-42bf-a87a-aa42d12158f6",
+        "terminal_id": "1"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "power",
+      "id": "ce311615-41c2-4bfb-839a-6d372694f2f8",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "+9V",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "10048768-ecb4-430c-b11e-1a68e632a130",
+        "terminal_id": "1"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "df0ebaf8-0391-4f1e-8638-e374922fc222": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          44.0,
+          -2.0,
+          2.0
+        ],
+        [
+          44.0,
+          -2.0,
+          21.0
+        ],
+        [
+          196.0,
+          0.0,
+          21.0
+        ],
+        [
+          196.0,
+          0.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "67286b9e-2215-4236-93a7-219a45344fbb",
+        "terminal_id": "2"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "signal",
+      "id": "df0ebaf8-0391-4f1e-8638-e374922fc222",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "BIAS",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "ada3682c-cd80-41b8-8e1b-4850406f8e7c",
+        "terminal_id": "11"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    }
+  }
+}

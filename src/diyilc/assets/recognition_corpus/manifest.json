@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "source": "fender_tonestack_cc0.png",
+      "sha256": "45282c06663c311c7c35726fce3dd99a13d42ea301e9df668a14aa95ddf7304e",
+      "author": "MondoDisco",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fender_FMV_ToneStack_AB763.png",
+      "revision": "2024-01-27 original; Commons page oldid=900634465",
+      "oracle": "fender_tonestack_cc0.oracle.json",
+      "purpose": "Real-world evaluation, not a claim of complete recognition"
+    }
+  ]
+}

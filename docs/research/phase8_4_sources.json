@@ -1,0 +1,1023 @@
+{
+  "review_date": "2026-12-04",
+  "baseline_source_commit": "0dabd35b27b47fd7ff463e302e564c7c3793b4f6",
+  "baseline_tests": "312 passed in 55.36s",
+  "rules": [
+    "Photographs establish appearance only",
+    "Labeled callouts establish only named dimensions",
+    "Missing coordinates and factory lug orientation remain provisional",
+    "No whole-product certification or magnetic inference"
+  ],
+  "assets": [
+    {
+      "id": "potentiometer.bourns_pushpull",
+      "manufacturer": "Bourns",
+      "part_number": "PDB183-GTR01-504A2",
+      "sources": {
+        "phase84_product": {
+          "id": "phase84_product",
+          "title": "Bourns PDB183-GTR01-504A2 / DPDT push-pull selected product documentation",
+          "url": "https://www.bourns.com/docs/Product-Datasheets/PDB183-GTR.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-12-04",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      },
+      "verified_properties": {
+        "housing_diameter_mm": {
+          "category": "unclassified",
+          "locator": "PDB183-GTR: model selection and product dimensions; 17 mm, 6 mm shaft, 504 audio and DPDT option",
+          "value": 17,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "shaft_diameter_mm": {
+          "category": "unclassified",
+          "locator": "PDB183-GTR: model selection and product dimensions; 17 mm, 6 mm shaft, 504 audio and DPDT option",
+          "value": 6,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "switch_type": {
+          "category": "unclassified",
+          "locator": "PDB183-GTR: model selection and product dimensions; 17 mm, 6 mm shaft, 504 audio and DPDT option",
+          "value": "DPDT",
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "resistance_ohms": {
+          "category": "unclassified",
+          "locator": "PDB183-GTR: model selection and product dimensions; 17 mm, 6 mm shaft, 504 audio and DPDT option",
+          "value": 500000,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        }
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them"
+      ]
+    },
+    {
+      "id": "potentiometer.cts_pushpush",
+      "manufacturer": "CTS",
+      "part_number": "450TM-x-H / 041",
+      "sources": {
+        "phase84_product": {
+          "id": "phase84_product",
+          "title": "CTS 450TM-x-H / molded shaft, 041 SPDT push-push configuration selected product documentation",
+          "url": "https://www.ctscorp.com/Files/DataSheets/Potentiometers/Potentiometer-450-datasheet.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-12-04",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      },
+      "verified_properties": {
+        "housing_diameter_mm": {
+          "category": "unclassified",
+          "locator": "CTS 450 Rev E pp.5 and 8: 450TM molded-shaft outline and 041 SPDT push-on/push-off switch, pretravel 5.2 mm",
+          "value": 23.8,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "switch_type": {
+          "category": "unclassified",
+          "locator": "CTS 450 Rev E pp.5 and 8: 450TM molded-shaft outline and 041 SPDT push-on/push-off switch, pretravel 5.2 mm",
+          "value": "SPDT push-on push-off",
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "switch_pretravel_mm": {
+          "category": "unclassified",
+          "locator": "CTS 450 Rev E pp.5 and 8: 450TM molded-shaft outline and 041 SPDT push-on/push-off switch, pretravel 5.2 mm",
+          "value": 5.2,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        }
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them",
+        "Selected documented configurable model family; resistance/shaft length options shown are a design configuration, not a claim of a stocked custom ordering suffix"
+      ]
+    },
+    {
+      "id": "potentiometer.cts_concentric",
+      "manufacturer": "CTS",
+      "part_number": "450T-C2",
+      "sources": {
+        "phase84_product": {
+          "id": "phase84_product",
+          "title": "CTS 450T-C2 / dual concentric configuration selected product documentation",
+          "url": "https://www.ctscorp.com/Files/DataSheets/Potentiometers/Potentiometer-450-datasheet.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-12-04",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      },
+      "verified_properties": {
+        "housing_diameter_mm": {
+          "category": "unclassified",
+          "locator": "CTS 450 Rev E p.4: 450T-C2 dual concentric drawing, 23.8 mm diameter and 22.2 mm housing; custom shaft/resistance not certified",
+          "value": 23.8,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "housing_depth_mm": {
+          "category": "unclassified",
+          "locator": "CTS 450 Rev E p.4: 450T-C2 dual concentric drawing, 23.8 mm diameter and 22.2 mm housing; custom shaft/resistance not certified",
+          "value": 22.2,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "gang_count": {
+          "category": "unclassified",
+          "locator": "CTS 450 Rev E p.4: 450T-C2 dual concentric drawing, 23.8 mm diameter and 22.2 mm housing; custom shaft/resistance not certified",
+          "value": 2,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        }
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them",
+        "Selected documented configurable model family; resistance/shaft length options shown are a design configuration, not a claim of a stocked custom ordering suffix"
+      ]
+    },
+    {
+      "id": "potentiometer.bourns_blend",
+      "manufacturer": "Bourns",
+      "part_number": "PDB182-GTRB1-504MN",
+      "sources": {
+        "phase84_product": {
+          "id": "phase84_product",
+          "title": "Bourns PDB182-GTRB1-504MN / M-N blend-balance selected product documentation",
+          "url": "https://www.bourns.com/docs/Product-Datasheets/PDB182-GTRB.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-12-04",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "blend_curves": {
+          "id": "blend_curves",
+          "title": "Bourns blend-balance application note",
+          "url": "https://bourns.com/docs/technical-documents/technical-library/anwendungsbeschreibung-blend-balance-potis-bourns-pdb182-f%C3%BCr-gitarren.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-12-04",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      },
+      "verified_properties": {
+        "nominal_housing_mm": {
+          "category": "unclassified",
+          "locator": "PDB182-GTRB: model selection table, 17 mm dual potentiometer, 504MN taper option; curves separately sourced",
+          "value": 17,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "gang_count": {
+          "category": "unclassified",
+          "locator": "PDB182-GTRB: model selection table, 17 mm dual potentiometer, 504MN taper option; curves separately sourced",
+          "value": 2,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "blend_tapers": {
+          "category": "unclassified",
+          "locator": "PDB182-GTRB: model selection table, 17 mm dual potentiometer, 504MN taper option; curves separately sourced",
+          "value": [
+            "M",
+            "N"
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "resistance_ohms": {
+          "category": "unclassified",
+          "locator": "PDB182-GTRB: model selection table, 17 mm dual potentiometer, 504MN taper option; curves separately sourced",
+          "value": 500000,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "blend_transfer_curves": {
+          "category": "unclassified",
+          "locator": "Figure 1 M and N output curves; does not certify arbitrary blend tapers",
+          "value": {
+            "M": [
+              [
+                0,
+                0
+              ],
+              [
+                0.5,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "N": [
+              [
+                0,
+                1
+              ],
+              [
+                0.5,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "blend_curves"
+          ],
+          "note": ""
+        }
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them"
+      ]
+    },
+    {
+      "id": "potentiometer.bourns_pcb9",
+      "manufacturer": "Bourns",
+      "part_number": "PTV09A-4020F-B104",
+      "sources": {
+        "phase84_product": {
+          "id": "phase84_product",
+          "title": "Bourns PTV09A-4020F-B104 / insulated shaft PCB package selected product documentation",
+          "url": "https://www.bourns.com/docs/Product-Datasheets/PTV09.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-12-04",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      },
+      "verified_properties": {
+        "nominal_package_mm": {
+          "category": "unclassified",
+          "locator": "PTV09 insulated-shaft potentiometer: 9 mm nominal family; uncalled selected suffix dimensions remain provisional",
+          "value": 9,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "shaft_material": {
+          "category": "unclassified",
+          "locator": "PTV09 insulated-shaft potentiometer: 9 mm nominal family; uncalled selected suffix dimensions remain provisional",
+          "value": "insulated",
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        }
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them"
+      ]
+    },
+    {
+      "id": "switch.oak51973",
+      "manufacturer": "Oak Grigsby",
+      "part_number": "51973",
+      "sources": {
+        "phase84_product": {
+          "id": "phase84_product",
+          "title": "Oak Grigsby 51973 / two-pole four-way selected product documentation",
+          "url": "https://www.electro-nc.com/sites/electro-nc/files/catalogoak.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-12-04",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      },
+      "verified_properties": {
+        "pole_count": {
+          "category": "unclassified",
+          "locator": "Oak catalog p.4: 51973 row and labeled outline: 2 poles, 4 positions, 22.5 degrees and 1.625 inch mounting pitch",
+          "value": 2,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "position_count": {
+          "category": "unclassified",
+          "locator": "Oak catalog p.4: 51973 row and labeled outline: 2 poles, 4 positions, 22.5 degrees and 1.625 inch mounting pitch",
+          "value": 4,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "detent_angle_degrees": {
+          "category": "unclassified",
+          "locator": "Oak catalog p.4: 51973 row and labeled outline: 2 poles, 4 positions, 22.5 degrees and 1.625 inch mounting pitch",
+          "value": 22.5,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "mount_hole_pitch_mm": {
+          "category": "unclassified",
+          "locator": "Oak catalog p.4: 51973 row and labeled outline: 2 poles, 4 positions, 22.5 degrees and 1.625 inch mounting pitch",
+          "value": 41.275,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        }
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them",
+        "Lug layout follows reference construction; metric fan-out coordinates are provisional, not dimensional measurements from photographs",
+        "Logical pole IDs do not certify installed viewing orientation; meter-check physical lug mapping"
+      ]
+    },
+    {
+      "id": "switch.fender_super",
+      "manufacturer": "Fender",
+      "part_number": "0992251000",
+      "sources": {
+        "phase84_product": {
+          "id": "phase84_product",
+          "title": "Fender 0992251000 / four-pole five-way Super Switch selected product documentation",
+          "url": "https://www.fmicassets.com/Damroot/Original/10001/SM_0176770717_PUII_Strat-Jazz_Deluxe.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-12-04",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      },
+      "verified_properties": {
+        "pole_count": {
+          "category": "unclassified",
+          "locator": "Fender service manual parts list, selected 0992251000 Super Switch; four poles and five states; no dimensional lug map",
+          "value": 4,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "position_count": {
+          "category": "unclassified",
+          "locator": "Fender service manual parts list, selected 0992251000 Super Switch; four poles and five states; no dimensional lug map",
+          "value": 5,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "terminal_count": {
+          "category": "unclassified",
+          "locator": "Fender service manual parts list, selected 0992251000 Super Switch; four poles and five states; no dimensional lug map",
+          "value": 24,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        }
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them",
+        "Lug layout follows reference construction; metric fan-out coordinates are provisional, not dimensional measurements from photographs",
+        "Logical pole IDs do not certify installed viewing orientation; meter-check physical lug mapping"
+      ]
+    },
+    {
+      "id": "switch.oak51970",
+      "manufacturer": "Oak Grigsby",
+      "part_number": "51970",
+      "sources": {
+        "phase84_product": {
+          "id": "phase84_product",
+          "title": "Oak Grigsby 51970 / four-pole five-way Super Switch selected product documentation",
+          "url": "https://www.electro-nc.com/sites/electro-nc/files/OakGrigsbySuperSwitch.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-12-04",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      },
+      "verified_properties": {
+        "pole_count": {
+          "category": "unclassified",
+          "locator": "Oak Grigsby Super Switch drawing: 51970 row (not 52026), 4 poles/5 positions, side 20.9, height 34.9, mount pitch 41.275 and plate width 16.1 mm",
+          "value": 4,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "position_count": {
+          "category": "unclassified",
+          "locator": "Oak Grigsby Super Switch drawing: 51970 row (not 52026), 4 poles/5 positions, side 20.9, height 34.9, mount pitch 41.275 and plate width 16.1 mm",
+          "value": 5,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "side_envelope_mm": {
+          "category": "unclassified",
+          "locator": "Oak Grigsby Super Switch drawing: 51970 row (not 52026), 4 poles/5 positions, side 20.9, height 34.9, mount pitch 41.275 and plate width 16.1 mm",
+          "value": 20.9,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "wafer_envelope_height_mm": {
+          "category": "unclassified",
+          "locator": "Oak Grigsby Super Switch drawing: 51970 row (not 52026), 4 poles/5 positions, side 20.9, height 34.9, mount pitch 41.275 and plate width 16.1 mm",
+          "value": 34.9,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "mount_hole_pitch_mm": {
+          "category": "unclassified",
+          "locator": "Oak Grigsby Super Switch drawing: 51970 row (not 52026), 4 poles/5 positions, side 20.9, height 34.9, mount pitch 41.275 and plate width 16.1 mm",
+          "value": 41.275,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "mount_plate_width_mm": {
+          "category": "unclassified",
+          "locator": "Oak Grigsby Super Switch drawing: 51970 row (not 52026), 4 poles/5 positions, side 20.9, height 34.9, mount pitch 41.275 and plate width 16.1 mm",
+          "value": 16.1,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        }
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them",
+        "Lug layout follows reference construction; metric fan-out coordinates are provisional, not dimensional measurements from photographs",
+        "Logical pole IDs do not certify installed viewing orientation; meter-check physical lug mapping"
+      ]
+    },
+    {
+      "id": "jack.neutrik_nmj6hcd2",
+      "manufacturer": "Neutrik",
+      "part_number": "NMJ6HCD2",
+      "sources": {
+        "phase84_product": {
+          "id": "phase84_product",
+          "title": "Neutrik NMJ6HCD2 / switched stereo PCB jack selected product documentation",
+          "url": "https://www.neutrik.com/en/product/nmj6hcd2",
+          "revision": "Not stated",
+          "accessed": "2026-12-04",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "neutrik": {
+          "id": "neutrik",
+          "title": "NMJ6HCD2 technical information",
+          "url": "https://www.neutrik.com/en/product/nmj6hcd2",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "neutrik_circuit": {
+          "id": "neutrik_circuit",
+          "title": "Neutrik jack circuits list",
+          "url": "https://www.neutrik.com/media/8557/download/jacks---circuits.pdf?v=1",
+          "revision": "2015/09/15",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "neutrik_dims": {
+          "id": "neutrik_dims",
+          "title": "NMJ6HCD2 PCB and dimensional drawing",
+          "url": "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3",
+          "revision": "ST-NMJ6HCD2, modified 23.02.2021, approved 26.02.2021",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      },
+      "verified_properties": {
+        "switching_contact_count": {
+          "category": "unclassified",
+          "locator": "NMJ6HCD2 product technical information and ST-NMJ6HCD2 drawing; six contacts, three normally closed pairs",
+          "value": 3,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "terminal_count": {
+          "category": "unclassified",
+          "locator": "",
+          "value": 6,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "neutrik",
+            "neutrik_circuit"
+          ],
+          "note": ""
+        },
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            20.61,
+            18.2,
+            15.67
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "neutrik_dims"
+          ],
+          "note": "Housing envelope excluding projecting ferrule and PCB pins; contour simplified."
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "tip": [
+              -6.395,
+              -8.115,
+              0
+            ],
+            "tip_normal": [
+              -6.395,
+              8.115,
+              0
+            ],
+            "ring": [
+              -0.045,
+              -8.115,
+              0
+            ],
+            "ring_normal": [
+              -0.045,
+              8.115,
+              0
+            ],
+            "sleeve": [
+              6.305,
+              -8.115,
+              0
+            ],
+            "sleeve_normal": [
+              6.305,
+              8.115,
+              0
+            ]
+          },
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "neutrik_dims"
+          ],
+          "note": "PCB component-side pad centers. Panel reference X shifted by 10.305 mm to center the 20.61 mm housing. Rows separated 16.23 mm."
+        },
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "tip": "tip",
+            "tip_normal": "tip_normal",
+            "ring": "ring",
+            "ring_normal": "ring_normal",
+            "sleeve": "sleeve",
+            "sleeve_normal": "sleeve_normal"
+          },
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "neutrik_circuit"
+          ],
+          "note": ""
+        },
+        "contact_matrix": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            [
+              [
+                "tip",
+                "tip_normal"
+              ],
+              [
+                "ring",
+                "ring_normal"
+              ],
+              [
+                "sleeve",
+                "sleeve_normal"
+              ]
+            ],
+            []
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "neutrik_circuit"
+          ],
+          "note": "State 1 plug removed; state 2 plug inserted. Functional roles verified, metric pin locations provisional."
+        },
+        "state_labels": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            "Plug removed",
+            "Plug inserted"
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "neutrik_circuit"
+          ],
+          "note": ""
+        }
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them"
+      ]
+    },
+    {
+      "id": "jack.switchcraft152b",
+      "manufacturer": "Switchcraft",
+      "part_number": "152B",
+      "sources": {
+        "phase84_product": {
+          "id": "phase84_product",
+          "title": "Switchcraft 152B / enclosed long barrel stereo selected product documentation",
+          "url": "https://www.switchcraft.com/assets/1/24/152b_cd.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-12-04",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      },
+      "verified_properties": {},
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them"
+      ]
+    },
+    {
+      "id": "capacitor.nichicon_uvr",
+      "manufacturer": "Nichicon",
+      "part_number": "UVR1E221MPD",
+      "sources": {
+        "phase84_product": {
+          "id": "phase84_product",
+          "title": "Nichicon UVR1E221MPD / 220 uF 25 V radial selected product documentation",
+          "url": "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-uvr.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-12-04",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      },
+      "verified_properties": {
+        "can_diameter_mm": {
+          "category": "unclassified",
+          "locator": "Nichicon UVR catalog p.2: 25 V / 220 uF standard-rating row, 8 x 11.5 can, 3.5 pitch, 0.6 lead; series specification +/-20%",
+          "value": 8,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "can_length_mm": {
+          "category": "unclassified",
+          "locator": "Nichicon UVR catalog p.2: 25 V / 220 uF standard-rating row, 8 x 11.5 can, 3.5 pitch, 0.6 lead; series specification +/-20%",
+          "value": 11.5,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "lead_pitch_mm": {
+          "category": "unclassified",
+          "locator": "Nichicon UVR catalog p.2: 25 V / 220 uF standard-rating row, 8 x 11.5 can, 3.5 pitch, 0.6 lead; series specification +/-20%",
+          "value": 3.5,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "lead_diameter_mm": {
+          "category": "unclassified",
+          "locator": "Nichicon UVR catalog p.2: 25 V / 220 uF standard-rating row, 8 x 11.5 can, 3.5 pitch, 0.6 lead; series specification +/-20%",
+          "value": 0.6,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "capacitance_farads": {
+          "category": "unclassified",
+          "locator": "Nichicon UVR catalog p.2: 25 V / 220 uF standard-rating row, 8 x 11.5 can, 3.5 pitch, 0.6 lead; series specification +/-20%",
+          "value": 0.00022,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "voltage_rating": {
+          "category": "unclassified",
+          "locator": "Nichicon UVR catalog p.2: 25 V / 220 uF standard-rating row, 8 x 11.5 can, 3.5 pitch, 0.6 lead; series specification +/-20%",
+          "value": 25,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "tolerance_percent": {
+          "category": "unclassified",
+          "locator": "Nichicon UVR catalog p.2: 25 V / 220 uF standard-rating row, 8 x 11.5 can, 3.5 pitch, 0.6 lead; series specification +/-20%",
+          "value": 20,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "polarity": {
+          "category": "unclassified",
+          "locator": "Nichicon UVR catalog p.2: 25 V / 220 uF standard-rating row, 8 x 11.5 can, 3.5 pitch, 0.6 lead; series specification +/-20%",
+          "value": "polarized",
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        }
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them"
+      ]
+    },
+    {
+      "id": "capacitor.cde150",
+      "manufacturer": "CDE",
+      "part_number": "150223J630DB",
+      "sources": {
+        "phase84_product": {
+          "id": "phase84_product",
+          "title": "CDE 150223J630DB / 22 nF 630 V axial wrap-and-fill selected product documentation",
+          "url": "https://www.cde.com/resources/catalogs/150.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-12-04",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      },
+      "verified_properties": {
+        "body_length_max_mm": {
+          "category": "unclassified",
+          "locator": "CDE 150 catalog p.4: 150223J630DB row, 0.022 uF/630 V, 7 x 16.5 maximum, 0.6 lead; J +/-5% ordering code",
+          "value": 16.5,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "body_diameter_max_mm": {
+          "category": "unclassified",
+          "locator": "CDE 150 catalog p.4: 150223J630DB row, 0.022 uF/630 V, 7 x 16.5 maximum, 0.6 lead; J +/-5% ordering code",
+          "value": 7,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "lead_diameter_mm": {
+          "category": "unclassified",
+          "locator": "CDE 150 catalog p.4: 150223J630DB row, 0.022 uF/630 V, 7 x 16.5 maximum, 0.6 lead; J +/-5% ordering code",
+          "value": 0.6,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "capacitance_farads": {
+          "category": "unclassified",
+          "locator": "CDE 150 catalog p.4: 150223J630DB row, 0.022 uF/630 V, 7 x 16.5 maximum, 0.6 lead; J +/-5% ordering code",
+          "value": 2.2e-08,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "voltage_rating": {
+          "category": "unclassified",
+          "locator": "CDE 150 catalog p.4: 150223J630DB row, 0.022 uF/630 V, 7 x 16.5 maximum, 0.6 lead; J +/-5% ordering code",
+          "value": 630,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "tolerance_percent": {
+          "category": "unclassified",
+          "locator": "CDE 150 catalog p.4: 150223J630DB row, 0.022 uF/630 V, 7 x 16.5 maximum, 0.6 lead; J +/-5% ordering code",
+          "value": 5,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        },
+        "polarity": {
+          "category": "unclassified",
+          "locator": "CDE 150 catalog p.4: 150223J630DB row, 0.022 uF/630 V, 7 x 16.5 maximum, 0.6 lead; J +/-5% ordering code",
+          "value": "nonpolar",
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "phase84_product"
+          ],
+          "note": ""
+        }
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them"
+      ]
+    }
+  ],
+  "research_documents": [
+    {
+      "path": "build/phase84-research/axial.pdf",
+      "sha256": "aa32b99d71aae60251baeabe7b3ff5558780777b900dadcc196568a4d300975e",
+      "valid_pdf": true,
+      "distribution": "Research only, not bundled"
+    },
+    {
+      "path": "build/phase84-research/barrel.pdf",
+      "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+      "valid_pdf": false,
+      "distribution": "Research only, not bundled"
+    },
+    {
+      "path": "build/phase84-research/concentric.pdf",
+      "sha256": "c1c7dc0a53407c20fc859b9a0811df33ab5cd2ca63f162ea6abf124cc6668d66",
+      "valid_pdf": true,
+      "distribution": "Research only, not bundled"
+    },
+    {
+      "path": "build/phase84-research/electrolytic.pdf",
+      "sha256": "77ade7b9c76bb6e81b6233502327d29e0f8500ef624494000079148ec407db76",
+      "valid_pdf": true,
+      "distribution": "Research only, not bundled"
+    },
+    {
+      "path": "build/phase84-research/fender-super.pdf",
+      "sha256": "b74267afc46074775c6db5068a1aa545d7cba2fbb9508eade1984314e453335f",
+      "valid_pdf": true,
+      "distribution": "Research only, not bundled"
+    },
+    {
+      "path": "build/phase84-research/oak.pdf",
+      "sha256": "b649b988c599367d2355ecad24d36e113424602f7168673acd0bdb49b7388969",
+      "valid_pdf": true,
+      "distribution": "Research only, not bundled"
+    },
+    {
+      "path": "build/phase84-research/superswitch.pdf",
+      "sha256": "e9ef3c9e7015f4790f131b6e804ea3030c74b5428af40d04c44575b5fcd31b19",
+      "valid_pdf": true,
+      "distribution": "Research only, not bundled"
+    },
+    {
+      "path": "build/phase84-research/tv-standard.jpg",
+      "sha256": "4ac7ecaaa672fd6e34b25d677237580bb9dfbbc31f19a4877c3d32871cb10d86",
+      "valid_pdf": null,
+      "distribution": "Research only, not bundled"
+    },
+    {
+      "path": "build/phase84-research/tv-wiring.jpg",
+      "sha256": "3077f1a4c3cecd863253240a8ab5edc708d3b2b9412d20a863a49d3310956d78",
+      "valid_pdf": null,
+      "distribution": "Research only, not bundled"
+    }
+  ],
+  "access_failures": [
+    "Bourns direct downloads returned 403; manufacturer indexed datasheet content and prior sourced base records used for named fields",
+    "Switchcraft 152B drawing response is HTML, not PDF; no dimensional facts promoted",
+    "SD SP90-1/SLS-1 GIF endpoints inaccessible; SM-1 linked drawing still labels SF-1B"
+  ]
+}

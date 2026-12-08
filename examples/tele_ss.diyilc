@@ -1,0 +1,734 @@
+{
+  "application_version": "0.1.0-alpha.1",
+  "components": {
+    "033a79ca-b538-4ede-ab2e-0d8981752d6b": {
+      "definition_id": "tele-blade",
+      "id": "033a79ca-b538-4ede-ab2e-0d8981752d6b",
+      "name": "Tele-style three-way dual-pole blade",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        60.0,
+        30.0,
+        0.0
+      ],
+      "properties": {
+        "position": 1
+      }
+    },
+    "47f129e3-70f5-4b5b-a72e-08c2b7c7854d": {
+      "definition_id": "tele-bridge-3",
+      "id": "47f129e3-70f5-4b5b-a72e-08c2b7c7854d",
+      "name": "Tele-style bridge pickup with separate ground",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        0.0,
+        65.0,
+        0.0
+      ],
+      "properties": {
+        "coil_count": 1,
+        "conductor_configuration": "Two coil conductors and separate metalwork ground",
+        "dc_resistance_ohms": 0,
+        "magnet": "",
+        "magnetic_polarity": "unspecified",
+        "winding_direction": "unspecified",
+        "wire_colors": ""
+      }
+    },
+    "721f8ee2-7a9b-43ff-b408-ed58f3c3e22e": {
+      "definition_id": "cap-47",
+      "id": "721f8ee2-7a9b-43ff-b408-ed58f3c3e22e",
+      "name": "47 nF film capacitor",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        140.0,
+        110.0,
+        0.0
+      ],
+      "properties": {
+        "capacitance_farads": 4.7e-08,
+        "dielectric": "film",
+        "voltage_rating": 0
+      }
+    },
+    "83241e2e-60ed-49b5-b260-90441004e348": {
+      "definition_id": "jack-ts",
+      "id": "83241e2e-60ed-49b5-b260-90441004e348",
+      "name": "Mono TS output jack",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        150.0,
+        60.0,
+        0.0
+      ],
+      "properties": {}
+    },
+    "949321c8-ddc2-4dc9-98a0-7c6b271007ee": {
+      "definition_id": "tele-neck-3",
+      "id": "949321c8-ddc2-4dc9-98a0-7c6b271007ee",
+      "name": "Tele-style neck pickup with separate ground",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "coil_count": 1,
+        "conductor_configuration": "Two coil conductors and separate metalwork ground",
+        "dc_resistance_ohms": 0,
+        "magnet": "",
+        "magnetic_polarity": "unspecified",
+        "winding_direction": "unspecified",
+        "wire_colors": ""
+      }
+    },
+    "e7b76475-627d-45f4-acff-04f9b3435d45": {
+      "definition_id": "pot-500-audio",
+      "id": "e7b76475-627d-45f4-acff-04f9b3435d45",
+      "name": "500 k\u03a9 audio pot",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        100.0,
+        60.0,
+        0.0
+      ],
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      }
+    },
+    "f75adae4-34a1-4442-9ecf-bb4568c86eee": {
+      "definition_id": "pot-250-audio",
+      "id": "f75adae4-34a1-4442-9ecf-bb4568c86eee",
+      "name": "250 k\u03a9 audio pot",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        95.0,
+        110.0,
+        0.0
+      ],
+      "properties": {
+        "resistance_ohms": 250000,
+        "taper": "audio"
+      }
+    }
+  },
+  "definitions": {
+    "cap-47": {
+      "category": "Capacitors",
+      "color": "#c96c3e",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        14.0,
+        7.0,
+        9.0
+      ],
+      "name": "47 nF film capacitor",
+      "properties": {
+        "capacitance_farads": 4.7e-08,
+        "dielectric": "film",
+        "voltage_rating": 0
+      },
+      "shape": "cap",
+      "states": [],
+      "terminals": {
+        "a": [
+          -6.0,
+          6.0,
+          1.0
+        ],
+        "b": [
+          6.0,
+          6.0,
+          1.0
+        ]
+      },
+      "variant": ""
+    },
+    "jack-ts": {
+      "category": "Output Jacks",
+      "color": "#667d91",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        20.0,
+        17.0,
+        18.0
+      ],
+      "name": "Mono TS output jack",
+      "properties": {},
+      "shape": "jack",
+      "states": [],
+      "terminals": {
+        "sleeve": [
+          6.0,
+          9.0,
+          2.0
+        ],
+        "tip": [
+          -7.0,
+          9.0,
+          2.0
+        ]
+      },
+      "variant": ""
+    },
+    "pot-250-audio": {
+      "category": "Potentiometers",
+      "color": "#82929e",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        24.0,
+        24.0,
+        12.0
+      ],
+      "name": "250 k\u03a9 audio pot",
+      "properties": {
+        "resistance_ohms": 250000,
+        "taper": "audio"
+      },
+      "shape": "pot",
+      "states": [],
+      "terminals": {
+        "1": [
+          -6.0,
+          15.0,
+          2.0
+        ],
+        "2": [
+          0.0,
+          16.0,
+          2.0
+        ],
+        "3": [
+          6.0,
+          15.0,
+          2.0
+        ],
+        "case": [
+          0.0,
+          -11.0,
+          7.0
+        ]
+      },
+      "variant": ""
+    },
+    "pot-500-audio": {
+      "category": "Potentiometers",
+      "color": "#82929e",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        24.0,
+        24.0,
+        12.0
+      ],
+      "name": "500 k\u03a9 audio pot",
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      },
+      "shape": "pot",
+      "states": [],
+      "terminals": {
+        "1": [
+          -6.0,
+          15.0,
+          2.0
+        ],
+        "2": [
+          0.0,
+          16.0,
+          2.0
+        ],
+        "3": [
+          6.0,
+          15.0,
+          2.0
+        ],
+        "case": [
+          0.0,
+          -11.0,
+          7.0
+        ]
+      },
+      "variant": ""
+    },
+    "tele-blade": {
+      "category": "Switches",
+      "color": "#486458",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        36.0,
+        13.0,
+        12.0
+      ],
+      "name": "Tele-style three-way dual-pole blade",
+      "properties": {
+        "position": 1
+      },
+      "shape": "switch",
+      "states": [
+        [
+          [
+            "a0",
+            "a1"
+          ],
+          [
+            "b0",
+            "b1"
+          ]
+        ],
+        [
+          [
+            "a0",
+            "a2"
+          ],
+          [
+            "b0",
+            "b2"
+          ]
+        ],
+        [
+          [
+            "a0",
+            "a3"
+          ],
+          [
+            "b0",
+            "b3"
+          ]
+        ]
+      ],
+      "terminals": {
+        "a0": [
+          -17.5,
+          8.0,
+          2.0
+        ],
+        "a1": [
+          -12.5,
+          8.0,
+          2.0
+        ],
+        "a2": [
+          -7.5,
+          8.0,
+          2.0
+        ],
+        "a3": [
+          -2.5,
+          8.0,
+          2.0
+        ],
+        "b0": [
+          2.5,
+          8.0,
+          2.0
+        ],
+        "b1": [
+          7.5,
+          8.0,
+          2.0
+        ],
+        "b2": [
+          12.5,
+          8.0,
+          2.0
+        ],
+        "b3": [
+          17.5,
+          8.0,
+          2.0
+        ]
+      },
+      "variant": "tele-blade"
+    },
+    "tele-bridge-3": {
+      "category": "Pickups",
+      "color": "#394454",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        72.0,
+        25.0,
+        17.0
+      ],
+      "name": "Tele-style bridge pickup with separate ground",
+      "properties": {
+        "coil_count": 1,
+        "conductor_configuration": "Two coil conductors and separate metalwork ground",
+        "dc_resistance_ohms": 0,
+        "magnet": "",
+        "magnetic_polarity": "unspecified",
+        "winding_direction": "unspecified",
+        "wire_colors": ""
+      },
+      "shape": "pickup",
+      "states": [],
+      "terminals": {
+        "finish": [
+          8.0,
+          12.5,
+          1.0
+        ],
+        "ground": [
+          0.0,
+          12.5,
+          1.0
+        ],
+        "start": [
+          -8.0,
+          12.5,
+          1.0
+        ]
+      },
+      "variant": "single"
+    },
+    "tele-neck-3": {
+      "category": "Pickups",
+      "color": "#394454",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        67.0,
+        16.0,
+        17.0
+      ],
+      "name": "Tele-style neck pickup with separate ground",
+      "properties": {
+        "coil_count": 1,
+        "conductor_configuration": "Two coil conductors and separate metalwork ground",
+        "dc_resistance_ohms": 0,
+        "magnet": "",
+        "magnetic_polarity": "unspecified",
+        "winding_direction": "unspecified",
+        "wire_colors": ""
+      },
+      "shape": "pickup",
+      "states": [],
+      "terminals": {
+        "finish": [
+          8.0,
+          8.0,
+          1.0
+        ],
+        "ground": [
+          0.0,
+          8.0,
+          1.0
+        ],
+        "start": [
+          -8.0,
+          8.0,
+          1.0
+        ]
+      },
+      "variant": "covered"
+    }
+  },
+  "description": "",
+  "format_version": 1,
+  "id": "336be9e3-9196-4ffa-b8ff-56292915021b",
+  "instrument_type": "guitar",
+  "name": "Tele-style SS three-way",
+  "wires": {
+    "55cc93a3-d1a0-4134-a24c-37f5549b4ea7": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "83241e2e-60ed-49b5-b260-90441004e348",
+        "terminal_id": "sleeve"
+      },
+      "id": "55cc93a3-d1a0-4134-a24c-37f5549b4ea7",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "949321c8-ddc2-4dc9-98a0-7c6b271007ee",
+        "terminal_id": "finish"
+      }
+    },
+    "61d1b4f7-04b5-4ff1-a1a2-b1e64dceba8f": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "721f8ee2-7a9b-43ff-b408-ed58f3c3e22e",
+        "terminal_id": "a"
+      },
+      "id": "61d1b4f7-04b5-4ff1-a1a2-b1e64dceba8f",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "f75adae4-34a1-4442-9ecf-bb4568c86eee",
+        "terminal_id": "2"
+      }
+    },
+    "71a7bc7b-9ac8-4b44-be78-076e7f9ec46d": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "83241e2e-60ed-49b5-b260-90441004e348",
+        "terminal_id": "sleeve"
+      },
+      "id": "71a7bc7b-9ac8-4b44-be78-076e7f9ec46d",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "949321c8-ddc2-4dc9-98a0-7c6b271007ee",
+        "terminal_id": "ground"
+      }
+    },
+    "784367f4-59cf-436f-8d5b-d830908834b1": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "83241e2e-60ed-49b5-b260-90441004e348",
+        "terminal_id": "tip"
+      },
+      "id": "784367f4-59cf-436f-8d5b-d830908834b1",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "e7b76475-627d-45f4-acff-04f9b3435d45",
+        "terminal_id": "2"
+      }
+    },
+    "7db28b5e-2ebe-49a0-b442-fc6e9d9077f4": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "033a79ca-b538-4ede-ab2e-0d8981752d6b",
+        "terminal_id": "b3"
+      },
+      "id": "7db28b5e-2ebe-49a0-b442-fc6e9d9077f4",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "47f129e3-70f5-4b5b-a72e-08c2b7c7854d",
+        "terminal_id": "start"
+      }
+    },
+    "822444d3-8b21-4f1d-8900-e255ebf534c2": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "033a79ca-b538-4ede-ab2e-0d8981752d6b",
+        "terminal_id": "b2"
+      },
+      "id": "822444d3-8b21-4f1d-8900-e255ebf534c2",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "47f129e3-70f5-4b5b-a72e-08c2b7c7854d",
+        "terminal_id": "start"
+      }
+    },
+    "a6e57fc3-4f36-4891-b6c7-9883bbddc544": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "83241e2e-60ed-49b5-b260-90441004e348",
+        "terminal_id": "sleeve"
+      },
+      "id": "a6e57fc3-4f36-4891-b6c7-9883bbddc544",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "721f8ee2-7a9b-43ff-b408-ed58f3c3e22e",
+        "terminal_id": "b"
+      }
+    },
+    "b172556d-7e9b-4fe5-9081-3204715e9070": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "e7b76475-627d-45f4-acff-04f9b3435d45",
+        "terminal_id": "1"
+      },
+      "id": "b172556d-7e9b-4fe5-9081-3204715e9070",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "033a79ca-b538-4ede-ab2e-0d8981752d6b",
+        "terminal_id": "b0"
+      }
+    },
+    "ba736407-78ff-4ce1-9ed2-df5523f4c40b": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "033a79ca-b538-4ede-ab2e-0d8981752d6b",
+        "terminal_id": "a1"
+      },
+      "id": "ba736407-78ff-4ce1-9ed2-df5523f4c40b",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "949321c8-ddc2-4dc9-98a0-7c6b271007ee",
+        "terminal_id": "start"
+      }
+    },
+    "bc10493b-9419-4f58-9cca-ea2ced0dd129": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "f75adae4-34a1-4442-9ecf-bb4568c86eee",
+        "terminal_id": "1"
+      },
+      "id": "bc10493b-9419-4f58-9cca-ea2ced0dd129",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "e7b76475-627d-45f4-acff-04f9b3435d45",
+        "terminal_id": "1"
+      }
+    },
+    "cbe31abe-62e3-4340-8e11-33872ce18540": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "033a79ca-b538-4ede-ab2e-0d8981752d6b",
+        "terminal_id": "a2"
+      },
+      "id": "cbe31abe-62e3-4340-8e11-33872ce18540",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "949321c8-ddc2-4dc9-98a0-7c6b271007ee",
+        "terminal_id": "start"
+      }
+    },
+    "deab1342-7b4a-45aa-93b1-8ab71a867962": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "e7b76475-627d-45f4-acff-04f9b3435d45",
+        "terminal_id": "1"
+      },
+      "id": "deab1342-7b4a-45aa-93b1-8ab71a867962",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "033a79ca-b538-4ede-ab2e-0d8981752d6b",
+        "terminal_id": "a0"
+      }
+    },
+    "f2f17572-c246-4c2a-a3fa-877c616a0cd2": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "83241e2e-60ed-49b5-b260-90441004e348",
+        "terminal_id": "sleeve"
+      },
+      "id": "f2f17572-c246-4c2a-a3fa-877c616a0cd2",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "47f129e3-70f5-4b5b-a72e-08c2b7c7854d",
+        "terminal_id": "finish"
+      }
+    },
+    "f52ee2ca-4f99-4719-9187-ea0d0017eb65": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "83241e2e-60ed-49b5-b260-90441004e348",
+        "terminal_id": "sleeve"
+      },
+      "id": "f52ee2ca-4f99-4719-9187-ea0d0017eb65",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "e7b76475-627d-45f4-acff-04f9b3435d45",
+        "terminal_id": "3"
+      }
+    },
+    "fc484ed8-bebc-4205-998e-e94c569c5ba4": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "83241e2e-60ed-49b5-b260-90441004e348",
+        "terminal_id": "sleeve"
+      },
+      "id": "fc484ed8-bebc-4205-998e-e94c569c5ba4",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "47f129e3-70f5-4b5b-a72e-08c2b7c7854d",
+        "terminal_id": "ground"
+      }
+    },
+    "fd99c62d-34a0-40dd-aeed-0c053272d91a": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "83241e2e-60ed-49b5-b260-90441004e348",
+        "terminal_id": "sleeve"
+      },
+      "id": "fd99c62d-34a0-40dd-aeed-0c053272d91a",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "e7b76475-627d-45f4-acff-04f9b3435d45",
+        "terminal_id": "case"
+      }
+    }
+  }
+}

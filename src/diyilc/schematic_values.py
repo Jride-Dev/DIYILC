@@ -1,0 +1,29 @@
+"""Source-aware scalar normalization; no inference from reference designators."""
+import re,math
+FACTORS={'':1,'R':1,'p':1e-12,'n':1e-9,'u':1e-6,'m':1e-3,'k':1e3,'K':1e3,'M':1e6,'G':1e9}
+
+def normalize_value(text,unit):
+    text=text.strip().replace('µ','u').replace('μ','u').replace('Ω','Ω')
+    if unit=='Ω' and re.fullmatch(r'[+-]?\d+(?:\.\d+)?R',text):text=text[:-1]
+    shorthand=re.fullmatch(r'([+-]?\d+)([RpkKMGnum])(\d+)',text)
+    if shorthand:
+        first,prefix,last=shorthand.groups();number=float(first+'.'+last);suffix=''
+    else:
+        match=re.fullmatch(r'([+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?)\s*([pnumkKMG]?)\s*([A-Za-zΩ]*)',text)
+        if not match:raise ValueError('Unrecognized '+unit+' value: '+text)
+        first,prefix,suffix=match.groups();number=float(first)
+    accepted={'',unit}
+    if unit=='Ω':accepted|={'ohm','ohms','Ohm','Ohms'}
+    if suffix not in accepted:raise ValueError('Expected '+unit+', got '+suffix)
+    value=number*FACTORS[prefix]
+    if not math.isfinite(value) or unit!='V' and value<0:raise ValueError('Invalid finite '+unit+' value')
+    return value
+
+def extract_value(text,kind):
+    from .schematic_symbols import symbol_registry
+    unit=symbol_registry().get(kind,symbol_registry()['unknown']).unit
+    if not unit:return None,''
+    # Explicit separate ratings/tolerances are preserved; first scalar is the component value.
+    token=re.split(r'\s+(?=[±+\d])|\s*/\s*',text.strip(),maxsplit=1)[0]
+    try:return normalize_value(token,unit),unit
+    except ValueError:return None,unit

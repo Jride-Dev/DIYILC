@@ -1,0 +1,565 @@
+{
+  "application_version": "0.1.0-alpha.1",
+  "components": {
+    "23e8e5b4-8747-4633-bb76-ca60bd3a17fb": {
+      "definition_id": "pot-500-audio",
+      "id": "23e8e5b4-8747-4633-bb76-ca60bd3a17fb",
+      "name": "500 k\u03a9 audio pot",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        100.0,
+        60.0,
+        0.0
+      ],
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      }
+    },
+    "76084f8b-af20-4801-aebb-9227ccf5760f": {
+      "definition_id": "gibson-toggle",
+      "id": "76084f8b-af20-4801-aebb-9227ccf5760f",
+      "name": "Three-way pickup toggle",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        60.0,
+        30.0,
+        0.0
+      ],
+      "properties": {
+        "position": 1
+      }
+    },
+    "8c132b9b-0d70-4e61-a9e0-05769aa5bd43": {
+      "definition_id": "covered-hb",
+      "id": "8c132b9b-0d70-4e61-a9e0-05769aa5bd43",
+      "name": "Covered humbucker",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "coil_count": 2,
+        "conductor_configuration": "Four conductors and shield",
+        "dc_resistance_ohms": 0,
+        "magnet": "",
+        "magnetic_polarity": "unspecified",
+        "winding_direction": "unspecified",
+        "wire_colors": ""
+      }
+    },
+    "f51def4e-6885-4d13-a5b0-7e2bb9d7a322": {
+      "definition_id": "humbucker",
+      "id": "f51def4e-6885-4d13-a5b0-7e2bb9d7a322",
+      "name": "Uncovered humbucker",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        0.0,
+        65.0,
+        0.0
+      ],
+      "properties": {
+        "coil_count": 2,
+        "conductor_configuration": "Four conductors and shield",
+        "dc_resistance_ohms": 0,
+        "magnet": "",
+        "magnetic_polarity": "unspecified",
+        "winding_direction": "unspecified",
+        "wire_colors": ""
+      }
+    },
+    "fda579af-83ab-4870-8f54-ac8631a85606": {
+      "definition_id": "jack-ts",
+      "id": "fda579af-83ab-4870-8f54-ac8631a85606",
+      "name": "Mono TS output jack",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "position": [
+        150.0,
+        60.0,
+        0.0
+      ],
+      "properties": {}
+    }
+  },
+  "definitions": {
+    "covered-hb": {
+      "category": "Pickups",
+      "color": "#394454",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        70.0,
+        38.0,
+        17.0
+      ],
+      "name": "Covered humbucker",
+      "properties": {
+        "coil_count": 2,
+        "conductor_configuration": "Four conductors and shield",
+        "dc_resistance_ohms": 0,
+        "magnet": "",
+        "magnetic_polarity": "unspecified",
+        "winding_direction": "unspecified",
+        "wire_colors": ""
+      },
+      "shape": "pickup",
+      "states": [],
+      "terminals": {
+        "a_finish": [
+          -6.0,
+          19.0,
+          1.0
+        ],
+        "a_start": [
+          -12.0,
+          19.0,
+          1.0
+        ],
+        "b_finish": [
+          6.0,
+          19.0,
+          1.0
+        ],
+        "b_start": [
+          0.0,
+          19.0,
+          1.0
+        ],
+        "shield": [
+          12.0,
+          19.0,
+          1.0
+        ]
+      },
+      "variant": "covered"
+    },
+    "gibson-toggle": {
+      "category": "Switches",
+      "color": "#486458",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        36.0,
+        13.0,
+        12.0
+      ],
+      "name": "Three-way pickup toggle",
+      "properties": {
+        "position": 1
+      },
+      "shape": "switch",
+      "states": [
+        [
+          [
+            "out",
+            "neck"
+          ]
+        ],
+        [
+          [
+            "out",
+            "neck"
+          ],
+          [
+            "out",
+            "bridge"
+          ]
+        ],
+        [
+          [
+            "out",
+            "bridge"
+          ]
+        ]
+      ],
+      "terminals": {
+        "bridge": [
+          2.5,
+          8.0,
+          2.0
+        ],
+        "ground": [
+          7.5,
+          8.0,
+          2.0
+        ],
+        "neck": [
+          -2.5,
+          8.0,
+          2.0
+        ],
+        "out": [
+          -7.5,
+          8.0,
+          2.0
+        ]
+      },
+      "variant": "gibson-toggle"
+    },
+    "humbucker": {
+      "category": "Pickups",
+      "color": "#394454",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        70.0,
+        38.0,
+        17.0
+      ],
+      "name": "Uncovered humbucker",
+      "properties": {
+        "coil_count": 2,
+        "conductor_configuration": "Four conductors and shield",
+        "dc_resistance_ohms": 0,
+        "magnet": "",
+        "magnetic_polarity": "unspecified",
+        "winding_direction": "unspecified",
+        "wire_colors": ""
+      },
+      "shape": "pickup",
+      "states": [],
+      "terminals": {
+        "a_finish": [
+          -6.0,
+          19.0,
+          1.0
+        ],
+        "a_start": [
+          -12.0,
+          19.0,
+          1.0
+        ],
+        "b_finish": [
+          6.0,
+          19.0,
+          1.0
+        ],
+        "b_start": [
+          0.0,
+          19.0,
+          1.0
+        ],
+        "shield": [
+          12.0,
+          19.0,
+          1.0
+        ]
+      },
+      "variant": "single"
+    },
+    "jack-ts": {
+      "category": "Output Jacks",
+      "color": "#667d91",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        20.0,
+        17.0,
+        18.0
+      ],
+      "name": "Mono TS output jack",
+      "properties": {},
+      "shape": "jack",
+      "states": [],
+      "terminals": {
+        "sleeve": [
+          6.0,
+          9.0,
+          2.0
+        ],
+        "tip": [
+          -7.0,
+          9.0,
+          2.0
+        ]
+      },
+      "variant": ""
+    },
+    "pot-500-audio": {
+      "category": "Potentiometers",
+      "color": "#82929e",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        24.0,
+        24.0,
+        12.0
+      ],
+      "name": "500 k\u03a9 audio pot",
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      },
+      "shape": "pot",
+      "states": [],
+      "terminals": {
+        "1": [
+          -6.0,
+          15.0,
+          2.0
+        ],
+        "2": [
+          0.0,
+          16.0,
+          2.0
+        ],
+        "3": [
+          6.0,
+          15.0,
+          2.0
+        ],
+        "case": [
+          0.0,
+          -11.0,
+          7.0
+        ]
+      },
+      "variant": ""
+    }
+  },
+  "description": "",
+  "format_version": 1,
+  "id": "7473c89e-ee99-4abe-ac49-cd72ea501183",
+  "instrument_type": "guitar",
+  "name": "Two humbuckers with a three-way toggle",
+  "wires": {
+    "06aeb657-8f4b-46e2-83b4-97e0867bd1ce": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "8c132b9b-0d70-4e61-a9e0-05769aa5bd43",
+        "terminal_id": "b_start"
+      },
+      "id": "06aeb657-8f4b-46e2-83b4-97e0867bd1ce",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "8c132b9b-0d70-4e61-a9e0-05769aa5bd43",
+        "terminal_id": "a_finish"
+      }
+    },
+    "0f53cf31-e279-46ec-afe5-6072274974eb": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "76084f8b-af20-4801-aebb-9227ccf5760f",
+        "terminal_id": "neck"
+      },
+      "id": "0f53cf31-e279-46ec-afe5-6072274974eb",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "8c132b9b-0d70-4e61-a9e0-05769aa5bd43",
+        "terminal_id": "a_start"
+      }
+    },
+    "29d6f3a0-fd0e-4c53-a9c3-8ae4ef40a371": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "fda579af-83ab-4870-8f54-ac8631a85606",
+        "terminal_id": "sleeve"
+      },
+      "id": "29d6f3a0-fd0e-4c53-a9c3-8ae4ef40a371",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "23e8e5b4-8747-4633-bb76-ca60bd3a17fb",
+        "terminal_id": "3"
+      }
+    },
+    "2feea6d3-9afe-4688-9d17-3c3d89b4d3cc": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "fda579af-83ab-4870-8f54-ac8631a85606",
+        "terminal_id": "sleeve"
+      },
+      "id": "2feea6d3-9afe-4688-9d17-3c3d89b4d3cc",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "f51def4e-6885-4d13-a5b0-7e2bb9d7a322",
+        "terminal_id": "shield"
+      }
+    },
+    "46e1867b-d9df-48e8-9337-517ed0093a11": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "f51def4e-6885-4d13-a5b0-7e2bb9d7a322",
+        "terminal_id": "b_start"
+      },
+      "id": "46e1867b-d9df-48e8-9337-517ed0093a11",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "f51def4e-6885-4d13-a5b0-7e2bb9d7a322",
+        "terminal_id": "a_finish"
+      }
+    },
+    "5fd510de-8dfb-40c9-a8d0-2aed308bf798": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "fda579af-83ab-4870-8f54-ac8631a85606",
+        "terminal_id": "tip"
+      },
+      "id": "5fd510de-8dfb-40c9-a8d0-2aed308bf798",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "23e8e5b4-8747-4633-bb76-ca60bd3a17fb",
+        "terminal_id": "2"
+      }
+    },
+    "63241272-b73e-49e6-9ed1-552695ef67ae": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "fda579af-83ab-4870-8f54-ac8631a85606",
+        "terminal_id": "sleeve"
+      },
+      "id": "63241272-b73e-49e6-9ed1-552695ef67ae",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "f51def4e-6885-4d13-a5b0-7e2bb9d7a322",
+        "terminal_id": "b_finish"
+      }
+    },
+    "68fd98cb-8269-4c79-9f28-0d07972b0955": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "76084f8b-af20-4801-aebb-9227ccf5760f",
+        "terminal_id": "bridge"
+      },
+      "id": "68fd98cb-8269-4c79-9f28-0d07972b0955",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "f51def4e-6885-4d13-a5b0-7e2bb9d7a322",
+        "terminal_id": "a_start"
+      }
+    },
+    "6c15667b-4fbf-493f-a7ee-062588e195de": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "fda579af-83ab-4870-8f54-ac8631a85606",
+        "terminal_id": "sleeve"
+      },
+      "id": "6c15667b-4fbf-493f-a7ee-062588e195de",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "76084f8b-af20-4801-aebb-9227ccf5760f",
+        "terminal_id": "ground"
+      }
+    },
+    "6d81a092-32e5-4a1c-b67e-2ae430277597": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "fda579af-83ab-4870-8f54-ac8631a85606",
+        "terminal_id": "sleeve"
+      },
+      "id": "6d81a092-32e5-4a1c-b67e-2ae430277597",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "23e8e5b4-8747-4633-bb76-ca60bd3a17fb",
+        "terminal_id": "case"
+      }
+    },
+    "a70c0f6f-238f-402a-9744-b1f39eb5fae2": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "fda579af-83ab-4870-8f54-ac8631a85606",
+        "terminal_id": "sleeve"
+      },
+      "id": "a70c0f6f-238f-402a-9744-b1f39eb5fae2",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "8c132b9b-0d70-4e61-a9e0-05769aa5bd43",
+        "terminal_id": "b_finish"
+      }
+    },
+    "d2c2c605-0587-4aec-8e38-b478684e3b89": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "23e8e5b4-8747-4633-bb76-ca60bd3a17fb",
+        "terminal_id": "1"
+      },
+      "id": "d2c2c605-0587-4aec-8e38-b478684e3b89",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "76084f8b-af20-4801-aebb-9227ccf5760f",
+        "terminal_id": "out"
+      }
+    },
+    "fd641b6e-012f-4ddb-80a5-df8820aae5dd": {
+      "awg": 24,
+      "color": "#df6060",
+      "controls": [],
+      "destination": {
+        "component_id": "fda579af-83ab-4870-8f54-ac8631a85606",
+        "terminal_id": "sleeve"
+      },
+      "id": "fd641b6e-012f-4ddb-80a5-df8820aae5dd",
+      "insulation_mm": 1.4,
+      "label": "",
+      "material": "",
+      "source": {
+        "component_id": "8c132b9b-0d70-4e61-a9e0-05769aa5bd43",
+        "terminal_id": "shield"
+      }
+    }
+  }
+}

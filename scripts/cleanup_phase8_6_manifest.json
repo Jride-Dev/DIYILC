@@ -1,0 +1,222 @@
+{
+  "project_root": "F:\\DIYILC",
+  "audit": "docs/phase8_6_cleanup_audit.json",
+  "installer_sha256": "B87690B2B43E55C15F1773863EC1EE5F65CD706E2EC822CB001727CC39AB5945",
+  "portable_sha256": "83A05DAED247D1FCE5454F7CC7E1E21F3E92E59411CE9EE44829622E8E61D9A1",
+  "targets": [
+    {
+      "path": "F:\\DIYILC\\build\\beta-installer-42322046ca114ad2a3e33b9df64be355",
+      "kind": "directory",
+      "files": [
+        {
+          "relative_path": "candidate.json",
+          "bytes": 1001,
+          "sha256": "9c99708486a0e3414ccbaae16f8de82d22fec7700b80cddf70d6e21740b60f7b"
+        },
+        {
+          "relative_path": "compile.log",
+          "bytes": 115356,
+          "sha256": "a5badae784f25f0f0636e3a9ca3e3525405556be467c5cc0fe2457d59d79440a"
+        },
+        {
+          "relative_path": "DIYILC-Setup-0.9.0-beta.1-x64.exe",
+          "bytes": 164907379,
+          "sha256": "b87690b2b43e55c15f1773863ec1ee5f65cd706e2ec822cb001727cc39ab5945"
+        },
+        {
+          "relative_path": "installation-acceptance/downgrade-blocked-setup.log",
+          "bytes": 1772,
+          "sha256": "1bd03f1bdc92a4411dfa9db94eebbd8d89225f37d4a09894eedea0de91ff5145"
+        },
+        {
+          "relative_path": "installation-acceptance/first-uninstall.log",
+          "bytes": 171468,
+          "sha256": "7173e7aaab63b2bf4808218efb42a133eb7e86c2612c6bdd5ce556fc0d05c8e9"
+        },
+        {
+          "relative_path": "installation-acceptance/fresh-installed project with spaces.diyilc",
+          "bytes": 371,
+          "sha256": "4d14fac5cb0bd96fb0bdf76c8917c32801d5038d396c7fc6ef85a96a838cedcb"
+        },
+        {
+          "relative_path": "installation-acceptance/fresh-installed-diagnostics.zip",
+          "bytes": 614,
+          "sha256": "07965be14c810c08de5e0d97f07ed2a1625bef40614b10bb1e949f02b66cc232"
+        },
+        {
+          "relative_path": "installation-acceptance/fresh-installed-feedback.zip",
+          "bytes": 495,
+          "sha256": "a39702fdb6475b88cb019c27781ebfd349f37f9b5dd8b69096af95c2b63ca8f6"
+        },
+        {
+          "relative_path": "installation-acceptance/fresh-installed.json",
+          "bytes": 2088585,
+          "sha256": "690cfef0740a4265f6035ef5a03537bf418d81db4464857b79cca0b0654c553b"
+        },
+        {
+          "relative_path": "installation-acceptance/fresh-setup.log",
+          "bytes": 464694,
+          "sha256": "0308ca2a680c34cccb13c74f146bdaaeee539e33b7ac356182bec302d53bed68"
+        },
+        {
+          "relative_path": "installation-acceptance/installer-test.json",
+          "bytes": 35875628,
+          "sha256": "ee38525ac5005e6c3c68588e60e014aaf813e323429bfbfe7fd10efc05f97144"
+        },
+        {
+          "relative_path": "installation-acceptance/previous-version-setup.log",
+          "bytes": 449278,
+          "sha256": "2b22db1607fd0059ba467f159d8561b0f29cb5b2128e7a7ae691b833302e7c86"
+        },
+        {
+          "relative_path": "installation-acceptance/profile/local/DIYILC/logs/application.log",
+          "bytes": 32893,
+          "sha256": "316a0a00ac5d4fb439d6abf7795b9fc8c716a18f45c95b36568fd6ddda219161"
+        },
+        {
+          "relative_path": "installation-acceptance/profile/local/DIYILC/logs/fatal-previous.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "relative_path": "installation-acceptance/profile/local/DIYILC/logs/fatal.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "relative_path": "installation-acceptance/profile/local/DIYILC/logs/preserved.log",
+          "bytes": 41,
+          "sha256": "1a9c2f0a4ee5da5e56741bee82fb3c1d749e5e7633f4d97047f7b6d54bc0b5ad"
+        },
+        {
+          "relative_path": "installation-acceptance/profile/local/DIYILC/models/custom.bin",
+          "bytes": 41,
+          "sha256": "1a9c2f0a4ee5da5e56741bee82fb3c1d749e5e7633f4d97047f7b6d54bc0b5ad"
+        },
+        {
+          "relative_path": "installation-acceptance/profile/roaming/DIYILC/components/custom.json",
+          "bytes": 41,
+          "sha256": "1a9c2f0a4ee5da5e56741bee82fb3c1d749e5e7633f4d97047f7b6d54bc0b5ad"
+        },
+        {
+          "relative_path": "installation-acceptance/profile/roaming/DIYILC/preferences.json",
+          "bytes": 58,
+          "sha256": "b82aa9c60680902ed99834328aba1a7080d2447387837a1cd26c4eedef53285f"
+        },
+        {
+          "relative_path": "installation-acceptance/projects/preserved project.diyilc",
+          "bytes": 78,
+          "sha256": "dfceed5deda198738289b560cf1c3d78bf299e3263f4800ed42956d40f85b5f9"
+        },
+        {
+          "relative_path": "installation-acceptance/reinstall-setup.log",
+          "bytes": 464698,
+          "sha256": "317dbae6f25a31d179785f0620826fef68627f79edbf8fd6fcf71383eede0f7c"
+        },
+        {
+          "relative_path": "installation-acceptance/reinstalled-installed project with spaces.diyilc",
+          "bytes": 371,
+          "sha256": "9679c460dfffa6d468ceb67704940ff77a3ebf4a087603a7c3bc0505e7c3a475"
+        },
+        {
+          "relative_path": "installation-acceptance/reinstalled-installed-diagnostics.zip",
+          "bytes": 614,
+          "sha256": "0a426ae38b0b831dc37b3bc1da237d48d6c91fe175ef2bf8be5d43036e8e6b9e"
+        },
+        {
+          "relative_path": "installation-acceptance/reinstalled-installed-feedback.zip",
+          "bytes": 495,
+          "sha256": "028336b950d7dabdae7da1ff814081dfadc262384da52fc7a8e199b7fd29d392"
+        },
+        {
+          "relative_path": "installation-acceptance/reinstalled-installed.json",
+          "bytes": 2088603,
+          "sha256": "eb2697f10b9a62e245e3f95e2b8edc0c6303e0167a7f0936700313ee9b081eba"
+        },
+        {
+          "relative_path": "installation-acceptance/second-uninstall.log",
+          "bytes": 171468,
+          "sha256": "47e0002553c5d5d66e38e9ecf768c747038ea72e82b30df93c41360acd9fc4e7"
+        },
+        {
+          "relative_path": "installation-acceptance/upgrade-final-uninstall.log",
+          "bytes": 172412,
+          "sha256": "4fae01248f4ebe82509b4c24768a991d49397aa3af7f6ce52f0e1d95ff13e4df"
+        },
+        {
+          "relative_path": "installation-acceptance/upgrade-setup.log",
+          "bytes": 606687,
+          "sha256": "d241794a949f63d2372487458426394021d0ebcf943597687e4c8114f061d7b8"
+        },
+        {
+          "relative_path": "installation-acceptance/upgraded-installed project with spaces.diyilc",
+          "bytes": 371,
+          "sha256": "7637416c147d0c23d9c8945eb88ebea15e992457c918b12ff0fe3e40dbd42dab"
+        },
+        {
+          "relative_path": "installation-acceptance/upgraded-installed-diagnostics.zip",
+          "bytes": 614,
+          "sha256": "b3e009ec107f5ed2498a8aef9f0ff02fdc48a19dc444f22ee4cc92258c46d1b5"
+        },
+        {
+          "relative_path": "installation-acceptance/upgraded-installed-feedback.zip",
+          "bytes": 495,
+          "sha256": "e82ec4b95c603ec76c38d89f8cd1ebed08839c6a200056a74b1518a87590438c"
+        },
+        {
+          "relative_path": "installation-acceptance/upgraded-installed.json",
+          "bytes": 2088595,
+          "sha256": "a02f7db8a69c0f98ed5dcddb289ebefd115ecdbfa3b737b0f68a75ded46ee342"
+        },
+        {
+          "relative_path": "installation.json",
+          "bytes": 232,
+          "sha256": "9f1a673de7c0847db75adad70a044ac8d6eca23657f03f464beba813b07109e2"
+        }
+      ]
+    },
+    {
+      "path": "F:\\DIYILC\\build\\phase86\\sandbox-native\\native-input",
+      "kind": "directory",
+      "files": [
+        {
+          "relative_path": "canary.txt",
+          "bytes": 57,
+          "sha256": "de7f63a246b0faf01e5ba0d5a90bf2fc2cb3746f39dd062691536291977bff13"
+        },
+        {
+          "relative_path": "legacy.diyilc",
+          "bytes": 76,
+          "sha256": "8b677fee12fd9d25cb3444975c1bce94c3617886447402bb1268f5c253534484"
+        },
+        {
+          "relative_path": "Setup.exe",
+          "bytes": 164907379,
+          "sha256": "b87690b2b43e55c15f1773863ec1ee5f65cd706e2ec822cb001727cc39ab5945"
+        }
+      ]
+    },
+    {
+      "path": "F:\\DIYILC\\build\\phase86\\bootstrap\\DIYILC-Setup-0.8.5.3-alpha.1-x64.exe",
+      "kind": "file",
+      "files": [
+        {
+          "relative_path": "DIYILC-Setup-0.8.5.3-alpha.1-x64.exe",
+          "bytes": 164798197,
+          "sha256": "781d21e6315a4dbfa64373b8cff40711e2e80c88f9f2c62b8852b817f02d2b1b"
+        }
+      ]
+    },
+    {
+      "path": "F:\\DIYILC\\build\\phase86\\bootstrap-final\\DIYILC-Setup-0.8.5.3-alpha.1-x64.exe",
+      "kind": "file",
+      "files": [
+        {
+          "relative_path": "DIYILC-Setup-0.8.5.3-alpha.1-x64.exe",
+          "bytes": 164798212,
+          "sha256": "c25c293ee7d1981d1c3d62dc1d078aa59f0d7ee537eb2cc9422c9ed0d91d49c2"
+        }
+      ]
+    }
+  ]
+}

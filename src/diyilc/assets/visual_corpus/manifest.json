@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "scope": "Authored connectivity fixtures; no manufacturer drawings or operating circuit/safety claims",
+  "sources": [
+    {
+      "source": "amplifier.pdf",
+      "sha256": "6a0087a2c70735188120b99498bd1ade87fd81e62dd40b7406f2d46b77cc4486",
+      "electrical_oracle": "amplifier.oracle.json",
+      "electrical_acceptance_performed": true,
+      "expected_extraction": "VECTOR PDF"
+    },
+    {
+      "source": "amplifier.png",
+      "sha256": "e8e7795a9c2f8ade21c9dcd9ef4448d2e60b7db7d06c2c9e4cff99f245cd127d",
+      "electrical_oracle": "amplifier.oracle.json",
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "RASTER IMAGE"
+    },
+    {
+      "source": "amplifier.svg",
+      "sha256": "5916aadb6d59657523982665f2244441790f5a4c33a1f8f194021a2a2367fb8c",
+      "electrical_oracle": "amplifier.oracle.json",
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "VECTOR SVG"
+    },
+    {
+      "source": "amplifier_low.jpg",
+      "sha256": "139b025d12f080657dd56807ae8d8f85754a83fc2a61d7d0e37714d2b3518f6f",
+      "electrical_oracle": "amplifier.oracle.json",
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "RASTER IMAGE"
+    },
+    {
+      "source": "amplifier_rotated.png",
+      "sha256": "e8510268d724071214d7b7d42f6f1056c88e2a44f95bab62cfcaba016bb0de5d",
+      "electrical_oracle": "amplifier.oracle.json",
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "RASTER IMAGE"
+    },
+    {
+      "source": "amplifier_scan.pdf",
+      "sha256": "8c6abebd7129ee2e83f9be2b812a455d051d731cceb38d48aa2f8de313da60b6",
+      "electrical_oracle": "amplifier.oracle.json",
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "RASTER PDF"
+    },
+    {
+      "source": "crossings.svg",
+      "sha256": "7cc68f7a822fa9447e5172524694e73ba9de8bcb12f70a48dc1fab16d87aeb33",
+      "electrical_oracle": null,
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "VECTOR SVG"
+    },
+    {
+      "source": "guitar.pdf",
+      "sha256": "efe0463c122fd5972f3ca3d1ce70d1ce9bcf5359f864bcf4acbcb1527e47bbf6",
+      "electrical_oracle": "guitar.oracle.json",
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "VECTOR PDF"
+    },
+    {
+      "source": "guitar.png",
+      "sha256": "5e1f1fb941f0cb722bfe09d22c8fe6c667d607499373efe98e98b3c3a95af31d",
+      "electrical_oracle": "guitar.oracle.json",
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "RASTER IMAGE"
+    },
+    {
+      "source": "guitar.svg",
+      "sha256": "a335e7c5dd7a98f8fd9375db1e5b75193cb2bd91745a0aba6c7d9a038ed0fa3b",
+      "electrical_oracle": "guitar.oracle.json",
+      "electrical_acceptance_performed": true,
+      "expected_extraction": "VECTOR SVG"
+    },
+    {
+      "source": "guitar_low.jpg",
+      "sha256": "2d201f1d0e1e057f28271f402015aa5121345acc3262eda2a7da091b452d8018",
+      "electrical_oracle": "guitar.oracle.json",
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "RASTER IMAGE"
+    },
+    {
+      "source": "guitar_rotated.png",
+      "sha256": "c047f6c836622af21858d73081d060ecaa13316af168602ae4177b8bb3765dc5",
+      "electrical_oracle": "guitar.oracle.json",
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "RASTER IMAGE"
+    },
+    {
+      "source": "guitar_scan.pdf",
+      "sha256": "e418d2249138cadab91aa5b043b7d52c11a18f236d05eba008ec74ba056b5912",
+      "electrical_oracle": "guitar.oracle.json",
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "RASTER PDF"
+    },
+    {
+      "source": "mixed.pdf",
+      "sha256": "9dff6eaa955fd05e7064cfcdb9cb3a54c942237a0d14a603a3646712a23cbb6f",
+      "electrical_oracle": "pedal.oracle.json",
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "MIXED PDF"
+    },
+    {
+      "source": "pedal.pdf",
+      "sha256": "c03e0ce79b1abed447d12e57ef5812235168a56b5c7a519a8fd21e7de819e0b9",
+      "electrical_oracle": "pedal.oracle.json",
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "VECTOR PDF"
+    },
+    {
+      "source": "pedal.png",
+      "sha256": "6929e691b76af14f54d66a74874c9d819ad58a83cd4ba80fd13ed7d0a7660207",
+      "electrical_oracle": "pedal.oracle.json",
+      "electrical_acceptance_performed": true,
+      "expected_extraction": "RASTER IMAGE"
+    },
+    {
+      "source": "pedal.svg",
+      "sha256": "3265dded90dd89e248a4a5066ea466e69bff744b1dc4f664c9cac253e92c9313",
+      "electrical_oracle": "pedal.oracle.json",
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "VECTOR SVG"
+    },
+    {
+      "source": "pedal_low.jpg",
+      "sha256": "431c3aa8187ee6924ab2f083ec198c914eb711f90f1841dbc1af0d5398d3bf18",
+      "electrical_oracle": "pedal.oracle.json",
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "RASTER IMAGE"
+    },
+    {
+      "source": "pedal_rotated.png",
+      "sha256": "7a0d67576af0d85753de657a97054f9f6547acdec24ffbf7f7e5e48583f91a72",
+      "electrical_oracle": "pedal.oracle.json",
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "RASTER IMAGE"
+    },
+    {
+      "source": "pedal_scan.pdf",
+      "sha256": "d0dbab0fb5de2ebf0a8ee3d0091d5f2f73d986e2d52d4de9b926aedae2619abe",
+      "electrical_oracle": "pedal.oracle.json",
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "RASTER PDF"
+    },
+    {
+      "source": "rotated.pdf",
+      "sha256": "8e16a962830dcd154c498e9bd0c3932b160269be52c2c76ef2b6d9571c678723",
+      "electrical_oracle": "pedal.oracle.json",
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "VECTOR PDF"
+    },
+    {
+      "source": "transforms.svg",
+      "sha256": "43c671e481b3bc865f9862f95eca957c654d726a7638cd8cb301470ef92ccb52",
+      "electrical_oracle": null,
+      "electrical_acceptance_performed": false,
+      "expected_extraction": "VECTOR SVG"
+    }
+  ]
+}

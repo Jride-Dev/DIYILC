@@ -1,0 +1,442 @@
+{
+  "application_version": "0.7.0-alpha.1",
+  "cable_definitions": {},
+  "cables": {},
+  "components": {
+    "7fb5378f-d10e-4163-a359-bb3856cced63": {
+      "body_color": null,
+      "definition_id": "pot.standard.single_gang",
+      "id": "7fb5378f-d10e-4163-a359-bb3856cced63",
+      "material_id": null,
+      "model_asset": null,
+      "name": "24 mm potentiometer",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      }
+    },
+    "98a6a946-77e3-42ba-a3b9-08d83ffe9e31": {
+      "body_color": null,
+      "definition_id": "pot.standard.single_gang",
+      "id": "98a6a946-77e3-42ba-a3b9-08d83ffe9e31",
+      "material_id": null,
+      "model_asset": null,
+      "name": "24 mm potentiometer",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        80.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      }
+    },
+    "de581250-79f3-4d4b-bb25-155c37e16ae4": {
+      "body_color": null,
+      "definition_id": "capacitor.generic.polyester_film",
+      "id": "de581250-79f3-4d4b-bb25-155c37e16ae4",
+      "material_id": null,
+      "model_asset": {
+        "data_base64": "eyJhc3NldCI6IHsidmVyc2lvbiI6ICIyLjAiLCAiZ2VuZXJhdG9yIjogIkRJWUlMQyBhdXRob3JlZCB0ZXN0IGZpeHR1cmUifSwgInNjZW5lIjogMCwgInNjZW5lcyI6IFt7Im5vZGVzIjogWzBdfV0sICJub2RlcyI6IFt7Im1lc2giOiAwfV0sICJtZXNoZXMiOiBbeyJwcmltaXRpdmVzIjogW3siYXR0cmlidXRlcyI6IHsiUE9TSVRJT04iOiAwfSwgImluZGljZXMiOiAxLCAibWF0ZXJpYWwiOiAwfV19XSwgIm1hdGVyaWFscyI6IFt7InBick1ldGFsbGljUm91Z2huZXNzIjogeyJiYXNlQ29sb3JGYWN0b3IiOiBbMC4xNSwgMC4yNSwgMC42LCAxXSwgIm1ldGFsbGljRmFjdG9yIjogMC4xLCAicm91Z2huZXNzRmFjdG9yIjogMC4zNX19XSwgImJ1ZmZlcnMiOiBbeyJieXRlTGVuZ3RoIjogMTY4LCAidXJpIjogImRhdGE6YXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtO2Jhc2U2NCxDdGVqdTZhYlJMc0FBQUFBQ3Rlak82YWJSTHNBQUFBQUN0ZWpPNmFiUkRzQUFBQUFDdGVqdTZhYlJEc0FBQUFBQ3RlanU2YWJSTHR2RWdNN0N0ZWpPNmFiUkx0dkVnTTdDdGVqTzZhYlJEdHZFZ003Q3RlanU2YWJSRHR2RWdNN0FBQUNBQUVBQUFBREFBSUFCQUFGQUFZQUJBQUdBQWNBQUFBQkFBVUFBQUFGQUFRQUFRQUNBQVlBQVFBR0FBVUFBZ0FEQUFjQUFnQUhBQVlBQXdBQUFBUUFBd0FFQUFjQSJ9XSwgImJ1ZmZlclZpZXdzIjogW3siYnVmZmVyIjogMCwgImJ5dGVPZmZzZXQiOiAwLCAiYnl0ZUxlbmd0aCI6IDk2LCAidGFyZ2V0IjogMzQ5NjJ9LCB7ImJ1ZmZlciI6IDAsICJieXRlT2Zmc2V0IjogOTYsICJieXRlTGVuZ3RoIjogNzIsICJ0YXJnZXQiOiAzNDk2M31dLCAiYWNjZXNzb3JzIjogW3siYnVmZmVyVmlldyI6IDAsICJjb21wb25lbnRUeXBlIjogNTEyNiwgImNvdW50IjogOCwgInR5cGUiOiAiVkVDMyIsICJtaW4iOiBbLTAuMDA1LCAtMC4wMDMsIDBdLCAibWF4IjogWzAuMDA1LCAwLjAwMywgMC4wMDJdfSwgeyJidWZmZXJWaWV3IjogMSwgImNvbXBvbmVudFR5cGUiOiA1MTIzLCAiY291bnQiOiAzNiwgInR5cGUiOiAiU0NBTEFSIn1dfQ==",
+        "format": "gltf",
+        "license_note": "Original DIYILC illustrative fixture; not manufacturer CAD",
+        "mode": "replace_body",
+        "name": "DIYILC authored 10x6x2 mm box",
+        "offset_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_url": "",
+        "units": "m"
+      },
+      "name": "Capacitor between pots",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": {
+        "dimensions": [
+          10.0,
+          6.0,
+          2.0
+        ],
+        "id": "package.capacitor.generic.polyester_film",
+        "mechanical": {},
+        "model_reference": null,
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "revision": 1,
+        "terminals": {
+          "a": [
+            -5.0,
+            6.0,
+            1.0
+          ],
+          "b": [
+            5.0,
+            6.0,
+            1.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "passive_leads": {
+        "a": {
+          "attachment": {
+            "component_id": "7fb5378f-d10e-4163-a359-bb3856cced63",
+            "terminal_id": "wiper"
+          },
+          "color": "#adbfc9",
+          "controls": [
+            [
+              19.0,
+              26.0,
+              22.0
+            ]
+          ],
+          "diameter_mm": 0.6,
+          "endpoint": [
+            0.0,
+            15.0,
+            2.0
+          ],
+          "material": "Unspecified conductive lead",
+          "max_length_mm": null
+        },
+        "b": {
+          "attachment": {
+            "component_id": "98a6a946-77e3-42ba-a3b9-08d83ffe9e31",
+            "terminal_id": "lug_3"
+          },
+          "color": "#adbfc9",
+          "controls": [],
+          "diameter_mm": 0.6,
+          "endpoint": [
+            86.0,
+            15.0,
+            2.0
+          ],
+          "material": "Unspecified conductive lead",
+          "max_length_mm": null
+        }
+      },
+      "position": [
+        43.0,
+        15.0,
+        20.0
+      ],
+      "properties": {
+        "capacitance_farads": 4.7e-08,
+        "dielectric": "polyester_film",
+        "polarity": "nonpolar",
+        "tolerance_percent": 0,
+        "voltage_rating": 0
+      }
+    }
+  },
+  "definitions": {
+    "capacitor.generic.polyester_film": {
+      "catalog_visible": true,
+      "category": "Capacitors/Film",
+      "color": "#8c7150",
+      "definition_id": "capacitor.generic.polyester_film",
+      "dimension_source": "Generic/custom engineering template: mechanical geometry provisional",
+      "dimensions": [
+        12.0,
+        7.0,
+        10.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "electrical.capacitor.generic.polyester_film",
+        "revision": 1,
+        "terminal_roles": {
+          "a": "a",
+          "b": "b"
+        },
+        "values": {
+          "capacitance_farads": 4.7e-08,
+          "dielectric": "polyester_film",
+          "polarity": "nonpolar",
+          "tolerance_percent": 0,
+          "voltage_rating": 0
+        },
+        "verification": "unverified"
+      },
+      "engineering": {
+        "limitations": [],
+        "manufacturer_id": null,
+        "model": "",
+        "part_number": "",
+        "pickup": null,
+        "product_variant": "",
+        "properties": {
+          "dimensions_mm": {
+            "category": "unclassified",
+            "locator": "",
+            "note": "",
+            "sources": [],
+            "status": "PROVISIONAL",
+            "value": [
+              12,
+              7,
+              10
+            ]
+          },
+          "polarity": {
+            "category": "unclassified",
+            "locator": "",
+            "note": "",
+            "sources": [],
+            "status": "PROVISIONAL",
+            "value": "nonpolar"
+          },
+          "terminal_positions_mm": {
+            "category": "unclassified",
+            "locator": "",
+            "note": "",
+            "sources": [],
+            "status": "PROVISIONAL",
+            "value": {
+              "a": [
+                -5,
+                6,
+                1
+              ],
+              "b": [
+                5,
+                6,
+                1
+              ]
+            }
+          },
+          "terminal_roles": {
+            "category": "unclassified",
+            "locator": "",
+            "note": "",
+            "sources": [],
+            "status": "PROVISIONAL",
+            "value": {
+              "a": "a",
+              "b": "b"
+            }
+          },
+          "voltage_rating": {
+            "category": "unclassified",
+            "locator": "",
+            "note": "Unknown; zero is legacy unspecified sentinel, not a rated voltage",
+            "sources": [],
+            "status": "UNKNOWN",
+            "value": null
+          }
+        },
+        "renderer_2d": "procedural.v1",
+        "renderer_3d": "vtk.procedural.v1",
+        "sources": {}
+      },
+      "manufacturer_product": null,
+      "name": "Polyester Film capacitor",
+      "physical_package": {
+        "dimensions": [
+          12.0,
+          7.0,
+          10.0
+        ],
+        "id": "package.capacitor.generic.polyester_film",
+        "mechanical": {},
+        "model_reference": null,
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "revision": 1,
+        "terminals": {
+          "a": [
+            -5.0,
+            6.0,
+            1.0
+          ],
+          "b": [
+            5.0,
+            6.0,
+            1.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {
+        "capacitance_farads": 4.7e-08,
+        "dielectric": "polyester_film",
+        "polarity": "nonpolar",
+        "tolerance_percent": 0,
+        "voltage_rating": 0
+      },
+      "revision": 1,
+      "shape": "cap",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "a": [
+          -5.0,
+          6.0,
+          1.0
+        ],
+        "b": [
+          5.0,
+          6.0,
+          1.0
+        ]
+      },
+      "type_id": "capacitor",
+      "variant": "polyester_film"
+    },
+    "pot.standard.single_gang": {
+      "catalog_visible": true,
+      "category": "Potentiometers/Generic / Custom",
+      "color": "#9b9c91",
+      "definition_id": "pot.standard.single_gang",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        24.0,
+        24.0,
+        10.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "electrical.pot.500k.audio",
+        "revision": 1,
+        "terminal_roles": {
+          "case_ground": "housing",
+          "lug_1": "outer",
+          "lug_3": "outer",
+          "wiper": "wiper"
+        },
+        "values": {
+          "resistance_ohms": 500000,
+          "taper": "audio"
+        },
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "24 mm potentiometer",
+      "physical_package": {
+        "dimensions": [
+          24.0,
+          24.0,
+          10.0
+        ],
+        "id": "package.pot.round.24mm",
+        "mechanical": {
+          "bushing_diameter_mm": 8,
+          "bushing_length_mm": 6,
+          "housing_depth_mm": 10,
+          "housing_diameter_mm": 24,
+          "mounting_standard": "metric",
+          "shaft_diameter_mm": 6,
+          "shaft_length_mm": 15,
+          "shaft_surface": "knurled",
+          "shaft_type": "split",
+          "terminal_depth_mm": 2.5,
+          "terminal_height_mm": 1.3,
+          "terminal_width_mm": 3.2
+        },
+        "model_reference": null,
+        "orientation": "Local XY, shaft/lever toward +Z; solder side geometry provisional",
+        "revision": 1,
+        "terminals": {
+          "case_ground": [
+            0.0,
+            -8.399999999999999,
+            10.0
+          ],
+          "lug_1": [
+            -6.0,
+            15.0,
+            2.0
+          ],
+          "lug_3": [
+            6.0,
+            15.0,
+            2.0
+          ],
+          "wiper": [
+            0.0,
+            15.0,
+            2.0
+          ]
+        },
+        "verification": "provisional"
+      },
+      "properties": {
+        "resistance_ohms": 500000,
+        "taper": "audio"
+      },
+      "revision": 1,
+      "shape": "pot",
+      "states": [],
+      "terminal_labels": {
+        "case_ground": "Housing ground",
+        "lug_1": "Lug 1",
+        "lug_3": "Lug 3",
+        "wiper": "Wiper (lug 2)"
+      },
+      "terminals": {
+        "case_ground": [
+          0.0,
+          -8.399999999999999,
+          10.0
+        ],
+        "lug_1": [
+          -6.0,
+          15.0,
+          2.0
+        ],
+        "lug_3": [
+          6.0,
+          15.0,
+          2.0
+        ],
+        "wiper": [
+          0.0,
+          15.0,
+          2.0
+        ]
+      },
+      "type_id": "potentiometer",
+      "variant": "phase4-pot"
+    }
+  },
+  "description": "",
+  "format_version": 6,
+  "id": "c7cf6584-f457-46ec-9fe3-c41a1cc6599a",
+  "instrument_type": "guitar",
+  "name": "Phase 7 authored hybrid body plus independent leads",
+  "named_nets": {},
+  "wires": {}
+}

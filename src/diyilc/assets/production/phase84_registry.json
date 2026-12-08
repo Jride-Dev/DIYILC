@@ -1,0 +1,4787 @@
+{
+  "revision": 1,
+  "source_units": "mm",
+  "export_units": "m",
+  "assets": [
+    {
+      "id": "potentiometer.bourns_pushpull",
+      "file": "phase84.potentiometer.bourns_pushpull.glb",
+      "triangles": 41490,
+      "parts": 36,
+      "bytes": 1679336,
+      "sha256": "80e6294d0a101b6d7aac146cabb60e3af018ba927bc413352e3e19249d175517",
+      "geometry_hash": "cbba7c4d5d7549bbbbd8644477f191bee9965f244aa3d3168561187eddc173c8",
+      "cad_bounds_mm": [
+        -8.58,
+        8.58,
+        -8.8,
+        12.825000000000001,
+        -20.299999999999997,
+        30.6
+      ],
+      "source_bounds_mm": [
+        -8.569334384058353,
+        8.537364052635157,
+        -8.8,
+        12.825000000000001,
+        -20.29979697899255,
+        30.6
+      ],
+      "source_file": "assets/source/phase84.potentiometer.bourns_pushpull.FCStd",
+      "materials": [
+        "brass",
+        "nickel",
+        "phenolic",
+        "steel",
+        "switch_black",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase84.potentiometer.bourns_pushpull.png",
+      "definition_id": "production84.potentiometer.bourns_pushpull",
+      "name": "Bourns PDB183-GTR01-504A2 / DPDT push-pull",
+      "manufacturer": "Bourns",
+      "part_number": "PDB183-GTR01-504A2",
+      "kind": "push_pull",
+      "body_dimensions_mm": [
+        17,
+        17,
+        26.2
+      ],
+      "source_url": "https://www.bourns.com/docs/Product-Datasheets/PDB183-GTR.pdf",
+      "base": "potentiometer.bourns.pdb183_gtr01_504a2",
+      "facts": {
+        "housing_diameter_mm": 17,
+        "shaft_diameter_mm": 6,
+        "switch_type": "DPDT",
+        "resistance_ohms": 500000
+      },
+      "values": {
+        "resistance_ohms": 500000,
+        "taper": "audio",
+        "pot_type": "push_pull",
+        "position": 1
+      },
+      "housing_depth": 9.8,
+      "bushing": 9.5,
+      "shaft": 11.3,
+      "shaft_diameter": 6,
+      "fact_locator": "PDB183-GTR: model selection and product dimensions; 17 mm, 6 mm shaft, 504 audio and DPDT option",
+      "terminals": {
+        "lug_1": [
+          -5,
+          12.5,
+          1.5
+        ],
+        "wiper": [
+          0,
+          12.5,
+          1.5
+        ],
+        "lug_3": [
+          5,
+          12.5,
+          1.5
+        ],
+        "case_ground": [
+          0,
+          -8.65,
+          4.41
+        ],
+        "switch_a_throw_1": [
+          -3,
+          -5,
+          -18.4
+        ],
+        "switch_a_common": [
+          -3,
+          -1,
+          -18.4
+        ],
+        "switch_a_throw_2": [
+          -3,
+          3,
+          -18.4
+        ],
+        "switch_b_throw_1": [
+          3,
+          -5,
+          -18.4
+        ],
+        "switch_b_common": [
+          3,
+          -1,
+          -18.4
+        ],
+        "switch_b_throw_2": [
+          3,
+          3,
+          -18.4
+        ]
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them"
+      ],
+      "batch": "phase84",
+      "verification": "PARTIAL_FIELDS; PROVISIONAL_FINE_GEOMETRY",
+      "license": "Original DIYILC CAD; no third-party CAD/photos bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center; z=0 at can underside / blade datum / Neutrik PCB terminal tips; extensions may lie below",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z"
+      },
+      "part_bounds_mm": {
+        "separate gang drawn metal can 0": [
+          -8.5,
+          8.5,
+          -8.49735804700694,
+          8.497358047006937,
+          0.0,
+          9.8
+        ],
+        "recessed gang back 0": [
+          -8.2,
+          8.2,
+          -8.197451292406694,
+          8.197451292406692,
+          0.0,
+          0.65
+        ],
+        "rolled gang rim 0": [
+          -8.58,
+          8.58,
+          -8.577333181567006,
+          8.577333181567003,
+          0.7,
+          1.2
+        ],
+        "gang 0 crimp finger 0": [
+          6.7184879520230805,
+          8.018487952023081,
+          2.7153467384692043,
+          3.515346738469204,
+          0.2,
+          2.2
+        ],
+        "gang 0 crimp finger 1": [
+          -3.7653467384692028,
+          -2.4653467384692025,
+          6.9684879520230805,
+          7.76848795202308,
+          0.2,
+          2.2
+        ],
+        "gang 0 crimp finger 2": [
+          -8.018487952023081,
+          -6.718487952023081,
+          -3.5153467384692023,
+          -2.7153467384692025,
+          0.2,
+          2.2
+        ],
+        "gang 0 crimp finger 3": [
+          2.465346738469205,
+          3.765346738469205,
+          -7.76848795202308,
+          -6.9684879520230805,
+          0.2,
+          2.2
+        ],
+        "phenolic gang terminal board 0": [
+          -6.800000000000001,
+          6.800000000000001,
+          7.0,
+          12.0,
+          0.2,
+          1.2
+        ],
+        "front bearing plate": [
+          -8.3,
+          8.3,
+          -8.297420210606777,
+          8.297420210606775,
+          9.100000000000001,
+          9.8
+        ],
+        "turned mounting bushing": [
+          -4.7625,
+          4.7625,
+          -4.761019729278889,
+          4.761019729278887,
+          9.8,
+          19.3
+        ],
+        "mounting thread helix": [
+          -4.892461235664956,
+          4.892499999999999,
+          -4.8924926058843905,
+          4.892484276356993,
+          9.770028397413144,
+          19.229896605488978
+        ],
+        "mounting washer": [
+          -6.7625,
+          6.7625,
+          -6.760398093280521,
+          6.76039809328052,
+          10.0,
+          10.5
+        ],
+        "hex mounting nut": [
+          -7.362500000000001,
+          7.362500000000001,
+          -6.3761120353629295,
+          6.37611203536293,
+          10.700000000000001,
+          12.3
+        ],
+        "split fine knurled shaft": [
+          -3.0,
+          3.0,
+          -3.0,
+          3.0,
+          19.3,
+          30.6
+        ],
+        "rear DPDT insulating switch assembly": [
+          -5.5,
+          5.5,
+          -6.5,
+          6.5,
+          -16.4,
+          -0.5999999999999979
+        ],
+        "push pull switch folded retaining strap -5.8": [
+          -6.1499999999999995,
+          -5.449999999999999,
+          -5.0,
+          5.0,
+          -16.0,
+          1.0
+        ],
+        "push pull switch folded retaining strap 5.8": [
+          5.45,
+          6.15,
+          -5.0,
+          5.0,
+          -16.0,
+          1.0
+        ],
+        "switch terminal feedthrough a0": [
+          -3.5,
+          -2.5,
+          -5.75,
+          -4.25,
+          -18.0,
+          -15.0
+        ],
+        "switch terminal feedthrough a1": [
+          -3.5,
+          -2.5,
+          -1.75,
+          -0.25,
+          -18.0,
+          -15.0
+        ],
+        "switch terminal feedthrough a2": [
+          -3.5,
+          -2.5,
+          2.25,
+          3.75,
+          -18.0,
+          -15.0
+        ],
+        "switch terminal feedthrough b0": [
+          2.5,
+          3.5,
+          -5.75,
+          -4.25,
+          -18.0,
+          -15.0
+        ],
+        "switch terminal feedthrough b1": [
+          2.5,
+          3.5,
+          -1.75,
+          -0.25,
+          -18.0,
+          -15.0
+        ],
+        "switch terminal feedthrough b2": [
+          2.5,
+          3.5,
+          2.25,
+          3.75,
+          -18.0,
+          -15.0
+        ],
+        "terminal:lug_1": [
+          -6.5,
+          -3.5,
+          12.175,
+          12.825000000000001,
+          -0.3999999999999999,
+          3.4
+        ],
+        "bent gang solder strap lug_1": [
+          -5.7,
+          -4.300000000000001,
+          8.5,
+          12.5,
+          1.3,
+          1.8
+        ],
+        "terminal:wiper": [
+          -1.5,
+          1.5,
+          12.175,
+          12.825000000000001,
+          -0.3999999999999999,
+          3.4
+        ],
+        "bent gang solder strap wiper": [
+          -0.7,
+          0.7,
+          8.5,
+          12.5,
+          1.3,
+          1.8
+        ],
+        "terminal:lug_3": [
+          3.5,
+          6.5,
+          12.175,
+          12.825000000000001,
+          -0.3999999999999999,
+          3.4
+        ],
+        "bent gang solder strap lug_3": [
+          4.3,
+          5.699999999999999,
+          8.5,
+          12.5,
+          1.3,
+          1.8
+        ],
+        "terminal:case_ground": [
+          -1.4995337730012248,
+          1.4995337730012244,
+          -8.8,
+          -8.5,
+          2.91,
+          5.91
+        ],
+        "terminal:switch_a_throw_1": [
+          -4.5,
+          -1.5,
+          -5.325,
+          -4.675,
+          -20.299999999999997,
+          -16.499999999999996
+        ],
+        "terminal:switch_a_common": [
+          -4.5,
+          -1.5,
+          -1.3250000000000002,
+          -0.6749999999999999,
+          -20.299999999999997,
+          -16.499999999999996
+        ],
+        "terminal:switch_a_throw_2": [
+          -4.5,
+          -1.5,
+          2.675,
+          3.3249999999999997,
+          -20.299999999999997,
+          -16.499999999999996
+        ],
+        "terminal:switch_b_throw_1": [
+          1.5,
+          4.5,
+          -5.325,
+          -4.675,
+          -20.299999999999997,
+          -16.499999999999996
+        ],
+        "terminal:switch_b_common": [
+          1.5,
+          4.5,
+          -1.3250000000000002,
+          -0.6749999999999999,
+          -20.299999999999997,
+          -16.499999999999996
+        ],
+        "terminal:switch_b_throw_2": [
+          1.5,
+          4.5,
+          2.675,
+          3.3249999999999997,
+          -20.299999999999997,
+          -16.499999999999996
+        ]
+      }
+    },
+    {
+      "id": "potentiometer.cts_pushpush",
+      "file": "phase84.potentiometer.cts_pushpush.glb",
+      "triangles": 36178,
+      "parts": 32,
+      "bytes": 1401544,
+      "sha256": "e654aa520c83966d5ef31071bc88993f60f2865fd81a7dcb028905c233de4ad1",
+      "geometry_hash": "62da411faad9cc01273f7e2198af084a7c1c89db4e63e60f6392d0dd58191e75",
+      "cad_bounds_mm": [
+        -11.98,
+        11.98,
+        -12.200000000000001,
+        16.225,
+        -19.0,
+        34.14
+      ],
+      "source_bounds_mm": [
+        -11.965107916202692,
+        11.96510791620269,
+        -12.200000000000001,
+        16.225,
+        -19.0,
+        34.14
+      ],
+      "source_file": "assets/source/phase84.potentiometer.cts_pushpush.FCStd",
+      "materials": [
+        "brass",
+        "nickel",
+        "phenolic",
+        "shaft_cream",
+        "steel",
+        "switch_black",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase84.potentiometer.cts_pushpush.png",
+      "definition_id": "production84.potentiometer.cts_pushpush",
+      "name": "CTS 450TM-x-H / molded shaft, 041 SPDT push-push configuration",
+      "manufacturer": "CTS",
+      "part_number": "450TM-x-H / 041",
+      "kind": "push_push",
+      "body_dimensions_mm": [
+        23.8,
+        23.8,
+        29.95
+      ],
+      "source_url": "https://www.ctscorp.com/Files/DataSheets/Potentiometers/Potentiometer-450-datasheet.pdf",
+      "base": "pot.generic.push_push",
+      "facts": {
+        "housing_diameter_mm": 23.8,
+        "switch_type": "SPDT push-on push-off",
+        "switch_pretravel_mm": 5.2
+      },
+      "values": {
+        "resistance_ohms": 100000,
+        "taper": "linear",
+        "pot_type": "push_push",
+        "position": 1
+      },
+      "housing_depth": 11.89,
+      "bushing": 6.35,
+      "shaft": 15.9,
+      "shaft_diameter": 6.35,
+      "fact_locator": "CTS 450 Rev E pp.5 and 8: 450TM molded-shaft outline and 041 SPDT push-on/push-off switch, pretravel 5.2 mm",
+      "terminals": {
+        "lug_1": [
+          -5,
+          15.9,
+          1.5
+        ],
+        "wiper": [
+          0,
+          15.9,
+          1.5
+        ],
+        "lug_3": [
+          5,
+          15.9,
+          1.5
+        ],
+        "case_ground": [
+          0,
+          -12.05,
+          5.3505
+        ],
+        "switch_throw_1": [
+          -6,
+          14,
+          -9
+        ],
+        "switch_common": [
+          0,
+          14,
+          -9
+        ],
+        "switch_throw_2": [
+          6,
+          14,
+          -9
+        ]
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them",
+        "Selected documented configurable model family; resistance/shaft length options shown are a design configuration, not a claim of a stocked custom ordering suffix"
+      ],
+      "batch": "phase84",
+      "verification": "PARTIAL_FIELDS; PROVISIONAL_FINE_GEOMETRY",
+      "license": "Original DIYILC CAD; no third-party CAD/photos bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center; z=0 at can underside / blade datum / Neutrik PCB terminal tips; extensions may lie below",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z"
+      },
+      "part_bounds_mm": {
+        "separate gang drawn metal can 0": [
+          -11.9,
+          11.9,
+          -11.896301265809717,
+          11.896301265809713,
+          0.0,
+          11.89
+        ],
+        "recessed gang back 0": [
+          -11.6,
+          11.6,
+          -11.596394511209471,
+          11.596394511209468,
+          0.0,
+          0.65
+        ],
+        "rolled gang rim 0": [
+          -11.98,
+          11.98,
+          -11.976276400369782,
+          11.976276400369779,
+          0.7,
+          1.2
+        ],
+        "gang 0 crimp finger 0": [
+          9.85009533163289,
+          11.15009533163289,
+          4.039369102318616,
+          4.839369102318615,
+          0.2,
+          2.2
+        ],
+        "gang 0 crimp finger 1": [
+          -5.0893691023186145,
+          -3.7893691023186147,
+          10.10009533163289,
+          10.90009533163289,
+          0.2,
+          2.2
+        ],
+        "gang 0 crimp finger 2": [
+          -11.150095331632892,
+          -9.850095331632891,
+          -4.839369102318614,
+          -4.039369102318614,
+          0.2,
+          2.2
+        ],
+        "gang 0 crimp finger 3": [
+          3.789369102318618,
+          5.089369102318618,
+          -10.90009533163289,
+          -10.10009533163289,
+          0.2,
+          2.2
+        ],
+        "phenolic gang terminal board 0": [
+          -9.520000000000001,
+          9.520000000000001,
+          10.4,
+          15.4,
+          0.2,
+          1.2
+        ],
+        "front bearing plate": [
+          -11.700000000000001,
+          11.700000000000001,
+          -11.696363429409553,
+          11.696363429409551,
+          11.190000000000001,
+          11.89
+        ],
+        "turned mounting bushing": [
+          -4.7625,
+          4.7625,
+          -4.761019729278889,
+          4.761019729278887,
+          11.89,
+          18.240000000000002
+        ],
+        "mounting thread helix": [
+          -4.892488144239815,
+          4.892500000000002,
+          -4.892453486800917,
+          4.892489992566774,
+          11.860028397413142,
+          18.16995440623774
+        ],
+        "mounting washer": [
+          -6.7625,
+          6.7625,
+          -6.760398093280521,
+          6.76039809328052,
+          12.09,
+          12.59
+        ],
+        "hex mounting nut": [
+          -7.362500000000001,
+          7.362500000000001,
+          -6.3761120353629295,
+          6.37611203536293,
+          12.790000000000001,
+          14.390000000000002
+        ],
+        "molded flatted actuator shaft": [
+          -3.175,
+          3.175,
+          -3.174183219943905,
+          3.1740131528525914,
+          18.240000000000002,
+          34.14
+        ],
+        "041 rear latch switch cup": [
+          -11.8,
+          11.8,
+          -11.796332347609635,
+          11.796332347609633,
+          -17.5,
+          0.0
+        ],
+        "041 recessed rear plate": [
+          -10.8,
+          10.8,
+          -10.796643165608819,
+          10.796643165608817,
+          -17.5,
+          -16.8
+        ],
+        "041 metal locking strap -11": [
+          -11.5,
+          -10.5,
+          -3.5,
+          3.5,
+          -17.0,
+          0.0
+        ],
+        "041 metal locking strap 11": [
+          10.5,
+          11.5,
+          -3.5,
+          3.5,
+          -17.0,
+          0.0
+        ],
+        "push push actuator guide": [
+          -2.6,
+          2.6,
+          -2.599191873202123,
+          2.5991918732021224,
+          -19.0,
+          -15.0
+        ],
+        "terminal:lug_1": [
+          -6.5,
+          -3.5,
+          15.575000000000001,
+          16.225,
+          -0.3999999999999999,
+          3.4
+        ],
+        "bent gang solder strap lug_1": [
+          -5.7,
+          -4.300000000000001,
+          11.9,
+          15.9,
+          1.3,
+          1.8
+        ],
+        "terminal:wiper": [
+          -1.5,
+          1.5,
+          15.575000000000001,
+          16.225,
+          -0.3999999999999999,
+          3.4
+        ],
+        "bent gang solder strap wiper": [
+          -0.7,
+          0.7,
+          11.9,
+          15.9,
+          1.3,
+          1.8
+        ],
+        "terminal:lug_3": [
+          3.5,
+          6.5,
+          15.575000000000001,
+          16.225,
+          -0.3999999999999999,
+          3.4
+        ],
+        "bent gang solder strap lug_3": [
+          4.3,
+          5.699999999999999,
+          11.9,
+          15.9,
+          1.3,
+          1.8
+        ],
+        "terminal:case_ground": [
+          -1.4995337730012248,
+          1.4995337730012244,
+          -12.200000000000001,
+          -11.9,
+          3.8505000000000003,
+          6.8505
+        ],
+        "terminal:switch_throw_1": [
+          -7.5,
+          -4.5,
+          13.675,
+          14.325000000000001,
+          -10.9,
+          -7.1000000000000005
+        ],
+        "041 isolated lug riser switch_throw_1": [
+          -6.7,
+          -5.300000000000001,
+          10.0,
+          14.0,
+          -9.3,
+          -8.700000000000001
+        ],
+        "terminal:switch_common": [
+          -1.5,
+          1.5,
+          13.675,
+          14.325000000000001,
+          -10.9,
+          -7.1000000000000005
+        ],
+        "041 isolated lug riser switch_common": [
+          -0.7,
+          0.7,
+          10.0,
+          14.0,
+          -9.3,
+          -8.700000000000001
+        ],
+        "terminal:switch_throw_2": [
+          4.5,
+          7.5,
+          13.675,
+          14.325000000000001,
+          -10.9,
+          -7.1000000000000005
+        ],
+        "041 isolated lug riser switch_throw_2": [
+          5.3,
+          6.699999999999999,
+          10.0,
+          14.0,
+          -9.3,
+          -8.700000000000001
+        ]
+      }
+    },
+    {
+      "id": "potentiometer.cts_concentric",
+      "file": "phase84.potentiometer.cts_concentric.glb",
+      "triangles": 36448,
+      "parts": 36,
+      "bytes": 1431992,
+      "sha256": "5d7e3ad6d1dab242696cd2dee71bdf97fe02eb3a4d77528d8755e6d5d203f5f7",
+      "geometry_hash": "d376d471fa82b2a4f09dfb0f204e28266f4479b92c1f43d86bf02eaaef03a878",
+      "cad_bounds_mm": [
+        -11.98,
+        11.98,
+        -12.200000000000001,
+        16.225,
+        -0.3999999999999999,
+        45.55
+      ],
+      "source_bounds_mm": [
+        -11.965107916202692,
+        11.96510791620269,
+        -12.200000000000001,
+        16.225,
+        -0.39918860292903313,
+        45.55
+      ],
+      "source_file": "assets/source/phase84.potentiometer.cts_concentric.FCStd",
+      "materials": [
+        "brass",
+        "nickel",
+        "phenolic",
+        "steel",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase84.potentiometer.cts_concentric.png",
+      "definition_id": "production84.potentiometer.cts_concentric",
+      "name": "CTS 450T-C2 / dual concentric configuration",
+      "manufacturer": "CTS",
+      "part_number": "450T-C2",
+      "kind": "concentric",
+      "body_dimensions_mm": [
+        23.8,
+        23.8,
+        22.2
+      ],
+      "source_url": "https://www.ctscorp.com/Files/DataSheets/Potentiometers/Potentiometer-450-datasheet.pdf",
+      "base": "pot.generic.concentric",
+      "facts": {
+        "housing_diameter_mm": 23.8,
+        "housing_depth_mm": 22.2,
+        "gang_count": 2
+      },
+      "values": {
+        "resistance_ohms": 250000,
+        "gang_b_resistance_ohms": 500000,
+        "taper": "audio",
+        "gang_b_taper": "audio",
+        "pot_type": "concentric"
+      },
+      "housing_depth": 22.2,
+      "bushing": 6.35,
+      "shaft": 17,
+      "shaft_diameter": 6.35,
+      "fact_locator": "CTS 450 Rev E p.4: 450T-C2 dual concentric drawing, 23.8 mm diameter and 22.2 mm housing; custom shaft/resistance not certified",
+      "terminals": {
+        "lug_1": [
+          -10.41,
+          15.9,
+          1.5
+        ],
+        "wiper": [
+          0.0,
+          15.9,
+          1.5
+        ],
+        "lug_3": [
+          10.41,
+          15.9,
+          1.5
+        ],
+        "gang_b_lug_1": [
+          -10.41,
+          15.9,
+          11.5
+        ],
+        "gang_b_wiper": [
+          0.0,
+          15.9,
+          11.5
+        ],
+        "gang_b_lug_3": [
+          10.41,
+          15.9,
+          11.5
+        ],
+        "case_ground": [
+          0,
+          -12.05,
+          9.99
+        ]
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them",
+        "Selected documented configurable model family; resistance/shaft length options shown are a design configuration, not a claim of a stocked custom ordering suffix"
+      ],
+      "batch": "phase84",
+      "verification": "PARTIAL_FIELDS; PROVISIONAL_FINE_GEOMETRY",
+      "license": "Original DIYILC CAD; no third-party CAD/photos bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center; z=0 at can underside / blade datum / Neutrik PCB terminal tips; extensions may lie below",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z"
+      },
+      "part_bounds_mm": {
+        "separate gang drawn metal can 0": [
+          -11.9,
+          11.9,
+          -11.896301265809717,
+          11.896301265809713,
+          0.0,
+          10.6
+        ],
+        "recessed gang back 0": [
+          -11.6,
+          11.6,
+          -11.596394511209471,
+          11.596394511209468,
+          0.0,
+          0.65
+        ],
+        "rolled gang rim 0": [
+          -11.98,
+          11.98,
+          -11.976276400369782,
+          11.976276400369779,
+          0.7,
+          1.2
+        ],
+        "gang 0 crimp finger 0": [
+          9.85009533163289,
+          11.15009533163289,
+          4.039369102318616,
+          4.839369102318615,
+          0.2,
+          2.2
+        ],
+        "gang 0 crimp finger 1": [
+          -5.0893691023186145,
+          -3.7893691023186147,
+          10.10009533163289,
+          10.90009533163289,
+          0.2,
+          2.2
+        ],
+        "gang 0 crimp finger 2": [
+          -11.150095331632892,
+          -9.850095331632891,
+          -4.839369102318614,
+          -4.039369102318614,
+          0.2,
+          2.2
+        ],
+        "gang 0 crimp finger 3": [
+          3.789369102318618,
+          5.089369102318618,
+          -10.90009533163289,
+          -10.10009533163289,
+          0.2,
+          2.2
+        ],
+        "phenolic gang terminal board 0": [
+          -9.520000000000001,
+          9.520000000000001,
+          10.4,
+          15.4,
+          0.2,
+          1.2
+        ],
+        "separate gang drawn metal can 1": [
+          -11.9,
+          11.9,
+          -11.896301265809717,
+          11.896301265809713,
+          11.4,
+          22.2
+        ],
+        "recessed gang back 1": [
+          -11.6,
+          11.6,
+          -11.596394511209471,
+          11.596394511209468,
+          11.4,
+          12.05
+        ],
+        "rolled gang rim 1": [
+          -11.98,
+          11.98,
+          -11.976276400369782,
+          11.976276400369779,
+          12.1,
+          12.6
+        ],
+        "gang 1 crimp finger 0": [
+          9.85009533163289,
+          11.15009533163289,
+          4.039369102318616,
+          4.839369102318615,
+          11.6,
+          13.6
+        ],
+        "gang 1 crimp finger 1": [
+          -5.0893691023186145,
+          -3.7893691023186147,
+          10.10009533163289,
+          10.90009533163289,
+          11.6,
+          13.6
+        ],
+        "gang 1 crimp finger 2": [
+          -11.150095331632892,
+          -9.850095331632891,
+          -4.839369102318614,
+          -4.039369102318614,
+          11.6,
+          13.6
+        ],
+        "gang 1 crimp finger 3": [
+          3.789369102318618,
+          5.089369102318618,
+          -10.90009533163289,
+          -10.10009533163289,
+          11.6,
+          13.6
+        ],
+        "phenolic gang terminal board 1": [
+          -9.520000000000001,
+          9.520000000000001,
+          10.4,
+          15.4,
+          11.6,
+          12.6
+        ],
+        "front bearing plate": [
+          -11.700000000000001,
+          11.700000000000001,
+          -11.696363429409553,
+          11.696363429409551,
+          21.5,
+          22.2
+        ],
+        "turned mounting bushing": [
+          -4.7625,
+          4.7625,
+          -4.761019729278889,
+          4.761019729278887,
+          22.2,
+          28.549999999999997
+        ],
+        "mounting thread helix": [
+          -4.892488144239815,
+          4.892500000000002,
+          -4.892453486800917,
+          4.892489992566774,
+          22.170028397413144,
+          28.479954406237738
+        ],
+        "mounting washer": [
+          -6.7625,
+          6.7625,
+          -6.760398093280521,
+          6.76039809328052,
+          22.4,
+          22.9
+        ],
+        "hex mounting nut": [
+          -7.362500000000001,
+          7.362500000000001,
+          -6.3761120353629295,
+          6.37611203536293,
+          23.099999999999998,
+          24.700000000000003
+        ],
+        "outer independent concentric shaft": [
+          -3.175,
+          3.175,
+          -3.174013152852592,
+          3.1740131528525914,
+          28.549999999999997,
+          39.089999999999996
+        ],
+        "inner independent concentric shaft": [
+          -1.5875,
+          1.5875,
+          -1.587006576426296,
+          1.5870065764262957,
+          28.549999999999997,
+          45.55
+        ],
+        "terminal:lug_1": [
+          -11.91,
+          -8.91,
+          15.575000000000001,
+          16.225,
+          -0.3999999999999999,
+          3.4
+        ],
+        "bent gang solder strap lug_1": [
+          -11.11,
+          -9.709999999999999,
+          11.9,
+          15.9,
+          1.3,
+          1.8
+        ],
+        "terminal:wiper": [
+          -1.5,
+          1.5,
+          15.575000000000001,
+          16.225,
+          -0.3999999999999999,
+          3.4
+        ],
+        "bent gang solder strap wiper": [
+          -0.7,
+          0.7,
+          11.9,
+          15.9,
+          1.3,
+          1.8
+        ],
+        "terminal:lug_3": [
+          8.91,
+          11.91,
+          15.575000000000001,
+          16.225,
+          -0.3999999999999999,
+          3.4
+        ],
+        "bent gang solder strap lug_3": [
+          9.71,
+          11.110000000000001,
+          11.9,
+          15.9,
+          1.3,
+          1.8
+        ],
+        "terminal:gang_b_lug_1": [
+          -11.91,
+          -8.91,
+          15.575000000000001,
+          16.225,
+          9.6,
+          13.399999999999999
+        ],
+        "bent gang solder strap gang_b_lug_1": [
+          -11.11,
+          -9.709999999999999,
+          11.9,
+          15.9,
+          11.3,
+          11.8
+        ],
+        "terminal:gang_b_wiper": [
+          -1.5,
+          1.5,
+          15.575000000000001,
+          16.225,
+          9.6,
+          13.399999999999999
+        ],
+        "bent gang solder strap gang_b_wiper": [
+          -0.7,
+          0.7,
+          11.9,
+          15.9,
+          11.3,
+          11.8
+        ],
+        "terminal:gang_b_lug_3": [
+          8.91,
+          11.91,
+          15.575000000000001,
+          16.225,
+          9.6,
+          13.399999999999999
+        ],
+        "bent gang solder strap gang_b_lug_3": [
+          9.71,
+          11.110000000000001,
+          11.9,
+          15.9,
+          11.3,
+          11.8
+        ],
+        "terminal:case_ground": [
+          -1.4995337730012248,
+          1.4995337730012244,
+          -12.200000000000001,
+          -11.9,
+          8.49,
+          11.49
+        ]
+      }
+    },
+    {
+      "id": "potentiometer.bourns_blend",
+      "file": "phase84.potentiometer.bourns_blend.glb",
+      "triangles": 40612,
+      "parts": 35,
+      "bytes": 1651868,
+      "sha256": "4f8681c6e7e73680cdb2064b1ad45d0c260aa8e524759b55c8b69e45495b52a4",
+      "geometry_hash": "71a2fb2be7a63b1a36cf5e16e7cec6d1316becc35dec35f4ba38725bd996e492",
+      "cad_bounds_mm": [
+        -8.58,
+        8.58,
+        -8.8,
+        12.825000000000001,
+        -0.3999999999999999,
+        37.0
+      ],
+      "source_bounds_mm": [
+        -8.569334384058356,
+        8.537364052635157,
+        -8.8,
+        12.825000000000001,
+        -0.3997969789925521,
+        37.0
+      ],
+      "source_file": "assets/source/phase84.potentiometer.bourns_blend.FCStd",
+      "materials": [
+        "brass",
+        "nickel",
+        "phenolic",
+        "steel",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase84.potentiometer.bourns_blend.png",
+      "definition_id": "production84.potentiometer.bourns_blend",
+      "name": "Bourns PDB182-GTRB1-504MN / M-N blend-balance",
+      "manufacturer": "Bourns",
+      "part_number": "PDB182-GTRB1-504MN",
+      "kind": "blend",
+      "body_dimensions_mm": [
+        17,
+        17,
+        18
+      ],
+      "source_url": "https://www.bourns.com/docs/Product-Datasheets/PDB182-GTRB.pdf",
+      "base": "pot.generic.blend",
+      "facts": {
+        "nominal_housing_mm": 17,
+        "gang_count": 2,
+        "blend_tapers": [
+          "M",
+          "N"
+        ],
+        "resistance_ohms": 500000
+      },
+      "values": {
+        "resistance_ohms": 500000,
+        "gang_b_resistance_ohms": 500000,
+        "taper": "custom",
+        "gang_b_taper": "custom",
+        "pot_type": "blend",
+        "blend_taper_family": "MN"
+      },
+      "housing_depth": 18,
+      "bushing": 9.5,
+      "shaft": 9.5,
+      "shaft_diameter": 6,
+      "fact_locator": "PDB182-GTRB: model selection table, 17 mm dual potentiometer, 504MN taper option; curves separately sourced",
+      "terminals": {
+        "lug_1": [
+          -5,
+          12.5,
+          1.5
+        ],
+        "wiper": [
+          0,
+          12.5,
+          1.5
+        ],
+        "lug_3": [
+          5,
+          12.5,
+          1.5
+        ],
+        "gang_b_lug_1": [
+          -5,
+          12.5,
+          11.5
+        ],
+        "gang_b_wiper": [
+          0,
+          12.5,
+          11.5
+        ],
+        "gang_b_lug_3": [
+          5,
+          12.5,
+          11.5
+        ],
+        "case_ground": [
+          0,
+          -8.65,
+          8.1
+        ]
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them"
+      ],
+      "batch": "phase84",
+      "verification": "PARTIAL_FIELDS; PROVISIONAL_FINE_GEOMETRY",
+      "license": "Original DIYILC CAD; no third-party CAD/photos bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center; z=0 at can underside / blade datum / Neutrik PCB terminal tips; extensions may lie below",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z"
+      },
+      "part_bounds_mm": {
+        "separate gang drawn metal can 0": [
+          -8.5,
+          8.5,
+          -8.49735804700694,
+          8.497358047006937,
+          0.0,
+          8.5
+        ],
+        "recessed gang back 0": [
+          -8.2,
+          8.2,
+          -8.197451292406694,
+          8.197451292406692,
+          0.0,
+          0.65
+        ],
+        "rolled gang rim 0": [
+          -8.58,
+          8.58,
+          -8.577333181567006,
+          8.577333181567003,
+          0.7,
+          1.2
+        ],
+        "gang 0 crimp finger 0": [
+          6.7184879520230805,
+          8.018487952023081,
+          2.7153467384692043,
+          3.515346738469204,
+          0.2,
+          2.2
+        ],
+        "gang 0 crimp finger 1": [
+          -3.7653467384692028,
+          -2.4653467384692025,
+          6.9684879520230805,
+          7.76848795202308,
+          0.2,
+          2.2
+        ],
+        "gang 0 crimp finger 2": [
+          -8.018487952023081,
+          -6.718487952023081,
+          -3.5153467384692023,
+          -2.7153467384692025,
+          0.2,
+          2.2
+        ],
+        "gang 0 crimp finger 3": [
+          2.465346738469205,
+          3.765346738469205,
+          -7.76848795202308,
+          -6.9684879520230805,
+          0.2,
+          2.2
+        ],
+        "phenolic gang terminal board 0": [
+          -6.800000000000001,
+          6.800000000000001,
+          7.0,
+          12.0,
+          0.2,
+          1.2
+        ],
+        "separate gang drawn metal can 1": [
+          -8.5,
+          8.5,
+          -8.49735804700694,
+          8.497358047006937,
+          9.3,
+          18.0
+        ],
+        "recessed gang back 1": [
+          -8.2,
+          8.2,
+          -8.197451292406694,
+          8.197451292406692,
+          9.3,
+          9.950000000000001
+        ],
+        "rolled gang rim 1": [
+          -8.58,
+          8.58,
+          -8.577333181567006,
+          8.577333181567003,
+          10.0,
+          10.5
+        ],
+        "gang 1 crimp finger 0": [
+          6.7184879520230805,
+          8.018487952023081,
+          2.7153467384692043,
+          3.515346738469204,
+          9.5,
+          11.5
+        ],
+        "gang 1 crimp finger 1": [
+          -3.7653467384692028,
+          -2.4653467384692025,
+          6.9684879520230805,
+          7.76848795202308,
+          9.5,
+          11.5
+        ],
+        "gang 1 crimp finger 2": [
+          -8.018487952023081,
+          -6.718487952023081,
+          -3.5153467384692023,
+          -2.7153467384692025,
+          9.5,
+          11.5
+        ],
+        "gang 1 crimp finger 3": [
+          2.465346738469205,
+          3.765346738469205,
+          -7.76848795202308,
+          -6.9684879520230805,
+          9.5,
+          11.5
+        ],
+        "phenolic gang terminal board 1": [
+          -6.800000000000001,
+          6.800000000000001,
+          7.0,
+          12.0,
+          9.5,
+          10.5
+        ],
+        "front bearing plate": [
+          -8.3,
+          8.3,
+          -8.297420210606777,
+          8.297420210606775,
+          17.3,
+          18.0
+        ],
+        "turned mounting bushing": [
+          -4.7625,
+          4.7625,
+          -4.761019729278889,
+          4.761019729278887,
+          18.0,
+          27.5
+        ],
+        "mounting thread helix": [
+          -4.892461235664956,
+          4.892499999999999,
+          -4.8924926058843905,
+          4.892484276356993,
+          17.970028397413145,
+          27.429896605488977
+        ],
+        "mounting washer": [
+          -6.7625,
+          6.7625,
+          -6.760398093280521,
+          6.76039809328052,
+          18.2,
+          18.7
+        ],
+        "hex mounting nut": [
+          -7.362500000000001,
+          7.362500000000001,
+          -6.3761120353629295,
+          6.37611203536293,
+          18.9,
+          20.5
+        ],
+        "split fine knurled shaft": [
+          -3.0,
+          3.0,
+          -3.0,
+          3.0,
+          27.5,
+          37.0
+        ],
+        "terminal:lug_1": [
+          -6.5,
+          -3.5,
+          12.175,
+          12.825000000000001,
+          -0.3999999999999999,
+          3.4
+        ],
+        "bent gang solder strap lug_1": [
+          -5.7,
+          -4.300000000000001,
+          8.5,
+          12.5,
+          1.3,
+          1.8
+        ],
+        "terminal:wiper": [
+          -1.5,
+          1.5,
+          12.175,
+          12.825000000000001,
+          -0.3999999999999999,
+          3.4
+        ],
+        "bent gang solder strap wiper": [
+          -0.7,
+          0.7,
+          8.5,
+          12.5,
+          1.3,
+          1.8
+        ],
+        "terminal:lug_3": [
+          3.5,
+          6.5,
+          12.175,
+          12.825000000000001,
+          -0.3999999999999999,
+          3.4
+        ],
+        "bent gang solder strap lug_3": [
+          4.3,
+          5.699999999999999,
+          8.5,
+          12.5,
+          1.3,
+          1.8
+        ],
+        "terminal:gang_b_lug_1": [
+          -6.5,
+          -3.5,
+          12.175,
+          12.825000000000001,
+          9.6,
+          13.399999999999999
+        ],
+        "bent gang solder strap gang_b_lug_1": [
+          -5.7,
+          -4.300000000000001,
+          8.5,
+          12.5,
+          11.3,
+          11.8
+        ],
+        "terminal:gang_b_wiper": [
+          -1.5,
+          1.5,
+          12.175,
+          12.825000000000001,
+          9.6,
+          13.399999999999999
+        ],
+        "bent gang solder strap gang_b_wiper": [
+          -0.7,
+          0.7,
+          8.5,
+          12.5,
+          11.3,
+          11.8
+        ],
+        "terminal:gang_b_lug_3": [
+          3.5,
+          6.5,
+          12.175,
+          12.825000000000001,
+          9.6,
+          13.399999999999999
+        ],
+        "bent gang solder strap gang_b_lug_3": [
+          4.3,
+          5.699999999999999,
+          8.5,
+          12.5,
+          11.3,
+          11.8
+        ],
+        "terminal:case_ground": [
+          -1.4995337730012248,
+          1.4995337730012244,
+          -8.8,
+          -8.5,
+          6.6,
+          9.6
+        ]
+      }
+    },
+    {
+      "id": "potentiometer.bourns_pcb9",
+      "file": "phase84.potentiometer.bourns_pcb9.glb",
+      "triangles": 35012,
+      "parts": 11,
+      "bytes": 864584,
+      "sha256": "0ad729845dedad261ec2a6fad244278dfe46a0aa54e918875e23897f21b86728",
+      "geometry_hash": "238fc95777a451cf0ce71c4085840346c083499ff851ad63f3ae1914d9d75968",
+      "cad_bounds_mm": [
+        -5.7,
+        5.699999999999999,
+        -5.5,
+        9.849786789456683,
+        -2.5,
+        29.5
+      ],
+      "source_bounds_mm": [
+        -5.7,
+        5.699999999999999,
+        -5.5,
+        9.849786789456683,
+        -2.5,
+        29.5
+      ],
+      "source_file": "assets/source/phase84.potentiometer.bourns_pcb9.FCStd",
+      "materials": [
+        "brass",
+        "phenolic",
+        "pot_green",
+        "shaft_cream",
+        "steel",
+        "tinned_copper"
+      ],
+      "cad_notes": [
+        "Some fillet edges omitted by CAD kernel",
+        "Some fillet edges omitted by CAD kernel",
+        "Some fillet edges omitted by CAD kernel"
+      ],
+      "thumbnail": "phase84.potentiometer.bourns_pcb9.png",
+      "definition_id": "production84.potentiometer.bourns_pcb9",
+      "name": "Bourns PTV09A-4020F-B104 / insulated shaft PCB package",
+      "manufacturer": "Bourns",
+      "part_number": "PTV09A-4020F-B104",
+      "kind": "pcb_pot",
+      "body_dimensions_mm": [
+        9.5,
+        11,
+        9.5
+      ],
+      "source_url": "https://www.bourns.com/docs/Product-Datasheets/PTV09.pdf",
+      "base": "pot.standard.single_gang",
+      "facts": {
+        "nominal_package_mm": 9,
+        "shaft_material": "insulated"
+      },
+      "values": {
+        "resistance_ohms": 100000,
+        "taper": "linear",
+        "pot_type": "single"
+      },
+      "housing_depth": 9.5,
+      "bushing": 6,
+      "shaft": 20,
+      "shaft_diameter": 6,
+      "substitution": "Distinct PCB package substitutes for a duplicate no-load exterior; no-load is an uncounted reuse variant",
+      "fact_locator": "PTV09 insulated-shaft potentiometer: 9 mm nominal family; uncalled selected suffix dimensions remain provisional",
+      "terminals": {
+        "lug_1": [
+          -5,
+          9.5,
+          1.5
+        ],
+        "wiper": [
+          0,
+          9.5,
+          1.5
+        ],
+        "lug_3": [
+          5,
+          9.5,
+          1.5
+        ]
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them"
+      ],
+      "batch": "phase84",
+      "verification": "PARTIAL_FIELDS; PROVISIONAL_FINE_GEOMETRY",
+      "license": "Original DIYILC CAD; no third-party CAD/photos bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center; z=0 at can underside / blade datum / Neutrik PCB terminal tips; extensions may lie below",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z"
+      },
+      "part_bounds_mm": {
+        "molded PCB potentiometer housing": [
+          -4.75,
+          4.75,
+          -5.5,
+          5.5,
+          0.0,
+          9.5
+        ],
+        "fiber rear closure": [
+          -4.25,
+          4.25,
+          4.9,
+          5.9,
+          0.5,
+          8.5
+        ],
+        "insulated D flat shaft": [
+          -3.0,
+          3.0,
+          -2.9993471145934922,
+          3.0,
+          9.5,
+          29.5
+        ],
+        "folded PCB mounting clip -1": [
+          -5.1499999999999995,
+          -4.449999999999999,
+          -4.5,
+          4.5,
+          -2.5,
+          9.5
+        ],
+        "folded PCB mounting clip 1": [
+          4.45,
+          5.15,
+          -4.5,
+          4.5,
+          -2.5,
+          9.5
+        ],
+        "terminal:lug_1": [
+          -5.349786789456683,
+          -4.650108786299715,
+          9.150213210543317,
+          9.849786789456683,
+          1.15,
+          1.85
+        ],
+        "bent gang solder strap lug_1": [
+          -5.7,
+          -4.300000000000001,
+          5.5,
+          9.5,
+          1.3,
+          1.8
+        ],
+        "terminal:wiper": [
+          -0.3497867894566835,
+          0.34989121370028575,
+          9.150213210543317,
+          9.849786789456683,
+          1.15,
+          1.85
+        ],
+        "bent gang solder strap wiper": [
+          -0.7,
+          0.7,
+          5.5,
+          9.5,
+          1.3,
+          1.8
+        ],
+        "terminal:lug_3": [
+          4.650213210543317,
+          5.349891213700285,
+          9.150213210543317,
+          9.849786789456683,
+          1.15,
+          1.85
+        ],
+        "bent gang solder strap lug_3": [
+          4.3,
+          5.699999999999999,
+          5.5,
+          9.5,
+          1.3,
+          1.8
+        ]
+      }
+    },
+    {
+      "id": "switch.oak51973",
+      "file": "phase84.switch.oak51973.glb",
+      "triangles": 35914,
+      "parts": 37,
+      "bytes": 934316,
+      "sha256": "a7fca2bd5c269098a147d64ed79d5d9576793a347455507345070d1193681499",
+      "geometry_hash": "298fe574f06fbe3dd7d8b3e218b4ae6cd16eea3dcb71846bd6672565a6090266",
+      "cad_bounds_mm": [
+        -23.8125,
+        23.8125,
+        -5.4,
+        5.0,
+        1.3416510060378308,
+        56.0
+      ],
+      "source_bounds_mm": [
+        -23.8125,
+        23.8125,
+        -5.4,
+        5.0,
+        1.3418540270452786,
+        55.99813501535243
+      ],
+      "source_file": "assets/source/phase84.switch.oak51973.FCStd",
+      "materials": [
+        "brass",
+        "glass_epoxy",
+        "nickel",
+        "shaft_cream",
+        "steel",
+        "switch_black",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase84.switch.oak51973.png",
+      "definition_id": "production84.switch.oak51973",
+      "name": "Oak Grigsby 51973 / two-pole four-way",
+      "manufacturer": "Oak Grigsby",
+      "part_number": "51973",
+      "kind": "four_way",
+      "body_dimensions_mm": [
+        47.625,
+        9.525,
+        35
+      ],
+      "source_url": "https://www.electro-nc.com/sites/electro-nc/files/catalogoak.pdf",
+      "base": "switch.blade.4way.tele",
+      "facts": {
+        "pole_count": 2,
+        "position_count": 4,
+        "detent_angle_degrees": 22.5,
+        "mount_hole_pitch_mm": 41.275
+      },
+      "values": {
+        "position": 1
+      },
+      "fact_locator": "Oak catalog p.4: 51973 row and labeled outline: 2 poles, 4 positions, 22.5 degrees and 1.625 inch mounting pitch",
+      "terminals": {
+        "pole_a_common": [
+          -21.51924721614372,
+          0,
+          20.425942802009292
+        ],
+        "pole_a_throw_1": [
+          -19.185523993506653,
+          0,
+          14.233586061525383
+        ],
+        "pole_a_throw_2": [
+          -15.115925237697308,
+          0,
+          9.015357238638531
+        ],
+        "pole_a_throw_3": [
+          -9.678661736830138,
+          0,
+          5.243393333266457
+        ],
+        "pole_a_throw_4": [
+          -3.365688398248846,
+          0,
+          3.258975608175838
+        ],
+        "pole_b_throw_4": [
+          3.251807044851441,
+          0,
+          3.2416510060378307
+        ],
+        "pole_b_throw_3": [
+          9.575084186191209,
+          0,
+          5.192987029151745
+        ],
+        "pole_b_throw_2": [
+          15.032023020977583,
+          0,
+          8.93642991434345
+        ],
+        "pole_b_throw_1": [
+          19.128888449114818,
+          0,
+          14.133278935146919
+        ],
+        "pole_b_common": [
+          21.4950026375758,
+          0,
+          20.31333150195053
+        ]
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them",
+        "Lug layout follows reference construction; metric fan-out coordinates are provisional, not dimensional measurements from photographs",
+        "Logical pole IDs do not certify installed viewing orientation; meter-check physical lug mapping"
+      ],
+      "batch": "phase84",
+      "verification": "PARTIAL_FIELDS; PROVISIONAL_FINE_GEOMETRY",
+      "license": "Original DIYILC CAD; no third-party CAD/photos bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center; z=0 at can underside / blade datum / Neutrik PCB terminal tips; extensions may lie below",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z"
+      },
+      "part_bounds_mm": {
+        "Oak radial glass epoxy wafer 0": [
+          -21.0,
+          21.0,
+          -0.6,
+          0.6,
+          4.006527177982857,
+          33.0
+        ],
+        "central rotating contact hub 0": [
+          -3.998756728003266,
+          3.998756728003265,
+          -0.9,
+          1.1,
+          21.0,
+          29.0
+        ],
+        "wafer silver contact sector (0, 0)": [
+          -16.55667539379598,
+          -14.957172702594676,
+          0.65,
+          1.0,
+          21.42162915732911,
+          23.021629157329112
+        ],
+        "wafer silver contact sector (0, 1)": [
+          -14.36852088410347,
+          -12.769018192902164,
+          0.65,
+          1.0,
+          15.721291772268724,
+          17.321291772268726
+        ],
+        "wafer silver contact sector (0, 2)": [
+          -10.204315382280225,
+          -8.60481269107892,
+          0.65,
+          1.0,
+          11.255728090000842,
+          12.855728090000843
+        ],
+        "wafer silver contact sector (0, 3)": [
+          -4.670501675195338,
+          -3.0709989839940315,
+          0.65,
+          1.0,
+          8.675268379584056,
+          10.275268379584057
+        ],
+        "wafer silver contact sector (0, 4)": [
+          1.4270182697603944,
+          3.0265209609617005,
+          0.65,
+          1.0,
+          8.355710900134873,
+          9.955710900134875
+        ],
+        "wafer silver contact sector (0, 5)": [
+          7.200248654399348,
+          8.799751345600654,
+          0.65,
+          1.0,
+          10.343593539448982,
+          11.943593539448983
+        ],
+        "wafer silver contact sector (0, 6)": [
+          11.8084207121069,
+          13.407923403308205,
+          0.65,
+          1.0,
+          14.349416394789468,
+          15.94941639478947
+        ],
+        "wafer silver contact sector (0, 7)": [
+          14.58043578941245,
+          16.179938480613757,
+          0.65,
+          1.0,
+          19.789802306928017,
+          21.38980230692802
+        ],
+        "wafer staked retaining rivet (0, -13)": [
+          -14.399564854801143,
+          -11.600435145198858,
+          -1.4,
+          1.4,
+          24.6,
+          27.4
+        ],
+        "wafer staked retaining rivet (0, 13)": [
+          11.600435145198857,
+          14.399564854801142,
+          -1.4,
+          1.4,
+          24.6,
+          27.4
+        ],
+        "extruded tapped mounting frame": [
+          -23.8125,
+          23.8125,
+          -4.7625,
+          4.7625,
+          35.0,
+          36.0
+        ],
+        "frame side support": [
+          -21.5,
+          21.5,
+          -5.4,
+          -4.6000000000000005,
+          27.0,
+          35.0
+        ],
+        "lever pivot boss": [
+          -2.9990675460024496,
+          2.9990675460024487,
+          -5.0,
+          5.0,
+          22.0,
+          28.0
+        ],
+        "neutral lever blade": [
+          -2.375,
+          2.375,
+          -0.635,
+          0.635,
+          25.0,
+          50.0
+        ],
+        "molded lever tip": [
+          -3.25,
+          3.25,
+          -2.0,
+          2.0,
+          47.0,
+          56.0
+        ],
+        "terminal:pole_a_common": [
+          -22.66924721614372,
+          -20.36924721614372,
+          -0.325,
+          0.325,
+          18.525942802009293,
+          22.325942802009294
+        ],
+        "stamped contact strap pole_a_common": [
+          -22.16924721614372,
+          -20.86924721614372,
+          -2.0,
+          0.0,
+          20.175942802009292,
+          20.62594280200929
+        ],
+        "terminal:pole_a_throw_1": [
+          -20.33552399350665,
+          -18.03552399350665,
+          -0.325,
+          0.325,
+          12.333586061525383,
+          16.13358606152538
+        ],
+        "stamped contact strap pole_a_throw_1": [
+          -19.83552399350665,
+          -18.53552399350665,
+          -2.0,
+          0.0,
+          13.983586061525383,
+          14.433586061525382
+        ],
+        "terminal:pole_a_throw_2": [
+          -16.265925237697306,
+          -13.965925237697306,
+          -0.325,
+          0.325,
+          7.115357238638531,
+          10.915357238638531
+        ],
+        "stamped contact strap pole_a_throw_2": [
+          -15.765925237697308,
+          -14.465925237697308,
+          -2.0,
+          0.0,
+          8.765357238638531,
+          9.21535723863853
+        ],
+        "terminal:pole_a_throw_3": [
+          -10.828661736830139,
+          -8.528661736830138,
+          -0.325,
+          0.325,
+          3.3433933332664574,
+          7.143393333266458
+        ],
+        "stamped contact strap pole_a_throw_3": [
+          -10.328661736830139,
+          -9.028661736830138,
+          -2.0,
+          0.0,
+          4.993393333266457,
+          5.4433933332664575
+        ],
+        "terminal:pole_a_throw_4": [
+          -4.515688398248846,
+          -2.2156883982488464,
+          -0.325,
+          0.325,
+          1.3589756081758382,
+          5.1589756081758384
+        ],
+        "stamped contact strap pole_a_throw_4": [
+          -4.015688398248846,
+          -2.7156883982488464,
+          -2.0,
+          0.0,
+          3.008975608175838,
+          3.4589756081758383
+        ],
+        "terminal:pole_b_throw_4": [
+          2.101807044851441,
+          4.4018070448514415,
+          -0.325,
+          0.325,
+          1.3416510060378308,
+          5.141651006037831
+        ],
+        "stamped contact strap pole_b_throw_4": [
+          2.601807044851441,
+          3.9018070448514415,
+          -2.0,
+          0.0,
+          2.9916510060378307,
+          3.441651006037831
+        ],
+        "terminal:pole_b_throw_3": [
+          8.425084186191208,
+          10.725084186191207,
+          -0.325,
+          0.325,
+          3.2929870291517447,
+          7.092987029151745
+        ],
+        "stamped contact strap pole_b_throw_3": [
+          8.925084186191208,
+          10.225084186191209,
+          -2.0,
+          0.0,
+          4.942987029151745,
+          5.392987029151745
+        ],
+        "terminal:pole_b_throw_2": [
+          13.882023020977583,
+          16.18202302097758,
+          -0.325,
+          0.325,
+          7.036429914343449,
+          10.836429914343448
+        ],
+        "stamped contact strap pole_b_throw_2": [
+          14.382023020977583,
+          15.682023020977583,
+          -2.0,
+          0.0,
+          8.68642991434345,
+          9.136429914343449
+        ],
+        "terminal:pole_b_throw_1": [
+          17.97888844911482,
+          20.27888844911482,
+          -0.325,
+          0.325,
+          12.233278935146918,
+          16.033278935146917
+        ],
+        "stamped contact strap pole_b_throw_1": [
+          18.47888844911482,
+          19.77888844911482,
+          -2.0,
+          0.0,
+          13.883278935146919,
+          14.333278935146918
+        ],
+        "terminal:pole_b_common": [
+          20.345002637575803,
+          22.645002637575804,
+          -0.325,
+          0.325,
+          18.41333150195053,
+          22.21333150195053
+        ],
+        "stamped contact strap pole_b_common": [
+          20.845002637575803,
+          22.145002637575804,
+          -2.0,
+          0.0,
+          20.06333150195053,
+          20.51333150195053
+        ]
+      }
+    },
+    {
+      "id": "switch.fender_super",
+      "file": "phase84.switch.fender_super.glb",
+      "triangles": 38598,
+      "parts": 85,
+      "bytes": 1182884,
+      "sha256": "ddaa5d2bc0d6bf39cd62361fea492f659e076262b5cc0992eeb94a3e00a158b1",
+      "geometry_hash": "2754a4963f1516f0ea18ba396c2e308f7aa012080fe8dd97d645edaf20859475",
+      "cad_bounds_mm": [
+        -23.8125,
+        23.8125,
+        -7.0,
+        6.4,
+        1.3000000000000003,
+        56.0
+      ],
+      "source_bounds_mm": [
+        -23.8125,
+        23.8125,
+        -7.0,
+        6.4,
+        1.300203021007448,
+        55.99813501535243
+      ],
+      "source_file": "assets/source/phase84.switch.fender_super.FCStd",
+      "materials": [
+        "brass",
+        "glass_epoxy",
+        "nickel",
+        "shaft_cream",
+        "steel",
+        "switch_black",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase84.switch.fender_super.png",
+      "definition_id": "production84.switch.fender_super",
+      "name": "Fender 0992251000 / four-pole five-way Super Switch",
+      "manufacturer": "Fender",
+      "part_number": "0992251000",
+      "kind": "fender_super",
+      "body_dimensions_mm": [
+        47.6,
+        18,
+        35
+      ],
+      "source_url": "https://www.fmicassets.com/Damroot/Original/10001/SM_0176770717_PUII_Strat-Jazz_Deluxe.pdf",
+      "base": "switch.blade.5way.fender_super_0992251000",
+      "facts": {
+        "pole_count": 4,
+        "position_count": 5,
+        "terminal_count": 24
+      },
+      "values": {
+        "position": 1
+      },
+      "fact_locator": "Fender service manual parts list, selected 0992251000 Super Switch; four poles and five states; no dimensional lug map",
+      "terminals": {
+        "pole_a_common": [
+          -2.5,
+          -5,
+          4.0
+        ],
+        "pole_a_throw_1": [
+          -5.9,
+          -5,
+          3.6
+        ],
+        "pole_a_throw_2": [
+          -9.3,
+          -5,
+          3.2
+        ],
+        "pole_a_throw_3": [
+          -12.7,
+          -5,
+          3.2
+        ],
+        "pole_a_throw_4": [
+          -16.1,
+          -5,
+          3.6
+        ],
+        "pole_a_throw_5": [
+          -19.5,
+          -5,
+          4.0
+        ],
+        "pole_b_common": [
+          2.5,
+          -5,
+          4.0
+        ],
+        "pole_b_throw_1": [
+          5.9,
+          -5,
+          3.6
+        ],
+        "pole_b_throw_2": [
+          9.3,
+          -5,
+          3.2
+        ],
+        "pole_b_throw_3": [
+          12.7,
+          -5,
+          3.2
+        ],
+        "pole_b_throw_4": [
+          16.1,
+          -5,
+          3.6
+        ],
+        "pole_b_throw_5": [
+          19.5,
+          -5,
+          4.0
+        ],
+        "pole_c_common": [
+          -2.5,
+          5,
+          4.0
+        ],
+        "pole_c_throw_1": [
+          -5.9,
+          5,
+          3.6
+        ],
+        "pole_c_throw_2": [
+          -9.3,
+          5,
+          3.2
+        ],
+        "pole_c_throw_3": [
+          -12.7,
+          5,
+          3.2
+        ],
+        "pole_c_throw_4": [
+          -16.1,
+          5,
+          3.6
+        ],
+        "pole_c_throw_5": [
+          -19.5,
+          5,
+          4.0
+        ],
+        "pole_d_common": [
+          2.5,
+          5,
+          4.0
+        ],
+        "pole_d_throw_1": [
+          5.9,
+          5,
+          3.6
+        ],
+        "pole_d_throw_2": [
+          9.3,
+          5,
+          3.2
+        ],
+        "pole_d_throw_3": [
+          12.7,
+          5,
+          3.2
+        ],
+        "pole_d_throw_4": [
+          16.1,
+          5,
+          3.6
+        ],
+        "pole_d_throw_5": [
+          19.5,
+          5,
+          4.0
+        ]
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them",
+        "Lug layout follows reference construction; metric fan-out coordinates are provisional, not dimensional measurements from photographs",
+        "Logical pole IDs do not certify installed viewing orientation; meter-check physical lug mapping"
+      ],
+      "batch": "phase84",
+      "verification": "PARTIAL_FIELDS; PROVISIONAL_FINE_GEOMETRY",
+      "license": "Original DIYILC CAD; no third-party CAD/photos bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center; z=0 at can underside / blade datum / Neutrik PCB terminal tips; extensions may lie below",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z"
+      },
+      "part_bounds_mm": {
+        "Fender rectangular contact wafer 0": [
+          -22.5,
+          22.5,
+          -5.6,
+          -4.3999999999999995,
+          3.0,
+          27.0
+        ],
+        "central rotating contact hub 0": [
+          -3.998756728003266,
+          3.998756728003265,
+          -5.9,
+          -3.9000000000000004,
+          21.0,
+          29.0
+        ],
+        "wafer silver contact sector (0, 0)": [
+          -16.55667539379598,
+          -14.957172702594676,
+          -4.35,
+          -3.9999999999999996,
+          21.42162915732911,
+          23.021629157329112
+        ],
+        "wafer silver contact sector (0, 1)": [
+          -15.300675938187053,
+          -13.701173246985748,
+          -4.35,
+          -3.9999999999999996,
+          17.43810781214881,
+          19.038107812148812
+        ],
+        "wafer silver contact sector (0, 2)": [
+          -13.0564624355043,
+          -11.456959744302996,
+          -4.35,
+          -3.9999999999999996,
+          13.915398245015371,
+          15.515398245015373
+        ],
+        "wafer silver contact sector (0, 3)": [
+          -9.976974327217395,
+          -8.37747163601609,
+          -4.35,
+          -3.9999999999999996,
+          11.093567291376134,
+          12.693567291376135
+        ],
+        "wafer silver contact sector (0, 4)": [
+          -6.27207363881135,
+          -4.672570947610044,
+          -4.35,
+          -3.9999999999999996,
+          9.164918067425464,
+          10.764918067425466
+        ],
+        "wafer silver contact sector (0, 5)": [
+          -2.194243229563185,
+          -0.5947405383618789,
+          -4.35,
+          -3.9999999999999996,
+          8.26088483053207,
+          9.860884830532072
+        ],
+        "wafer silver contact sector (0, 6)": [
+          1.9786194970702264,
+          3.5781221882715326,
+          -4.35,
+          -3.9999999999999996,
+          8.44307595180467,
+          10.04307595180467
+        ],
+        "wafer silver contact sector (0, 7)": [
+          5.96214084225054,
+          7.561643533451846,
+          -4.35,
+          -3.9999999999999996,
+          9.699075407413602,
+          11.299075407413604
+        ],
+        "wafer silver contact sector (0, 8)": [
+          9.484850409383975,
+          11.08435310058528,
+          -4.35,
+          -3.9999999999999996,
+          11.94328891009635,
+          13.54328891009635
+        ],
+        "wafer silver contact sector (0, 9)": [
+          12.306681363023213,
+          13.906184054224518,
+          -4.35,
+          -3.9999999999999996,
+          15.022777018383255,
+          16.622777018383257
+        ],
+        "wafer silver contact sector (0, 10)": [
+          14.235330586973882,
+          15.834833278175187,
+          -4.35,
+          -3.9999999999999996,
+          18.7276777067893,
+          20.327677706789302
+        ],
+        "wafer silver contact sector (0, 11)": [
+          15.139363823867276,
+          16.738866515068583,
+          -4.35,
+          -3.9999999999999996,
+          22.805508116037466,
+          24.405508116037467
+        ],
+        "wafer staked retaining rivet (0, -13)": [
+          -14.399564854801143,
+          -11.600435145198858,
+          -6.4,
+          -3.6000000000000005,
+          24.6,
+          27.4
+        ],
+        "wafer staked retaining rivet (0, 13)": [
+          11.600435145198857,
+          14.399564854801142,
+          -6.4,
+          -3.6000000000000005,
+          24.6,
+          27.4
+        ],
+        "Fender rectangular contact wafer 1": [
+          -22.5,
+          22.5,
+          4.4,
+          5.6000000000000005,
+          3.0,
+          27.0
+        ],
+        "central rotating contact hub 1": [
+          -3.998756728003266,
+          3.998756728003265,
+          4.1,
+          6.1,
+          21.0,
+          29.0
+        ],
+        "wafer silver contact sector (1, 0)": [
+          -16.55667539379598,
+          -14.957172702594676,
+          5.65,
+          6.0,
+          21.42162915732911,
+          23.021629157329112
+        ],
+        "wafer silver contact sector (1, 1)": [
+          -15.300675938187053,
+          -13.701173246985748,
+          5.65,
+          6.0,
+          17.43810781214881,
+          19.038107812148812
+        ],
+        "wafer silver contact sector (1, 2)": [
+          -13.0564624355043,
+          -11.456959744302996,
+          5.65,
+          6.0,
+          13.915398245015371,
+          15.515398245015373
+        ],
+        "wafer silver contact sector (1, 3)": [
+          -9.976974327217395,
+          -8.37747163601609,
+          5.65,
+          6.0,
+          11.093567291376134,
+          12.693567291376135
+        ],
+        "wafer silver contact sector (1, 4)": [
+          -6.27207363881135,
+          -4.672570947610044,
+          5.65,
+          6.0,
+          9.164918067425464,
+          10.764918067425466
+        ],
+        "wafer silver contact sector (1, 5)": [
+          -2.194243229563185,
+          -0.5947405383618789,
+          5.65,
+          6.0,
+          8.26088483053207,
+          9.860884830532072
+        ],
+        "wafer silver contact sector (1, 6)": [
+          1.9786194970702264,
+          3.5781221882715326,
+          5.65,
+          6.0,
+          8.44307595180467,
+          10.04307595180467
+        ],
+        "wafer silver contact sector (1, 7)": [
+          5.96214084225054,
+          7.561643533451846,
+          5.65,
+          6.0,
+          9.699075407413602,
+          11.299075407413604
+        ],
+        "wafer silver contact sector (1, 8)": [
+          9.484850409383975,
+          11.08435310058528,
+          5.65,
+          6.0,
+          11.94328891009635,
+          13.54328891009635
+        ],
+        "wafer silver contact sector (1, 9)": [
+          12.306681363023213,
+          13.906184054224518,
+          5.65,
+          6.0,
+          15.022777018383255,
+          16.622777018383257
+        ],
+        "wafer silver contact sector (1, 10)": [
+          14.235330586973882,
+          15.834833278175187,
+          5.65,
+          6.0,
+          18.7276777067893,
+          20.327677706789302
+        ],
+        "wafer silver contact sector (1, 11)": [
+          15.139363823867276,
+          16.738866515068583,
+          5.65,
+          6.0,
+          22.805508116037466,
+          24.405508116037467
+        ],
+        "wafer staked retaining rivet (1, -13)": [
+          -14.399564854801143,
+          -11.600435145198858,
+          3.6,
+          6.4,
+          24.6,
+          27.4
+        ],
+        "wafer staked retaining rivet (1, 13)": [
+          11.600435145198857,
+          14.399564854801142,
+          3.6,
+          6.4,
+          24.6,
+          27.4
+        ],
+        "extruded tapped mounting frame": [
+          -23.8125,
+          23.8125,
+          -4.7625,
+          4.7625,
+          35.0,
+          36.0
+        ],
+        "frame side support": [
+          -21.5,
+          21.5,
+          -5.4,
+          -4.6000000000000005,
+          27.0,
+          35.0
+        ],
+        "lever pivot boss": [
+          -2.9990675460024496,
+          2.9990675460024487,
+          -5.0,
+          5.0,
+          22.0,
+          28.0
+        ],
+        "neutral lever blade": [
+          -2.375,
+          2.375,
+          -0.635,
+          0.635,
+          25.0,
+          50.0
+        ],
+        "molded lever tip": [
+          -3.25,
+          3.25,
+          -2.0,
+          2.0,
+          47.0,
+          56.0
+        ],
+        "terminal:pole_a_common": [
+          -3.65,
+          -1.35,
+          -5.325,
+          -4.675,
+          2.1,
+          5.9
+        ],
+        "stamped contact strap pole_a_common": [
+          -3.15,
+          -1.8499999999999999,
+          -7.0,
+          -5.0,
+          3.75,
+          4.2
+        ],
+        "terminal:pole_a_throw_1": [
+          -7.050000000000001,
+          -4.750000000000001,
+          -5.325,
+          -4.675,
+          1.7000000000000002,
+          5.5
+        ],
+        "stamped contact strap pole_a_throw_1": [
+          -6.550000000000001,
+          -5.250000000000001,
+          -7.0,
+          -5.0,
+          3.35,
+          3.8000000000000003
+        ],
+        "terminal:pole_a_throw_2": [
+          -10.450000000000001,
+          -8.150000000000002,
+          -5.325,
+          -4.675,
+          1.3000000000000003,
+          5.1
+        ],
+        "stamped contact strap pole_a_throw_2": [
+          -9.950000000000001,
+          -8.65,
+          -7.0,
+          -5.0,
+          2.95,
+          3.4000000000000004
+        ],
+        "terminal:pole_a_throw_3": [
+          -13.85,
+          -11.55,
+          -5.325,
+          -4.675,
+          1.3000000000000003,
+          5.1
+        ],
+        "stamped contact strap pole_a_throw_3": [
+          -13.35,
+          -12.049999999999999,
+          -7.0,
+          -5.0,
+          2.95,
+          3.4000000000000004
+        ],
+        "terminal:pole_a_throw_4": [
+          -17.25,
+          -14.95,
+          -5.325,
+          -4.675,
+          1.7000000000000002,
+          5.5
+        ],
+        "stamped contact strap pole_a_throw_4": [
+          -16.75,
+          -15.45,
+          -7.0,
+          -5.0,
+          3.35,
+          3.8000000000000003
+        ],
+        "terminal:pole_a_throw_5": [
+          -20.65,
+          -18.349999999999998,
+          -5.325,
+          -4.675,
+          2.1,
+          5.9
+        ],
+        "stamped contact strap pole_a_throw_5": [
+          -20.15,
+          -18.849999999999998,
+          -7.0,
+          -5.0,
+          3.75,
+          4.2
+        ],
+        "terminal:pole_b_common": [
+          1.35,
+          3.65,
+          -5.325,
+          -4.675,
+          2.1,
+          5.9
+        ],
+        "stamped contact strap pole_b_common": [
+          1.85,
+          3.1500000000000004,
+          -7.0,
+          -5.0,
+          3.75,
+          4.2
+        ],
+        "terminal:pole_b_throw_1": [
+          4.75,
+          7.05,
+          -5.325,
+          -4.675,
+          1.7000000000000002,
+          5.5
+        ],
+        "stamped contact strap pole_b_throw_1": [
+          5.25,
+          6.55,
+          -7.0,
+          -5.0,
+          3.35,
+          3.8000000000000003
+        ],
+        "terminal:pole_b_throw_2": [
+          8.15,
+          10.45,
+          -5.325,
+          -4.675,
+          1.3000000000000003,
+          5.1
+        ],
+        "stamped contact strap pole_b_throw_2": [
+          8.65,
+          9.950000000000001,
+          -7.0,
+          -5.0,
+          2.95,
+          3.4000000000000004
+        ],
+        "terminal:pole_b_throw_3": [
+          11.549999999999999,
+          13.849999999999998,
+          -5.325,
+          -4.675,
+          1.3000000000000003,
+          5.1
+        ],
+        "stamped contact strap pole_b_throw_3": [
+          12.049999999999999,
+          13.35,
+          -7.0,
+          -5.0,
+          2.95,
+          3.4000000000000004
+        ],
+        "terminal:pole_b_throw_4": [
+          14.950000000000001,
+          17.25,
+          -5.325,
+          -4.675,
+          1.7000000000000002,
+          5.5
+        ],
+        "stamped contact strap pole_b_throw_4": [
+          15.450000000000001,
+          16.75,
+          -7.0,
+          -5.0,
+          3.35,
+          3.8000000000000003
+        ],
+        "terminal:pole_b_throw_5": [
+          18.35,
+          20.650000000000002,
+          -5.325,
+          -4.675,
+          2.1,
+          5.9
+        ],
+        "stamped contact strap pole_b_throw_5": [
+          18.85,
+          20.150000000000002,
+          -7.0,
+          -5.0,
+          3.75,
+          4.2
+        ],
+        "terminal:pole_c_common": [
+          -3.65,
+          -1.35,
+          4.675,
+          5.325,
+          2.1,
+          5.9
+        ],
+        "stamped contact strap pole_c_common": [
+          -3.15,
+          -1.8499999999999999,
+          3.0,
+          5.0,
+          3.75,
+          4.2
+        ],
+        "terminal:pole_c_throw_1": [
+          -7.050000000000001,
+          -4.750000000000001,
+          4.675,
+          5.325,
+          1.7000000000000002,
+          5.5
+        ],
+        "stamped contact strap pole_c_throw_1": [
+          -6.550000000000001,
+          -5.250000000000001,
+          3.0,
+          5.0,
+          3.35,
+          3.8000000000000003
+        ],
+        "terminal:pole_c_throw_2": [
+          -10.450000000000001,
+          -8.150000000000002,
+          4.675,
+          5.325,
+          1.3000000000000003,
+          5.1
+        ],
+        "stamped contact strap pole_c_throw_2": [
+          -9.950000000000001,
+          -8.65,
+          3.0,
+          5.0,
+          2.95,
+          3.4000000000000004
+        ],
+        "terminal:pole_c_throw_3": [
+          -13.85,
+          -11.55,
+          4.675,
+          5.325,
+          1.3000000000000003,
+          5.1
+        ],
+        "stamped contact strap pole_c_throw_3": [
+          -13.35,
+          -12.049999999999999,
+          3.0,
+          5.0,
+          2.95,
+          3.4000000000000004
+        ],
+        "terminal:pole_c_throw_4": [
+          -17.25,
+          -14.95,
+          4.675,
+          5.325,
+          1.7000000000000002,
+          5.5
+        ],
+        "stamped contact strap pole_c_throw_4": [
+          -16.75,
+          -15.45,
+          3.0,
+          5.0,
+          3.35,
+          3.8000000000000003
+        ],
+        "terminal:pole_c_throw_5": [
+          -20.65,
+          -18.349999999999998,
+          4.675,
+          5.325,
+          2.1,
+          5.9
+        ],
+        "stamped contact strap pole_c_throw_5": [
+          -20.15,
+          -18.849999999999998,
+          3.0,
+          5.0,
+          3.75,
+          4.2
+        ],
+        "terminal:pole_d_common": [
+          1.35,
+          3.65,
+          4.675,
+          5.325,
+          2.1,
+          5.9
+        ],
+        "stamped contact strap pole_d_common": [
+          1.85,
+          3.1500000000000004,
+          3.0,
+          5.0,
+          3.75,
+          4.2
+        ],
+        "terminal:pole_d_throw_1": [
+          4.75,
+          7.05,
+          4.675,
+          5.325,
+          1.7000000000000002,
+          5.5
+        ],
+        "stamped contact strap pole_d_throw_1": [
+          5.25,
+          6.55,
+          3.0,
+          5.0,
+          3.35,
+          3.8000000000000003
+        ],
+        "terminal:pole_d_throw_2": [
+          8.15,
+          10.45,
+          4.675,
+          5.325,
+          1.3000000000000003,
+          5.1
+        ],
+        "stamped contact strap pole_d_throw_2": [
+          8.65,
+          9.950000000000001,
+          3.0,
+          5.0,
+          2.95,
+          3.4000000000000004
+        ],
+        "terminal:pole_d_throw_3": [
+          11.549999999999999,
+          13.849999999999998,
+          4.675,
+          5.325,
+          1.3000000000000003,
+          5.1
+        ],
+        "stamped contact strap pole_d_throw_3": [
+          12.049999999999999,
+          13.35,
+          3.0,
+          5.0,
+          2.95,
+          3.4000000000000004
+        ],
+        "terminal:pole_d_throw_4": [
+          14.950000000000001,
+          17.25,
+          4.675,
+          5.325,
+          1.7000000000000002,
+          5.5
+        ],
+        "stamped contact strap pole_d_throw_4": [
+          15.450000000000001,
+          16.75,
+          3.0,
+          5.0,
+          3.35,
+          3.8000000000000003
+        ],
+        "terminal:pole_d_throw_5": [
+          18.35,
+          20.650000000000002,
+          4.675,
+          5.325,
+          2.1,
+          5.9
+        ],
+        "stamped contact strap pole_d_throw_5": [
+          18.85,
+          20.150000000000002,
+          3.0,
+          5.0,
+          3.75,
+          4.2
+        ]
+      }
+    },
+    {
+      "id": "switch.oak51970",
+      "file": "phase84.switch.oak51970.glb",
+      "triangles": 38636,
+      "parts": 85,
+      "bytes": 1171240,
+      "sha256": "a66dfcca250a39c68321683d3107512127c961ebc554f321d791c2df12593005",
+      "geometry_hash": "87f542c6415e7ba6568dcf883b42f67345e4544e8a3495b22cfe799db52a067f",
+      "cad_bounds_mm": [
+        -23.8125,
+        23.8125,
+        -9.5,
+        8.899999999999999,
+        1.273476571081487,
+        56.0
+      ],
+      "source_bounds_mm": [
+        -23.8125,
+        23.8125,
+        -9.5,
+        8.899999999999999,
+        1.2736795920889348,
+        55.99813501535243
+      ],
+      "source_file": "assets/source/phase84.switch.oak51970.FCStd",
+      "materials": [
+        "brass",
+        "glass_epoxy",
+        "nickel",
+        "shaft_cream",
+        "steel",
+        "switch_black",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase84.switch.oak51970.png",
+      "definition_id": "production84.switch.oak51970",
+      "name": "Oak Grigsby 51970 / four-pole five-way Super Switch",
+      "manufacturer": "Oak Grigsby",
+      "part_number": "51970",
+      "kind": "oak_super",
+      "body_dimensions_mm": [
+        47.625,
+        20.9,
+        34.9
+      ],
+      "source_url": "https://www.electro-nc.com/sites/electro-nc/files/OakGrigsbySuperSwitch.pdf",
+      "base": "switch.blade.5way.oak_grigsby_super",
+      "facts": {
+        "pole_count": 4,
+        "position_count": 5,
+        "side_envelope_mm": 20.9,
+        "wafer_envelope_height_mm": 34.9,
+        "mount_hole_pitch_mm": 41.275,
+        "mount_plate_width_mm": 16.1
+      },
+      "values": {
+        "position": 1
+      },
+      "fact_locator": "Oak Grigsby Super Switch drawing: 51970 row (not 52026), 4 poles/5 positions, side 20.9, height 34.9, mount pitch 41.275 and plate width 16.1 mm",
+      "terminals": {
+        "pole_a_common": [
+          -21.879481698102012,
+          -7.5,
+          22.70037380811162
+        ],
+        "pole_a_throw_1": [
+          -20.511123626741266,
+          -7.5,
+          17.04425945819397
+        ],
+        "pole_a_throw_2": [
+          -17.707663541830115,
+          -7.5,
+          11.94478449471857
+        ],
+        "pole_a_throw_3": [
+          -13.665251166122832,
+          -7.5,
+          7.758743938831529
+        ],
+        "pole_a_throw_4": [
+          -8.666722011000921,
+          -7.5,
+          4.77902253638484
+        ],
+        "pole_a_throw_5": [
+          -3.0618082211214483,
+          -7.5,
+          3.214102487685455
+        ],
+        "pole_b_common": [
+          2.7573311384146932,
+          -7.5,
+          3.173476571081487
+        ],
+        "pole_b_throw_1": [
+          8.38354827970602,
+          -7.5,
+          4.659987260529107
+        ],
+        "pole_b_throw_2": [
+          13.4231936058279,
+          -7.5,
+          7.5696278461858135
+        ],
+        "pole_b_throw_3": [
+          17.52365819653231,
+          -7.5,
+          11.698819473027742
+        ],
+        "pole_b_throw_4": [
+          20.39804480046932,
+          -7.5,
+          16.75865494484993
+        ],
+        "pole_b_throw_5": [
+          21.845241178343812,
+          -7.5,
+          22.39511269725698
+        ],
+        "pole_c_common": [
+          -21.879481698102012,
+          7.5,
+          22.70037380811162
+        ],
+        "pole_c_throw_1": [
+          -20.511123626741266,
+          7.5,
+          17.04425945819397
+        ],
+        "pole_c_throw_2": [
+          -17.707663541830115,
+          7.5,
+          11.94478449471857
+        ],
+        "pole_c_throw_3": [
+          -13.665251166122832,
+          7.5,
+          7.758743938831529
+        ],
+        "pole_c_throw_4": [
+          -8.666722011000921,
+          7.5,
+          4.77902253638484
+        ],
+        "pole_c_throw_5": [
+          -3.0618082211214483,
+          7.5,
+          3.214102487685455
+        ],
+        "pole_d_common": [
+          2.7573311384146932,
+          7.5,
+          3.173476571081487
+        ],
+        "pole_d_throw_1": [
+          8.38354827970602,
+          7.5,
+          4.659987260529107
+        ],
+        "pole_d_throw_2": [
+          13.4231936058279,
+          7.5,
+          7.5696278461858135
+        ],
+        "pole_d_throw_3": [
+          17.52365819653231,
+          7.5,
+          11.698819473027742
+        ],
+        "pole_d_throw_4": [
+          20.39804480046932,
+          7.5,
+          16.75865494484993
+        ],
+        "pole_d_throw_5": [
+          21.845241178343812,
+          7.5,
+          22.39511269725698
+        ]
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them",
+        "Lug layout follows reference construction; metric fan-out coordinates are provisional, not dimensional measurements from photographs",
+        "Logical pole IDs do not certify installed viewing orientation; meter-check physical lug mapping"
+      ],
+      "batch": "phase84",
+      "verification": "PARTIAL_FIELDS; PROVISIONAL_FINE_GEOMETRY",
+      "license": "Original DIYILC CAD; no third-party CAD/photos bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center; z=0 at can underside / blade datum / Neutrik PCB terminal tips; extensions may lie below",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z"
+      },
+      "part_bounds_mm": {
+        "Oak radial glass epoxy wafer 0": [
+          -21.0,
+          21.0,
+          -8.1,
+          -6.8999999999999995,
+          4.006527177982857,
+          33.0
+        ],
+        "central rotating contact hub 0": [
+          -3.998756728003266,
+          3.998756728003265,
+          -8.4,
+          -6.4,
+          21.0,
+          29.0
+        ],
+        "wafer silver contact sector (0, 0)": [
+          -16.55667539379598,
+          -14.957172702594676,
+          -6.85,
+          -6.5,
+          21.42162915732911,
+          23.021629157329112
+        ],
+        "wafer silver contact sector (0, 1)": [
+          -15.300675938187053,
+          -13.701173246985748,
+          -6.85,
+          -6.5,
+          17.43810781214881,
+          19.038107812148812
+        ],
+        "wafer silver contact sector (0, 2)": [
+          -13.0564624355043,
+          -11.456959744302996,
+          -6.85,
+          -6.5,
+          13.915398245015371,
+          15.515398245015373
+        ],
+        "wafer silver contact sector (0, 3)": [
+          -9.976974327217395,
+          -8.37747163601609,
+          -6.85,
+          -6.5,
+          11.093567291376134,
+          12.693567291376135
+        ],
+        "wafer silver contact sector (0, 4)": [
+          -6.27207363881135,
+          -4.672570947610044,
+          -6.85,
+          -6.5,
+          9.164918067425464,
+          10.764918067425466
+        ],
+        "wafer silver contact sector (0, 5)": [
+          -2.194243229563185,
+          -0.5947405383618789,
+          -6.85,
+          -6.5,
+          8.26088483053207,
+          9.860884830532072
+        ],
+        "wafer silver contact sector (0, 6)": [
+          1.9786194970702264,
+          3.5781221882715326,
+          -6.85,
+          -6.5,
+          8.44307595180467,
+          10.04307595180467
+        ],
+        "wafer silver contact sector (0, 7)": [
+          5.96214084225054,
+          7.561643533451846,
+          -6.85,
+          -6.5,
+          9.699075407413602,
+          11.299075407413604
+        ],
+        "wafer silver contact sector (0, 8)": [
+          9.484850409383975,
+          11.08435310058528,
+          -6.85,
+          -6.5,
+          11.94328891009635,
+          13.54328891009635
+        ],
+        "wafer silver contact sector (0, 9)": [
+          12.306681363023213,
+          13.906184054224518,
+          -6.85,
+          -6.5,
+          15.022777018383255,
+          16.622777018383257
+        ],
+        "wafer silver contact sector (0, 10)": [
+          14.235330586973882,
+          15.834833278175187,
+          -6.85,
+          -6.5,
+          18.7276777067893,
+          20.327677706789302
+        ],
+        "wafer silver contact sector (0, 11)": [
+          15.139363823867276,
+          16.738866515068583,
+          -6.85,
+          -6.5,
+          22.805508116037466,
+          24.405508116037467
+        ],
+        "wafer staked retaining rivet (0, -13)": [
+          -14.399564854801143,
+          -11.600435145198858,
+          -8.9,
+          -6.1000000000000005,
+          24.6,
+          27.4
+        ],
+        "wafer staked retaining rivet (0, 13)": [
+          11.600435145198857,
+          14.399564854801142,
+          -8.9,
+          -6.1000000000000005,
+          24.6,
+          27.4
+        ],
+        "Oak radial glass epoxy wafer 1": [
+          -21.0,
+          21.0,
+          6.9,
+          8.1,
+          4.006527177982857,
+          33.0
+        ],
+        "central rotating contact hub 1": [
+          -3.998756728003266,
+          3.998756728003265,
+          6.6,
+          8.6,
+          21.0,
+          29.0
+        ],
+        "wafer silver contact sector (1, 0)": [
+          -16.55667539379598,
+          -14.957172702594676,
+          8.15,
+          8.5,
+          21.42162915732911,
+          23.021629157329112
+        ],
+        "wafer silver contact sector (1, 1)": [
+          -15.300675938187053,
+          -13.701173246985748,
+          8.15,
+          8.5,
+          17.43810781214881,
+          19.038107812148812
+        ],
+        "wafer silver contact sector (1, 2)": [
+          -13.0564624355043,
+          -11.456959744302996,
+          8.15,
+          8.5,
+          13.915398245015371,
+          15.515398245015373
+        ],
+        "wafer silver contact sector (1, 3)": [
+          -9.976974327217395,
+          -8.37747163601609,
+          8.15,
+          8.5,
+          11.093567291376134,
+          12.693567291376135
+        ],
+        "wafer silver contact sector (1, 4)": [
+          -6.27207363881135,
+          -4.672570947610044,
+          8.15,
+          8.5,
+          9.164918067425464,
+          10.764918067425466
+        ],
+        "wafer silver contact sector (1, 5)": [
+          -2.194243229563185,
+          -0.5947405383618789,
+          8.15,
+          8.5,
+          8.26088483053207,
+          9.860884830532072
+        ],
+        "wafer silver contact sector (1, 6)": [
+          1.9786194970702264,
+          3.5781221882715326,
+          8.15,
+          8.5,
+          8.44307595180467,
+          10.04307595180467
+        ],
+        "wafer silver contact sector (1, 7)": [
+          5.96214084225054,
+          7.561643533451846,
+          8.15,
+          8.5,
+          9.699075407413602,
+          11.299075407413604
+        ],
+        "wafer silver contact sector (1, 8)": [
+          9.484850409383975,
+          11.08435310058528,
+          8.15,
+          8.5,
+          11.94328891009635,
+          13.54328891009635
+        ],
+        "wafer silver contact sector (1, 9)": [
+          12.306681363023213,
+          13.906184054224518,
+          8.15,
+          8.5,
+          15.022777018383255,
+          16.622777018383257
+        ],
+        "wafer silver contact sector (1, 10)": [
+          14.235330586973882,
+          15.834833278175187,
+          8.15,
+          8.5,
+          18.7276777067893,
+          20.327677706789302
+        ],
+        "wafer silver contact sector (1, 11)": [
+          15.139363823867276,
+          16.738866515068583,
+          8.15,
+          8.5,
+          22.805508116037466,
+          24.405508116037467
+        ],
+        "wafer staked retaining rivet (1, -13)": [
+          -14.399564854801143,
+          -11.600435145198858,
+          6.1,
+          8.899999999999999,
+          24.6,
+          27.4
+        ],
+        "wafer staked retaining rivet (1, 13)": [
+          11.600435145198857,
+          14.399564854801142,
+          6.1,
+          8.899999999999999,
+          24.6,
+          27.4
+        ],
+        "extruded tapped mounting frame": [
+          -23.8125,
+          23.8125,
+          -8.05,
+          8.05,
+          35.0,
+          36.0
+        ],
+        "frame side support": [
+          -21.5,
+          21.5,
+          -5.4,
+          -4.6000000000000005,
+          27.0,
+          35.0
+        ],
+        "lever pivot boss": [
+          -2.9990675460024496,
+          2.9990675460024487,
+          -5.0,
+          5.0,
+          22.0,
+          28.0
+        ],
+        "neutral lever blade": [
+          -2.375,
+          2.375,
+          -0.635,
+          0.635,
+          25.0,
+          50.0
+        ],
+        "molded lever tip": [
+          -3.25,
+          3.25,
+          -2.0,
+          2.0,
+          47.0,
+          56.0
+        ],
+        "terminal:pole_a_common": [
+          -23.02948169810201,
+          -20.72948169810201,
+          -7.825,
+          -7.175,
+          20.800373808111623,
+          24.600373808111623
+        ],
+        "stamped contact strap pole_a_common": [
+          -22.52948169810201,
+          -21.22948169810201,
+          -9.5,
+          -7.5,
+          22.45037380811162,
+          22.90037380811162
+        ],
+        "terminal:pole_a_throw_1": [
+          -21.661123626741265,
+          -19.361123626741264,
+          -7.825,
+          -7.175,
+          15.14425945819397,
+          18.94425945819397
+        ],
+        "stamped contact strap pole_a_throw_1": [
+          -21.161123626741265,
+          -19.861123626741264,
+          -9.5,
+          -7.5,
+          16.79425945819397,
+          17.24425945819397
+        ],
+        "terminal:pole_a_throw_2": [
+          -18.857663541830114,
+          -16.557663541830113,
+          -7.825,
+          -7.175,
+          10.04478449471857,
+          13.84478449471857
+        ],
+        "stamped contact strap pole_a_throw_2": [
+          -18.357663541830114,
+          -17.057663541830113,
+          -9.5,
+          -7.5,
+          11.69478449471857,
+          12.14478449471857
+        ],
+        "terminal:pole_a_throw_3": [
+          -14.815251166122833,
+          -12.515251166122834,
+          -7.825,
+          -7.175,
+          5.8587439388315286,
+          9.658743938831527
+        ],
+        "stamped contact strap pole_a_throw_3": [
+          -14.315251166122833,
+          -13.015251166122832,
+          -9.5,
+          -7.5,
+          7.508743938831529,
+          7.958743938831529
+        ],
+        "terminal:pole_a_throw_4": [
+          -9.816722011000921,
+          -7.516722011000922,
+          -7.825,
+          -7.175,
+          2.87902253638484,
+          6.67902253638484
+        ],
+        "stamped contact strap pole_a_throw_4": [
+          -9.316722011000921,
+          -8.01672201100092,
+          -9.5,
+          -7.5,
+          4.52902253638484,
+          4.97902253638484
+        ],
+        "terminal:pole_a_throw_5": [
+          -4.211808221121448,
+          -1.911808221121448,
+          -7.825,
+          -7.175,
+          1.3141024876854552,
+          5.1141024876854555
+        ],
+        "stamped contact strap pole_a_throw_5": [
+          -3.7118082211214483,
+          -2.411808221121448,
+          -9.5,
+          -7.5,
+          2.964102487685455,
+          3.4141024876854553
+        ],
+        "terminal:pole_b_common": [
+          1.6073311384146933,
+          3.907331138414693,
+          -7.825,
+          -7.175,
+          1.273476571081487,
+          5.073476571081487
+        ],
+        "stamped contact strap pole_b_common": [
+          2.1073311384146933,
+          3.407331138414693,
+          -9.5,
+          -7.5,
+          2.923476571081487,
+          3.373476571081487
+        ],
+        "terminal:pole_b_throw_1": [
+          7.233548279706019,
+          9.533548279706018,
+          -7.825,
+          -7.175,
+          2.759987260529107,
+          6.559987260529107
+        ],
+        "stamped contact strap pole_b_throw_1": [
+          7.733548279706019,
+          9.03354827970602,
+          -9.5,
+          -7.5,
+          4.409987260529107,
+          4.859987260529107
+        ],
+        "terminal:pole_b_throw_2": [
+          12.273193605827899,
+          14.5731936058279,
+          -7.825,
+          -7.175,
+          5.669627846185813,
+          9.469627846185812
+        ],
+        "stamped contact strap pole_b_throw_2": [
+          12.773193605827899,
+          14.0731936058279,
+          -9.5,
+          -7.5,
+          7.3196278461858135,
+          7.769627846185814
+        ],
+        "terminal:pole_b_throw_3": [
+          16.37365819653231,
+          18.673658196532312,
+          -7.825,
+          -7.175,
+          9.798819473027741,
+          13.598819473027742
+        ],
+        "stamped contact strap pole_b_throw_3": [
+          16.87365819653231,
+          18.173658196532312,
+          -9.5,
+          -7.5,
+          11.448819473027742,
+          11.898819473027741
+        ],
+        "terminal:pole_b_throw_4": [
+          19.248044800469323,
+          21.548044800469324,
+          -7.825,
+          -7.175,
+          14.85865494484993,
+          18.65865494484993
+        ],
+        "stamped contact strap pole_b_throw_4": [
+          19.748044800469323,
+          21.048044800469324,
+          -9.5,
+          -7.5,
+          16.50865494484993,
+          16.95865494484993
+        ],
+        "terminal:pole_b_throw_5": [
+          20.695241178343814,
+          22.995241178343814,
+          -7.825,
+          -7.175,
+          20.49511269725698,
+          24.295112697256982
+        ],
+        "stamped contact strap pole_b_throw_5": [
+          21.195241178343814,
+          22.495241178343814,
+          -9.5,
+          -7.5,
+          22.14511269725698,
+          22.59511269725698
+        ],
+        "terminal:pole_c_common": [
+          -23.02948169810201,
+          -20.72948169810201,
+          7.175,
+          7.825,
+          20.800373808111623,
+          24.600373808111623
+        ],
+        "stamped contact strap pole_c_common": [
+          -22.52948169810201,
+          -21.22948169810201,
+          5.5,
+          7.5,
+          22.45037380811162,
+          22.90037380811162
+        ],
+        "terminal:pole_c_throw_1": [
+          -21.661123626741265,
+          -19.361123626741264,
+          7.175,
+          7.825,
+          15.14425945819397,
+          18.94425945819397
+        ],
+        "stamped contact strap pole_c_throw_1": [
+          -21.161123626741265,
+          -19.861123626741264,
+          5.5,
+          7.5,
+          16.79425945819397,
+          17.24425945819397
+        ],
+        "terminal:pole_c_throw_2": [
+          -18.857663541830114,
+          -16.557663541830113,
+          7.175,
+          7.825,
+          10.04478449471857,
+          13.84478449471857
+        ],
+        "stamped contact strap pole_c_throw_2": [
+          -18.357663541830114,
+          -17.057663541830113,
+          5.5,
+          7.5,
+          11.69478449471857,
+          12.14478449471857
+        ],
+        "terminal:pole_c_throw_3": [
+          -14.815251166122833,
+          -12.515251166122834,
+          7.175,
+          7.825,
+          5.8587439388315286,
+          9.658743938831527
+        ],
+        "stamped contact strap pole_c_throw_3": [
+          -14.315251166122833,
+          -13.015251166122832,
+          5.5,
+          7.5,
+          7.508743938831529,
+          7.958743938831529
+        ],
+        "terminal:pole_c_throw_4": [
+          -9.816722011000921,
+          -7.516722011000922,
+          7.175,
+          7.825,
+          2.87902253638484,
+          6.67902253638484
+        ],
+        "stamped contact strap pole_c_throw_4": [
+          -9.316722011000921,
+          -8.01672201100092,
+          5.5,
+          7.5,
+          4.52902253638484,
+          4.97902253638484
+        ],
+        "terminal:pole_c_throw_5": [
+          -4.211808221121448,
+          -1.911808221121448,
+          7.175,
+          7.825,
+          1.3141024876854552,
+          5.1141024876854555
+        ],
+        "stamped contact strap pole_c_throw_5": [
+          -3.7118082211214483,
+          -2.411808221121448,
+          5.5,
+          7.5,
+          2.964102487685455,
+          3.4141024876854553
+        ],
+        "terminal:pole_d_common": [
+          1.6073311384146933,
+          3.907331138414693,
+          7.175,
+          7.825,
+          1.273476571081487,
+          5.073476571081487
+        ],
+        "stamped contact strap pole_d_common": [
+          2.1073311384146933,
+          3.407331138414693,
+          5.5,
+          7.5,
+          2.923476571081487,
+          3.373476571081487
+        ],
+        "terminal:pole_d_throw_1": [
+          7.233548279706019,
+          9.533548279706018,
+          7.175,
+          7.825,
+          2.759987260529107,
+          6.559987260529107
+        ],
+        "stamped contact strap pole_d_throw_1": [
+          7.733548279706019,
+          9.03354827970602,
+          5.5,
+          7.5,
+          4.409987260529107,
+          4.859987260529107
+        ],
+        "terminal:pole_d_throw_2": [
+          12.273193605827899,
+          14.5731936058279,
+          7.175,
+          7.825,
+          5.669627846185813,
+          9.469627846185812
+        ],
+        "stamped contact strap pole_d_throw_2": [
+          12.773193605827899,
+          14.0731936058279,
+          5.5,
+          7.5,
+          7.3196278461858135,
+          7.769627846185814
+        ],
+        "terminal:pole_d_throw_3": [
+          16.37365819653231,
+          18.673658196532312,
+          7.175,
+          7.825,
+          9.798819473027741,
+          13.598819473027742
+        ],
+        "stamped contact strap pole_d_throw_3": [
+          16.87365819653231,
+          18.173658196532312,
+          5.5,
+          7.5,
+          11.448819473027742,
+          11.898819473027741
+        ],
+        "terminal:pole_d_throw_4": [
+          19.248044800469323,
+          21.548044800469324,
+          7.175,
+          7.825,
+          14.85865494484993,
+          18.65865494484993
+        ],
+        "stamped contact strap pole_d_throw_4": [
+          19.748044800469323,
+          21.048044800469324,
+          5.5,
+          7.5,
+          16.50865494484993,
+          16.95865494484993
+        ],
+        "terminal:pole_d_throw_5": [
+          20.695241178343814,
+          22.995241178343814,
+          7.175,
+          7.825,
+          20.49511269725698,
+          24.295112697256982
+        ],
+        "stamped contact strap pole_d_throw_5": [
+          21.195241178343814,
+          22.495241178343814,
+          5.5,
+          7.5,
+          22.14511269725698,
+          22.59511269725698
+        ]
+      }
+    },
+    {
+      "id": "jack.neutrik_nmj6hcd2",
+      "file": "phase84.jack.neutrik_nmj6hcd2.glb",
+      "triangles": 35096,
+      "parts": 24,
+      "bytes": 883884,
+      "sha256": "70743acc4f2fdc69805b3b3e46cbbf7c5d5bd57d0fcad051fdf58a29a371572c",
+      "geometry_hash": "aa956ea2e3080325e09f7a0f4dd4273608724d8ccb70170c18f10c4a5beb7773",
+      "cad_bounds_mm": [
+        -10.305,
+        14.045,
+        -9.1,
+        9.1,
+        -0.35,
+        19.67
+      ],
+      "source_bounds_mm": [
+        -10.305,
+        14.045,
+        -9.1,
+        9.1,
+        -0.3491474175909384,
+        19.67
+      ],
+      "source_file": "assets/source/phase84.jack.neutrik_nmj6hcd2.FCStd",
+      "materials": [
+        "chrome",
+        "phosphor_bronze",
+        "switch_black",
+        "tinned_copper"
+      ],
+      "cad_notes": [
+        "Some fillet edges omitted by CAD kernel",
+        "Some fillet edges omitted by CAD kernel",
+        "Some fillet edges omitted by CAD kernel",
+        "Some fillet edges omitted by CAD kernel",
+        "Some fillet edges omitted by CAD kernel",
+        "Some fillet edges omitted by CAD kernel"
+      ],
+      "thumbnail": "phase84.jack.neutrik_nmj6hcd2.png",
+      "definition_id": "production84.jack.neutrik_nmj6hcd2",
+      "name": "Neutrik NMJ6HCD2 / switched stereo PCB jack",
+      "manufacturer": "Neutrik",
+      "part_number": "NMJ6HCD2",
+      "kind": "switched_stereo",
+      "body_dimensions_mm": [
+        20.61,
+        18.2,
+        15.67
+      ],
+      "source_url": "https://www.neutrik.com/en/product/nmj6hcd2",
+      "base": "output_jack.neutrik.nmj6hcd2",
+      "facts": {
+        "switching_contact_count": 3,
+        "terminal_count": 6
+      },
+      "values": {
+        "position": 1
+      },
+      "fact_locator": "NMJ6HCD2 product technical information and ST-NMJ6HCD2 drawing; six contacts, three normally closed pairs",
+      "terminals": {
+        "tip": [
+          -6.395,
+          -8.115,
+          0
+        ],
+        "tip_normal": [
+          -6.395,
+          8.115,
+          0
+        ],
+        "ring": [
+          -0.045,
+          -8.115,
+          0
+        ],
+        "ring_normal": [
+          -0.045,
+          8.115,
+          0
+        ],
+        "sleeve": [
+          6.305,
+          -8.115,
+          0
+        ],
+        "sleeve_normal": [
+          6.305,
+          8.115,
+          0
+        ]
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them"
+      ],
+      "batch": "phase84",
+      "verification": "PARTIAL_FIELDS; PROVISIONAL_FINE_GEOMETRY",
+      "license": "Original DIYILC CAD; no third-party CAD/photos bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center; z=0 at can underside / blade datum / Neutrik PCB terminal tips; extensions may lie below",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z"
+      },
+      "part_bounds_mm": {
+        "molded enclosed three contact jack housing": [
+          -10.305,
+          10.305,
+          -9.1,
+          9.1,
+          3.9999999999999996,
+          19.67
+        ],
+        "insulating contact bridge 0": [
+          -7.494999999999999,
+          -5.294999999999999,
+          -9.1,
+          9.1,
+          16.67,
+          18.67
+        ],
+        "independent switching spring (0, -1)": [
+          -6.645,
+          -6.145,
+          -8.0,
+          -2.0,
+          8.0,
+          8.35
+        ],
+        "independent switching spring (0, 1)": [
+          -6.645,
+          -6.145,
+          2.0,
+          8.0,
+          8.0,
+          8.35
+        ],
+        "insulating contact bridge 1": [
+          -1.145,
+          1.0550000000000002,
+          -9.1,
+          9.1,
+          16.67,
+          18.67
+        ],
+        "independent switching spring (1, -1)": [
+          -0.295,
+          0.20500000000000002,
+          -8.0,
+          -2.0,
+          10.5,
+          10.85
+        ],
+        "independent switching spring (1, 1)": [
+          -0.295,
+          0.20500000000000002,
+          2.0,
+          8.0,
+          10.5,
+          10.85
+        ],
+        "insulating contact bridge 2": [
+          5.205,
+          7.405,
+          -9.1,
+          9.1,
+          16.67,
+          18.67
+        ],
+        "independent switching spring (2, -1)": [
+          6.055,
+          6.555,
+          -8.0,
+          -2.0,
+          13.0,
+          13.35
+        ],
+        "independent switching spring (2, 1)": [
+          6.055,
+          6.555,
+          2.0,
+          8.0,
+          13.0,
+          13.35
+        ],
+        "chrome ferrule": [
+          10.304999999999998,
+          14.045,
+          -5.698447156901606,
+          5.698447156901607,
+          5.5600000000000005,
+          18.72
+        ],
+        "plastic mounting washer": [
+          10.305,
+          10.805,
+          -6.997824274005714,
+          6.9978242740057155,
+          5.140000000000001,
+          19.14
+        ],
+        "straight PCB contact leg tip": [
+          -6.694999999999999,
+          -6.095,
+          -8.715,
+          -7.515,
+          0.0,
+          4.1
+        ],
+        "terminal:tip": [
+          -6.744786789456683,
+          -6.045108786299714,
+          -8.464786789456683,
+          -7.765213210543317,
+          -0.35,
+          0.35
+        ],
+        "straight PCB contact leg tip_normal": [
+          -6.694999999999999,
+          -6.095,
+          7.515000000000001,
+          8.715,
+          0.0,
+          4.1
+        ],
+        "terminal:tip_normal": [
+          -6.744786789456683,
+          -6.045108786299714,
+          7.765213210543317,
+          8.464786789456683,
+          -0.35,
+          0.35
+        ],
+        "straight PCB contact leg ring": [
+          -0.345,
+          0.255,
+          -8.715,
+          -7.515,
+          0.0,
+          4.1
+        ],
+        "terminal:ring": [
+          -0.3947867894566835,
+          0.30489121370028577,
+          -8.464786789456683,
+          -7.765213210543317,
+          -0.35,
+          0.35
+        ],
+        "straight PCB contact leg ring_normal": [
+          -0.345,
+          0.255,
+          7.515000000000001,
+          8.715,
+          0.0,
+          4.1
+        ],
+        "terminal:ring_normal": [
+          -0.3947867894566835,
+          0.30489121370028577,
+          7.765213210543317,
+          8.464786789456683,
+          -0.35,
+          0.35
+        ],
+        "straight PCB contact leg sleeve": [
+          6.005,
+          6.6049999999999995,
+          -8.715,
+          -7.515,
+          0.0,
+          4.1
+        ],
+        "terminal:sleeve": [
+          5.955213210543317,
+          6.654891213700285,
+          -8.464786789456683,
+          -7.765213210543317,
+          -0.35,
+          0.35
+        ],
+        "straight PCB contact leg sleeve_normal": [
+          6.005,
+          6.6049999999999995,
+          7.515000000000001,
+          8.715,
+          0.0,
+          4.1
+        ],
+        "terminal:sleeve_normal": [
+          5.955213210543317,
+          6.654891213700285,
+          7.765213210543317,
+          8.464786789456683,
+          -0.35,
+          0.35
+        ]
+      }
+    },
+    {
+      "id": "jack.switchcraft152b",
+      "file": "phase84.jack.switchcraft152b.glb",
+      "triangles": 36756,
+      "parts": 8,
+      "bytes": 1602340,
+      "sha256": "ccb84f7a3af9b0fefdd72dc0b695f57b1ae3d54857e740f1bdb227fd6e1354a6",
+      "geometry_hash": "2408b9a09c16e180312e964dcc4ad91644affb4b0cd3d44cb8ec7ed0b1c0f35e",
+      "cad_bounds_mm": [
+        -22.5,
+        19.12991507068894,
+        -6.928203230275509,
+        6.92820323027551,
+        -2.0,
+        14.0
+      ],
+      "source_bounds_mm": [
+        -22.499796978992553,
+        19.12869011825271,
+        -6.928203230275509,
+        6.92820323027551,
+        -2.0,
+        14.0
+      ],
+      "source_file": "assets/source/phase84.jack.switchcraft152b.FCStd",
+      "materials": [
+        "nickel",
+        "switch_black",
+        "tinned_copper"
+      ],
+      "cad_notes": [],
+      "thumbnail": "phase84.jack.switchcraft152b.png",
+      "definition_id": "production84.jack.switchcraft152b",
+      "name": "Switchcraft 152B / enclosed long barrel stereo",
+      "manufacturer": "Switchcraft",
+      "part_number": "152B",
+      "kind": "barrel",
+      "body_dimensions_mm": [
+        40,
+        12,
+        12
+      ],
+      "source_url": "https://www.switchcraft.com/assets/1/24/152b_cd.pdf",
+      "base": "jack-trs",
+      "facts": {},
+      "values": {},
+      "fact_locator": "Drawing retrieval denied; no manufacturer dimensional facts promoted",
+      "terminals": {
+        "tip": [
+          -21,
+          -4,
+          5
+        ],
+        "ring": [
+          -21,
+          0,
+          7
+        ],
+        "sleeve": [
+          -21,
+          4,
+          5
+        ]
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them"
+      ],
+      "batch": "phase84",
+      "verification": "PARTIAL_FIELDS; PROVISIONAL_FINE_GEOMETRY",
+      "license": "Original DIYILC CAD; no third-party CAD/photos bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center; z=0 at can underside / blade datum / Neutrik PCB terminal tips; extensions may lie below",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z"
+      },
+      "part_bounds_mm": {
+        "enclosed deep panel metal barrel": [
+          -18.0,
+          18.0,
+          -5.9981350920048975,
+          5.998135092004899,
+          0.0,
+          12.0
+        ],
+        "long barrel thread helix": [
+          -4.129971602586856,
+          19.12991507068894,
+          -6.129946388007077,
+          6.129985575854745,
+          -0.12999999999999545,
+          12.129977826193269
+        ],
+        "barrel mounting hex nut 8": [
+          7.999999999999999,
+          10.000000000000002,
+          -6.928203230275509,
+          6.92820323027551,
+          -2.0,
+          14.0
+        ],
+        "barrel mounting hex nut 11": [
+          11.0,
+          13.000000000000002,
+          -6.928203230275509,
+          6.92820323027551,
+          -2.0,
+          14.0
+        ],
+        "rear insulating terminal cap": [
+          -20.0,
+          -18.0,
+          -5.798197255604734,
+          5.798197255604736,
+          0.20000000000000018,
+          11.8
+        ],
+        "terminal:tip": [
+          -22.5,
+          -19.5,
+          -4.325,
+          -3.6750000000000003,
+          3.1,
+          6.9
+        ],
+        "terminal:ring": [
+          -22.5,
+          -19.5,
+          -0.325,
+          0.325,
+          5.1,
+          8.899999999999999
+        ],
+        "terminal:sleeve": [
+          -22.5,
+          -19.5,
+          3.675,
+          4.325,
+          3.1,
+          6.9
+        ]
+      }
+    },
+    {
+      "id": "capacitor.nichicon_uvr",
+      "file": "phase84.capacitor.nichicon_uvr.glb",
+      "triangles": 34988,
+      "parts": 13,
+      "bytes": 901084,
+      "sha256": "7704625a87d35bb2f1448f36b4c8d39ab1971b7d28865576cd1dac6b3f03eea1",
+      "geometry_hash": "7b7eaed737ea27c13b318517d7a4313bc3e66315cba83dc4c67988c6c8fbc630",
+      "cad_bounds_mm": [
+        -4.05,
+        4.145,
+        -4.048741187103307,
+        4.048741187103306,
+        -5.35,
+        11.5
+      ],
+      "source_bounds_mm": [
+        -4.05,
+        4.145,
+        -4.048741187103307,
+        4.048741187103306,
+        -5.35,
+        11.5
+      ],
+      "source_file": "assets/source/phase84.capacitor.nichicon_uvr.FCStd",
+      "materials": [
+        "aluminum",
+        "rubber",
+        "shaft_cream",
+        "switch_black",
+        "tinned_copper"
+      ],
+      "cad_notes": [
+        "Some fillet edges omitted by CAD kernel",
+        "Some fillet edges omitted by CAD kernel"
+      ],
+      "thumbnail": "phase84.capacitor.nichicon_uvr.png",
+      "definition_id": "production84.capacitor.nichicon_uvr",
+      "name": "Nichicon UVR1E221MPD / 220 uF 25 V radial",
+      "manufacturer": "Nichicon",
+      "part_number": "UVR1E221MPD",
+      "kind": "electrolytic",
+      "body_dimensions_mm": [
+        8,
+        8,
+        11.5
+      ],
+      "source_url": "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-uvr.pdf",
+      "base": "capacitor.generic.electrolytic",
+      "facts": {
+        "can_diameter_mm": 8,
+        "can_length_mm": 11.5,
+        "lead_pitch_mm": 3.5,
+        "lead_diameter_mm": 0.6,
+        "capacitance_farads": 0.00022,
+        "voltage_rating": 25,
+        "tolerance_percent": 20,
+        "polarity": "polarized"
+      },
+      "values": {
+        "capacitance_farads": 0.00022,
+        "voltage_rating": 25,
+        "tolerance_percent": 20,
+        "polarity": "polarized",
+        "dielectric": "aluminum_electrolytic"
+      },
+      "fact_locator": "Nichicon UVR catalog p.2: 25 V / 220 uF standard-rating row, 8 x 11.5 can, 3.5 pitch, 0.6 lead; series specification +/-20%",
+      "terminals": {
+        "positive": [
+          -1.75,
+          0,
+          -5
+        ],
+        "negative": [
+          1.75,
+          0,
+          -5
+        ]
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them"
+      ],
+      "batch": "phase84",
+      "verification": "PARTIAL_FIELDS; PROVISIONAL_FINE_GEOMETRY",
+      "license": "Original DIYILC CAD; no third-party CAD/photos bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center; z=0 at can underside / blade datum / Neutrik PCB terminal tips; extensions may lie below",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z"
+      },
+      "part_bounds_mm": {
+        "aluminum drawn can": [
+          -4.0,
+          4.0,
+          -3.998756728003266,
+          3.998756728003265,
+          0.29999999999999993,
+          11.4
+        ],
+        "black PET insulating sleeve": [
+          -4.04,
+          4.04,
+          -4.038744295283299,
+          4.038744295283298,
+          0.6,
+          11.1
+        ],
+        "rolled can base crimp": [
+          -4.05,
+          4.05,
+          -4.048741187103307,
+          4.048741187103306,
+          0.3,
+          0.75
+        ],
+        "rubber lead seal": [
+          -3.6,
+          3.6,
+          -3.5988810552029395,
+          3.5988810552029387,
+          0.05,
+          0.65
+        ],
+        "pressure relief scored end": [
+          -3.8,
+          3.8,
+          -3.7988188916031023,
+          3.7988188916031014,
+          11.2,
+          11.5
+        ],
+        "negative polarity sleeve stripe": [
+          3.94,
+          4.06,
+          -0.75,
+          0.55,
+          1.0,
+          10.5
+        ],
+        "negative stripe minus 2.5": [
+          4.015,
+          4.145,
+          -0.525,
+          0.32499999999999996,
+          2.5,
+          2.7
+        ],
+        "negative stripe minus 5": [
+          4.015,
+          4.145,
+          -0.525,
+          0.32499999999999996,
+          5.0,
+          5.2
+        ],
+        "negative stripe minus 7.5": [
+          4.015,
+          4.145,
+          -0.525,
+          0.32499999999999996,
+          7.5,
+          7.7
+        ],
+        "sealed radial lead positive": [
+          -2.05,
+          -1.45,
+          -0.2999067546002449,
+          0.29990675460024485,
+          -5.0,
+          0.2999999999999998
+        ],
+        "terminal:positive": [
+          -2.0997867894566835,
+          -1.4001087862997141,
+          -0.3497867894566835,
+          0.3497867894566835,
+          -5.35,
+          -4.65
+        ],
+        "sealed radial lead negative": [
+          1.45,
+          2.05,
+          -0.2999067546002449,
+          0.29990675460024485,
+          -5.0,
+          0.2999999999999998
+        ],
+        "terminal:negative": [
+          1.4002132105433165,
+          2.099891213700286,
+          -0.3497867894566835,
+          0.3497867894566835,
+          -5.35,
+          -4.65
+        ]
+      }
+    },
+    {
+      "id": "capacitor.cde150",
+      "file": "phase84.capacitor.cde150.glb",
+      "triangles": 34788,
+      "parts": 8,
+      "bytes": 869048,
+      "sha256": "aba639d142ca796d8c4d289a076b44e9536c8c21458338d71413b17b250bc070",
+      "geometry_hash": "cb2f258ab1b2058db344f965628799d769d0cc5fa5c50fdde2006b9e334848d1",
+      "cad_bounds_mm": [
+        -12.349786789456683,
+        12.349891213700285,
+        -3.5349669781472866,
+        3.4989121370028577,
+        0.0,
+        7.0
+      ],
+      "source_bounds_mm": [
+        -12.349786789456683,
+        12.349891213700285,
+        -3.5349669781472866,
+        3.4989121370028577,
+        0.0,
+        7.0
+      ],
+      "source_file": "assets/source/phase84.capacitor.cde150.FCStd",
+      "materials": [
+        "epoxy_end",
+        "film_seam",
+        "film_yellow",
+        "tinned_copper"
+      ],
+      "cad_notes": [
+        "Some fillet edges omitted by CAD kernel",
+        "Some fillet edges omitted by CAD kernel"
+      ],
+      "thumbnail": "phase84.capacitor.cde150.png",
+      "definition_id": "production84.capacitor.cde150",
+      "name": "CDE 150223J630DB / 22 nF 630 V axial wrap-and-fill",
+      "manufacturer": "CDE",
+      "part_number": "150223J630DB",
+      "kind": "axial_film",
+      "body_dimensions_mm": [
+        16.5,
+        7,
+        7
+      ],
+      "source_url": "https://www.cde.com/resources/catalogs/150.pdf",
+      "base": "capacitor.generic.axial_film",
+      "facts": {
+        "body_length_max_mm": 16.5,
+        "body_diameter_max_mm": 7,
+        "lead_diameter_mm": 0.6,
+        "capacitance_farads": 2.2e-08,
+        "voltage_rating": 630,
+        "tolerance_percent": 5,
+        "polarity": "nonpolar"
+      },
+      "values": {
+        "capacitance_farads": 2.2e-08,
+        "voltage_rating": 630,
+        "tolerance_percent": 5,
+        "polarity": "nonpolar",
+        "dielectric": "metallized_polyester"
+      },
+      "fact_locator": "CDE 150 catalog p.4: 150223J630DB row, 0.022 uF/630 V, 7 x 16.5 maximum, 0.6 lead; J +/-5% ordering code",
+      "terminals": {
+        "a": [
+          -12,
+          0,
+          3.5
+        ],
+        "b": [
+          12,
+          0,
+          3.5
+        ]
+      },
+      "limitations": [
+        "Original detailed exterior; uncalled fine geometry, finishes and mounting coordinates provisional",
+        "No whole-component manufacturer certification",
+        "Terminal coordinates provisional unless a named source independently establishes them"
+      ],
+      "batch": "phase84",
+      "verification": "PARTIAL_FIELDS; PROVISIONAL_FINE_GEOMETRY",
+      "license": "Original DIYILC CAD; no third-party CAD/photos bundled",
+      "coordinate_system": {
+        "units": "mm",
+        "origin": "XY package center; z=0 at can underside / blade datum / Neutrik PCB terminal tips; extensions may lie below",
+        "forward": "-Y",
+        "rotation": "intrinsic X/Y/Z"
+      },
+      "part_bounds_mm": {
+        "metallized film winding wrap": [
+          -8.25,
+          8.25,
+          -3.498912137002857,
+          3.4989121370028577,
+          0.0,
+          7.0
+        ],
+        "epoxy axial end fill -8.3": [
+          -8.3,
+          -7.950000000000001,
+          -3.149020923302571,
+          3.149020923302572,
+          0.3500000000000001,
+          6.65
+        ],
+        "epoxy axial end fill 7.95": [
+          7.95,
+          8.3,
+          -3.149020923302571,
+          3.149020923302572,
+          0.3500000000000001,
+          6.65
+        ],
+        "outer PET overlap seam": [
+          -7.9,
+          7.9,
+          -3.5349669781472866,
+          -3.445033021852714,
+          3.4551320389467315,
+          3.545
+        ],
+        "axial tinned wire a": [
+          -12.0,
+          -8.2,
+          -0.29990675460024485,
+          0.2999067546002449,
+          3.2,
+          3.8
+        ],
+        "terminal:a": [
+          -12.349786789456683,
+          -11.650108786299715,
+          -0.3497867894566835,
+          0.3497867894566835,
+          3.15,
+          3.85
+        ],
+        "axial tinned wire b": [
+          8.2,
+          12.0,
+          -0.29990675460024485,
+          0.2999067546002449,
+          3.2,
+          3.8
+        ],
+        "terminal:b": [
+          11.650213210543317,
+          12.349891213700285,
+          -0.3497867894566835,
+          0.3497867894566835,
+          3.15,
+          3.85
+        ]
+      }
+    }
+  ]
+}

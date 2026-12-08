@@ -1,0 +1,38 @@
+{
+  "components": {
+    "PU1": {
+      "value": "Two coils",
+      "pins": {
+        "A+": "coil_a_start",
+        "A-": "coil_a_finish",
+        "B+": "coil_b_start",
+        "B-": "coil_b_finish",
+        "SH": "shield"
+      }
+    },
+    "J1": {
+      "value": "Audio",
+      "pins": {
+        "1": "T",
+        "2": "S"
+      }
+    }
+  },
+  "nets": [
+    [
+      "PU1:A+",
+      "J1:1"
+    ],
+    [
+      "PU1:A-",
+      "PU1:B+"
+    ],
+    [
+      "PU1:B-",
+      "J1:2"
+    ],
+    [
+      "PU1:SH"
+    ]
+  ]
+}

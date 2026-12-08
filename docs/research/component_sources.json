@@ -1,0 +1,3322 @@
+{
+  "sources": [
+    {
+      "id": "commons_pots",
+      "component_category": "potentiometer",
+      "manufacturer": null,
+      "product_name": "commons_pots",
+      "part_number": null,
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Potentiometers",
+      "source_type": "photograph_index",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": "https://commons.wikimedia.org/wiki/Category:Potentiometers",
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Housing, terminal-board and shaft morphology; license must be checked per file",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "tedss_pots",
+      "component_category": "potentiometer",
+      "manufacturer": null,
+      "product_name": "tedss_pots",
+      "part_number": null,
+      "source_url": "https://www.tedss.com/Potentiometers",
+      "source_type": "reseller",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Package variety; no photo-derived dimensions",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "jlc_symbols",
+      "component_category": "potentiometer",
+      "manufacturer": null,
+      "product_name": "jlc_symbols",
+      "part_number": null,
+      "source_url": "https://jlcpcb.com/blog/potentiometer-symbol-guide",
+      "source_type": "secondary",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": "https://jlcpcb.com/blog/potentiometer-symbol-guide",
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Symbol/terminal concepts; not physical lug-coordinate evidence",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "pot_library",
+      "component_category": "potentiometer",
+      "manufacturer": null,
+      "product_name": "pot_library",
+      "part_number": null,
+      "source_url": "https://www.potentiometers.com/pdf_library.cfm?tab=BR",
+      "source_type": "document_index",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Links to Bourns data; individual part suffix matters",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "tedss_caps",
+      "component_category": "capacitor",
+      "manufacturer": null,
+      "product_name": "tedss_caps",
+      "part_number": null,
+      "source_url": "https://capacitor.tedss.com/CapacitorGuide",
+      "source_type": "secondary",
+      "reviewed_date": "2026-12-01",
+      "access_status": "INACCESSIBLE_403",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "No facts extracted",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "eeworld_caps",
+      "component_category": "capacitor",
+      "manufacturer": null,
+      "product_name": "eeworld_caps",
+      "part_number": null,
+      "source_url": "https://en.eeworld.com.cn/news/mndz/eic104148.html",
+      "source_type": "secondary",
+      "reviewed_date": "2026-12-01",
+      "access_status": "INACCESSIBLE_502",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "No facts extracted",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "fuzzfaced_caps",
+      "component_category": "capacitor",
+      "manufacturer": null,
+      "product_name": "fuzzfaced_caps",
+      "part_number": null,
+      "source_url": "https://www.fuzzfaced.net/stratocaster-capacitors.html",
+      "source_type": "secondary",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Vintage construction/marking examples; historical text includes unit ambiguities and is not promoted to ratings",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "montances_caps",
+      "component_category": "capacitor",
+      "manufacturer": null,
+      "product_name": "montances_caps",
+      "part_number": null,
+      "source_url": "https://montancesguitarwiring.com/pages/capacitor-guide",
+      "source_type": "secondary",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Construction and application guide; not dimension evidence",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "ic_caps",
+      "component_category": "capacitor",
+      "manufacturer": null,
+      "product_name": "ic_caps",
+      "part_number": null,
+      "source_url": "https://www.ic-online.com/blog/post/the-ultimate-capacitor-color-code-chart",
+      "source_type": "secondary",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Marking overview; model markings will not assert an unverified rating",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "northcoast_resistors",
+      "component_category": "resistor",
+      "manufacturer": null,
+      "product_name": "northcoast_resistors",
+      "part_number": null,
+      "source_url": "https://northcoastsynthesis.com/resistor-gallery/",
+      "source_type": "render_reference",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Ray-traced resistor examples; not photographs or wattage dimensional evidence",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "digikey_color",
+      "component_category": "resistor",
+      "manufacturer": null,
+      "product_name": "digikey_color",
+      "part_number": null,
+      "source_url": "https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-resistor-color-code",
+      "source_type": "distributor",
+      "reviewed_date": "2026-12-01",
+      "access_status": "INACCESSIBLE_403",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Use manufacturer color-code reference instead",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "vishay_color",
+      "component_category": "resistor",
+      "manufacturer": "Vishay",
+      "product_name": "vishay_color",
+      "part_number": null,
+      "source_url": "https://www.vishay.com/en/resistors/color-code-calculator/",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": "https://www.vishay.com/en/resistors/color-code-calculator/",
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Digit/multiplier/tolerance behavior; existing runtime band algorithm retained",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "pickup_database",
+      "component_category": "pickup",
+      "manufacturer": null,
+      "product_name": "pickup_database",
+      "part_number": null,
+      "source_url": "https://guitarpickupdatabase.com/",
+      "source_type": "secondary",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Construction-family taxonomy; no copied dimension/color maps",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "bizarre_pickups",
+      "component_category": "pickup",
+      "manufacturer": null,
+      "product_name": "bizarre_pickups",
+      "part_number": null,
+      "source_url": "https://drowninginguitars.com/2012/06/29/the-bizarre-guitar-pickup-encyclopedia/",
+      "source_type": "photograph_reference",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": "https://drowninginguitars.com/2012/06/29/the-bizarre-guitar-pickup-encyclopedia/",
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Unusual housing morphology; resistance is not output level",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "commons_pickups",
+      "component_category": "pickup",
+      "manufacturer": null,
+      "product_name": "commons_pickups",
+      "part_number": null,
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Guitar_pickups",
+      "source_type": "photograph_index",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": "https://commons.wikimedia.org/wiki/Category:Guitar_pickups",
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "License varies by file; no images redistributed",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "producerhive_types",
+      "component_category": "pickup",
+      "manufacturer": null,
+      "product_name": "producerhive_types",
+      "part_number": null,
+      "source_url": "https://producerhive.com/buyer-guides/guitar-pickups/types-of-guitar-pickups/",
+      "source_type": "secondary",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Family overview; not product-specific construction proof",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "stringjoy_types",
+      "component_category": "pickup",
+      "manufacturer": null,
+      "product_name": "stringjoy_types",
+      "part_number": null,
+      "source_url": "https://stringjoy.com/types-of-guitar-pickups-explained-compared/",
+      "source_type": "secondary",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Construction overview; brand variations require separate evidence",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "montances_switch",
+      "component_category": "switch",
+      "manufacturer": null,
+      "product_name": "montances_switch",
+      "part_number": null,
+      "source_url": "https://montancesguitarwiring.com/pages/switch-guide",
+      "source_type": "secondary",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Switch-family guide; exact lug arrangement not inferred from appearance",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "stewmac_lugs",
+      "component_category": "switch",
+      "manufacturer": null,
+      "product_name": "stewmac_lugs",
+      "part_number": null,
+      "source_url": "https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/lug-maps-for-lever-switches/",
+      "source_type": "technical_instruction",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": "https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/lug-maps-for-lever-switches/",
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Existing conventional overlap/pole maps retained; not an exact manufacturer mechanical drawing",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "future_electricherald",
+      "component_category": "future_templates",
+      "manufacturer": null,
+      "product_name": "future_electricherald",
+      "part_number": null,
+      "source_url": "https://www.electricherald.com/guitar-templates/",
+      "source_type": "deferred_reference",
+      "reviewed_date": "2026-12-01",
+      "access_status": "DEFERRED",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Recorded only; no body/cavity work",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "future_genone",
+      "component_category": "future_templates",
+      "manufacturer": null,
+      "product_name": "future_genone",
+      "part_number": null,
+      "source_url": "https://genone-luthier-supply.com/collections/free-plans",
+      "source_type": "deferred_reference",
+      "reviewed_date": "2026-12-01",
+      "access_status": "DEFERRED",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Recorded only; no model reuse or body/cavity work",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "cts450g",
+      "component_category": "potentiometer",
+      "manufacturer": "CTS",
+      "product_name": "cts450g",
+      "part_number": "450G",
+      "source_url": "https://www.ctscorp.com/Files/DataSheets/Potentiometers/Potentiometer-450G-datasheet.pdf",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": "https://www.ctscorp.com/Files/DataSheets/Potentiometers/Potentiometer-450G-datasheet.pdf",
+      "mechanical_drawing_reference": "https://www.ctscorp.com/Files/DataSheets/Potentiometers/Potentiometer-450G-datasheet.pdf",
+      "electrical_diagram_reference": "https://www.ctscorp.com/Files/DataSheets/Potentiometers/Potentiometer-450G-datasheet.pdf",
+      "verified_dimensions": {
+        "potentiometer.cts.450gt24k504b4s": {
+          "shaft_total_length_mm": {
+            "category": "dimensions",
+            "locator": "p1 code 4",
+            "value": 12.7,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "cts_phase6"
+            ],
+            "note": ""
+          },
+          "shaft_diameter_mm": {
+            "category": "dimensions",
+            "locator": "p2 split shaft K",
+            "value": 6.0,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "cts_phase6"
+            ],
+            "note": ""
+          },
+          "bushing_length_mm": {
+            "category": "dimensions",
+            "locator": "p1 code 2",
+            "value": 6.35,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "cts_phase6"
+            ],
+            "note": ""
+          },
+          "body_diameter_mm": {
+            "category": "dimensions",
+            "locator": "p2 drawing",
+            "value": 23.8,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "cts_phase6"
+            ],
+            "note": ""
+          },
+          "body_depth_mm": {
+            "category": "dimensions",
+            "locator": "p2 drawing",
+            "value": 11.3,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "cts_phase6"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Rev B; existing 23.8 mm diameter / 11.3 mm depth facts retained for exact CTS variant",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "bourns183",
+      "component_category": "potentiometer",
+      "manufacturer": "Bourns",
+      "product_name": "bourns183",
+      "part_number": "PDB183-GTR",
+      "source_url": "https://www.bourns.com/docs/Product-Datasheets/PDB183-GTR.pdf",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": "https://www.bourns.com/docs/Product-Datasheets/PDB183-GTR.pdf",
+      "mechanical_drawing_reference": "https://www.bourns.com/docs/Product-Datasheets/PDB183-GTR.pdf",
+      "electrical_diagram_reference": "https://www.bourns.com/docs/Product-Datasheets/PDB183-GTR.pdf",
+      "verified_dimensions": {
+        "potentiometer.bourns.pdb183_gtr01_504a2": {
+          "housing_diameter_mm": {
+            "category": "unclassified",
+            "locator": "",
+            "value": 17,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "bourns"
+            ],
+            "note": ""
+          },
+          "shaft_diameter_mm": {
+            "category": "unclassified",
+            "locator": "",
+            "value": 6,
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "bourns"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "17 mm housing, split/plain shafts, DPDT; exact suffix/actuator map remains important",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "alpha_pots",
+      "component_category": "potentiometer",
+      "manufacturer": "Alpha",
+      "product_name": "alpha_pots",
+      "part_number": null,
+      "source_url": "https://www.taiwanalpha.com/downloads?id=99&target=products",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "SEARCH_INDEX_ONLY_TIMEOUT",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "RV16 family photographs/drawings found; no new dimensions promoted",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "sd_jb",
+      "component_category": "pickup",
+      "manufacturer": "Seymour Duncan",
+      "product_name": "sd_jb",
+      "part_number": "SH-4",
+      "source_url": "https://www.seymourduncan.com/single-product/jb-model",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": "https://www.seymourduncan.com/single-product/jb-model",
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Traditional two-bobbin screw/slug visual reference; generic reference is not SH-4 CAD",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "dimarzio_dp100",
+      "component_category": "pickup",
+      "manufacturer": "DiMarzio",
+      "product_name": "dimarzio_dp100",
+      "part_number": "DP100",
+      "source_url": "https://www.dimarzio.com/pickups/high-power/super-distortion",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": "https://www.dimarzio.com/pickups/high-power/super-distortion",
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Hex-pole visual family distinct from conventional screw/slug",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "emg81",
+      "component_category": "pickup",
+      "manufacturer": "EMG",
+      "product_name": "emg81",
+      "part_number": "81",
+      "source_url": "https://www.emgpickups.com/81.html",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": "https://www.emgpickups.com/81.html",
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Sealed active housing; hidden coil construction not inferred",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "fender_texas",
+      "component_category": "pickup",
+      "manufacturer": "Fender",
+      "product_name": "fender_texas",
+      "part_number": null,
+      "source_url": "https://www.fender.com/products/custom-shop-texas-special-strat-pickup-set",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "SEARCH_INDEX_ONLY_403",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Exact prior Texas Special product identity retained; no new mechanical geometry promoted",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "fishman_modern",
+      "component_category": "pickup",
+      "manufacturer": "Fishman",
+      "product_name": "fishman_modern",
+      "part_number": null,
+      "source_url": "https://fishman.com/doc/fluence-modern-humbuckers-install-guide/",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": "https://fishman.com/doc/fluence-modern-humbuckers-install-guide/",
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": "https://fishman.com/doc/fluence-modern-humbuckers-install-guide/",
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Installation guide entry; active multivoice model deferred",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "bareknuckle",
+      "component_category": "pickup",
+      "manufacturer": "Bare Knuckle",
+      "product_name": "bareknuckle",
+      "part_number": null,
+      "source_url": "https://www.bareknucklepickups.co.uk/support",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": "https://www.bareknucklepickups.co.uk/support",
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": "https://www.bareknucklepickups.co.uk/support",
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Separate dimensions/wiring support; specific products deferred",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "lollar",
+      "component_category": "pickup",
+      "manufacturer": "Lollar",
+      "product_name": "lollar",
+      "part_number": null,
+      "source_url": "https://www.lollarguitars.com/lollar-pickup-wiring-diagrams",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": "https://www.lollarguitars.com/lollar-pickup-wiring-diagrams",
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": "https://www.lollarguitars.com/lollar-pickup-wiring-diagrams",
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Installation/wiring library; specific models deferred",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "fralin",
+      "component_category": "pickup",
+      "manufacturer": "Fralin",
+      "product_name": "fralin",
+      "part_number": null,
+      "source_url": "https://www.fralinpickups.com/2021/10/27/demystifying-humbucker-color-codes/",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "INACCESSIBLE_403",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "No new conductor mapping claimed",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "railhammer",
+      "component_category": "pickup",
+      "manufacturer": "Railhammer",
+      "product_name": "railhammer",
+      "part_number": null,
+      "source_url": "https://railhammer.com/pickups/",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "INACCESSIBLE",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "No dimensions promoted",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "lace_dimensions",
+      "component_category": "pickup",
+      "manufacturer": "Lace",
+      "product_name": "lace_dimensions",
+      "part_number": null,
+      "source_url": "https://lacemusic.com/pages/pickup-dimensions",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "INACCESSIBLE",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Alternative manufacturer wiring page identifies product pages as dimension source",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "lace_wiring",
+      "component_category": "pickup",
+      "manufacturer": "Lace",
+      "product_name": "lace_wiring",
+      "part_number": null,
+      "source_url": "https://lacemusic.com/pages/wiring-diagrams",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": "https://lacemusic.com/pages/wiring-diagrams",
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": "https://lacemusic.com/pages/wiring-diagrams",
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Wiring library found; individual product geometry deferred",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "tvjones",
+      "component_category": "pickup",
+      "manufacturer": "TV Jones",
+      "product_name": "tvjones",
+      "part_number": null,
+      "source_url": "https://tvjones.com/pages/dimensions",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "INACCESSIBLE",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Filtertron generic target does not claim TV Jones dimensions",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "gibson",
+      "component_category": "pickup",
+      "manufacturer": "Gibson",
+      "product_name": "gibson",
+      "part_number": null,
+      "source_url": "https://www.gibson.com/en-US/Collection/pickups",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "INACCESSIBLE",
+      "photograph_reference": null,
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "Generic P90/PAF-style targets do not claim Gibson CAD",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "electroswitch_selectors",
+      "component_category": "switch",
+      "manufacturer": "Electroswitch / CRL / Oak Grigsby",
+      "product_name": "electroswitch_selectors",
+      "part_number": null,
+      "source_url": "https://www.electro-nc.com/open-frame-selector-guide",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED_SEARCH",
+      "photograph_reference": "https://www.electro-nc.com/open-frame-selector-guide",
+      "mechanical_drawing_reference": null,
+      "electrical_diagram_reference": null,
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {},
+      "known_visual_construction": "CRL/Oak families and independent pole counts; no new lug sequence inferred",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    },
+    {
+      "id": "switchcraft11",
+      "component_category": "jack",
+      "manufacturer": "Switchcraft",
+      "product_name": "switchcraft11",
+      "part_number": "11",
+      "source_url": "https://www.switchcraft.com/assets/1/24/11_cd.pdf",
+      "source_type": "manufacturer",
+      "reviewed_date": "2026-12-01",
+      "access_status": "REVIEWED",
+      "photograph_reference": "https://www.switchcraft.com/assets/1/24/11_cd.pdf",
+      "mechanical_drawing_reference": "https://www.switchcraft.com/assets/1/24/11_cd.pdf",
+      "electrical_diagram_reference": "https://www.switchcraft.com/assets/1/24/11_cd.pdf",
+      "verified_dimensions": {},
+      "verified_terminal_assignments": {
+        "output_jack.switchcraft.11": {
+          "terminal_roles": {
+            "category": "terminals",
+            "locator": "p1 TIP / SLEEVE",
+            "value": {
+              "tip": "tip",
+              "sleeve": "sleeve"
+            },
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "switchcraft_phase6"
+            ],
+            "note": ""
+          },
+          "contact_matrix": {
+            "category": "switch_contacts",
+            "locator": "p1 unswitched TS construction",
+            "value": [],
+            "status": "VERIFIED_MANUFACTURER",
+            "sources": [
+              "switchcraft_phase6"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "known_visual_construction": "Rev F; TS contacts, phenolic washers and spring/frame construction; proprietary drawing is not redistributed",
+      "missing_information": [
+        "No photo-derived dimensions",
+        "Exact model-specific geometry/terminal coordinates require independent evidence"
+      ],
+      "verification_status": "REFERENCE_ONLY; NOT A WHOLE-COMPONENT ACCURACY CLAIM",
+      "license_and_attribution": "Link-only research; no third-party image or CAD redistribution. Commons licensing is file-specific."
+    }
+  ],
+  "existing_product_evidence": [
+    {
+      "definition_id": "pickup.seymour_duncan.sh4.bridge.4c.uncovered",
+      "manufacturer": "manufacturer.seymour_duncan",
+      "part_number": "SH-4",
+      "mechanical_evidence": {
+        "cable_exit_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": ""
+        },
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            68.45299999999999,
+            36.5252,
+            19.7104
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "sd_hb_dims"
+          ],
+          "note": ""
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": [
+              -8.0,
+              23.2626,
+              2
+            ],
+            "coil_a_finish": [
+              -4.0,
+              23.2626,
+              2
+            ],
+            "coil_b_start": [
+              0.0,
+              23.2626,
+              2
+            ],
+            "coil_b_finish": [
+              4.0,
+              23.2626,
+              2
+            ],
+            "shield": [
+              8.0,
+              23.2626,
+              2
+            ]
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+        },
+        "terminal_dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Not completely established for this exact product/variant."
+        },
+        "pole_row_separation_mm": {
+          "category": "dimensions",
+          "locator": ".500 inch row separation",
+          "value": 12.7,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "sd_hb_dims"
+          ],
+          "note": ""
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": "coil_a_start",
+            "coil_a_finish": "coil_a_finish",
+            "coil_b_start": "coil_b_start",
+            "coil_b_finish": "coil_b_finish",
+            "shield": "shield"
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+        },
+        "coil_terminals": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            {
+              "id": "coil_a",
+              "start": "coil_a_start",
+              "finish": "coil_a_finish"
+            },
+            {
+              "id": "coil_b",
+              "start": "coil_b_start",
+              "finish": "coil_b_finish"
+            }
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "sd_colors"
+          ],
+          "note": "Coil A/B are functional identities, not inferred magnetic polarity"
+        },
+        "conductor_mapping": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": "black",
+            "coil_a_finish": "white",
+            "coil_b_start": "green",
+            "coil_b_finish": "red",
+            "shield": "bare"
+          },
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "sd_colors"
+          ],
+          "note": "Applies only to the selected four-conductor side-by-side model variant; not every historical product"
+        }
+      },
+      "sources": {
+        "sd_jb": {
+          "id": "sd_jb",
+          "title": "JB Model SH-4 product page",
+          "url": "https://www.seymourduncan.com/single-product/jb-model",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "sd_hb_dims": {
+          "id": "sd_hb_dims",
+          "title": "6-string uncovered humbucker, short magnet, short leg drawing",
+          "url": "https://www.seymourduncan.com/wp-content/uploads/2019/08/HB-6-String-Uncovered-Short-Magnet-Short-Leg-Bottom-Plate.gif",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "sd_colors": {
+          "id": "sd_colors",
+          "title": "Seymour Duncan humbucker wire color code chart",
+          "url": "https://www.seymourduncan.com/images/wiring-diagrams/WD_Pickup_Color_Codes.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    },
+    {
+      "definition_id": "pickup.seymour_duncan.sh1.bridge.4c",
+      "manufacturer": "manufacturer.seymour_duncan",
+      "part_number": "SH-1b",
+      "mechanical_evidence": {
+        "cable_exit_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": ""
+        },
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            69,
+            37,
+            22
+          ],
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Explicit approximate preview envelope, not manufacturer geometry"
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": [
+              -8.0,
+              23.5,
+              2
+            ],
+            "coil_a_finish": [
+              -4.0,
+              23.5,
+              2
+            ],
+            "coil_b_start": [
+              0.0,
+              23.5,
+              2
+            ],
+            "coil_b_finish": [
+              4.0,
+              23.5,
+              2
+            ],
+            "shield": [
+              8.0,
+              23.5,
+              2
+            ]
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+        },
+        "terminal_dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Not completely established for this exact product/variant."
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": "coil_a_start",
+            "coil_a_finish": "coil_a_finish",
+            "coil_b_start": "coil_b_start",
+            "coil_b_finish": "coil_b_finish",
+            "shield": "shield"
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+        },
+        "coil_terminals": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            {
+              "id": "coil_a",
+              "start": "coil_a_start",
+              "finish": "coil_a_finish"
+            },
+            {
+              "id": "coil_b",
+              "start": "coil_b_start",
+              "finish": "coil_b_finish"
+            }
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "sd_colors"
+          ],
+          "note": "Coil A/B are functional identities, not inferred magnetic polarity"
+        },
+        "conductor_mapping": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": "black",
+            "coil_a_finish": "white",
+            "coil_b_start": "green",
+            "coil_b_finish": "red",
+            "shield": "bare"
+          },
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "sd_colors"
+          ],
+          "note": "Applies only to the selected four-conductor side-by-side model variant; not every historical product"
+        }
+      },
+      "sources": {
+        "sd_59": {
+          "id": "sd_59",
+          "title": "59 Model, four-conductor option",
+          "url": "https://www.seymourduncan.com/single-product/59-model",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "sd_colors": {
+          "id": "sd_colors",
+          "title": "Seymour Duncan humbucker wire color code chart",
+          "url": "https://www.seymourduncan.com/images/wiring-diagrams/WD_Pickup_Color_Codes.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    },
+    {
+      "definition_id": "pickup.seymour_duncan.shr1.bridge",
+      "manufacturer": "manufacturer.seymour_duncan",
+      "part_number": "SHR-1b",
+      "mechanical_evidence": {
+        "cable_exit_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": ""
+        },
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            70,
+            18,
+            20
+          ],
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Explicit approximate preview envelope, not manufacturer geometry"
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": [
+              -8.0,
+              14.0,
+              2
+            ],
+            "coil_a_finish": [
+              -4.0,
+              14.0,
+              2
+            ],
+            "coil_b_start": [
+              0.0,
+              14.0,
+              2
+            ],
+            "coil_b_finish": [
+              4.0,
+              14.0,
+              2
+            ],
+            "shield": [
+              8.0,
+              14.0,
+              2
+            ]
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+        },
+        "terminal_dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Not completely established for this exact product/variant."
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": "coil_a_start",
+            "coil_a_finish": "coil_a_finish",
+            "coil_b_start": "coil_b_start",
+            "coil_b_finish": "coil_b_finish",
+            "shield": "shield"
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+        },
+        "coil_terminals": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            {
+              "id": "coil_a",
+              "start": "coil_a_start",
+              "finish": "coil_a_finish"
+            },
+            {
+              "id": "coil_b",
+              "start": "coil_b_start",
+              "finish": "coil_b_finish"
+            }
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "sd_colors"
+          ],
+          "note": "Coil A/B are functional identities, not inferred magnetic polarity"
+        },
+        "conductor_mapping": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": "black",
+            "coil_a_finish": "white",
+            "coil_b_start": "green",
+            "coil_b_finish": "red",
+            "shield": "bare"
+          },
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "sd_colors"
+          ],
+          "note": "Applies only to the selected four-conductor side-by-side model variant; not every historical product"
+        }
+      },
+      "sources": {
+        "sd_rails": {
+          "id": "sd_rails",
+          "title": "Hot Rails for Strat SHR-1",
+          "url": "https://www.seymourduncan.com/single-product/hot-rails-strat",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "sd_colors": {
+          "id": "sd_colors",
+          "title": "Seymour Duncan humbucker wire color code chart",
+          "url": "https://www.seymourduncan.com/images/wiring-diagrams/WD_Pickup_Color_Codes.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    },
+    {
+      "definition_id": "pickup.seymour_duncan.spb1",
+      "manufacturer": "manufacturer.seymour_duncan",
+      "part_number": "SPB-1",
+      "mechanical_evidence": {
+        "cable_exit_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": ""
+        },
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            68,
+            37,
+            18
+          ],
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Explicit approximate preview envelope, not manufacturer geometry"
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "hot": [
+              -3,
+              22.5,
+              2
+            ],
+            "return": [
+              3,
+              22.5,
+              2
+            ]
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+        },
+        "terminal_dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Not completely established for this exact product/variant."
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "hot": "hot",
+            "return": "return"
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+        },
+        "coil_terminals": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            {
+              "id": "coil_a"
+            },
+            {
+              "id": "coil_b"
+            }
+          ],
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional coil references; internal connections may not be exposed"
+        },
+        "conductor_mapping": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Model-specific colors not verified; use functional terminal labels"
+        }
+      },
+      "sources": {
+        "sd_p": {
+          "id": "sd_p",
+          "title": "Vintage P-Bass SPB-1",
+          "url": "https://www.seymourduncan.com/single-product/vintage-p-bass",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    },
+    {
+      "definition_id": "pickup.seymour_duncan.sjb1.neck",
+      "manufacturer": "manufacturer.seymour_duncan",
+      "part_number": "SJB-1n",
+      "mechanical_evidence": {
+        "cable_exit_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": ""
+        },
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            92,
+            19,
+            18
+          ],
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Explicit approximate preview envelope, not manufacturer geometry"
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "hot": [
+              -3,
+              13.5,
+              2
+            ],
+            "return": [
+              3,
+              13.5,
+              2
+            ]
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+        },
+        "terminal_dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Not completely established for this exact product/variant."
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "hot": "hot",
+            "return": "return"
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+        },
+        "coil_terminals": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            {
+              "id": "coil_a",
+              "start": "hot",
+              "finish": "return"
+            }
+          ],
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional coil references; internal connections may not be exposed"
+        },
+        "conductor_mapping": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Model-specific colors not verified; use functional terminal labels"
+        }
+      },
+      "sources": {
+        "sd_j": {
+          "id": "sd_j",
+          "title": "Vintage Jazz Bass SJB-1",
+          "url": "https://www.seymourduncan.com/single-product/vintage-jazz-bass",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    },
+    {
+      "definition_id": "pickup.dimarzio.dp100.standard",
+      "manufacturer": "manufacturer.dimarzio",
+      "part_number": "DP100CR",
+      "mechanical_evidence": {
+        "cable_exit_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": ""
+        },
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            68.58,
+            37.083999999999996,
+            23.622
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "dp100_dims"
+          ],
+          "note": ""
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": [
+              -8.0,
+              23.541999999999998,
+              2
+            ],
+            "coil_a_finish": [
+              -4.0,
+              23.541999999999998,
+              2
+            ],
+            "coil_b_start": [
+              0.0,
+              23.541999999999998,
+              2
+            ],
+            "coil_b_finish": [
+              4.0,
+              23.541999999999998,
+              2
+            ],
+            "shield": [
+              8.0,
+              23.541999999999998,
+              2
+            ]
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+        },
+        "pole_spacing_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": 48.767999999999994,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "dp100_dims"
+          ],
+          "note": "Primary inch callout converted at exactly 25.4 mm/in; bracketed metric values rounded"
+        },
+        "body_height_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": 16.002,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "dp100_dims"
+          ],
+          "note": ""
+        },
+        "mounting_centers_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": 78.74,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "dp100_dims"
+          ],
+          "note": ""
+        },
+        "terminal_dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Not completely established for this exact product/variant."
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": "coil_a_start",
+            "coil_a_finish": "coil_a_finish",
+            "coil_b_start": "coil_b_start",
+            "coil_b_finish": "coil_b_finish",
+            "shield": "shield"
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+        },
+        "coil_terminals": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            {
+              "id": "coil_a",
+              "start": "coil_a_start",
+              "finish": "coil_a_finish"
+            },
+            {
+              "id": "coil_b",
+              "start": "coil_b_start",
+              "finish": "coil_b_finish"
+            }
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "dimarzio_4c"
+          ],
+          "note": "Coil A/B are functional identities, not inferred magnetic polarity"
+        },
+        "conductor_mapping": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": "red",
+            "coil_a_finish": "black",
+            "coil_b_start": "green",
+            "coil_b_finish": "white",
+            "shield": "bare"
+          },
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "dimarzio_4c"
+          ],
+          "note": "Applies only to the selected four-conductor side-by-side model variant; not every historical product"
+        }
+      },
+      "sources": {
+        "dimarzio_dp100": {
+          "id": "dimarzio_dp100",
+          "title": "Super Distortion DP100 current product specifications",
+          "url": "https://www.dimarzio.com/pickups/high-power/super-distortion",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "dp100_dims": {
+          "id": "dp100_dims",
+          "title": "DP100 standard and F-space dimensional drawing",
+          "url": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/2023-05/DP100%20style.PDF",
+          "revision": "Filename directory 2023-05; drawing revision not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "dimarzio_4c": {
+          "id": "dimarzio_4c",
+          "title": "DiMarzio 4-conductor pickup instructions, side-by-side coils",
+          "url": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/diagrams/4Conductor_43.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    },
+    {
+      "definition_id": "pickup.dimarzio.dp100.f_spaced",
+      "manufacturer": "manufacturer.dimarzio",
+      "part_number": "DP100",
+      "mechanical_evidence": {
+        "cable_exit_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": ""
+        },
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            68.58,
+            37.083999999999996,
+            24.383999999999997
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "dp100_dims"
+          ],
+          "note": ""
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": [
+              -8.0,
+              23.541999999999998,
+              2
+            ],
+            "coil_a_finish": [
+              -4.0,
+              23.541999999999998,
+              2
+            ],
+            "coil_b_start": [
+              0.0,
+              23.541999999999998,
+              2
+            ],
+            "coil_b_finish": [
+              4.0,
+              23.541999999999998,
+              2
+            ],
+            "shield": [
+              8.0,
+              23.541999999999998,
+              2
+            ]
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+        },
+        "pole_spacing_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": 51.053999999999995,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "dp100_dims"
+          ],
+          "note": "Primary inch callout converted at exactly 25.4 mm/in; bracketed metric values rounded"
+        },
+        "body_height_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": 16.764,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "dp100_dims"
+          ],
+          "note": ""
+        },
+        "mounting_centers_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": 78.74,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "dp100_dims"
+          ],
+          "note": ""
+        },
+        "terminal_dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Not completely established for this exact product/variant."
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": "coil_a_start",
+            "coil_a_finish": "coil_a_finish",
+            "coil_b_start": "coil_b_start",
+            "coil_b_finish": "coil_b_finish",
+            "shield": "shield"
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+        },
+        "coil_terminals": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            {
+              "id": "coil_a",
+              "start": "coil_a_start",
+              "finish": "coil_a_finish"
+            },
+            {
+              "id": "coil_b",
+              "start": "coil_b_start",
+              "finish": "coil_b_finish"
+            }
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "dimarzio_4c"
+          ],
+          "note": "Coil A/B are functional identities, not inferred magnetic polarity"
+        },
+        "conductor_mapping": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": "red",
+            "coil_a_finish": "black",
+            "coil_b_start": "green",
+            "coil_b_finish": "white",
+            "shield": "bare"
+          },
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "dimarzio_4c"
+          ],
+          "note": "Applies only to the selected four-conductor side-by-side model variant; not every historical product"
+        }
+      },
+      "sources": {
+        "dimarzio_dp100": {
+          "id": "dimarzio_dp100",
+          "title": "Super Distortion DP100 current product specifications",
+          "url": "https://www.dimarzio.com/pickups/high-power/super-distortion",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "dp100_dims": {
+          "id": "dp100_dims",
+          "title": "DP100 standard and F-space dimensional drawing",
+          "url": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/2023-05/DP100%20style.PDF",
+          "revision": "Filename directory 2023-05; drawing revision not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "dimarzio_4c": {
+          "id": "dimarzio_4c",
+          "title": "DiMarzio 4-conductor pickup instructions, side-by-side coils",
+          "url": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/diagrams/4Conductor_43.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    },
+    {
+      "definition_id": "pickup.dimarzio.dp102",
+      "manufacturer": "manufacturer.dimarzio",
+      "part_number": "DP102CR",
+      "mechanical_evidence": {
+        "cable_exit_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": ""
+        },
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            69,
+            37,
+            24
+          ],
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Explicit approximate preview envelope, not manufacturer geometry"
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": [
+              -8.0,
+              23.5,
+              2
+            ],
+            "coil_a_finish": [
+              -4.0,
+              23.5,
+              2
+            ],
+            "coil_b_start": [
+              0.0,
+              23.5,
+              2
+            ],
+            "coil_b_finish": [
+              4.0,
+              23.5,
+              2
+            ],
+            "shield": [
+              8.0,
+              23.5,
+              2
+            ]
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+        },
+        "terminal_dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Not completely established for this exact product/variant."
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": "coil_a_start",
+            "coil_a_finish": "coil_a_finish",
+            "coil_b_start": "coil_b_start",
+            "coil_b_finish": "coil_b_finish",
+            "shield": "shield"
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+        },
+        "coil_terminals": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            {
+              "id": "coil_a",
+              "start": "coil_a_start",
+              "finish": "coil_a_finish"
+            },
+            {
+              "id": "coil_b",
+              "start": "coil_b_start",
+              "finish": "coil_b_finish"
+            }
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "dimarzio_4c"
+          ],
+          "note": "Coil A/B are functional identities, not inferred magnetic polarity"
+        },
+        "conductor_mapping": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "coil_a_start": "red",
+            "coil_a_finish": "black",
+            "coil_b_start": "green",
+            "coil_b_finish": "white",
+            "shield": "bare"
+          },
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "dimarzio_4c"
+          ],
+          "note": "Applies only to the selected four-conductor side-by-side model variant; not every historical product"
+        }
+      },
+      "sources": {
+        "dimarzio_dp102": {
+          "id": "dimarzio_dp102",
+          "title": "X2N DP102 current product specifications",
+          "url": "https://www.dimarzio.com/pickups/high-power/x2n",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "dimarzio_4c": {
+          "id": "dimarzio_4c",
+          "title": "DiMarzio 4-conductor pickup instructions, side-by-side coils",
+          "url": "https://d2emr0qhzqfj88.cloudfront.net/s3fs-public/diagrams/4Conductor_43.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    },
+    {
+      "definition_id": "pickup.emg.81.solderless",
+      "manufacturer": "manufacturer.emg",
+      "part_number": "81",
+      "mechanical_evidence": {
+        "cable_exit_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": ""
+        },
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            69.8,
+            38.1,
+            22.8
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "emg_h"
+          ],
+          "note": ""
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "signal": [
+              -4,
+              23.05,
+              2
+            ],
+            "ground": [
+              0,
+              23.05,
+              2
+            ],
+            "power_positive": [
+              4,
+              23.05,
+              2
+            ]
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+        },
+        "terminal_dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Not completely established for this exact product/variant."
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "signal": "signal",
+            "ground": "ground",
+            "power_positive": "power_positive"
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+        },
+        "coil_terminals": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            {
+              "id": "coil_a"
+            },
+            {
+              "id": "coil_b"
+            }
+          ],
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional coil references; internal connections may not be exposed"
+        },
+        "conductor_mapping": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Model-specific colors not verified; use functional terminal labels"
+        }
+      },
+      "sources": {
+        "emg_h": {
+          "id": "emg_h",
+          "title": "EMG H, HA, 58, 60, 60A, 81, 85 installation instructions",
+          "url": "https://www.emgpickups.com/pub/media/Mageants/h/_/h_instructions_0230-0106rh.pdf",
+          "revision": "0230-0106rH; copyright 2020",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    },
+    {
+      "definition_id": "pickup.emg.85.solderless",
+      "manufacturer": "manufacturer.emg",
+      "part_number": "85",
+      "mechanical_evidence": {
+        "cable_exit_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": ""
+        },
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            69.8,
+            38.1,
+            22.8
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "emg_h"
+          ],
+          "note": ""
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "signal": [
+              -4,
+              23.05,
+              2
+            ],
+            "ground": [
+              0,
+              23.05,
+              2
+            ],
+            "power_positive": [
+              4,
+              23.05,
+              2
+            ]
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+        },
+        "terminal_dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Not completely established for this exact product/variant."
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "signal": "signal",
+            "ground": "ground",
+            "power_positive": "power_positive"
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+        },
+        "coil_terminals": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            {
+              "id": "coil_a"
+            },
+            {
+              "id": "coil_b"
+            }
+          ],
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional coil references; internal connections may not be exposed"
+        },
+        "conductor_mapping": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Model-specific colors not verified; use functional terminal labels"
+        }
+      },
+      "sources": {
+        "emg_h": {
+          "id": "emg_h",
+          "title": "EMG H, HA, 58, 60, 60A, 81, 85 installation instructions",
+          "url": "https://www.emgpickups.com/pub/media/Mageants/h/_/h_instructions_0230-0106rh.pdf",
+          "revision": "0230-0106rH; copyright 2020",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    },
+    {
+      "definition_id": "pickup.fender.texas_special.0992111000.neck",
+      "manufacturer": "manufacturer.fender",
+      "part_number": "0992111000",
+      "mechanical_evidence": {
+        "cable_exit_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": ""
+        },
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            70,
+            18,
+            18
+          ],
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Explicit approximate preview envelope, not manufacturer geometry"
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "hot": [
+              -3,
+              13.0,
+              2
+            ],
+            "return": [
+              3,
+              13.0,
+              2
+            ]
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Lead ends are fanned out for wiring; not physical solder lugs"
+        },
+        "terminal_dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Not completely established for this exact product/variant."
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "hot": "hot",
+            "return": "return"
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional lead-end anchors; physical cable/header pin positions not established"
+        },
+        "coil_terminals": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            {
+              "id": "coil_a",
+              "start": "hot",
+              "finish": "return"
+            }
+          ],
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional coil references; internal connections may not be exposed"
+        },
+        "conductor_mapping": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Model-specific colors not verified; use functional terminal labels"
+        }
+      },
+      "sources": {
+        "texas_product": {
+          "id": "texas_product",
+          "title": "Custom Shop Texas Special Strat Pickup Set",
+          "url": "https://www.fender.com/products/custom-shop-texas-special-strat-pickup-set",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "texas": {
+          "id": "texas",
+          "title": "Texas Special Stratocaster set 0992111000 output/specification sheet",
+          "url": "https://www.fmicassets.com/Damroot/Original/10001/Pickup_Output_Meter_Texas_Special_Strat_Set_0992111000.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    },
+    {
+      "definition_id": "potentiometer.bourns.pdb183_gtr01_504a2",
+      "manufacturer": "manufacturer.bourns",
+      "part_number": "PDB183-GTR01-504A2",
+      "mechanical_evidence": {
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            17,
+            17,
+            26.2
+          ],
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "17 mm nominal diameter sourced; full cylinder and body/switch envelope remain approximate"
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "lug_1": [
+              -6.0,
+              15.0,
+              2.0
+            ],
+            "wiper": [
+              0.0,
+              15.0,
+              2.0
+            ],
+            "lug_3": [
+              6.0,
+              15.0,
+              2.0
+            ],
+            "case_ground": [
+              0.0,
+              -8.399999999999999,
+              10.0
+            ],
+            "switch_a_throw_1": [
+              -4,
+              -8,
+              -5
+            ],
+            "switch_a_common": [
+              -4,
+              -4,
+              -5
+            ],
+            "switch_a_throw_2": [
+              -4,
+              0,
+              -5
+            ],
+            "switch_b_throw_1": [
+              4,
+              -8,
+              -5
+            ],
+            "switch_b_common": [
+              4,
+              -4,
+              -5
+            ],
+            "switch_b_throw_2": [
+              4,
+              0,
+              -5
+            ]
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": ""
+        },
+        "housing_diameter_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": 17,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "bourns"
+          ],
+          "note": ""
+        },
+        "shaft_diameter_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": 6,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "bourns"
+          ],
+          "note": ""
+        },
+        "terminal_dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Not completely established for this exact product/variant."
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "lug_1": "lug_1",
+            "wiper": "wiper",
+            "lug_3": "lug_3",
+            "case_ground": "case_ground",
+            "switch_a_throw_1": "switch_a_throw_1",
+            "switch_a_common": "switch_a_common",
+            "switch_a_throw_2": "switch_a_throw_2",
+            "switch_b_throw_1": "switch_b_throw_1",
+            "switch_b_common": "switch_b_common",
+            "switch_b_throw_2": "switch_b_throw_2"
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": ""
+        },
+        "contact_matrix": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            [
+              [
+                "switch_a_common",
+                "switch_a_throw_1"
+              ],
+              [
+                "switch_b_common",
+                "switch_b_throw_1"
+              ]
+            ],
+            [
+              [
+                "switch_a_common",
+                "switch_a_throw_2"
+              ],
+              [
+                "switch_b_common",
+                "switch_b_throw_2"
+              ]
+            ]
+          ],
+          "status": "PROVISIONAL",
+          "sources": [
+            "bourns_dpdt"
+          ],
+          "note": "DPDT topology supported; exact actuator/lug mapping not verified"
+        }
+      },
+      "sources": {
+        "bourns": {
+          "id": "bourns",
+          "title": "PDB183-GTR guitar potentiometer datasheet",
+          "url": "https://www.bourns.com/docs/Product-Datasheets/PDB183-GTR.pdf",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "bourns_dpdt": {
+          "id": "bourns_dpdt",
+          "title": "PDB183-GTR push-pull application note",
+          "url": "https://bourns.com/docs/technical-documents/technical-library/anwendungsbeschreibung-gitarren-potentiometer-bourns-pdb183-mit-druck-zug-schalter.pdf?Status=Master&sfvrsn=948bd764_0",
+          "revision": "8/14 e/SC1443",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "bourns_2025": {
+          "id": "bourns_2025",
+          "title": "Bourns PDB183-GTR datasheet",
+          "url": "https://www.bourns.com/docs/Product-Datasheets/PDB183-GTR.pdf",
+          "revision": "07/25",
+          "accessed": "2026-12-01",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    },
+    {
+      "definition_id": "output_jack.switchcraft.12b",
+      "manufacturer": "manufacturer.switchcraft",
+      "part_number": "12B",
+      "mechanical_evidence": {
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            30,
+            16,
+            18
+          ],
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": ""
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "tip": [
+              -5,
+              8,
+              2
+            ],
+            "ring": [
+              0,
+              8,
+              2
+            ],
+            "sleeve": [
+              5,
+              8,
+              2
+            ]
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": ""
+        },
+        "terminal_dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Not completely established for this exact product/variant."
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "tip": "tip",
+            "ring": "ring",
+            "sleeve": "sleeve"
+          },
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "switchcraft_12b"
+          ],
+          "note": ""
+        }
+      },
+      "sources": {
+        "switchcraft_12b": {
+          "id": "switchcraft_12b",
+          "title": "12B customer drawing",
+          "url": "https://www.switchcraft.com/assets/1/24/12b_cd.pdf",
+          "revision": "Rev F, CAD redrawn July 17 2026",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    },
+    {
+      "definition_id": "output_jack.neutrik.nmj6hcd2",
+      "manufacturer": "manufacturer.neutrik",
+      "part_number": "NMJ6HCD2",
+      "mechanical_evidence": {
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            20.61,
+            18.2,
+            15.67
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "neutrik_dims"
+          ],
+          "note": "Housing envelope excluding projecting ferrule and PCB pins; contour simplified."
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "tip": [
+              -6.395,
+              -8.115,
+              0
+            ],
+            "tip_normal": [
+              -6.395,
+              8.115,
+              0
+            ],
+            "ring": [
+              -0.045,
+              -8.115,
+              0
+            ],
+            "ring_normal": [
+              -0.045,
+              8.115,
+              0
+            ],
+            "sleeve": [
+              6.305,
+              -8.115,
+              0
+            ],
+            "sleeve_normal": [
+              6.305,
+              8.115,
+              0
+            ]
+          },
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "neutrik_dims"
+          ],
+          "note": "PCB component-side pad centers. Panel reference X shifted by 10.305 mm to center the 20.61 mm housing. Rows separated 16.23 mm."
+        },
+        "terminal_dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "UNKNOWN",
+          "sources": [],
+          "note": "Not completely established for this exact product/variant."
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "tip": "tip",
+            "tip_normal": "tip_normal",
+            "ring": "ring",
+            "ring_normal": "ring_normal",
+            "sleeve": "sleeve",
+            "sleeve_normal": "sleeve_normal"
+          },
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "neutrik_circuit"
+          ],
+          "note": ""
+        },
+        "contact_matrix": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            [
+              [
+                "tip",
+                "tip_normal"
+              ],
+              [
+                "ring",
+                "ring_normal"
+              ],
+              [
+                "sleeve",
+                "sleeve_normal"
+              ]
+            ],
+            []
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "neutrik_circuit"
+          ],
+          "note": "State 1 plug removed; state 2 plug inserted. Functional roles verified, metric pin locations provisional."
+        }
+      },
+      "sources": {
+        "neutrik": {
+          "id": "neutrik",
+          "title": "NMJ6HCD2 technical information",
+          "url": "https://www.neutrik.com/en/product/nmj6hcd2",
+          "revision": "Not stated",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "neutrik_circuit": {
+          "id": "neutrik_circuit",
+          "title": "Neutrik jack circuits list",
+          "url": "https://www.neutrik.com/media/8557/download/jacks---circuits.pdf?v=1",
+          "revision": "2015/09/15",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "neutrik_dims": {
+          "id": "neutrik_dims",
+          "title": "NMJ6HCD2 PCB and dimensional drawing",
+          "url": "https://www.neutrik.com/media/8582/download/st-nmj6hcd2.PDF?v=3",
+          "revision": "ST-NMJ6HCD2, modified 23.02.2021, approved 26.02.2021",
+          "accessed": "2026-11-24",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    },
+    {
+      "definition_id": "potentiometer.cts.450gt24k504b4s",
+      "manufacturer": "manufacturer.cts",
+      "part_number": "450GT24K504B4S",
+      "mechanical_evidence": {
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            23.8,
+            23.8,
+            11.3
+          ],
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": ""
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "lug_1": [
+              -6.0,
+              15.0,
+              2.0
+            ],
+            "wiper": [
+              0.0,
+              15.0,
+              2.0
+            ],
+            "lug_3": [
+              6.0,
+              15.0,
+              2.0
+            ],
+            "case_ground": [
+              0.0,
+              -8.399999999999999,
+              10.0
+            ]
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": ""
+        },
+        "shaft_total_length_mm": {
+          "category": "dimensions",
+          "locator": "p1 code 4",
+          "value": 12.7,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "cts_phase6"
+          ],
+          "note": ""
+        },
+        "shaft_diameter_mm": {
+          "category": "dimensions",
+          "locator": "p2 split shaft K",
+          "value": 6.0,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "cts_phase6"
+          ],
+          "note": ""
+        },
+        "bushing_length_mm": {
+          "category": "dimensions",
+          "locator": "p1 code 2",
+          "value": 6.35,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "cts_phase6"
+          ],
+          "note": ""
+        },
+        "body_diameter_mm": {
+          "category": "dimensions",
+          "locator": "p2 drawing",
+          "value": 23.8,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "cts_phase6"
+          ],
+          "note": ""
+        },
+        "body_depth_mm": {
+          "category": "dimensions",
+          "locator": "p2 drawing",
+          "value": 11.3,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "cts_phase6"
+          ],
+          "note": ""
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "lug_1": "lug_1",
+            "wiper": "wiper",
+            "lug_3": "lug_3",
+            "case_ground": "case_ground"
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": ""
+        }
+      },
+      "sources": {
+        "cts_phase6": {
+          "id": "cts_phase6",
+          "title": "CTS 450GT24K504B4S manufacturer datasheet",
+          "url": "https://www.ctscorp.com/Files/DataSheets/Potentiometers/Potentiometer-450G-datasheet.pdf",
+          "revision": "Rev B 2020-10-07",
+          "accessed": "2026-12-01",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    },
+    {
+      "definition_id": "capacitor.wima.mks2c022201a00",
+      "manufacturer": "manufacturer.wima",
+      "part_number": "MKS2C022201A00____",
+      "mechanical_evidence": {
+        "dimensions_mm": {
+          "category": "dimensions",
+          "locator": "p2 W/H/L row",
+          "value": [
+            7.2,
+            2.5,
+            6.5
+          ],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "wima_phase6"
+          ],
+          "note": ""
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "a": [
+              -2.5,
+              0,
+              0
+            ],
+            "b": [
+              2.5,
+              0,
+              0
+            ]
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": ""
+        },
+        "lead_pitch_mm": {
+          "category": "dimensions",
+          "locator": "p2 PCM",
+          "value": 5,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "wima_phase6"
+          ],
+          "note": ""
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "a": "a",
+            "b": "b"
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": ""
+        }
+      },
+      "sources": {
+        "wima_phase6": {
+          "id": "wima_phase6",
+          "title": "WIMA MKS 2 22 nF 63 V (suffix unspecified) manufacturer datasheet",
+          "url": "https://wima.de/wp-content/uploads/media/e_WIMA_MKS_2.pdf",
+          "revision": "03.26",
+          "accessed": "2026-12-01",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    },
+    {
+      "definition_id": "output_jack.switchcraft.11",
+      "manufacturer": "manufacturer.switchcraft",
+      "part_number": "11",
+      "mechanical_evidence": {
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": [
+            25.78,
+            14.3,
+            25.4
+          ],
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": ""
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": {
+            "tip": [
+              10,
+              6,
+              3
+            ],
+            "sleeve": [
+              -8,
+              6,
+              3
+            ]
+          },
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": ""
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "terminals",
+          "locator": "p1 TIP / SLEEVE",
+          "value": {
+            "tip": "tip",
+            "sleeve": "sleeve"
+          },
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "switchcraft_phase6"
+          ],
+          "note": ""
+        },
+        "contact_matrix": {
+          "category": "switch_contacts",
+          "locator": "p1 unswitched TS construction",
+          "value": [],
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "switchcraft_phase6"
+          ],
+          "note": ""
+        }
+      },
+      "sources": {
+        "switchcraft_phase6": {
+          "id": "switchcraft_phase6",
+          "title": "Switchcraft 11 open mono jack manufacturer datasheet",
+          "url": "https://www.switchcraft.com/assets/1/24/11_cd.pdf",
+          "revision": "Rev F 2026-07-17",
+          "accessed": "2026-12-01",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    },
+    {
+      "definition_id": "pickup.seymour_duncan.prails.bridge.standard",
+      "manufacturer": "manufacturer.seymour_duncan",
+      "part_number": "P-Rails / 6-string / bridge / standard",
+      "mechanical_evidence": {
+        "mounting_centers_mm": {
+          "category": "dimensions",
+          "locator": "Drawing callouts in inches converted by 25.4",
+          "value": 77.47,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "sd_prails_drawing"
+          ],
+          "note": ""
+        },
+        "pole_row_separation_mm": {
+          "category": "dimensions",
+          "locator": "Drawing callouts in inches converted by 25.4",
+          "value": 12.7,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "sd_prails_drawing"
+          ],
+          "note": ""
+        },
+        "blade_length_mm": {
+          "category": "dimensions",
+          "locator": "Drawing callouts in inches converted by 25.4",
+          "value": 57.658,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "sd_prails_drawing"
+          ],
+          "note": ""
+        },
+        "screw_outer_span_mm": {
+          "category": "dimensions",
+          "locator": "Drawing callouts in inches converted by 25.4",
+          "value": 48.895,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "sd_prails_drawing"
+          ],
+          "note": ""
+        },
+        "body_height_mm": {
+          "category": "dimensions",
+          "locator": "Drawing callouts in inches converted by 25.4",
+          "value": 16.6878,
+          "status": "VERIFIED_MANUFACTURER",
+          "sources": [
+            "sd_prails_drawing"
+          ],
+          "note": ""
+        },
+        "dimensions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional/visual abstraction; detailed model-specific dimensions or coil-to-color correspondence unresolved"
+        },
+        "terminal_positions_mm": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional/visual abstraction; detailed model-specific dimensions or coil-to-color correspondence unresolved"
+        }
+      },
+      "electrical_evidence": {
+        "terminal_roles": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional/visual abstraction; detailed model-specific dimensions or coil-to-color correspondence unresolved"
+        },
+        "coil_terminals": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional/visual abstraction; detailed model-specific dimensions or coil-to-color correspondence unresolved"
+        },
+        "conductor_mapping": {
+          "category": "unclassified",
+          "locator": "",
+          "value": null,
+          "status": "PROVISIONAL",
+          "sources": [],
+          "note": "Functional/visual abstraction; detailed model-specific dimensions or coil-to-color correspondence unresolved"
+        }
+      },
+      "sources": {
+        "sd_prails": {
+          "id": "sd_prails",
+          "title": "P-Rails manufacturer product page",
+          "url": "https://www.seymourduncan.com/single-product/p-rails",
+          "revision": "Not stated",
+          "accessed": "2026-12-01",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        },
+        "sd_prails_drawing": {
+          "id": "sd_prails_drawing",
+          "title": "6-string P-Rails humbucker dimensional drawing",
+          "url": "https://www.seymourduncan.com/images/dimensions/HB-6-String-P-Rails.jpg",
+          "revision": "Not stated",
+          "accessed": "2026-12-01",
+          "document_hash": null,
+          "kind": "manufacturer",
+          "conditions": ""
+        }
+      }
+    }
+  ],
+  "asset_rights_policy": "All production geometry is original. Reference images/CAD are not bundled without permission."
+}

@@ -1,0 +1,25 @@
+{
+  "cts_450gt24k504b4s": {
+    "source": "https://www.ctscorp.com/Files/DataSheets/Potentiometers/Potentiometer-450G-datasheet.pdf",
+    "revision": "Rev B 2020-10-07", "locator": "Ordering table p1 and drawing p2",
+    "resistance_ohms": 500000, "tolerance_percent": 20, "taper_midpoint_ratio": 0.15,
+    "body_diameter_mm": 23.8, "body_depth_mm": 11.3, "bushing_length_mm": 6.35,
+    "shaft_total_length_mm": 12.7, "shaft_diameter_mm": 6.0
+  },
+  "wima_mks2c022201a00": {
+    "source": "https://wima.de/wp-content/uploads/media/e_WIMA_MKS_2.pdf",
+    "revision": "03.26", "locator": "p2 .022 microfarad 63 V row",
+    "capacitance_farads": 2.2e-8, "voltage_rating": 63, "dimensions_mm": [7.2,2.5,6.5], "lead_pitch_mm": 5
+  },
+  "bourns_a2": {"source":"https://www.bourns.com/docs/Product-Datasheets/PDB183-GTR.pdf", "revision":"07/25", "locator":"p4 taper A2=(10A)", "taper":"audio", "taper_midpoint_ratio":0.1},
+  "sd_prails": {"source":"https://www.seymourduncan.com/images/dimensions/HB-6-String-P-Rails.jpg", "locator":"Plan view inch callouts", "mounting_centers_mm":77.47, "pole_row_separation_mm":12.7, "blade_length_mm":57.658,"screw_outer_span_mm":48.895},
+  "sh4": {"source":"https://www.seymourduncan.com/wp-content/uploads/2019/08/HB-6-String-Uncovered-Short-Magnet-Short-Leg-Bottom-Plate.gif", "row_spacing_inches":0.5},
+  "topologies": {
+    "source":"https://www.dimarzio.com/sites/default/files/diagrams/4Conductor_43.pdf",
+    "note":"Functional endpoint equivalents of manufacturer four-conductor series, parallel and single-coil diagrams; no absolute magnetic phase claim",
+    "series":[["coil_a_finish","coil_b_finish"]],
+    "parallel":[["coil_a_start","coil_b_finish"],["coil_a_finish","coil_b_start"]],
+    "coil_b_bypassed":[["coil_a_finish","coil_b_finish"],["coil_b_finish","coil_b_start"]],
+    "independent":[]
+  }
+}

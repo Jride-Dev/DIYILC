@@ -1,0 +1,11 @@
+"""Preserve original assets/user data and inventory only this phase's generated fixtures."""
+import hashlib,json,subprocess
+from pathlib import Path
+root=Path(__file__).resolve().parents[1];previous=json.loads((root/'docs/phase8_5_preservation_audit.json').read_text(encoding='utf-8-sig'))
+for item in previous['original_assets']:
+    assert hashlib.sha256((root/item['path']).read_bytes()).hexdigest().lower()==item['sha256'].lower(),item['path']
+user=root/'tests/testing.diyilc';userhash=hashlib.sha256(user.read_bytes()).hexdigest().upper();assert userhash==previous['user_project']['sha256']
+assert not subprocess.check_output(['git','diff','bd08693','--name-only','--','assets/source','src/diyilc/assets/production'],cwd=root,text=True).strip()
+generated=root/'build/phase851-validation';items=[p for p in generated.rglob('*') if p.is_file()] if generated.exists() else []
+release=json.loads((root/'docs/active_release.json').read_text());result={'baseline_head':'bd08693','baseline_validated_code':'5ab212480e922f791c05df9940a77eb9f6bf2caa','baseline_active_sha256':'505BA66CC01B0B36D6B23D0D660C35768F4743E77D6079659459077227F7E2D4','baseline_distribution_bytes':428709479,'original_cad_retained':46,'original_glbs_retained':46,'original_hash_authority':'docs/phase8_5_preservation_audit.json','all_original_asset_hashes_match':True,'new_accepted_manufacturer_geometry':0,'cumulative_accepted_geometry':46,'user_project':{'path':'tests/testing.diyilc','sha256':userhash,'preserved':True,'committed':False},'active_version':release['application_version'],'active_sha256':release['sha256'],'prior_build_folders':'Pre-existing build folders retained; none removed as a prerequisite','cleanup_inventory':[{'path':str(generated),'bytes':sum(p.stat().st_size for p in items),'files':len(items),'purpose':'Phase 8.5.1 generated pytest fixtures and source-smoke snapshots; source tests, research and final report/evidence retained elsewhere','tracked':False,'regenerable':True,'continued_need':'Retain until frozen staged and active acceptance plus durable evidence copies pass','status':'Audited; not removed'}]}
+(root/'docs/phase8_5_1_preservation_audit.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8');print('Preserved: 46 CAD, 46 GLB, user project; inventoried',len(items),'temporary files')

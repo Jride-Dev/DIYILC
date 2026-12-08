@@ -1,0 +1,97 @@
+{
+  "components": {
+    "B1": {
+      "kind": "battery",
+      "value": "9V",
+      "pins": [
+        "1",
+        "2"
+      ]
+    },
+    "J1": {
+      "kind": "mono_jack",
+      "value": "Input",
+      "pins": [
+        "1",
+        "2"
+      ]
+    },
+    "J2": {
+      "kind": "mono_jack",
+      "value": "Output",
+      "pins": [
+        "1",
+        "2"
+      ]
+    },
+    "C1": {
+      "kind": "capacitor",
+      "value": "100nF",
+      "pins": [
+        "1",
+        "2"
+      ]
+    },
+    "R1": {
+      "kind": "resistor",
+      "value": "4k7",
+      "pins": [
+        "1",
+        "2"
+      ]
+    },
+    "Q1": {
+      "kind": "npn",
+      "value": "2N3904",
+      "pins": [
+        "11",
+        "22",
+        "33"
+      ]
+    },
+    "RV1": {
+      "kind": "potentiometer",
+      "value": "100k",
+      "pins": [
+        "1",
+        "2",
+        "3"
+      ]
+    }
+  },
+  "nets": [
+    [
+      "B1:1",
+      "R1:1"
+    ],
+    [
+      "J1:1",
+      "C1:1"
+    ],
+    [
+      "C1:2",
+      "Q1:11"
+    ],
+    [
+      "R1:2",
+      "Q1:22",
+      "RV1:1"
+    ],
+    [
+      "RV1:2",
+      "J2:1"
+    ],
+    [
+      "B1:2",
+      "J1:2",
+      "J2:2",
+      "Q1:33",
+      "RV1:3"
+    ]
+  ],
+  "junctions": {
+    "unknown_crossing": 1,
+    "connected": 0,
+    "unconnected_after_review": 1
+  }
+}

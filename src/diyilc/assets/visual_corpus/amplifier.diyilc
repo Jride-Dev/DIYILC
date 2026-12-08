@@ -1,0 +1,3016 @@
+{
+  "application_version": "0.8.5.1-alpha.1",
+  "cable_definitions": {},
+  "cables": {},
+  "components": {
+    "0ad85a93-35c3-40b5-b70b-cf0f89cef333": {
+      "body_color": null,
+      "definition_id": "import:R1",
+      "id": "0ad85a93-35c3-40b5-b70b-cf0f89cef333",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "R1",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        120.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "resistance_ohms": 100000.0,
+        "reviewed_pin_map": "{\"1\": \"1\", \"2\": \"2\"}",
+        "source_kind": "resistor",
+        "source_reference": "R1",
+        "source_value": "100k"
+      }
+    },
+    "2a4f57b8-e88d-44c7-bbb0-18e2087a21e3": {
+      "body_color": null,
+      "definition_id": "import:J2",
+      "id": "2a4f57b8-e88d-44c7-bbb0-18e2087a21e3",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "J2",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        60.0,
+        50.0,
+        0.0
+      ],
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "reviewed_pin_map": "{\"1\": \"1\", \"2\": \"2\"}",
+        "source_kind": "mono_jack",
+        "source_reference": "J2",
+        "source_value": "Output"
+      }
+    },
+    "3f7642eb-62be-4fdf-80be-94bc00495792": {
+      "body_color": null,
+      "definition_id": "import:C2",
+      "id": "3f7642eb-62be-4fdf-80be-94bc00495792",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "C2",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        240.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "capacitance_farads": 9.999999999999999e-06,
+        "package_status": "unresolved; generic envelope",
+        "reviewed_pin_map": "{\"1\": \"1\", \"2\": \"2\"}",
+        "source_kind": "polarized_capacitor",
+        "source_reference": "C2",
+        "source_value": "10uF"
+      }
+    },
+    "ae09feb4-21da-4d3e-93f2-f26efc0eee79": {
+      "body_color": null,
+      "definition_id": "import:J1",
+      "id": "ae09feb4-21da-4d3e-93f2-f26efc0eee79",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "J1",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "reviewed_pin_map": "{\"1\": \"1\", \"2\": \"2\"}",
+        "source_kind": "mono_jack",
+        "source_reference": "J1",
+        "source_value": "Input"
+      }
+    },
+    "dc0565f1-e6f1-4bce-ab17-9a5e49966875": {
+      "body_color": null,
+      "definition_id": "import:B1",
+      "id": "dc0565f1-e6f1-4bce-ab17-9a5e49966875",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "B1",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        0.0,
+        50.0,
+        0.0
+      ],
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "reviewed_pin_map": "{\"1\": \"1\", \"2\": \"2\"}",
+        "source_kind": "dc_source",
+        "source_reference": "B1",
+        "source_value": "350V",
+        "voltage_v": 350.0
+      }
+    },
+    "e9232576-5367-4f62-a0d4-5e43c57e713b": {
+      "body_color": null,
+      "definition_id": "import:C1",
+      "id": "e9232576-5367-4f62-a0d4-5e43c57e713b",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "C1",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "capacitance_farads": 2.2000000000000002e-08,
+        "package_status": "unresolved; generic envelope",
+        "reviewed_pin_map": "{\"1\": \"1\", \"2\": \"2\"}",
+        "source_kind": "capacitor",
+        "source_reference": "C1",
+        "source_value": "22nF"
+      }
+    },
+    "fe943f4b-4a69-4418-810e-c03527941663": {
+      "body_color": null,
+      "definition_id": "import:V1",
+      "id": "fe943f4b-4a69-4418-810e-c03527941663",
+      "material_id": null,
+      "model_asset": null,
+      "model_asset_ref": null,
+      "name": "V1",
+      "orientation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "package_override": null,
+      "passive_leads": {},
+      "position": [
+        60.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "reviewed_pin_map": "{\"1\": \"1\", \"2\": \"2\", \"3\": \"3\"}",
+        "source_kind": "tube",
+        "source_reference": "V1",
+        "source_value": "Triode"
+      }
+    }
+  },
+  "definitions": {
+    "import:B1": {
+      "catalog_visible": true,
+      "category": "Imported / provisional",
+      "color": "#85858f",
+      "definition_id": "",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        16.0,
+        10.0,
+        6.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "source:B1",
+        "revision": 1,
+        "terminal_roles": {
+          "1": "positive",
+          "2": "negative"
+        },
+        "values": {},
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "B1",
+      "physical_package": null,
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "source_kind": "dc_source"
+      },
+      "revision": 1,
+      "shape": "module",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "1": [
+          -10.0,
+          0.0,
+          2.0
+        ],
+        "2": [
+          10.0,
+          0.0,
+          2.0
+        ]
+      },
+      "type_id": "",
+      "variant": "",
+      "visual_asset_id": null
+    },
+    "import:C1": {
+      "catalog_visible": true,
+      "category": "Imported / provisional",
+      "color": "#85858f",
+      "definition_id": "",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        16.0,
+        10.0,
+        6.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "source:C1",
+        "revision": 1,
+        "terminal_roles": {
+          "1": "unknown",
+          "2": "unknown"
+        },
+        "values": {},
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "C1",
+      "physical_package": null,
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "source_kind": "capacitor"
+      },
+      "revision": 1,
+      "shape": "module",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "1": [
+          -10.0,
+          0.0,
+          2.0
+        ],
+        "2": [
+          10.0,
+          0.0,
+          2.0
+        ]
+      },
+      "type_id": "",
+      "variant": "",
+      "visual_asset_id": null
+    },
+    "import:C2": {
+      "catalog_visible": true,
+      "category": "Imported / provisional",
+      "color": "#85858f",
+      "definition_id": "",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        16.0,
+        10.0,
+        6.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "source:C2",
+        "revision": 1,
+        "terminal_roles": {
+          "1": "positive",
+          "2": "negative"
+        },
+        "values": {},
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "C2",
+      "physical_package": null,
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "source_kind": "polarized_capacitor"
+      },
+      "revision": 1,
+      "shape": "module",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "1": [
+          -10.0,
+          0.0,
+          2.0
+        ],
+        "2": [
+          10.0,
+          0.0,
+          2.0
+        ]
+      },
+      "type_id": "",
+      "variant": "",
+      "visual_asset_id": null
+    },
+    "import:J1": {
+      "catalog_visible": true,
+      "category": "Imported / provisional",
+      "color": "#85858f",
+      "definition_id": "",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        16.0,
+        10.0,
+        6.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "source:J1",
+        "revision": 1,
+        "terminal_roles": {
+          "1": "tip",
+          "2": "sleeve"
+        },
+        "values": {},
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "J1",
+      "physical_package": null,
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "source_kind": "mono_jack"
+      },
+      "revision": 1,
+      "shape": "module",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "1": [
+          -10.0,
+          0.0,
+          2.0
+        ],
+        "2": [
+          10.0,
+          0.0,
+          2.0
+        ]
+      },
+      "type_id": "",
+      "variant": "",
+      "visual_asset_id": null
+    },
+    "import:J2": {
+      "catalog_visible": true,
+      "category": "Imported / provisional",
+      "color": "#85858f",
+      "definition_id": "",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        16.0,
+        10.0,
+        6.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "source:J2",
+        "revision": 1,
+        "terminal_roles": {
+          "1": "tip",
+          "2": "sleeve"
+        },
+        "values": {},
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "J2",
+      "physical_package": null,
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "source_kind": "mono_jack"
+      },
+      "revision": 1,
+      "shape": "module",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "1": [
+          -10.0,
+          0.0,
+          2.0
+        ],
+        "2": [
+          10.0,
+          0.0,
+          2.0
+        ]
+      },
+      "type_id": "",
+      "variant": "",
+      "visual_asset_id": null
+    },
+    "import:R1": {
+      "catalog_visible": true,
+      "category": "Imported / provisional",
+      "color": "#85858f",
+      "definition_id": "",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        16.0,
+        10.0,
+        6.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "source:R1",
+        "revision": 1,
+        "terminal_roles": {
+          "1": "unknown",
+          "2": "unknown"
+        },
+        "values": {},
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "R1",
+      "physical_package": null,
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "source_kind": "resistor"
+      },
+      "revision": 1,
+      "shape": "module",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "1": [
+          -10.0,
+          0.0,
+          2.0
+        ],
+        "2": [
+          10.0,
+          0.0,
+          2.0
+        ]
+      },
+      "type_id": "",
+      "variant": "",
+      "visual_asset_id": null
+    },
+    "import:V1": {
+      "catalog_visible": true,
+      "category": "Imported / provisional",
+      "color": "#85858f",
+      "definition_id": "",
+      "dimension_source": "Generic envelope, provisional",
+      "dimensions": [
+        16.0,
+        10.0,
+        6.0
+      ],
+      "documentation": [],
+      "electrical_specification": {
+        "contact_matrix": [],
+        "id": "source:V1",
+        "revision": 1,
+        "terminal_roles": {
+          "1": "plate",
+          "2": "grid",
+          "3": "cathode"
+        },
+        "values": {},
+        "verification": "unverified"
+      },
+      "engineering": null,
+      "manufacturer_product": null,
+      "name": "V1",
+      "physical_package": null,
+      "properties": {
+        "package_status": "unresolved; generic envelope",
+        "source_kind": "tube"
+      },
+      "revision": 1,
+      "shape": "module",
+      "states": [],
+      "terminal_labels": {},
+      "terminals": {
+        "1": [
+          -10.0,
+          -2.0,
+          2.0
+        ],
+        "2": [
+          10.0,
+          -2.0,
+          2.0
+        ],
+        "3": [
+          -10.0,
+          2.0,
+          2.0
+        ]
+      },
+      "type_id": "",
+      "variant": "",
+      "visual_asset_id": null
+    }
+  },
+  "description": "",
+  "format_version": 8,
+  "id": "f261a66c-944e-47d7-bed5-9563baa15cd9",
+  "imported_schematic": {
+    "acknowledged_provisional": true,
+    "component_ids": {
+      "B1": "dc0565f1-e6f1-4bce-ab17-9a5e49966875",
+      "C1": "e9232576-5367-4f62-a0d4-5e43c57e713b",
+      "C2": "3f7642eb-62be-4fdf-80be-94bc00495792",
+      "J1": "ae09feb4-21da-4d3e-93f2-f26efc0eee79",
+      "J2": "2a4f57b8-e88d-44c7-bbb0-18e2087a21e3",
+      "R1": "0ad85a93-35c3-40b5-b70b-cf0f89cef333",
+      "V1": "fe943f4b-4a69-4418-810e-c03527941663"
+    },
+    "construction": "point_to_point",
+    "diagram_positions": {
+      "B1": [
+        305.0,
+        335.0
+      ],
+      "C1": [
+        795.0,
+        45.0
+      ],
+      "C2": [
+        60.0,
+        335.0
+      ],
+      "J1": [
+        60.0,
+        45.0
+      ],
+      "J2": [
+        550.0,
+        335.0
+      ],
+      "R1": [
+        550.0,
+        45.0
+      ],
+      "V1": [
+        305.0,
+        45.0
+      ]
+    },
+    "generated_wires": {
+      "visual-net-1": [
+        "c84b9f92-8a6a-4556-8358-43c943314322"
+      ],
+      "visual-net-2": [
+        "a59f2b9e-46e5-4aab-b967-c2d0840e6e9c",
+        "04a964ad-65ec-4241-a985-6f5343496520",
+        "61a5de78-d093-49ea-b987-d241b57ba510"
+      ],
+      "visual-net-3": [
+        "6abec99c-453b-4a86-be44-40a8f5c47763",
+        "1c519c3e-489a-45b9-b750-268e986fae7c"
+      ],
+      "visual-net-4": [
+        "3c996132-893e-4536-8dcc-709bf1514119"
+      ],
+      "visual-net-5": [
+        "4fd42fa2-1752-4630-8aae-d7c101f0b7e5"
+      ],
+      "visual-net-6": [
+        "874bf2fe-4cd5-423c-92f2-8c500102fd1a"
+      ]
+    },
+    "ir": {
+      "components": {
+        "B1": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "dc_source",
+          "normalized_unit": "V",
+          "normalized_value": 350.0,
+          "package_choice": "",
+          "pin_map": {},
+          "pins": {
+            "1": {
+              "electrical_type": "unspecified",
+              "function": "positive",
+              "no_connect": false,
+              "number": "1",
+              "unit": "1"
+            },
+            "2": {
+              "electrical_type": "unspecified",
+              "function": "negative",
+              "no_connect": false,
+              "number": "2",
+              "unit": "1"
+            }
+          },
+          "position": [
+            305.0,
+            335.0
+          ],
+          "properties": {
+            "review_status": "SOURCE-REVIEWED; not independently verified",
+            "source_page": "1",
+            "visual_candidate": "dae46e5a-b7c8-4aa8-8d46-0dabfb8e14c9"
+          },
+          "reference": "B1",
+          "symbol": "visual:dc_source",
+          "units": [],
+          "value_text": "350V"
+        },
+        "C1": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "capacitor",
+          "normalized_unit": "F",
+          "normalized_value": 2.2000000000000002e-08,
+          "package_choice": "",
+          "pin_map": {},
+          "pins": {
+            "1": {
+              "electrical_type": "unspecified",
+              "function": "unknown",
+              "no_connect": false,
+              "number": "1",
+              "unit": "1"
+            },
+            "2": {
+              "electrical_type": "unspecified",
+              "function": "unknown",
+              "no_connect": false,
+              "number": "2",
+              "unit": "1"
+            }
+          },
+          "position": [
+            795.0,
+            45.0
+          ],
+          "properties": {
+            "review_status": "SOURCE-REVIEWED; not independently verified",
+            "source_page": "1",
+            "visual_candidate": "481fdb63-76f5-49b6-9969-dd51eb3f1280"
+          },
+          "reference": "C1",
+          "symbol": "visual:capacitor",
+          "units": [],
+          "value_text": "22nF"
+        },
+        "C2": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "polarized_capacitor",
+          "normalized_unit": "F",
+          "normalized_value": 9.999999999999999e-06,
+          "package_choice": "",
+          "pin_map": {},
+          "pins": {
+            "1": {
+              "electrical_type": "unspecified",
+              "function": "positive",
+              "no_connect": false,
+              "number": "1",
+              "unit": "1"
+            },
+            "2": {
+              "electrical_type": "unspecified",
+              "function": "negative",
+              "no_connect": false,
+              "number": "2",
+              "unit": "1"
+            }
+          },
+          "position": [
+            60.0,
+            335.0
+          ],
+          "properties": {
+            "review_status": "SOURCE-REVIEWED; not independently verified",
+            "source_page": "1",
+            "visual_candidate": "69f23dd1-763c-4278-89cb-9ba94f187ea4"
+          },
+          "reference": "C2",
+          "symbol": "visual:polarized_capacitor",
+          "units": [],
+          "value_text": "10uF"
+        },
+        "J1": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "mono_jack",
+          "normalized_unit": "",
+          "normalized_value": null,
+          "package_choice": "",
+          "pin_map": {},
+          "pins": {
+            "1": {
+              "electrical_type": "unspecified",
+              "function": "tip",
+              "no_connect": false,
+              "number": "1",
+              "unit": "1"
+            },
+            "2": {
+              "electrical_type": "unspecified",
+              "function": "sleeve",
+              "no_connect": false,
+              "number": "2",
+              "unit": "1"
+            }
+          },
+          "position": [
+            60.0,
+            45.0
+          ],
+          "properties": {
+            "review_status": "SOURCE-REVIEWED; not independently verified",
+            "source_page": "1",
+            "visual_candidate": "0b7e0523-0034-43b9-b058-e43873ae8063"
+          },
+          "reference": "J1",
+          "symbol": "visual:mono_jack",
+          "units": [],
+          "value_text": "Input"
+        },
+        "J2": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "mono_jack",
+          "normalized_unit": "",
+          "normalized_value": null,
+          "package_choice": "",
+          "pin_map": {},
+          "pins": {
+            "1": {
+              "electrical_type": "unspecified",
+              "function": "tip",
+              "no_connect": false,
+              "number": "1",
+              "unit": "1"
+            },
+            "2": {
+              "electrical_type": "unspecified",
+              "function": "sleeve",
+              "no_connect": false,
+              "number": "2",
+              "unit": "1"
+            }
+          },
+          "position": [
+            550.0,
+            335.0
+          ],
+          "properties": {
+            "review_status": "SOURCE-REVIEWED; not independently verified",
+            "source_page": "1",
+            "visual_candidate": "6f02c5df-80d7-46ce-9c5d-e6e63a3c9b9c"
+          },
+          "reference": "J2",
+          "symbol": "visual:mono_jack",
+          "units": [],
+          "value_text": "Output"
+        },
+        "R1": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "resistor",
+          "normalized_unit": "\u03a9",
+          "normalized_value": 100000.0,
+          "package_choice": "",
+          "pin_map": {},
+          "pins": {
+            "1": {
+              "electrical_type": "unspecified",
+              "function": "unknown",
+              "no_connect": false,
+              "number": "1",
+              "unit": "1"
+            },
+            "2": {
+              "electrical_type": "unspecified",
+              "function": "unknown",
+              "no_connect": false,
+              "number": "2",
+              "unit": "1"
+            }
+          },
+          "position": [
+            550.0,
+            45.0
+          ],
+          "properties": {
+            "review_status": "SOURCE-REVIEWED; not independently verified",
+            "source_page": "1",
+            "visual_candidate": "70729311-adb9-4b29-946a-61f1497b2328"
+          },
+          "reference": "R1",
+          "symbol": "visual:resistor",
+          "units": [],
+          "value_text": "100k"
+        },
+        "V1": {
+          "confidence": 1.0,
+          "contact_states": [],
+          "kind": "tube",
+          "normalized_unit": "",
+          "normalized_value": null,
+          "package_choice": "",
+          "pin_map": {},
+          "pins": {
+            "1": {
+              "electrical_type": "unspecified",
+              "function": "plate",
+              "no_connect": false,
+              "number": "1",
+              "unit": "1"
+            },
+            "2": {
+              "electrical_type": "unspecified",
+              "function": "grid",
+              "no_connect": false,
+              "number": "2",
+              "unit": "1"
+            },
+            "3": {
+              "electrical_type": "unspecified",
+              "function": "cathode",
+              "no_connect": false,
+              "number": "3",
+              "unit": "1"
+            }
+          },
+          "position": [
+            305.0,
+            45.0
+          ],
+          "properties": {
+            "review_status": "SOURCE-REVIEWED; not independently verified",
+            "source_page": "1",
+            "visual_candidate": "93df2fa9-67a1-461f-ad42-e68a9c937290"
+          },
+          "reference": "V1",
+          "symbol": "visual:tube",
+          "units": [],
+          "value_text": "Triode"
+        }
+      },
+      "issues": [],
+      "nets": [
+        {
+          "aliases": [],
+          "domain": "signal",
+          "id": "visual-net-1",
+          "name": "INPUT",
+          "pins": [
+            {
+              "pin": "1",
+              "reference": "J1"
+            },
+            {
+              "pin": "1",
+              "reference": "C1"
+            }
+          ]
+        },
+        {
+          "aliases": [],
+          "domain": "signal_ground",
+          "id": "visual-net-2",
+          "name": "GND",
+          "pins": [
+            {
+              "pin": "2",
+              "reference": "J1"
+            },
+            {
+              "pin": "3",
+              "reference": "V1"
+            },
+            {
+              "pin": "2",
+              "reference": "B1"
+            },
+            {
+              "pin": "2",
+              "reference": "J2"
+            }
+          ]
+        },
+        {
+          "aliases": [],
+          "domain": "signal",
+          "id": "visual-net-3",
+          "name": "PLATE",
+          "pins": [
+            {
+              "pin": "1",
+              "reference": "V1"
+            },
+            {
+              "pin": "2",
+              "reference": "R1"
+            },
+            {
+              "pin": "1",
+              "reference": "C2"
+            }
+          ]
+        },
+        {
+          "aliases": [],
+          "domain": "signal",
+          "id": "visual-net-4",
+          "name": "GRID",
+          "pins": [
+            {
+              "pin": "2",
+              "reference": "V1"
+            },
+            {
+              "pin": "2",
+              "reference": "C1"
+            }
+          ]
+        },
+        {
+          "aliases": [],
+          "domain": "power",
+          "id": "visual-net-5",
+          "name": "B+",
+          "pins": [
+            {
+              "pin": "1",
+              "reference": "R1"
+            },
+            {
+              "pin": "1",
+              "reference": "B1"
+            }
+          ]
+        },
+        {
+          "aliases": [],
+          "domain": "signal",
+          "id": "visual-net-6",
+          "name": "OUTPUT",
+          "pins": [
+            {
+              "pin": "2",
+              "reference": "C2"
+            },
+            {
+              "pin": "1",
+              "reference": "J2"
+            }
+          ]
+        }
+      ],
+      "original_snapshot": {
+        "components": {
+          "B1": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "dc_source",
+            "normalized_unit": "V",
+            "normalized_value": 350.0,
+            "package_choice": "",
+            "pin_map": {},
+            "pins": {
+              "1": {
+                "electrical_type": "unspecified",
+                "function": "positive",
+                "no_connect": false,
+                "number": "1",
+                "unit": "1"
+              },
+              "2": {
+                "electrical_type": "unspecified",
+                "function": "negative",
+                "no_connect": false,
+                "number": "2",
+                "unit": "1"
+              }
+            },
+            "position": [
+              305.0,
+              335.0
+            ],
+            "properties": {
+              "review_status": "SOURCE-REVIEWED; not independently verified",
+              "source_page": "1",
+              "visual_candidate": "dae46e5a-b7c8-4aa8-8d46-0dabfb8e14c9"
+            },
+            "reference": "B1",
+            "symbol": "visual:dc_source",
+            "units": [],
+            "value_text": "350V"
+          },
+          "C1": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "capacitor",
+            "normalized_unit": "F",
+            "normalized_value": 2.2000000000000002e-08,
+            "package_choice": "",
+            "pin_map": {},
+            "pins": {
+              "1": {
+                "electrical_type": "unspecified",
+                "function": "unknown",
+                "no_connect": false,
+                "number": "1",
+                "unit": "1"
+              },
+              "2": {
+                "electrical_type": "unspecified",
+                "function": "unknown",
+                "no_connect": false,
+                "number": "2",
+                "unit": "1"
+              }
+            },
+            "position": [
+              795.0,
+              45.0
+            ],
+            "properties": {
+              "review_status": "SOURCE-REVIEWED; not independently verified",
+              "source_page": "1",
+              "visual_candidate": "481fdb63-76f5-49b6-9969-dd51eb3f1280"
+            },
+            "reference": "C1",
+            "symbol": "visual:capacitor",
+            "units": [],
+            "value_text": "22nF"
+          },
+          "C2": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "polarized_capacitor",
+            "normalized_unit": "F",
+            "normalized_value": 9.999999999999999e-06,
+            "package_choice": "",
+            "pin_map": {},
+            "pins": {
+              "1": {
+                "electrical_type": "unspecified",
+                "function": "positive",
+                "no_connect": false,
+                "number": "1",
+                "unit": "1"
+              },
+              "2": {
+                "electrical_type": "unspecified",
+                "function": "negative",
+                "no_connect": false,
+                "number": "2",
+                "unit": "1"
+              }
+            },
+            "position": [
+              60.0,
+              335.0
+            ],
+            "properties": {
+              "review_status": "SOURCE-REVIEWED; not independently verified",
+              "source_page": "1",
+              "visual_candidate": "69f23dd1-763c-4278-89cb-9ba94f187ea4"
+            },
+            "reference": "C2",
+            "symbol": "visual:polarized_capacitor",
+            "units": [],
+            "value_text": "10uF"
+          },
+          "J1": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "mono_jack",
+            "normalized_unit": "",
+            "normalized_value": null,
+            "package_choice": "",
+            "pin_map": {},
+            "pins": {
+              "1": {
+                "electrical_type": "unspecified",
+                "function": "tip",
+                "no_connect": false,
+                "number": "1",
+                "unit": "1"
+              },
+              "2": {
+                "electrical_type": "unspecified",
+                "function": "sleeve",
+                "no_connect": false,
+                "number": "2",
+                "unit": "1"
+              }
+            },
+            "position": [
+              60.0,
+              45.0
+            ],
+            "properties": {
+              "review_status": "SOURCE-REVIEWED; not independently verified",
+              "source_page": "1",
+              "visual_candidate": "0b7e0523-0034-43b9-b058-e43873ae8063"
+            },
+            "reference": "J1",
+            "symbol": "visual:mono_jack",
+            "units": [],
+            "value_text": "Input"
+          },
+          "J2": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "mono_jack",
+            "normalized_unit": "",
+            "normalized_value": null,
+            "package_choice": "",
+            "pin_map": {},
+            "pins": {
+              "1": {
+                "electrical_type": "unspecified",
+                "function": "tip",
+                "no_connect": false,
+                "number": "1",
+                "unit": "1"
+              },
+              "2": {
+                "electrical_type": "unspecified",
+                "function": "sleeve",
+                "no_connect": false,
+                "number": "2",
+                "unit": "1"
+              }
+            },
+            "position": [
+              550.0,
+              335.0
+            ],
+            "properties": {
+              "review_status": "SOURCE-REVIEWED; not independently verified",
+              "source_page": "1",
+              "visual_candidate": "6f02c5df-80d7-46ce-9c5d-e6e63a3c9b9c"
+            },
+            "reference": "J2",
+            "symbol": "visual:mono_jack",
+            "units": [],
+            "value_text": "Output"
+          },
+          "R1": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "resistor",
+            "normalized_unit": "\u03a9",
+            "normalized_value": 100000.0,
+            "package_choice": "",
+            "pin_map": {},
+            "pins": {
+              "1": {
+                "electrical_type": "unspecified",
+                "function": "unknown",
+                "no_connect": false,
+                "number": "1",
+                "unit": "1"
+              },
+              "2": {
+                "electrical_type": "unspecified",
+                "function": "unknown",
+                "no_connect": false,
+                "number": "2",
+                "unit": "1"
+              }
+            },
+            "position": [
+              550.0,
+              45.0
+            ],
+            "properties": {
+              "review_status": "SOURCE-REVIEWED; not independently verified",
+              "source_page": "1",
+              "visual_candidate": "70729311-adb9-4b29-946a-61f1497b2328"
+            },
+            "reference": "R1",
+            "symbol": "visual:resistor",
+            "units": [],
+            "value_text": "100k"
+          },
+          "V1": {
+            "confidence": 1.0,
+            "contact_states": [],
+            "kind": "tube",
+            "normalized_unit": "",
+            "normalized_value": null,
+            "package_choice": "",
+            "pin_map": {},
+            "pins": {
+              "1": {
+                "electrical_type": "unspecified",
+                "function": "plate",
+                "no_connect": false,
+                "number": "1",
+                "unit": "1"
+              },
+              "2": {
+                "electrical_type": "unspecified",
+                "function": "grid",
+                "no_connect": false,
+                "number": "2",
+                "unit": "1"
+              },
+              "3": {
+                "electrical_type": "unspecified",
+                "function": "cathode",
+                "no_connect": false,
+                "number": "3",
+                "unit": "1"
+              }
+            },
+            "position": [
+              305.0,
+              45.0
+            ],
+            "properties": {
+              "review_status": "SOURCE-REVIEWED; not independently verified",
+              "source_page": "1",
+              "visual_candidate": "93df2fa9-67a1-461f-ad42-e68a9c937290"
+            },
+            "reference": "V1",
+            "symbol": "visual:tube",
+            "units": [],
+            "value_text": "Triode"
+          }
+        },
+        "nets": [
+          {
+            "aliases": [],
+            "domain": "signal",
+            "id": "visual-net-1",
+            "name": "INPUT",
+            "pins": [
+              {
+                "pin": "1",
+                "reference": "J1"
+              },
+              {
+                "pin": "1",
+                "reference": "C1"
+              }
+            ]
+          },
+          {
+            "aliases": [],
+            "domain": "signal_ground",
+            "id": "visual-net-2",
+            "name": "GND",
+            "pins": [
+              {
+                "pin": "2",
+                "reference": "J1"
+              },
+              {
+                "pin": "3",
+                "reference": "V1"
+              },
+              {
+                "pin": "2",
+                "reference": "B1"
+              },
+              {
+                "pin": "2",
+                "reference": "J2"
+              }
+            ]
+          },
+          {
+            "aliases": [],
+            "domain": "signal",
+            "id": "visual-net-3",
+            "name": "PLATE",
+            "pins": [
+              {
+                "pin": "1",
+                "reference": "V1"
+              },
+              {
+                "pin": "2",
+                "reference": "R1"
+              },
+              {
+                "pin": "1",
+                "reference": "C2"
+              }
+            ]
+          },
+          {
+            "aliases": [],
+            "domain": "signal",
+            "id": "visual-net-4",
+            "name": "GRID",
+            "pins": [
+              {
+                "pin": "2",
+                "reference": "V1"
+              },
+              {
+                "pin": "2",
+                "reference": "C1"
+              }
+            ]
+          },
+          {
+            "aliases": [],
+            "domain": "power",
+            "id": "visual-net-5",
+            "name": "B+",
+            "pins": [
+              {
+                "pin": "1",
+                "reference": "R1"
+              },
+              {
+                "pin": "1",
+                "reference": "B1"
+              }
+            ]
+          },
+          {
+            "aliases": [],
+            "domain": "signal",
+            "id": "visual-net-6",
+            "name": "OUTPUT",
+            "pins": [
+              {
+                "pin": "2",
+                "reference": "C2"
+              },
+              {
+                "pin": "1",
+                "reference": "J2"
+              }
+            ]
+          }
+        ]
+      },
+      "review_notes": [
+        "SOURCE-REVIEWED CONNECTIVITY. Layout comparison is consistency checking, not independent proof of visual-source correctness."
+      ],
+      "source": {
+        "content_base64": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDggMCBSIC9NZWRpYUJveCBbIDAgMCAxMDAwIDcyMCBdIC9QYXJlbnQgNyAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgOSAwIFIgL01lZGlhQm94IFsgMCAwIDEwMDAgNzIwIF0gL1BhcmVudCA3IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgNyAwIFIgL1R5cGUgL0NhdGFsb2cKPj4KZW5kb2JqCjYgMCBvYmoKPDwKL0F1dGhvciAoYW5vbnltb3VzKSAvQ3JlYXRpb25EYXRlIChEOjIwMjYxMjA3MDE0MjU2LTA4JzAwJykgL0NyZWF0b3IgKGFub255bW91cykgL0tleXdvcmRzICgpIC9Nb2REYXRlIChEOjIwMjYxMjA3MDE0MjU2LTA4JzAwJykgL1Byb2R1Y2VyIChSZXBvcnRMYWIgUERGIExpYnJhcnkgLSBcKG9wZW5zb3VyY2VcKSkgCiAgL1N1YmplY3QgKHVuc3BlY2lmaWVkKSAvVGl0bGUgKHVudGl0bGVkKSAvVHJhcHBlZCAvRmFsc2UKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0NvdW50IDIgL0tpZHMgWyAzIDAgUiA0IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKOCAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAxMDkxCj4+CnN0cmVhbQpHYXRVM2dKNktnJjpOXmxrLTVfZm1fdWVSUVI9MVhMIWtMTVRvVzJtUT08QyRqPltKRXFlQmBWOi9WX0hsVVY7QGBdZ15qa05xUFQzJiJhVWwka1NwMyhgKiMzPHEvWkkvazwvN1pecm49YUsjdCZgcltvXVpOO2kjS100WSUrNlQ7NDhzNUozQi8rTmg3dEJUYzBORVVaPUN0dVU5SWRrMENucm1mTjI5Z3E5MG1HOzpbRlFRYD08QyFnW0VqUy82WXRiSCNITmZDJ2wySyhLLXQ8J1swQyxyJiowOC4kW0s1SihgKWBMcldwRD1OVTM+a3MhLFIjbTIxTW1mRWAvKGpybC4rJFtmRk1Za2dPV2BrXEdhWj4qN0xPc1EtbDVUX0hRJllpL1lIX3NnTExebENoVWUlPWQ2W243YlBlVTExQ11EUC9lXks4Z1xhcSZpIWBLJmdGLF5gNjs3VlJVKnFNbWtQWSVdQ2MnRjBXZjpnWU9gZSdKU2cnOFgxVEcsMnNpVChPWGhlOllzbyghWlleQyFbWiIyP0NkI1BqPlo4VWo7TnFaXF1rSCRlbCxdNEAzYlw7cWw5ME9JTDAqSmtwVjhcZUU1bktZbjpSL1hcdGtGO05UcjNUMyQoPkI3JTlCVzo6OkcmYCRuX1BOLEs3bjBhZW1QUE8nM2ozOlM6LipdLixBWkAwNm81Z147YmNHL29rZlM0R2pNWSMpKW49bnFVcTRXX2xHaSFQM2YsSyJwUFBPclM0UUJXdTpcPUYwVS1RJChEKHQyQTJObU5MKWNtVSwtRDJRb05AdTE7MlVYRztwT0ZgQ2d1azBWRjI6KktVX2s9YjROMVI2SCtCTG8uYG4xbE0hJzlcXSN0YUchUUxwIyQ6VUhdcHVaVT0saWAvUDVWaDNoZ05DRUdlV2lObSQ3TGFrZTVKO0BVQ2xwaUxPRkYvVWdlUDtyK08uK1BUak84LERAcl0sY0E6UCtDXl0rWyRvVmoibD4pcjJ0VyZqJCZXbmMmNzFJJCxeTXBGOGJAdDU7R1w8bCdHbDIlTj4sSWNxWXRJbEg3XFVhO2UrNyZKMXFpIWRvQWUzNDdcXmwmQlc1RFtPdVluOnJbMzEoZ2Mqc0A7KGtDcW5Oamw+NTVScl8uYWBJaXFvRD04RSZPKlxRXztEPyJkOmllaj9XRlIyMS10SCg6SVtEZ04jKVE+UCk2Y3MzJVVJV18rYWxdJlJFSz8qWGhgSjpBTWA7QE4rXzBGT1dLLWI5ME90QyhLKjQhKCduQUliVD9aSDxUT15FLDRwbFhJYWdbTDdmIWlnOSFfazVQZWEpWT11MTlWZUMzV0FqclFoOzApKkldKTpyPk5QY1c6TDxwRyoxT1UqP1JSVUNSQyhLbTo2RXJxZjYrUjwqP0gvMDlcTkFDVC1UUFhfYS1RZyM2KkpFOj1EKzpsLD5+PmVuZHN0cmVhbQplbmRvYmoKOSAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAyMzEKPj4Kc3RyZWFtCkdhcm86Ym1LJWYnTHFnXGBPRG9hMkMiRFQpc0tqQ0xfKFRcOkhGP2NCUD9HdDdsYUVMRFhRTSdeO0hjaStKQTFtLlVeNE0lNFM0WElLPSI8IiRbcGRlcV9SWWduRDFSam8oUXUmXCZrXzx1PUBNUVoqXlJqXXNfJitkIl5rWHRqT3EmazE+OzwjTD9NKFYtXGtNYmAnN0tePVJpPGlJJ2s/Ym4rPkVMNElgcVk5Y28pMEJLUUpiPG9LLGw7LSkxVGAmQjwxJDdKaVpLNSw5SUtQTThlNiVIayo+cSwlZE9HMksyXlN+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDEwCjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMDkyIDAwMDAwIG4gCjAwMDAwMDAxOTkgMDAwMDAgbiAKMDAwMDAwMDM5MyAwMDAwMCBuIAowMDAwMDAwNTg3IDAwMDAwIG4gCjAwMDAwMDA2NTUgMDAwMDAgbiAKMDAwMDAwMDkxNiAwMDAwMCBuIAowMDAwMDAwOTgxIDAwMDAwIG4gCjAwMDAwMDIxNjMgMDAwMDAgbiAKdHJhaWxlcgo8PAovSUQgCls8NDhjNDg3OTlmMDcxMDMzMDBkOWY5ZjkxMmQxMTVlZTc+PDQ4YzQ4Nzk5ZjA3MTAzMzAwZDlmOWY5MTJkMTE1ZWU3Pl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSAxMAo+PgpzdGFydHhyZWYKMjQ4NAolJUVPRgo=",
+        "filename": "amplifier.pdf",
+        "format": "pdf",
+        "recognition": "manual_assisted",
+        "sha256": "6a0087a2c70735188120b99498bd1ade87fd81e62dd40b7406f2d46b77cc4486"
+      },
+      "visual_review": {
+        "audit": [
+          "Confirmed 0b7e0523-0034-43b9-b058-e43873ae8063",
+          "Confirmed 93df2fa9-67a1-461f-ad42-e68a9c937290",
+          "Confirmed 70729311-adb9-4b29-946a-61f1497b2328",
+          "Confirmed 481fdb63-76f5-49b6-9969-dd51eb3f1280",
+          "Confirmed 69f23dd1-763c-4278-89cb-9ba94f187ea4",
+          "Confirmed dae46e5a-b7c8-4aa8-8d46-0dabfb8e14c9",
+          "Confirmed 6f02c5df-80d7-46ce-9c5d-e6e63a3c9b9c",
+          "Confirmed 03dd444c-bb2c-488e-bf51-e53e63b5c49b",
+          "Confirmed 365f1e3e-e5ce-4608-9653-3655e25fdefe",
+          "Confirmed 67f7318a-5486-4718-afc0-3243e71a7dbc",
+          "Confirmed 936e7d18-ebaa-4223-abb3-7546071ec7d3",
+          "Confirmed 1d33280f-c980-45f9-8729-3df92b7a3750",
+          "Confirmed 684d43b9-ddec-4c7d-b7bd-939353207f63",
+          "Confirmed 73a46062-6a43-4193-b259-0b4ccc44092d",
+          "Confirmed 16f3aec5-6fa3-4e33-a1fe-b77fbc202e68",
+          "Confirmed 7e105ce8-3881-4de4-83a7-d803c488d974"
+        ],
+        "candidates": {
+          "03dd444c-bb2c-488e-bf51-e53e63b5c49b": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [
+              [
+                "0b7e0523-0034-43b9-b058-e43873ae8063",
+                "1"
+              ],
+              [
+                "481fdb63-76f5-49b6-9969-dd51eb3f1280",
+                "1"
+              ]
+            ],
+            "functions": {},
+            "id": "03dd444c-bb2c-488e-bf51-e53e63b5c49b",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "INPUT",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                73.0,
+                122.0
+              ],
+              [
+                808.0,
+                122.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "0b7e0523-0034-43b9-b058-e43873ae8063": {
+            "bounds": [
+              60.0,
+              45.0,
+              130.0,
+              130.0
+            ],
+            "category": "component",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed component"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [],
+            "functions": {
+              "1": "tip",
+              "2": "sleeve"
+            },
+            "id": "0b7e0523-0034-43b9-b058-e43873ae8063",
+            "kind": "mono_jack",
+            "method": "manual authored reconstruction",
+            "net_name": "",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {
+              "1": [
+                73.0,
+                122.0
+              ],
+              "2": [
+                177.0,
+                122.0
+              ]
+            },
+            "points": [],
+            "reference": "J1",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": "Input"
+          },
+          "16f3aec5-6fa3-4e33-a1fe-b77fbc202e68": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "signal_ground",
+            "endpoints": [
+              [
+                "6f02c5df-80d7-46ce-9c5d-e6e63a3c9b9c",
+                "2"
+              ],
+              [
+                "dae46e5a-b7c8-4aa8-8d46-0dabfb8e14c9",
+                "2"
+              ]
+            ],
+            "functions": {},
+            "id": "16f3aec5-6fa3-4e33-a1fe-b77fbc202e68",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "GND",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                667.0,
+                412.0
+              ],
+              [
+                422.0,
+                412.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "1d33280f-c980-45f9-8729-3df92b7a3750": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [
+              [
+                "93df2fa9-67a1-461f-ad42-e68a9c937290",
+                "1"
+              ],
+              [
+                "69f23dd1-763c-4278-89cb-9ba94f187ea4",
+                "1"
+              ]
+            ],
+            "functions": {},
+            "id": "1d33280f-c980-45f9-8729-3df92b7a3750",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "PLATE",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                318.0,
+                122.0
+              ],
+              [
+                73.0,
+                412.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "365f1e3e-e5ce-4608-9653-3655e25fdefe": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [
+              [
+                "481fdb63-76f5-49b6-9969-dd51eb3f1280",
+                "2"
+              ],
+              [
+                "93df2fa9-67a1-461f-ad42-e68a9c937290",
+                "2"
+              ]
+            ],
+            "functions": {},
+            "id": "365f1e3e-e5ce-4608-9653-3655e25fdefe",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "GRID",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                912.0,
+                122.0
+              ],
+              [
+                422.0,
+                122.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "481fdb63-76f5-49b6-9969-dd51eb3f1280": {
+            "bounds": [
+              795.0,
+              45.0,
+              130.0,
+              130.0
+            ],
+            "category": "component",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed component"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [],
+            "functions": {
+              "1": "unknown",
+              "2": "unknown"
+            },
+            "id": "481fdb63-76f5-49b6-9969-dd51eb3f1280",
+            "kind": "capacitor",
+            "method": "manual authored reconstruction",
+            "net_name": "",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {
+              "1": [
+                808.0,
+                122.0
+              ],
+              "2": [
+                912.0,
+                122.0
+              ]
+            },
+            "points": [],
+            "reference": "C1",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": "22nF"
+          },
+          "67f7318a-5486-4718-afc0-3243e71a7dbc": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "power",
+            "endpoints": [
+              [
+                "dae46e5a-b7c8-4aa8-8d46-0dabfb8e14c9",
+                "1"
+              ],
+              [
+                "70729311-adb9-4b29-946a-61f1497b2328",
+                "1"
+              ]
+            ],
+            "functions": {},
+            "id": "67f7318a-5486-4718-afc0-3243e71a7dbc",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "B+",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                318.0,
+                412.0
+              ],
+              [
+                563.0,
+                122.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "684d43b9-ddec-4c7d-b7bd-939353207f63": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [
+              [
+                "69f23dd1-763c-4278-89cb-9ba94f187ea4",
+                "2"
+              ],
+              [
+                "6f02c5df-80d7-46ce-9c5d-e6e63a3c9b9c",
+                "1"
+              ]
+            ],
+            "functions": {},
+            "id": "684d43b9-ddec-4c7d-b7bd-939353207f63",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "OUTPUT",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                177.0,
+                412.0
+              ],
+              [
+                563.0,
+                412.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "69f23dd1-763c-4278-89cb-9ba94f187ea4": {
+            "bounds": [
+              60.0,
+              335.0,
+              130.0,
+              130.0
+            ],
+            "category": "component",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed component"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [],
+            "functions": {
+              "1": "positive",
+              "2": "negative"
+            },
+            "id": "69f23dd1-763c-4278-89cb-9ba94f187ea4",
+            "kind": "polarized_capacitor",
+            "method": "manual authored reconstruction",
+            "net_name": "",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {
+              "1": [
+                73.0,
+                412.0
+              ],
+              "2": [
+                177.0,
+                412.0
+              ]
+            },
+            "points": [],
+            "reference": "C2",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": "10uF"
+          },
+          "6f02c5df-80d7-46ce-9c5d-e6e63a3c9b9c": {
+            "bounds": [
+              550.0,
+              335.0,
+              130.0,
+              130.0
+            ],
+            "category": "component",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed component"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [],
+            "functions": {
+              "1": "tip",
+              "2": "sleeve"
+            },
+            "id": "6f02c5df-80d7-46ce-9c5d-e6e63a3c9b9c",
+            "kind": "mono_jack",
+            "method": "manual authored reconstruction",
+            "net_name": "",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {
+              "1": [
+                563.0,
+                412.0
+              ],
+              "2": [
+                667.0,
+                412.0
+              ]
+            },
+            "points": [],
+            "reference": "J2",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": "Output"
+          },
+          "70729311-adb9-4b29-946a-61f1497b2328": {
+            "bounds": [
+              550.0,
+              45.0,
+              130.0,
+              130.0
+            ],
+            "category": "component",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed component"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [],
+            "functions": {
+              "1": "unknown",
+              "2": "unknown"
+            },
+            "id": "70729311-adb9-4b29-946a-61f1497b2328",
+            "kind": "resistor",
+            "method": "manual authored reconstruction",
+            "net_name": "",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {
+              "1": [
+                563.0,
+                122.0
+              ],
+              "2": [
+                667.0,
+                122.0
+              ]
+            },
+            "points": [],
+            "reference": "R1",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": "100k"
+          },
+          "73a46062-6a43-4193-b259-0b4ccc44092d": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "signal_ground",
+            "endpoints": [
+              [
+                "0b7e0523-0034-43b9-b058-e43873ae8063",
+                "2"
+              ],
+              [
+                "6f02c5df-80d7-46ce-9c5d-e6e63a3c9b9c",
+                "2"
+              ]
+            ],
+            "functions": {},
+            "id": "73a46062-6a43-4193-b259-0b4ccc44092d",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "GND",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                177.0,
+                122.0
+              ],
+              [
+                667.0,
+                412.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "7e105ce8-3881-4de4-83a7-d803c488d974": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "signal_ground",
+            "endpoints": [
+              [
+                "dae46e5a-b7c8-4aa8-8d46-0dabfb8e14c9",
+                "2"
+              ],
+              [
+                "93df2fa9-67a1-461f-ad42-e68a9c937290",
+                "3"
+              ]
+            ],
+            "functions": {},
+            "id": "7e105ce8-3881-4de4-83a7-d803c488d974",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "GND",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                422.0,
+                412.0
+              ],
+              [
+                318.0,
+                138.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "936e7d18-ebaa-4223-abb3-7546071ec7d3": {
+            "bounds": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            "category": "path",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed path"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [
+              [
+                "70729311-adb9-4b29-946a-61f1497b2328",
+                "2"
+              ],
+              [
+                "93df2fa9-67a1-461f-ad42-e68a9c937290",
+                "1"
+              ]
+            ],
+            "functions": {},
+            "id": "936e7d18-ebaa-4223-abb3-7546071ec7d3",
+            "kind": "unknown",
+            "method": "manual explicitly labeled net trace",
+            "net_name": "PLATE",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {},
+            "points": [
+              [
+                667.0,
+                122.0
+              ],
+              [
+                318.0,
+                122.0
+              ]
+            ],
+            "reference": "",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": ""
+          },
+          "93df2fa9-67a1-461f-ad42-e68a9c937290": {
+            "bounds": [
+              305.0,
+              45.0,
+              130.0,
+              130.0
+            ],
+            "category": "component",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed component"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [],
+            "functions": {
+              "1": "plate",
+              "2": "grid",
+              "3": "cathode"
+            },
+            "id": "93df2fa9-67a1-461f-ad42-e68a9c937290",
+            "kind": "tube",
+            "method": "manual authored reconstruction",
+            "net_name": "",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {
+              "1": [
+                318.0,
+                122.0
+              ],
+              "2": [
+                422.0,
+                122.0
+              ],
+              "3": [
+                318.0,
+                138.0
+              ]
+            },
+            "points": [],
+            "reference": "V1",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": "Triode"
+          },
+          "dae46e5a-b7c8-4aa8-8d46-0dabfb8e14c9": {
+            "bounds": [
+              305.0,
+              335.0,
+              130.0,
+              130.0
+            ],
+            "category": "component",
+            "confidence": null,
+            "corrections": [
+              "User explicitly confirmed component"
+            ],
+            "decision": "unknown",
+            "domain": "signal",
+            "endpoints": [],
+            "functions": {
+              "1": "positive",
+              "2": "negative"
+            },
+            "id": "dae46e5a-b7c8-4aa8-8d46-0dabfb8e14c9",
+            "kind": "dc_source",
+            "method": "manual authored reconstruction",
+            "net_name": "",
+            "package_choice": "",
+            "page": 0,
+            "pin_map": {},
+            "pins": {
+              "1": [
+                318.0,
+                412.0
+              ],
+              "2": [
+                422.0,
+                412.0
+              ]
+            },
+            "points": [],
+            "reference": "B1",
+            "rotation": 0.0,
+            "routes": [],
+            "state": "CONFIRMED",
+            "text": "",
+            "unresolved": [],
+            "value": "350V"
+          }
+        },
+        "display": {},
+        "pages": {},
+        "provisional": false,
+        "selected_pages": [
+          0
+        ],
+        "version": 1
+      }
+    },
+    "net_ids": {
+      "visual-net-1": "7f0c820a-9d64-4bad-a0bc-09581b3d9d7d",
+      "visual-net-2": "78be6784-c751-4261-97a0-51ab640e8b31",
+      "visual-net-3": "6814b8bc-22a6-4364-a3ea-b8734a255827",
+      "visual-net-4": "476f8bb3-489e-4f43-a1f9-737e132f4c4c",
+      "visual-net-5": "d1cbf346-5fd3-4e01-a0a3-2027cdff06f1",
+      "visual-net-6": "95ebe7d7-1601-46c3-8724-73909efacd51"
+    },
+    "package_pin_roles": {
+      "B1": {
+        "1": "positive",
+        "2": "negative"
+      },
+      "C1": {
+        "1": "unknown",
+        "2": "unknown"
+      },
+      "C2": {
+        "1": "positive",
+        "2": "negative"
+      },
+      "J1": {
+        "1": "tip",
+        "2": "sleeve"
+      },
+      "J2": {
+        "1": "tip",
+        "2": "sleeve"
+      },
+      "R1": {
+        "1": "unknown",
+        "2": "unknown"
+      },
+      "V1": {
+        "1": "plate",
+        "2": "grid",
+        "3": "cathode"
+      }
+    },
+    "pin_maps": {
+      "B1": {
+        "1": "1",
+        "2": "2"
+      },
+      "C1": {
+        "1": "1",
+        "2": "2"
+      },
+      "C2": {
+        "1": "1",
+        "2": "2"
+      },
+      "J1": {
+        "1": "1",
+        "2": "2"
+      },
+      "J2": {
+        "1": "1",
+        "2": "2"
+      },
+      "R1": {
+        "1": "1",
+        "2": "2"
+      },
+      "V1": {
+        "1": "1",
+        "2": "2",
+        "3": "3"
+      }
+    },
+    "preset": "amplifier",
+    "warnings": [
+      "J1: physical package unresolved; generic envelope",
+      "V1: physical package unresolved; generic envelope",
+      "R1: physical package unresolved; generic envelope",
+      "C1: physical package unresolved; generic envelope",
+      "C2: physical package unresolved; generic envelope",
+      "B1: physical package unresolved; generic envelope",
+      "J2: physical package unresolved; generic envelope",
+      "High-voltage circuit: placement is provisional; insulation, discharge, creepage and safety are not validated",
+      "Point-to-point concept: verify lead exits, routing, mechanical clearances and wire ratings before construction"
+    ]
+  },
+  "instrument_type": "amplifier",
+  "model_assets": {},
+  "name": "amplifier.pdf \u2014 imported",
+  "named_nets": {
+    "476f8bb3-489e-4f43-a1f9-737e132f4c4c": {
+      "domain": "signal",
+      "id": "476f8bb3-489e-4f43-a1f9-737e132f4c4c",
+      "name": "GRID",
+      "scope": "6a0087a2c70735188120b99498bd1ade87fd81e62dd40b7406f2d46b77cc4486:visual-net-4",
+      "terminals": [
+        {
+          "component_id": "fe943f4b-4a69-4418-810e-c03527941663",
+          "terminal_id": "2"
+        }
+      ]
+    },
+    "6814b8bc-22a6-4364-a3ea-b8734a255827": {
+      "domain": "signal",
+      "id": "6814b8bc-22a6-4364-a3ea-b8734a255827",
+      "name": "PLATE",
+      "scope": "6a0087a2c70735188120b99498bd1ade87fd81e62dd40b7406f2d46b77cc4486:visual-net-3",
+      "terminals": [
+        {
+          "component_id": "fe943f4b-4a69-4418-810e-c03527941663",
+          "terminal_id": "1"
+        }
+      ]
+    },
+    "78be6784-c751-4261-97a0-51ab640e8b31": {
+      "domain": "signal_ground",
+      "id": "78be6784-c751-4261-97a0-51ab640e8b31",
+      "name": "GND",
+      "scope": "6a0087a2c70735188120b99498bd1ade87fd81e62dd40b7406f2d46b77cc4486:visual-net-2",
+      "terminals": [
+        {
+          "component_id": "ae09feb4-21da-4d3e-93f2-f26efc0eee79",
+          "terminal_id": "2"
+        }
+      ]
+    },
+    "7f0c820a-9d64-4bad-a0bc-09581b3d9d7d": {
+      "domain": "signal",
+      "id": "7f0c820a-9d64-4bad-a0bc-09581b3d9d7d",
+      "name": "INPUT",
+      "scope": "6a0087a2c70735188120b99498bd1ade87fd81e62dd40b7406f2d46b77cc4486:visual-net-1",
+      "terminals": [
+        {
+          "component_id": "ae09feb4-21da-4d3e-93f2-f26efc0eee79",
+          "terminal_id": "1"
+        }
+      ]
+    },
+    "95ebe7d7-1601-46c3-8724-73909efacd51": {
+      "domain": "signal",
+      "id": "95ebe7d7-1601-46c3-8724-73909efacd51",
+      "name": "OUTPUT",
+      "scope": "6a0087a2c70735188120b99498bd1ade87fd81e62dd40b7406f2d46b77cc4486:visual-net-6",
+      "terminals": [
+        {
+          "component_id": "3f7642eb-62be-4fdf-80be-94bc00495792",
+          "terminal_id": "2"
+        }
+      ]
+    },
+    "d1cbf346-5fd3-4e01-a0a3-2027cdff06f1": {
+      "domain": "power",
+      "id": "d1cbf346-5fd3-4e01-a0a3-2027cdff06f1",
+      "name": "B+",
+      "scope": "6a0087a2c70735188120b99498bd1ade87fd81e62dd40b7406f2d46b77cc4486:visual-net-5",
+      "terminals": [
+        {
+          "component_id": "0ad85a93-35c3-40b5-b70b-cf0f89cef333",
+          "terminal_id": "1"
+        }
+      ]
+    }
+  },
+  "wires": {
+    "04a964ad-65ec-4241-a985-6f5343496520": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          44.0,
+          2.0,
+          2.0
+        ],
+        [
+          44.0,
+          2.0,
+          21.0
+        ],
+        [
+          16.0,
+          50.0,
+          21.0
+        ],
+        [
+          16.0,
+          50.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "dc0565f1-e6f1-4bce-ab17-9a5e49966875",
+        "terminal_id": "2"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "ground",
+      "id": "04a964ad-65ec-4241-a985-6f5343496520",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "GND",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "fe943f4b-4a69-4418-810e-c03527941663",
+        "terminal_id": "3"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "1c519c3e-489a-45b9-b750-268e986fae7c": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          136.0,
+          0.0,
+          2.0
+        ],
+        [
+          136.0,
+          0.0,
+          21.0
+        ],
+        [
+          224.0,
+          0.0,
+          21.0
+        ],
+        [
+          224.0,
+          0.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "3f7642eb-62be-4fdf-80be-94bc00495792",
+        "terminal_id": "1"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "signal",
+      "id": "1c519c3e-489a-45b9-b750-268e986fae7c",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "PLATE",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "0ad85a93-35c3-40b5-b70b-cf0f89cef333",
+        "terminal_id": "2"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "3c996132-893e-4536-8dcc-709bf1514119": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          76.0,
+          -2.0,
+          2.0
+        ],
+        [
+          76.0,
+          -2.0,
+          21.0
+        ],
+        [
+          196.0,
+          0.0,
+          21.0
+        ],
+        [
+          196.0,
+          0.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "e9232576-5367-4f62-a0d4-5e43c57e713b",
+        "terminal_id": "2"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "signal",
+      "id": "3c996132-893e-4536-8dcc-709bf1514119",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "GRID",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "fe943f4b-4a69-4418-810e-c03527941663",
+        "terminal_id": "2"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "4fd42fa2-1752-4630-8aae-d7c101f0b7e5": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          104.0,
+          0.0,
+          2.0
+        ],
+        [
+          104.0,
+          0.0,
+          21.0
+        ],
+        [
+          -16.0,
+          50.0,
+          21.0
+        ],
+        [
+          -16.0,
+          50.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "dc0565f1-e6f1-4bce-ab17-9a5e49966875",
+        "terminal_id": "1"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "power",
+      "id": "4fd42fa2-1752-4630-8aae-d7c101f0b7e5",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "B+",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "0ad85a93-35c3-40b5-b70b-cf0f89cef333",
+        "terminal_id": "1"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "61a5de78-d093-49ea-b987-d241b57ba510": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          16.0,
+          50.0,
+          2.0
+        ],
+        [
+          16.0,
+          50.0,
+          21.0
+        ],
+        [
+          76.0,
+          50.0,
+          21.0
+        ],
+        [
+          76.0,
+          50.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "2a4f57b8-e88d-44c7-bbb0-18e2087a21e3",
+        "terminal_id": "2"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "ground",
+      "id": "61a5de78-d093-49ea-b987-d241b57ba510",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "GND",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "dc0565f1-e6f1-4bce-ab17-9a5e49966875",
+        "terminal_id": "2"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "6abec99c-453b-4a86-be44-40a8f5c47763": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          44.0,
+          -2.0,
+          2.0
+        ],
+        [
+          44.0,
+          -2.0,
+          21.0
+        ],
+        [
+          136.0,
+          0.0,
+          21.0
+        ],
+        [
+          136.0,
+          0.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "0ad85a93-35c3-40b5-b70b-cf0f89cef333",
+        "terminal_id": "2"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "signal",
+      "id": "6abec99c-453b-4a86-be44-40a8f5c47763",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "PLATE",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "fe943f4b-4a69-4418-810e-c03527941663",
+        "terminal_id": "1"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "874bf2fe-4cd5-423c-92f2-8c500102fd1a": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          256.0,
+          0.0,
+          2.0
+        ],
+        [
+          256.0,
+          0.0,
+          21.0
+        ],
+        [
+          44.0,
+          50.0,
+          21.0
+        ],
+        [
+          44.0,
+          50.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "2a4f57b8-e88d-44c7-bbb0-18e2087a21e3",
+        "terminal_id": "1"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "signal",
+      "id": "874bf2fe-4cd5-423c-92f2-8c500102fd1a",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "OUTPUT",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "3f7642eb-62be-4fdf-80be-94bc00495792",
+        "terminal_id": "2"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "a59f2b9e-46e5-4aab-b967-c2d0840e6e9c": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          16.0,
+          0.0,
+          2.0
+        ],
+        [
+          16.0,
+          0.0,
+          21.0
+        ],
+        [
+          44.0,
+          2.0,
+          21.0
+        ],
+        [
+          44.0,
+          2.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "fe943f4b-4a69-4418-810e-c03527941663",
+        "terminal_id": "3"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "ground",
+      "id": "a59f2b9e-46e5-4aab-b967-c2d0840e6e9c",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "GND",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "ae09feb4-21da-4d3e-93f2-f26efc0eee79",
+        "terminal_id": "2"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    },
+    "c84b9f92-8a6a-4556-8358-43c943314322": {
+      "awg": 24,
+      "color": "#df6060",
+      "conductor_area_mm2": 0.20473030814712212,
+      "conductor_diameter_mm": 0.5105592270625724,
+      "construction": "unspecified",
+      "controls": [
+        [
+          -16.0,
+          0.0,
+          2.0
+        ],
+        [
+          -16.0,
+          0.0,
+          21.0
+        ],
+        [
+          164.0,
+          0.0,
+          21.0
+        ],
+        [
+          164.0,
+          0.0,
+          2.0
+        ]
+      ],
+      "custom_conductor_mm": null,
+      "dash_pattern_mm": [
+        4.0,
+        2.0
+      ],
+      "destination": {
+        "component_id": "e9232576-5367-4f62-a0d4-5e43c57e713b",
+        "terminal_id": "1"
+      },
+      "destination_breakout_controls": [],
+      "destination_free": null,
+      "diagram_style": "solid",
+      "display_thickness_mm": null,
+      "electrical_function": "signal",
+      "id": "c84b9f92-8a6a-4556-8358-43c943314322",
+      "insulation_material": "unspecified",
+      "insulation_mm": 1.4,
+      "insulation_source": "User-entered; unspecified manufacturer",
+      "insulation_wall_mm": null,
+      "label": "INPUT",
+      "label_visible": false,
+      "library_id": null,
+      "material": "",
+      "minimum_bend_radius_mm": null,
+      "routing_reference_component": null,
+      "routing_segments": [],
+      "source": {
+        "component_id": "ae09feb4-21da-4d3e-93f2-f26efc0eee79",
+        "terminal_id": "1"
+      },
+      "source_breakout_controls": [],
+      "source_free": null,
+      "strand_count": null,
+      "stripe_angle_degrees": 60.0,
+      "stripe_color": "#ffffff",
+      "stripe_pitch_mm": 8.0,
+      "stripe_type": "none",
+      "stripe_width_mm": 0.35,
+      "stripped_end_mm": 0.0,
+      "stripped_start_mm": 0.0
+    }
+  }
+}

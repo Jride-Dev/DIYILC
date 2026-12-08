@@ -1,0 +1,376 @@
+{
+  "components": [
+    {
+      "reference": "J1",
+      "kind": "mono_jack",
+      "value": "Input",
+      "functions": {
+        "1": "tip",
+        "2": "sleeve"
+      },
+      "package": "",
+      "pin_map": {},
+      "bounds": [
+        60,
+        45,
+        130,
+        130
+      ],
+      "pins": {
+        "1": [
+          73,
+          122
+        ],
+        "2": [
+          177,
+          122
+        ]
+      },
+      "page": 0
+    },
+    {
+      "reference": "V1",
+      "kind": "tube",
+      "value": "Triode",
+      "functions": {
+        "1": "plate",
+        "2": "grid",
+        "3": "cathode"
+      },
+      "package": "",
+      "pin_map": {},
+      "bounds": [
+        305,
+        45,
+        130,
+        130
+      ],
+      "pins": {
+        "1": [
+          318,
+          122
+        ],
+        "2": [
+          422,
+          122
+        ],
+        "3": [
+          318,
+          138
+        ]
+      },
+      "page": 0
+    },
+    {
+      "reference": "R1",
+      "kind": "resistor",
+      "value": "100k",
+      "functions": {
+        "1": "unknown",
+        "2": "unknown"
+      },
+      "package": "",
+      "pin_map": {},
+      "bounds": [
+        550,
+        45,
+        130,
+        130
+      ],
+      "pins": {
+        "1": [
+          563,
+          122
+        ],
+        "2": [
+          667,
+          122
+        ]
+      },
+      "page": 0
+    },
+    {
+      "reference": "C1",
+      "kind": "capacitor",
+      "value": "22nF",
+      "functions": {
+        "1": "unknown",
+        "2": "unknown"
+      },
+      "package": "",
+      "pin_map": {},
+      "bounds": [
+        795,
+        45,
+        130,
+        130
+      ],
+      "pins": {
+        "1": [
+          808,
+          122
+        ],
+        "2": [
+          912,
+          122
+        ]
+      },
+      "page": 0
+    },
+    {
+      "reference": "C2",
+      "kind": "polarized_capacitor",
+      "value": "10uF",
+      "functions": {
+        "1": "positive",
+        "2": "negative"
+      },
+      "package": "",
+      "pin_map": {},
+      "bounds": [
+        60,
+        335,
+        130,
+        130
+      ],
+      "pins": {
+        "1": [
+          73,
+          412
+        ],
+        "2": [
+          177,
+          412
+        ]
+      },
+      "page": 0
+    },
+    {
+      "reference": "B1",
+      "kind": "dc_source",
+      "value": "350V",
+      "functions": {
+        "1": "positive",
+        "2": "negative"
+      },
+      "package": "",
+      "pin_map": {},
+      "bounds": [
+        305,
+        335,
+        130,
+        130
+      ],
+      "pins": {
+        "1": [
+          318,
+          412
+        ],
+        "2": [
+          422,
+          412
+        ]
+      },
+      "page": 0
+    },
+    {
+      "reference": "J2",
+      "kind": "mono_jack",
+      "value": "Output",
+      "functions": {
+        "1": "tip",
+        "2": "sleeve"
+      },
+      "package": "",
+      "pin_map": {},
+      "bounds": [
+        550,
+        335,
+        130,
+        130
+      ],
+      "pins": {
+        "1": [
+          563,
+          412
+        ],
+        "2": [
+          667,
+          412
+        ]
+      },
+      "page": 0
+    }
+  ],
+  "routes": [
+    {
+      "endpoints": [
+        "J1:1",
+        "C1:1"
+      ],
+      "points": [
+        [
+          73,
+          122
+        ],
+        [
+          808,
+          122
+        ]
+      ],
+      "name": "INPUT",
+      "domain": "signal"
+    },
+    {
+      "endpoints": [
+        "C1:2",
+        "V1:2"
+      ],
+      "points": [
+        [
+          912,
+          122
+        ],
+        [
+          422,
+          122
+        ]
+      ],
+      "name": "GRID",
+      "domain": "signal"
+    },
+    {
+      "endpoints": [
+        "B1:1",
+        "R1:1"
+      ],
+      "points": [
+        [
+          318,
+          412
+        ],
+        [
+          563,
+          122
+        ]
+      ],
+      "name": "B+",
+      "domain": "power"
+    },
+    {
+      "endpoints": [
+        "R1:2",
+        "V1:1"
+      ],
+      "points": [
+        [
+          667,
+          122
+        ],
+        [
+          318,
+          122
+        ]
+      ],
+      "name": "PLATE",
+      "domain": "signal"
+    },
+    {
+      "endpoints": [
+        "V1:1",
+        "C2:1"
+      ],
+      "points": [
+        [
+          318,
+          122
+        ],
+        [
+          73,
+          412
+        ]
+      ],
+      "name": "PLATE",
+      "domain": "signal"
+    },
+    {
+      "endpoints": [
+        "C2:2",
+        "J2:1"
+      ],
+      "points": [
+        [
+          177,
+          412
+        ],
+        [
+          563,
+          412
+        ]
+      ],
+      "name": "OUTPUT",
+      "domain": "signal"
+    },
+    {
+      "endpoints": [
+        "J1:2",
+        "J2:2"
+      ],
+      "points": [
+        [
+          177,
+          122
+        ],
+        [
+          667,
+          412
+        ]
+      ],
+      "name": "GND",
+      "domain": "signal_ground"
+    },
+    {
+      "endpoints": [
+        "J2:2",
+        "B1:2"
+      ],
+      "points": [
+        [
+          667,
+          412
+        ],
+        [
+          422,
+          412
+        ]
+      ],
+      "name": "GND",
+      "domain": "signal_ground"
+    },
+    {
+      "endpoints": [
+        "B1:2",
+        "V1:3"
+      ],
+      "points": [
+        [
+          422,
+          412
+        ],
+        [
+          318,
+          138
+        ]
+      ],
+      "name": "GND",
+      "domain": "signal_ground"
+    }
+  ],
+  "crossing": {
+    "point": [
+      115,
+      615
+    ],
+    "decision": "unconnected"
+  }
+}

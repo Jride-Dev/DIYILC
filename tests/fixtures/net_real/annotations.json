@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "npn_cc0": {
+    "coordinate_system": "original SVG viewBox 89 x 130; multiply by raster width/89 and height/130",
+    "dimensions": [
+      89,
+      130
+    ],
+    "complete_net_oracle": true,
+    "reviewed_components": [
+      {
+        "reference": "RC",
+        "kind": "resistor",
+        "bounds": [
+          51,
+          29,
+          8,
+          20
+        ],
+        "pins": {
+          "upper": [
+            55,
+            26
+          ],
+          "lower": [
+            55,
+            52
+          ]
+        }
+      },
+      {
+        "reference": "Q",
+        "kind": "npn",
+        "bounds": [
+          31,
+          76,
+          30,
+          30
+        ],
+        "pins": {
+          "B": [
+            28,
+            91
+          ],
+          "C": [
+            55,
+            75
+          ],
+          "E": [
+            55,
+            107
+          ]
+        }
+      },
+      {
+        "reference": "VIN",
+        "kind": "pin_header",
+        "bounds": [
+          12,
+          88,
+          7,
+          6
+        ],
+        "pins": {
+          "node": [
+            19,
+            91
+          ]
+        }
+      },
+      {
+        "reference": "VOUT",
+        "kind": "pin_header",
+        "bounds": [
+          69,
+          59,
+          6,
+          6
+        ],
+        "pins": {
+          "node": [
+            68,
+            62
+          ]
+        }
+      },
+      {
+        "reference": "VPLUS",
+        "kind": "positive_rail",
+        "bounds": [
+          45,
+          13,
+          20,
+          4
+        ],
+        "pins": {
+          "node": [
+            55,
+            19
+          ]
+        }
+      },
+      {
+        "reference": "GND",
+        "kind": "ground",
+        "bounds": [
+          46,
+          126,
+          18,
+          3
+        ],
+        "pins": {
+          "node": [
+            55,
+            124
+          ]
+        }
+      }
+    ],
+    "expected_nets": [
+      [
+        "RC:upper",
+        "VPLUS:node"
+      ],
+      [
+        "RC:lower",
+        "Q:C",
+        "VOUT:node"
+      ],
+      [
+        "Q:B",
+        "VIN:node"
+      ],
+      [
+        "Q:E",
+        "GND:node"
+      ]
+    ],
+    "notes": [
+      "B/C/E are explicit source electrode letters, not manufacturer physical lead numbering.",
+      "RC, Q and port reference names are independent annotation identities.",
+      "Supplied component regions/terminals isolate wire-tracing accuracy; this is assisted evaluation, not automatic component recognition."
+    ]
+  },
+  "other_annotations": {
+    "triode_cc0": {
+      "complete_net_oracle": false,
+      "observations": [
+        "One triode, one load resistor RL, grid signal/bias sources, plate supply Vp and separate filament source Vf.",
+        "Plate/RL junction has an explicit filled dot. Filament and cathode are different terminals; no socket pin numbers are shown."
+      ],
+      "expected_relationships": [
+        [
+          "triode.plate",
+          "RL.lower",
+          "Vo.upper"
+        ],
+        [
+          "RL.upper",
+          "Vp.positive"
+        ],
+        [
+          "triode.grid",
+          "Vi.upper"
+        ],
+        [
+          "Vi.lower",
+          "Vg.negative"
+        ]
+      ]
+    },
+    "guitar_wiring": {
+      "complete_net_oracle": false,
+      "observations": [
+        "Two humbuckers, four push-pull potentiometers, selector and output jack.",
+        "Numbered coil terminals 1\u20138 and independent switch contacts must be preserved.",
+        "Mechanical switch boxes and explanatory text are not conductors."
+      ],
+      "expected_relationships": [
+        [
+          "output.sleeve",
+          "ground_symbol"
+        ],
+        [
+          "pickup_neck.2",
+          "top_return_wire"
+        ],
+        [
+          "pickup_bridge.6",
+          "selector.upper_contact"
+        ]
+      ]
+    },
+    "bass_preamp": {
+      "complete_net_oracle": false,
+      "observations": [
+        "Lead channel: U1B/U1A/U2B/U2A ECC83 stages, plate and cathode resistors, coupling capacitors and GNDA.",
+        "J2 LO_IN feeds R1 68k, then U1B grid.",
+        "Tube functional source numbers are explicit on the drawing; no physical socket arrangement inferred."
+      ],
+      "expected_relationships": [
+        [
+          "J2.1",
+          "R1.left"
+        ],
+        [
+          "R1.right",
+          "U1B.grid"
+        ],
+        [
+          "U1B.cathode",
+          "R2.upper",
+          "C1.positive"
+        ],
+        [
+          "R2.lower",
+          "C1.negative",
+          "GNDA"
+        ],
+        [
+          "U1B.plate",
+          "R3.lower",
+          "C2.left"
+        ]
+      ]
+    },
+    "fuzz_pedal": {
+      "complete_net_oracle": false,
+      "observations": [
+        "Dense analog fuzz pedal with JFET/bipolar stages, several supply domains, opamp buffers, many local test points and overlapping explanatory annotations.",
+        "Schematic frame, title block and note leader lines are explicit negative examples.",
+        "Separate named supply domains must not be connected from value text alone."
+      ],
+      "expected_relationships": [
+        [
+          "GND",
+          "GND references only within the reviewed scope"
+        ],
+        [
+          "VCC",
+          "VCC references only within the reviewed scope"
+        ]
+      ],
+      "unscored": [
+        "Full component/terminal netlist has not been independently transcribed; full partition agreement is not scored."
+      ]
+    }
+  }
+}
