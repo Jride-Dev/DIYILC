@@ -8,7 +8,7 @@ An offline electronics schematic and physical layout editor for guitars, bass gu
 
 ## Beta availability
 
-The validated local installer is ready; public publication depends on audited source synchronization. Check [official Releases](https://github.com/Jride-Dev/DIYILC/releases). Until an installer asset is listed, no public download is available. Source archives are not installers. See [installation](docs/getting-started/installation.md), [release notes](docs/RELEASE_NOTES.md) and [publication status](docs/developers/publication.md).
+**[DOWNLOAD DIYILC BETA](https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.1)** — Windows 11 x64, version 0.9.0-beta.1, unsigned installer. Download the installer and SHA256SUMS.txt from this verified prerelease; source archives are not installers. Schematic recognition remains experimental. See [installation](docs/getting-started/installation.md), [release notes](docs/RELEASE_NOTES.md) and [source publication](docs/developers/publication.md).
 
 ## Features
 

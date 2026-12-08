@@ -6,7 +6,7 @@ Target: **Windows 11 x64**, with an OpenGL-capable graphics driver. Windows 10 a
 
 ## Obtain and verify
 
-Use [official Releases](https://github.com/Jride-Dev/DIYILC/releases) when the installer is published. Source ZIPs are not installers. The validated DIYILC-Setup-0.9.0-beta.1-x64.exe is **164,907,379 bytes**. Verify:
+Use the verified [0.9.0-beta.1 prerelease](https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.1). Source ZIPs are not installers. The validated DIYILC-Setup-0.9.0-beta.1-x64.exe is **164,907,379 bytes**. Verify:
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath '.\DIYILC-Setup-0.9.0-beta.1-x64.exe'

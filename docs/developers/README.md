@@ -7,6 +7,7 @@ Validated platform: Python 3.14, Windows x64. pyproject.toml permits Python >=3.
 ```powershell
 py -3.14 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -e '.[desktop,recognition,build]'
+$env:PYTHONPATH = Join-Path $PWD 'src'
 .\.venv\Scripts\python.exe -m pytest -q
 .\.venv\Scripts\python.exe scripts/validate_public_docs.py
 .\.venv\Scripts\python.exe -m diyilc gui

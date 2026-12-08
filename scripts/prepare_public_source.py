@@ -19,7 +19,8 @@ DOC_FILES = {'docs/README.md', 'docs/SUPPORT.md', 'docs/BETA_TESTING.md',
              'docs/RELEASE_NOTES.md', 'docs/ROADMAP.md', 'docs/architecture.md',
              'docs/project_format.md', 'docs/electrical_model.md',
              'docs/BUILD_STORAGE_POLICY.md', 'docs/BUILD_BETA.md',
-             'docs/phase8_asset_manifest.json', 'docs/phase8_7_github_report.md'}
+             'docs/phase8_asset_manifest.json', 'docs/phase8_7_github_report.md',
+             'docs/releases/v0.9.0-beta.1.md'}
 ROOT_FILES = {'.gitattributes', '.gitignore', 'README.md', 'LICENSE', 'pyproject.toml',
               'CONTRIBUTING.md', 'CODE_OF_CONDUCT.md', 'SECURITY.md', 'CHANGELOG.md'}
 
@@ -44,6 +45,9 @@ def main():
     }
     files = []
     entries = []
+    published_oids = {}
+    index_modes = {line.split('\t', 1)[1]: line.split()[0]
+                   for line in git('ls-files', '-s').decode().splitlines()}
     for name in names:
         path = ROOT / name
         if path.is_symlink() or path.suffix.lower() in ('.exe', '.dll', '.zip', '.pfx', '.pem', '.key', '.env'):
@@ -55,17 +59,17 @@ def main():
             raise ValueError(f'Credential-pattern match; inspect privately: {name}')
         # Honor established text normalization; binary corpus data stays literal.
         oid = git('hash-object', '-w', '--path', name, '--stdin', data=data).decode().strip()
-        mode = git('ls-files', '-s', '--', name).decode().split()[0]
+        mode = index_modes[name]
+        published_oids[name] = oid
         entries.append(f'{mode} {oid}\t{name}\0'.encode())
         files.append({'path': name, 'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest()})
-    original = git('ls-tree', '-r', '--name-only', BASELINE).decode().splitlines()
+    original = {line.split('\t', 1)[1]: line.split()[2]
+                for line in git('ls-tree', '-r', BASELINE).decode().splitlines()}
     critical = [n for n in original if n.startswith(('src/', 'tests/', 'examples/', 'assets/source/'))]
     for name in critical:
         if name not in names:
             raise ValueError(f'Application input omitted: {name}')
-        original_oid = git('rev-parse', BASELINE + ':' + name).decode().strip()
-        current_oid = git('hash-object', '--path', name, '--stdin', data=(ROOT / name).read_bytes()).decode().strip()
-        if original_oid != current_oid:
+        if original[name] != published_oids[name]:
             raise ValueError(f'Frozen application input changed: {name}')
     # A unique temporary index leaves the user's current index untouched.
     import uuid

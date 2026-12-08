@@ -2,7 +2,7 @@
 
 ## 0.9.0-beta.1 — December 8, 2026
 
-**Status:** First installable Windows beta, locally validated. GitHub release asset publication is a separate pending step.
+**Status:** Published [GitHub prerelease v0.9.0-beta.1](https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.1). Uploaded installer downloaded and SHA256 verified. Its tag points to audited public source with preserved application inputs.
 
 ### Included
 
@@ -35,4 +35,4 @@ Size: **164,907,379 bytes**
 
 SHA-256: `B87690B2B43E55C15F1773863EC1EE5F65CD706E2EC822CB001727CC39AB5945`
 
-**Not yet published on GitHub Releases.** Once uploaded, download only from the official project release and verify the checksum.
+Download only from the official project prerelease and verify the checksum. The source tag identifies an additive snapshot of the original validated application commit d267a2ffdaab2e51961ec8522cd2e4feadb98572; unrelated local development history is preserved locally. See [source publication](developers/publication.md).

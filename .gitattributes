@@ -14,4 +14,4 @@ tests/fixtures/net_real/*.svg whitespace=cr-at-eol
 docs/beta_validation/*.log whitespace=-blank-at-eol
 
 # The cleanup script verifies this immutable manifest's exact byte hash.
-scripts/cleanup_phase8_6_manifest.json -text
+scripts/cleanup_phase8_6_manifest.json -text whitespace=cr-at-eol

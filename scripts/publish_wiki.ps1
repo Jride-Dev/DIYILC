@@ -22,6 +22,6 @@ git -C $wikiStage diff --cached --quiet
 if ($LASTEXITCODE -eq 0) { Write-Host 'Wiki already matches maintained sources.'; return }
 git -C $wikiStage commit -m "Publish DIYILC maintained Wiki navigation for $SourceRef"
 if ($LASTEXITCODE -ne 0) { throw 'Wiki commit failed.' }
-git -C $wikiStage push origin HEAD
+git -C $wikiStage -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD
 if ($LASTEXITCODE -ne 0) { throw 'Wiki push failed; temporary staging retained for inspection.' }
 Write-Host 'Native Wiki published. Staging retained under build for audited cleanup.'

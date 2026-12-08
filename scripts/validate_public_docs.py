@@ -10,7 +10,8 @@ PUBLIC_DIRS = ('getting-started', 'user-guide', 'components', 'wiring', 'schemat
 def main():
     files = [ROOT / p for p in ('README.md', 'CONTRIBUTING.md', 'CODE_OF_CONDUCT.md',
              'SECURITY.md', 'CHANGELOG.md', 'docs/README.md', 'docs/SUPPORT.md',
-             'docs/BETA_TESTING.md', 'docs/RELEASE_NOTES.md', 'docs/ROADMAP.md')]
+             'docs/BETA_TESTING.md', 'docs/RELEASE_NOTES.md', 'docs/ROADMAP.md',
+             'docs/phase8_7_github_report.md', '.github/PULL_REQUEST_TEMPLATE.md')]
     for folder in PUBLIC_DIRS:
         files.extend((ROOT / 'docs' / folder).rglob('*.md'))
     errors = []
