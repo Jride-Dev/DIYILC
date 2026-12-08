@@ -14,7 +14,7 @@ README documents actual beta features and limitations, honest release status, in
 
 ## Wiki
 
-28 maintained Markdown files include Home, 26 topic navigation pages and _Sidebar, with working local navigation. Authoritative instructions remain in repository task guides. scripts/publish_wiki.ps1 publishes the separate Wiki repository from a specified published source commit without removing existing pages. Initially its endpoint returned Repository not found. The in-app browser was signed out; a separate existing Opera session is signed in and exposes Create the first page. A minimal Home page linking immutable audited documentation is filled in there. The final Save page action awaits the computer-use skill's required action-time confirmation. Until that action and subsequent Git push are verified, the native Wiki is **prepared, not published**.
+**Published:** [native DIYILC Wiki](https://github.com/Jride-Dev/DIYILC/wiki). With the owner's explicit final-action confirmation, the first Home page was saved through the signed-in Opera session. scripts/publish_wiki.ps1 then pushed all 28 maintained files (Home, 26 topics and _Sidebar) to the actual separate Wiki repository. Wiki commit 2c4717b contains the synchronized navigation; GitHub visibly shows 27 content pages plus the sidebar. Public browser verification confirmed Home navigation, sidebar and Installation's guide link to immutable application source commit 8d5540a29e411e0ba6bd54f3acb6130cb71e6c28. Authoritative instructions remain in repository task guides. Initial uninitialized-Wiki/sign-in blockers are resolved, not silently omitted.
 
 ## Community templates and contributing
 
@@ -38,4 +38,6 @@ Fresh regression: **604 passed in 292.79 seconds**, including actual Qt mouse/ke
 
 Maintained Markdown links/images/navigation pass; issue-form and funding YAML parse successfully; Wiki publisher PowerShell syntax and cleanup preview/-WhatIf pass. Canonical application inputs, 46 GLBs, 46 CAD sources, installer/runtime and the untracked user project are unchanged. User project SHA256 remains F579E670B81C5A27FE9119FC818747071B1303E25A85C8ACE57A5CB51C4B0236.
 
-Remaining: source PR #3 review/merge (main and its Sponsor button/forms still await merge), native Wiki initialization confirmation and verified synchronization, optional repository social-preview upload of the prepared approved image, and owner PayPal/Stripe URLs. Source, installer and documentation publication are real; the native Wiki and default-branch community configuration are not falsely claimed complete.
+Maintained link validation passes **51 documents and 157 local links**. Wiki Home/sidebar/topic navigation was also verified on the live public site.
+
+Remaining: source PR #3 review/merge (main and its Sponsor button/forms still await merge), optional repository social-preview upload of the prepared approved image, and owner PayPal/Stripe URLs. Source, prerelease, uploaded installer verification and the native Wiki are published. Default-branch community configuration is prepared in the PR rather than falsely claimed active before merge.

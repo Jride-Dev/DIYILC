@@ -24,7 +24,9 @@ Run `.venv\Scripts\python.exe scripts/validate_public_docs.py`. Inspect real scr
 
 ## Native Wiki
 
-GitHub Wikis use a separate repository. At audit, `git ls-remote https://github.com/Jride-Dev/DIYILC.wiki.git` returned Repository not found although the feature is enabled. The available browser is signed out; the Wiki URL redirects to the repository. The owner needs to sign in, open the repository Wiki, create Home and save it once. Then run the publisher below with the exact published source ref. It uses an authenticated GitHub CLI session and requires Git identity configuration. A docs/wiki-source directory alone is not a published Wiki.
+The [native Wiki](https://github.com/Jride-Dev/DIYILC/wiki) is published: Wiki commit 2c4717b synchronizes Home, 26 topics and _Sidebar, linking authoritative guides at immutable source commit 8d5540a29e411e0ba6bd54f3acb6130cb71e6c28. Public browser checks verified Home/sidebar navigation and Installation's source link.
+
+Wikis use a separate repository. Initially the Git endpoint returned Repository not found; the owner approved first-page publication through an existing signed-in Opera session. The publisher then performed the actual Wiki Git push. For a new repository, create/save Home once before invoking this procedure. An authenticated GitHub CLI session and Git identity are required. docs/wiki-source alone does not publish a Wiki.
 
 ```powershell
 .\scripts\publish_wiki.ps1 -SourceRef eaea73a548b3a13ce4ae3cb4253def0ed2c169c9 -WhatIf
@@ -43,4 +45,4 @@ The frozen installer is 164,907,379 bytes, SHA256 B87690B2B43E55C15F1773863EC1EE
 
 ## Funding and branding
 
-The owner supplied https://ko-fi.com/jride. FUNDING.yml uses its Ko-fi identifier without JavaScript, following [GitHub's funding configuration](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository). Funding and issue forms take effect on the default branch after the PR is merged. PayPal and Stripe remain pending live owner URLs. Verify provider/recipient before activation. Upload the approved docs/assets/branding/DIYILC_Logo_1260x640.png through GitHub Settings > General > Social preview; this does not change runtime icons. Browser sign-in is currently unavailable for Wiki initialization and social-preview upload.
+The owner supplied https://ko-fi.com/jride. FUNDING.yml uses its Ko-fi identifier without JavaScript, following [GitHub's funding configuration](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository). Funding and issue forms take effect on the default branch after the PR is merged. PayPal and Stripe remain pending live owner URLs. Verify provider/recipient before activation. The approved docs/assets/branding/DIYILC_Logo_1260x640.png is prepared for optional upload through GitHub Settings > General > Social preview; this does not change runtime icons. No social-preview settings change is claimed.
