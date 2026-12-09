@@ -14,7 +14,8 @@ def normalize_value(text,unit):
         first,prefix,suffix=match.groups();number=float(first)
     accepted={'',unit}
     if unit=='Ω':accepted|={'ohm','ohms','Ohm','Ohms'}
-    if suffix not in accepted:raise ValueError('Expected '+unit+', got '+suffix)
+    # Unit spelling is case insensitive; SI prefix case (m versus M) is not.
+    if suffix not in accepted and suffix.casefold() not in {s.casefold() for s in accepted}:raise ValueError('Expected '+unit+', got '+suffix)
     value=number*FACTORS[prefix]
     if not math.isfinite(value) or unit!='V' and value<0:raise ValueError('Invalid finite '+unit+' value')
     return value

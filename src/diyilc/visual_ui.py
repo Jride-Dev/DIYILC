@@ -63,8 +63,9 @@ class VisualWorkspace(QDialog):
         right=QWidget();panel=QVBoxLayout(right);split.addWidget(right);split.setSizes([930,480])
         tools=QHBoxLayout();panel.addLayout(tools)
         for label,tool in [('Select','select'),('Component','component'),('Pin','pin'),('Trace','trace'),('Junction','junction'),('Split segment','split')]:self.add_button(tools,label,lambda checked=False,t=tool:self.set_tool(t),'visual.tool.'+tool)
-        self.filter=QComboBox();self.filter.addItems(['Active decisions','All including rejected','CONFIRMED','PROPOSED','UNRESOLVED','REJECTED','Review Unknown Components','Review Ambiguous Values','Review Electrical Junctions','Review Terminal Mappings','Review Text Ownership','Terminal nets','All observed networks']);self.filter.currentTextChanged.connect(self.refresh_tree);panel.addWidget(self.filter)
+        self.filter=QComboBox();self.filter.addItems(['Active decisions','All including rejected','CONFIRMED','PROPOSED','UNRESOLVED','REJECTED','Review Unknown Components','Review Ambiguous Values','Review Electrical Junctions','Review Terminal Mappings','Review Text Ownership','Review Conflicting Classifications','Inspect suppressed geometry','Terminal nets','All observed networks']);self.filter.currentTextChanged.connect(self.refresh_tree);panel.addWidget(self.filter)
         self.tree=QTreeWidget();self.tree.setHeaderLabels(['State / kind','Reference / value / evidence']);self.tree.setColumnWidth(0,180);self.tree.setSelectionMode(QAbstractItemView.SelectionMode.ExtendedSelection);self.tree.itemSelectionChanged.connect(self.choose);self.tree.setObjectName('visual.candidates');panel.addWidget(self.tree,1)
+        self.evidence_summary=QLabel('Select a component to inspect separate geometry, text, value and terminal evidence.');self.evidence_summary.setObjectName('visual.evidence');self.evidence_summary.setWordWrap(True);self.evidence_summary.setTextFormat(Qt.TextFormat.PlainText);self.evidence_summary.setMaximumHeight(145);panel.addWidget(self.evidence_summary)
         form=QFormLayout();panel.addLayout(form)
         self.reference=QLineEdit();self.reference.setObjectName('visual.reference');form.addRow('Reference',self.reference)
         self.kind=QComboBox();self.kind.addItems(list(symbol_registry()));self.kind.setObjectName('visual.kind');form.addRow('Electrical type',self.kind)
@@ -288,6 +289,9 @@ class VisualWorkspace(QDialog):
         for c in self.session.candidates.values():
             if c.page!=self.page.value()-1:continue
             mode=self.filter.currentText()
+            if c.evidence.get('suppressed') and mode not in ('All including rejected','Inspect suppressed geometry'):continue
+            if mode=='Inspect suppressed geometry' and not c.evidence.get('suppressed'):continue
+            if mode=='Review Conflicting Classifications' and not c.evidence.get('conflicts'):continue
             if mode=='Active decisions' and c.state=='REJECTED' or mode in ('CONFIRMED','PROPOSED','UNRESOLVED','REJECTED') and c.state!=mode:continue
             from .net_review import is_net
             if mode=='Terminal nets' and not (is_net(c) and (len(c.evidence.get('terminals',[]))>=2 or c.net_name) and c.state!='REJECTED'):continue
@@ -306,6 +310,10 @@ class VisualWorkspace(QDialog):
         item=self.tree.currentItem()
         if not item:return
         self.selected=item.data(0,Qt.ItemDataRole.UserRole);c=self.session.candidates[self.selected]
+        if c.category=='component':
+            parts=c.evidence.get('recognition_evidence',{});geometry=parts.get('geometry') or {}
+            self.evidence_summary.setText('Reference: '+(c.reference or 'unassigned')+' | Value: '+(c.value or 'unassigned')+' | Family: '+c.kind+' | Terminals: '+str(len(c.pins))+' | Review: '+c.state+'\nGeometry: '+geometry.get('method',c.method)+'\nText: '+c.evidence.get('text_method','manual/native')+'\nConflicts: '+(json.dumps(c.evidence.get('conflicts',[]),ensure_ascii=False) if c.evidence.get('conflicts') else 'none recorded')+'\nAlternatives: '+str(len(c.evidence.get('value_assignments',[]))))
+        else:self.evidence_summary.setText(c.method+'\n'+json.dumps(c.evidence,ensure_ascii=False)[:1400])
         if c.category=='component':self.editing_component=c.id
         for widget,value in ((self.reference,c.reference),(self.value,c.value if c.category=='component' else c.text),(self.pins,', '.join(p+':'+f for p,f in c.functions.items())),(self.net,c.net_name)):widget.setText(value)
         self.kind.setCurrentText(c.kind);self.domain.setCurrentText(c.domain);self.decision.setCurrentText(c.decision);self.rotation.setValue(c.rotation);self.pin.clear();self.pin.addItems(list(c.functions))
@@ -428,6 +436,15 @@ class VisualWorkspace(QDialog):
     def use_text(self):
         text=self.session.candidates.get(self.selected);target=self.editing_component
         if text and text.category=='text' and target:
+            old_owner=text.evidence.get('owner')
+            if old_owner and old_owner!=target:
+                if text.evidence.get('ownership_role') in ('reference','terminal'):self.warn('Reference or pin text already has an owner. Correct that identity explicitly before using it as a value.');return
+                old=self.session.candidates.get(old_owner)
+                if old and old.state=='CONFIRMED':self.warn('Text belongs to a confirmed component. Explicitly edit that reviewed component before reassignment.');return
+            self.snapshot()
+            if old_owner and old_owner!=target and old_owner in self.session.candidates:
+                old=self.session.candidates[old_owner];old.value='';old.corrections.append('User reassigned value text to '+target);old.unresolved.append('Value text explicitly reassigned; select replacement')
+            text.evidence['owner']=target;text.corrections.append('User reassigned text ownership');self.session.candidates[target].corrections.append('User assigned source text '+text.id)
             self.select_candidate(target);self.value.setText(text.text);self.status.setText('Text copied as a proposal. Apply edits and confirm its ownership.')
     def no_connect(self):
         c=self.session.candidates.get(self.selected)
@@ -441,6 +458,7 @@ class VisualWorkspace(QDialog):
         pixmap=QPixmap();pixmap.loadFromData(base64.b64decode(document['original_png'] if self.original.isChecked() else document['processed_png']));image=scene.addPixmap(pixmap);image.setTransform(QTransform.fromScale(document['width']/pixmap.width(),document['height']/pixmap.height()));image.setZValue(-10)
         for c in self.session.candidates.values():
             from .net_review import is_net
+            if c.evidence.get('suppressed') and self.filter.currentText()!='Inspect suppressed geometry':continue
             group='path' if is_net(c) or c.evidence.get('record_type')=='terminal_attachment' else 'junction' if c.category in ('junction','crossing','no_connect') else c.category
             if c.page!=index or not self.overlays[group].isChecked() or c.state=='REJECTED' and not self.show_rejected.isChecked():continue
             color={'CONFIRMED':'#147748','PROPOSED':'#b76b00','UNRESOLVED':'#a32a2a','REJECTED':'#777777'}[c.state];pen=QPen(QColor(color),2);pen.setCosmetic(True)

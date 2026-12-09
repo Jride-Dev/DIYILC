@@ -3,6 +3,8 @@ src/diyilc/assets/visual_corpus/** -text
 src/diyilc/assets/visual_corpus/*.pdf binary
 
 src/diyilc/assets/recognition_corpus/** -text
+tests/fixtures/recognition88a/*.svg -text
+tests/fixtures/recognition88a/*.jpg binary
 
 tests/fixtures/net_real/** -text
 tests/fixtures/net_real/*.json text eol=lf

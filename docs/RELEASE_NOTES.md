@@ -1,5 +1,17 @@
 # DIYILC Release Notes
 
+## 0.9.0-beta.2 — December 9, 2026
+
+Portable Windows 11 x64 recognition test build: [download and instructions](releases/v0.9.0-beta.2.md).
+
+- Separate OCR, reference, value, symbol geometry and terminal evidence with competing ownership/conflict review.
+- Improved resistor/capacitor association and LM386 IC-body/terminal proposals; explicit source labels remain separate from physical pin functions.
+- Suppressed raw contour noise remains inspectable rather than asserted as components.
+- 628 automated tests, staged/active application smoke tests, and all 46 accepted assets preserved.
+- Real-world recognition remains partial. One independently held SVG failed import; public diagram classification failures remain documented. No automatic electrical confirmation was added.
+
+The beta.1 installer/release is unchanged. Beta.2 portable validation does not claim a new installer or clean-machine installer acceptance. See the [recognition report](phase8_8a_recognition_report.md) for measured scope and limitations.
+
 ## 0.9.0-beta.1 — December 8, 2026
 
 **Status:** Published [GitHub prerelease v0.9.0-beta.1](https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.1). Uploaded installer downloaded and SHA256 verified. Its tag points to audited public source with preserved application inputs.

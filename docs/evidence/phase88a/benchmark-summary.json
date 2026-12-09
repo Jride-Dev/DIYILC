@@ -1,0 +1,225 @@
+{
+  "detector_freeze": "e448cd8",
+  "scope": "Independent annotated component subsets and authored geometry; not whole-circuit net accuracy",
+  "cases": {
+    "private-lm386": {
+      "seconds": 4.7846883999991405,
+      "worker_seconds": 4.62,
+      "worker_peak_bytes": 283324416,
+      "memory_limit_mb": 768,
+      "annotated_targets": 26,
+      "component_proposals": 29,
+      "localized_targets": 26,
+      "detection_recall": 1.0,
+      "precision_scope": "Reference-labeled target subset; the unreferenced gain potentiometer, ground glyphs and power references are scored separately",
+      "detection_precision": null,
+      "correct_family_on_localized_targets": 26,
+      "correct_references_on_localized_targets": 26,
+      "correct_values_on_localized_targets": 24,
+      "scored_values": 24,
+      "terminal_hits_within_10_source_units": 0,
+      "scored_terminal_positions": 0,
+      "duplicate_reference_proposals": 0,
+      "automatic_confirmations": 0,
+      "explicit_numeric_ic_labels": {
+        "U1": [
+          "3",
+          "5",
+          "8"
+        ],
+        "U2": [
+          "2",
+          "3",
+          "5"
+        ]
+      },
+      "mask_comparison": {
+        "ink_pixels": {
+          "original": 38255,
+          "legacy-text-masked": 24090,
+          "semantic-text-separated": 28562
+        },
+        "detector_comparison": {
+          "original": {
+            "body_candidates": 29,
+            "terminal_candidates": 66
+          },
+          "legacy-text-masked": {
+            "body_candidates": 25,
+            "terminal_candidates": 53
+          },
+          "semantic-text-separated": {
+            "body_candidates": 29,
+            "terminal_candidates": 66
+          }
+        },
+        "original_source_unchanged": true,
+        "wire_preservation": "Ink counts are not wire accuracy. Obscured connections are never bridged; no independent geometry-only wire oracle exists for the private source."
+      },
+      "baseline": {
+        "annotated_targets": 26,
+        "component_proposals": 23,
+        "localized_targets": 12,
+        "detection_recall": 0.46153846153846156,
+        "precision_scope": "Reference-labeled target subset; the unreferenced gain potentiometer, ground glyphs and power references are scored separately",
+        "detection_precision": null,
+        "correct_family_on_localized_targets": 2,
+        "correct_references_on_localized_targets": 10,
+        "correct_values_on_localized_targets": 2,
+        "scored_values": 11,
+        "terminal_hits_within_10_source_units": 0,
+        "scored_terminal_positions": 0,
+        "duplicate_reference_proposals": 0,
+        "automatic_confirmations": 0,
+        "seconds": 3.6495186000011017,
+        "initial_contour_component_queue": 100
+      }
+    },
+    "authored-lm386": {
+      "seconds": 1.3697348999994574,
+      "worker_seconds": 1.266,
+      "worker_peak_bytes": 136585216,
+      "memory_limit_mb": 768,
+      "annotated_targets": 7,
+      "component_proposals": 7,
+      "localized_targets": 7,
+      "detection_recall": 1.0,
+      "precision_scope": "complete authored component set",
+      "detection_precision": 1.0,
+      "correct_family_on_localized_targets": 7,
+      "correct_references_on_localized_targets": 7,
+      "correct_values_on_localized_targets": 5,
+      "scored_values": 5,
+      "terminal_hits_within_10_source_units": 24,
+      "scored_terminal_positions": 24,
+      "duplicate_reference_proposals": 0,
+      "automatic_confirmations": 0,
+      "explicit_numeric_ic_labels": {
+        "U1": [
+          "2",
+          "3",
+          "5"
+        ],
+        "U2": [
+          "2",
+          "3",
+          "5"
+        ]
+      }
+    },
+    "real-opamp-validation": {
+      "seconds": 2.2412384999988717,
+      "worker_seconds": 2.098,
+      "worker_peak_bytes": 223457280,
+      "memory_limit_mb": 768,
+      "annotated_targets": 7,
+      "component_proposals": 12,
+      "localized_targets": 6,
+      "detection_recall": 0.8571428571428571,
+      "precision_scope": "Annotated component subset; label-port outlines and ground glyphs are unscored",
+      "detection_precision": null,
+      "correct_family_on_localized_targets": 5,
+      "correct_references_on_localized_targets": 4,
+      "correct_values_on_localized_targets": 1,
+      "scored_values": 1,
+      "terminal_hits_within_10_source_units": 0,
+      "scored_terminal_positions": 0,
+      "duplicate_reference_proposals": 0,
+      "automatic_confirmations": 0,
+      "explicit_numeric_ic_labels": {}
+    },
+    "heldout-summing-amplifier": {
+      "seconds": 0.240480700000262,
+      "error": "ValueError: Unsupported/unsafe SVG element defs"
+    },
+    "bass_preamp": {
+      "seconds": 5.365284100000281,
+      "worker_seconds": 5.171,
+      "worker_peak_bytes": 333758464,
+      "memory_limit_mb": 768,
+      "component_proposals": 34,
+      "automatic_confirmations": 0,
+      "full_accuracy_scored": false,
+      "reason": "Existing corpus lacks complete independent component-localization annotations; no full accuracy percentage claimed"
+    },
+    "fuzz_pedal": {
+      "seconds": 25.89708099999916,
+      "worker_seconds": 25.748,
+      "worker_peak_bytes": 336887808,
+      "memory_limit_mb": 768,
+      "component_proposals": 43,
+      "automatic_confirmations": 0,
+      "full_accuracy_scored": false,
+      "reason": "Existing corpus lacks complete independent component-localization annotations; no full accuracy percentage claimed"
+    },
+    "guitar_wiring": {
+      "seconds": 4.428382300000521,
+      "worker_seconds": 4.284,
+      "worker_peak_bytes": 293220352,
+      "memory_limit_mb": 768,
+      "component_proposals": 1,
+      "automatic_confirmations": 0,
+      "full_accuracy_scored": false,
+      "reason": "Existing corpus lacks complete independent component-localization annotations; no full accuracy percentage claimed"
+    },
+    "npn_cc0": {
+      "seconds": 2.2206968999998935,
+      "worker_seconds": 2.082,
+      "worker_peak_bytes": 251973632,
+      "memory_limit_mb": 768,
+      "component_proposals": 1,
+      "automatic_confirmations": 0,
+      "full_accuracy_scored": false,
+      "reason": "Existing corpus lacks complete independent component-localization annotations; no full accuracy percentage claimed"
+    },
+    "triode_cc0": {
+      "seconds": 2.4702954000003956,
+      "worker_seconds": 2.32,
+      "worker_peak_bytes": 340701184,
+      "memory_limit_mb": 768,
+      "component_proposals": 3,
+      "automatic_confirmations": 0,
+      "full_accuracy_scored": false,
+      "reason": "Existing corpus lacks complete independent component-localization annotations; no full accuracy percentage claimed"
+    }
+  },
+  "final_trace_guard_commit": "1955bb1",
+  "final_code_rerun_component_metrics_unchanged": true,
+  "final_code_rerun_performance": {
+    "private-lm386": {
+      "worker_seconds": 4.598,
+      "worker_peak_bytes": 282812416
+    },
+    "authored-lm386": {
+      "worker_seconds": 1.31,
+      "worker_peak_bytes": 136466432
+    },
+    "real-opamp-validation": {
+      "worker_seconds": 2.061,
+      "worker_peak_bytes": 223625216
+    },
+    "heldout-summing-amplifier": {
+      "error": "ValueError: Unsupported/unsafe SVG element defs"
+    },
+    "bass_preamp": {
+      "worker_seconds": 5.069,
+      "worker_peak_bytes": 334487552
+    },
+    "fuzz_pedal": {
+      "worker_seconds": 26.455,
+      "worker_peak_bytes": 336457728
+    },
+    "guitar_wiring": {
+      "worker_seconds": 4.309,
+      "worker_peak_bytes": 294236160
+    },
+    "npn_cc0": {
+      "worker_seconds": 2.123,
+      "worker_peak_bytes": 253669376
+    },
+    "triode_cc0": {
+      "worker_seconds": 2.418,
+      "worker_peak_bytes": 340729856
+    }
+  }
+}

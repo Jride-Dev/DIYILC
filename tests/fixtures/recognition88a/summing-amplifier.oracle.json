@@ -1,0 +1,12 @@
+{
+ "split":"evaluation; first detector execution only after feature freeze",
+ "annotation_source":"Manual inspection of original SVG rendered at 4x; coordinates converted to original 300 x 260 source units, without running recognition",
+ "precision_scope":"Five explicitly drawn target components. Gray omitted-branch illustration, ground, nodes and labels are unscored",
+ "components":{
+  "Rn":{"kind":"resistor","value":"","bounds":[60,25,43,20]},
+  "R2":{"kind":"resistor","value":"","bounds":[60,125,43,20]},
+  "R1":{"kind":"resistor","value":"","bounds":[60,175,43,20]},
+  "Rf":{"kind":"resistor","value":"","bounds":[170,125,43,20]},
+  "amplifier":{"kind":"ic","value":"","bounds":[165,167,52,56]}
+ }
+}

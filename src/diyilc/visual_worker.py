@@ -5,8 +5,15 @@ _job=None
 
 def trace_components(candidates,seeds):
     """Retain independent anonymous proposals; reviewed identity wins duplicates."""
-    selected={c.id:c for c in candidates if c.category=='component'}
+    # Unidentified machine bodies remain review evidence, not extra source devices
+    # in an already reviewed circuit's terminal partitions. Assign an identity or
+    # explicitly review them before including their terminal hypotheses in tracing.
+    def eligible(c):return c.category=='component' and not (
+        c.method.startswith('recognition:') and not c.reference and not c.corrections and
+        c.state!='CONFIRMED' and c.evidence.get('recognition_evidence'))
+    selected={c.id:c for c in candidates if eligible(c)}
     for seed in seeds:
+        if not eligible(seed):continue
         same=[c for c in selected.values() if seed.reference and c.reference==seed.reference]
         if seed.state=='CONFIRMED' or seed.corrections or not same and seed.method.startswith(('manual','recognition:')):
             for old in same:selected.pop(old.id,None)

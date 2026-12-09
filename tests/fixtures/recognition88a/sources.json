@@ -1,0 +1,35 @@
+{
+  "sources": [
+    {
+      "file": "opamp-public-domain.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/OpAmp.jpg",
+      "author": "KjellElec",
+      "license": "Public-domain dedication by author (PD-self), with fallback unrestricted permission",
+      "split": "diagnostic validation; inspected during development",
+      "sha256": "11d412683f79d659d00b0ea3fa126e62917073bdae931985303902610312cdce",
+      "bytes": 29548,
+      "modifications": "none"
+    },
+    {
+      "file": "summing-amplifier.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Op-Amp_Summing_Amplifier.svg",
+      "author": "Inductiveload",
+      "license": "Public-domain dedication by author (PD-self), with fallback unrestricted permission",
+      "split": "evaluation first run after e448cd8 detector freeze; failed existing SVG defs validation",
+      "sha256": "13efaa2092c4459b75f7501d258310380a9dce75758ab9ed7454c2498041cf5c",
+      "bytes": 42364,
+      "modifications": "none"
+    }
+  ],
+  "local_lm386": {
+    "path": "VH-ONE-Schematic-Parts_page_11.png",
+    "split": "private development",
+    "redistribution": "not established; source and screenshots remain local build evidence"
+  },
+  "authored_fragment": {
+    "file": "lm386-fragment.svg",
+    "license": "CC0-1.0",
+    "split": "development",
+    "oracle": "lm386-fragment.oracle.json"
+  }
+}

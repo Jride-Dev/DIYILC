@@ -1,0 +1,14 @@
+{
+ "split":"validation; acquired and annotated after detector implementation; no tuning on results",
+ "annotation_source":"Manual visual inspection of KjellElec's original 635 x 516 JPEG; no detector outputs",
+ "precision_scope":"Annotated component subset; label-port outlines and ground glyphs are unscored",
+ "components":{
+  "illustrated-opamp":{"kind":"ic","value":"","bounds":[302,107,46,48]},
+  "circuit-opamp":{"kind":"ic","value":"","bounds":[270,353,47,49]},
+  "R1":{"kind":"resistor","value":"","bounds":[193,310,50,19]},
+  "R2":{"kind":"resistor","value":"","bounds":[333,310,50,19]},
+  "R3":{"kind":"resistor","value":"","bounds":[214,405,19,51]},
+  "V1":{"kind":"battery","value":"12V","bounds":[431,276,27,17]},
+  "V2":{"kind":"battery","value":"12V","bounds":[431,428,27,17]}
+ }
+}

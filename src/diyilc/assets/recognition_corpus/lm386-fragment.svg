@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440">
+<rect width="900" height="440" fill="white"/>
+<!-- Independently authored symbol-localization fragment, not an operating circuit. -->
+<g stroke="#9a2020" fill="none" stroke-width="2">
+<path d="M75 120 L90 120 L96 110 L104 130 L112 110 L120 130 L128 110 L136 120 L150 120"/>
+<path d="M150 175 L175 175 M175 155 L175 195 M187 155 L187 195 M187 175 L212 175"/>
+<path d="M400 105 L400 235 L510 170 Z M370 135 L400 135 M370 205 L400 205 M510 170 L540 170 M425 120 L425 85 M450 135 L450 85 M475 150 L475 115 M425 220 L425 255 M450 205 L450 250"/>
+<path d="M650 105 L650 235 L760 170 Z M620 135 L650 135 M620 205 L650 205 M760 170 L790 170 M675 120 L675 85 M700 135 L700 85 M725 150 L725 115 M675 220 L675 255 M700 205 L700 250"/>
+<path d="M85 315 L110 315 M110 295 L110 335 M123 295 L123 335 M123 315 L150 315 M97 280 L97 290 M92 285 L102 285"/>
+<rect x="277" y="95" width="26" height="26"/><path d="M290 108 L335 108"/>
+<rect x="797" y="300" width="26" height="26"/><path d="M760 313 L810 313"/>
+</g>
+<g font-family="Arial" font-size="16" fill="#165d6b">
+<text x="85" y="74">R5</text><text x="85" y="94">100R</text>
+<text x="153" y="215">C13</text><text x="153" y="236">10uF</text>
+<text x="420" y="290">U1</text><text x="420" y="311">LM386</text>
+<text x="670" y="290">U2</text><text x="670" y="311">LM386</text>
+<text x="90" y="360">C11</text><text x="90" y="381">100uF</text>
+<text x="275" y="73">J1</text><text x="795" y="280">J2</text>
+</g>
+<g font-family="Arial" font-size="13" fill="#9a2020">
+<text x="380" y="130">3</text><text x="380" y="200">2</text><text x="516" y="165">5</text>
+<text x="410" y="100">6</text><text x="436" y="100">1</text><text x="480" y="130">8</text><text x="410" y="246">4</text><text x="455" y="238">7</text>
+<text x="630" y="130">2</text><text x="630" y="200">3</text><text x="766" y="165">5</text>
+<text x="660" y="100">6</text><text x="686" y="100">1</text><text x="730" y="130">8</text><text x="660" y="246">4</text><text x="705" y="238">7</text>
+</g>
+</svg>
