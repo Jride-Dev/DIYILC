@@ -91,7 +91,16 @@ def recognize(document,source_hash,ocr_enabled=True,region=None):
             if 'bounds' in word:
                 wx,wy,ww,wh=word['bounds'];word['bounds']=(wx+origin[0],wy+origin[1],ww,wh)
     if not texts:texts=[dict(t,original=t['text']) for t in ocr['words']]
-    bodies,shapes=body_proposals(document,texts);page=document['page'];candidates=[];used=set();owner_records=[]
+    native=body_proposals(document,texts)
+    labeled_blocks=bool(native and any(body['method'].startswith(('closed electrical block','raster closed contour')) and
+        any(inside(t['position'],body['bounds']) and any(t['text'].lower().startswith(word) for word in WORDS) for t in texts)
+        for body in native[0]))
+    if not labeled_blocks:
+        from .recognition_components import raster_components
+        candidates,stats=raster_components(document,texts,source_hash,reference,PART,stable_id,region)
+        stats['ocr']={k:v for k,v in ocr.items() if k!='words'}
+        return candidates,stats
+    bodies,shapes=native;page=document['page'];candidates=[];used=set();owner_records=[]
     if sum(len(s['points']) for s in shapes)>12000:raise ValueError('Recognition geometry exceeds 12000 points; crop or use manual tools')
     references=[(t,reference(t['text'])) for t in texts if reference(t['text'])][:300]
     # Body evidence, text orientation/placement and kind compatibility all constrain ownership.
@@ -128,7 +137,7 @@ def recognize(document,source_hash,ocr_enabled=True,region=None):
                 if t['text'].lower().startswith(word):kind=meaning
         if prefix=='C' and any(t['text']=='+' and math.dist(t['position'],(cx,cy))<65 for t in texts):kind='polarized_capacitor'
         key=stable_id(source_hash,page,'component',ref)
-        c=VisualCandidate(id=key,page=page,bounds=(box[0]-24,box[1]-35,box[2]+48,box[3]+55),reference=ref,kind=kind,method='recognition: '+body['method'],confidence=body['score'],evidence={'body_bounds':box,'source_reference_text':text['original'],'body_geometry_indices':body['shapes'],'text_method':text['method'],'similarity_not_probability':True})
+        c=VisualCandidate(id=key,page=page,bounds=(box[0]-24,box[1]-35,box[2]+48,box[3]+55),reference=ref,kind=kind,method='recognition: '+body['method'],confidence=body['score'],evidence={'body_bounds':box,'body_family':body['kind'],'source_reference_text':text['original'],'body_geometry_indices':body['shapes'],'text_method':text['method'],'similarity_not_probability':True})
         if template_matches:c.evidence['template_alternatives']=template_matches[:4]
         if kind=='unknown':c.unresolved.append('Symbol geometry unresolved; reference prefix is only a hint')
         if repaired:c.unresolved.append('OCR reference substitution requires review: '+text['original']+' → '+ref)
@@ -216,6 +225,15 @@ def recognize(document,source_hash,ocr_enabled=True,region=None):
     candidates.extend(conductor_proposals(document,shapes,candidates,used,source_hash))
     for i,t in enumerate(texts[:3000]):
         x,y=t['position'];candidates.append(VisualCandidate(id=stable_id(source_hash,page,'text',str(i)+':'+t['original']),category='text',page=page,bounds=t.get('bounds',(x,y-12,max(8,len(t['original'])*6),15)),text=t['original'],method='recognition: '+t['method'],evidence={'original_text':t['original'],'source_position':t['position'],'ownership_candidates':[c.id for c in candidates if c.category=='component' and any(v['text']==t['original'] for v in c.evidence.get('value_assignments',[]))]}))
+    for c in candidates:
+        if c.category!='component':continue
+        c.evidence.setdefault('recognition_evidence',{'ocr':{'text':c.evidence.get('source_reference_text',''),'method':c.evidence.get('text_method','')},'reference':{'text':c.reference,'convention_not_proof':True},'geometry':{'kind':c.evidence.get('body_family','unknown'),'bounds':c.evidence.get('body_bounds',c.bounds),'method':c.method},'value':{'text':c.value,'alternatives':c.evidence.get('value_assignments',[])},'terminals':c.evidence.get('terminal_proposals',[]),'conductive_paths':[]})
+        hint=reference(c.reference)
+        if hint and c.evidence.get('body_family','unknown')!='unknown':
+            from .recognition_components import compatible
+            if not compatible(KINDS[hint[1]],c.evidence['body_family']):
+                c.evidence.setdefault('conflicts',[]).append({'source':'reference versus geometry','reference_family':KINDS[hint[1]],'geometry_family':c.evidence['body_family']})
+                c.unresolved.append('CONFLICTING CLASSIFICATION: independent reference and geometry evidence')
     return candidates,{'ocr':{k:v for k,v in ocr.items() if k!='words'},'text_words':texts,'ownership':owner_records,'component_proposals':sum(c.category=='component' for c in candidates),'connection_proposals':sum(c.category=='path' for c in candidates),'automatic_confirmations':0,'region':region}
 
 def junction_evidence(document,point):

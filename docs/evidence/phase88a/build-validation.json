@@ -1,0 +1,184 @@
+{
+  "application_version": "0.9.0-beta.2",
+  "git_commit": "1955bb1c20916b1cb7b9848c39c3e9140d895c8d",
+  "python": "3.14.11",
+  "dependencies": {
+    "PySide6": "6.12.0",
+    "PySide6-Pdf": "6.12.0.140",
+    "vtk": "9.7.2",
+    "pydantic": "2.14.4",
+    "pyinstaller": "6.22.3",
+    "pypdf": "7.3.0",
+    "opencv-python-headless": "5.1.0.95",
+    "rapidocr": "3.10.0",
+    "onnxruntime": "1.32.0"
+  },
+  "regression_tests": {
+    "tests": 628,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "active_executable": "F:\\DIYILC\\dist\\DIYILC\\DIYILC.exe",
+  "sha256": "647E1B344F1B9EDAE20564435EA17E8999146E1545EB6B6BDC518549A5DB8E48",
+  "distribution_bytes": 612781565,
+  "baseline_distribution_bytes": 612648946,
+  "distribution_delta_bytes": 132619,
+  "preservation": {
+    "source_asset_files_hashed": 92,
+    "changed_source_asset_files": [],
+    "accepted_glb_count": 46,
+    "original_cad_count": 46,
+    "published_installer_sha256": "b87690b2b43e55c15f1773863ec1ee5f65cd706e2ec822cb001727cc39ab5945",
+    "user_project_unchanged": true,
+    "published_beta_tag_unchanged": true
+  },
+  "smoke": {
+    "staged": {
+      "success": true,
+      "accepted_assets_hash_verified": 46,
+      "recognition88a": {
+        "confirmed_components": [
+          "C11",
+          "R5",
+          "U1",
+          "U2"
+        ],
+        "source_pin_counts": {
+          "R5": 2,
+          "C11": 2,
+          "U1": 8,
+          "U2": 8
+        },
+        "actions": [
+          "visual.recognize",
+          "inspect R5",
+          "visual.confirm",
+          "inspect C11",
+          "visual.confirm",
+          "inspect U1",
+          "visual.confirm",
+          "inspect U2",
+          "visual.confirm",
+          "acknowledge provisional source review",
+          "generate physical layout",
+          "visual.generate_provisional"
+        ],
+        "gui_operations": 12,
+        "save_reload": true,
+        "editable_views": [
+          "Schematic",
+          "2D Layout",
+          "3D Layout"
+        ],
+        "confirmed_conductors": 0,
+        "scope": "Authored symbol/terminal review and explicitly provisional layout; not full circuit reconstruction or independent electrical correctness"
+      },
+      "existing_acceptance": [
+        {
+          "name": "existing regression",
+          "manual_actions": null,
+          "independent_oracle_match": null,
+          "false_confirmed_connections": null
+        },
+        {
+          "name": "existing regression",
+          "manual_actions": null,
+          "independent_oracle_match": null,
+          "false_confirmed_connections": null
+        },
+        {
+          "name": "pedal",
+          "manual_actions": 45,
+          "independent_oracle_match": true,
+          "false_confirmed_connections": 0
+        },
+        {
+          "name": "amplifier",
+          "manual_actions": 19,
+          "independent_oracle_match": true,
+          "false_confirmed_connections": 0
+        },
+        {
+          "name": "guitar",
+          "manual_actions": 28,
+          "independent_oracle_match": true,
+          "false_confirmed_connections": 0
+        }
+      ]
+    },
+    "active": {
+      "success": true,
+      "accepted_assets_hash_verified": 46,
+      "recognition88a": {
+        "confirmed_components": [
+          "C11",
+          "R5",
+          "U1",
+          "U2"
+        ],
+        "source_pin_counts": {
+          "R5": 2,
+          "C11": 2,
+          "U1": 8,
+          "U2": 8
+        },
+        "actions": [
+          "visual.recognize",
+          "inspect R5",
+          "visual.confirm",
+          "inspect C11",
+          "visual.confirm",
+          "inspect U1",
+          "visual.confirm",
+          "inspect U2",
+          "visual.confirm",
+          "acknowledge provisional source review",
+          "generate physical layout",
+          "visual.generate_provisional"
+        ],
+        "gui_operations": 12,
+        "save_reload": true,
+        "editable_views": [
+          "Schematic",
+          "2D Layout",
+          "3D Layout"
+        ],
+        "confirmed_conductors": 0,
+        "scope": "Authored symbol/terminal review and explicitly provisional layout; not full circuit reconstruction or independent electrical correctness"
+      },
+      "existing_acceptance": [
+        {
+          "name": "existing regression",
+          "manual_actions": null,
+          "independent_oracle_match": null,
+          "false_confirmed_connections": null
+        },
+        {
+          "name": "existing regression",
+          "manual_actions": null,
+          "independent_oracle_match": null,
+          "false_confirmed_connections": null
+        },
+        {
+          "name": "pedal",
+          "manual_actions": 45,
+          "independent_oracle_match": true,
+          "false_confirmed_connections": 0
+        },
+        {
+          "name": "amplifier",
+          "manual_actions": 19,
+          "independent_oracle_match": true,
+          "false_confirmed_connections": 0
+        },
+        {
+          "name": "guitar",
+          "manual_actions": 28,
+          "independent_oracle_match": true,
+          "false_confirmed_connections": 0
+        }
+      ]
+    }
+  }
+}

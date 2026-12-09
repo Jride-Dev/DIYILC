@@ -1337,6 +1337,9 @@ def main():
         app._installer_mutex=kernel.CreateMutexW(None,False,'DIYILC.Beta.Application')
     window = Window()
     window.show()
+    if '--phase88a-smoke-test' in sys.argv:
+        from .smoke_phase88a import run
+        raise SystemExit(run(window,sys.argv[sys.argv.index('--phase88a-smoke-test')+1]))
     if '--phase86-smoke-test' in sys.argv or '--beta-installed-smoke-test' in sys.argv:
         from .smoke_beta import run
         flag='--phase86-smoke-test' if '--phase86-smoke-test' in sys.argv else '--beta-installed-smoke-test'

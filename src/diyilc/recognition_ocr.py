@@ -49,7 +49,7 @@ def offline_ocr(document,enabled=True):
         from rapidocr.main import RapidOCR
         import cv2,numpy as np
         params={k+'.model_path':str(p) for k,p in paths.items()}
-        params.update({'EngineConfig.onnxruntime.intra_op_num_threads':2,'EngineConfig.onnxruntime.inter_op_num_threads':1,'Global.log_level':'error','Det.limit_side_len':640,'Det.limit_type':'max','Rec.rec_batch_num':2})
+        params.update({'EngineConfig.onnxruntime.intra_op_num_threads':2,'EngineConfig.onnxruntime.inter_op_num_threads':1,'Global.log_level':'error','Det.limit_side_len':1280,'Det.limit_type':'max','Rec.rec_batch_num':2})
         engine=RapidOCR(params=params)
         image=cv2.imdecode(np.frombuffer(base64.b64decode(document['original_png']),np.uint8),cv2.IMREAD_COLOR)
         result=engine(image);words=[]
@@ -58,7 +58,10 @@ def offline_ocr(document,enabled=True):
             for text,box in list(zip(result.txts,result.boxes))[:3000]:
                 x=float(min(p[0] for p in box))*sx;y=float(min(p[1] for p in box))*sy
                 right=float(max(p[0] for p in box))*sx;bottom=float(max(p[1] for p in box))*sy
-                if text and len(text)<=256:words.append({'text':str(text),'position':(x,bottom),'bounds':(x,y,right-x,bottom-y),'method':'RapidOCR local model; uncalibrated text proposal'})
+                if text and len(text)<=256:
+                    import math
+                    angle=math.degrees(math.atan2(float(box[1][1]-box[0][1]),float(box[1][0]-box[0][0])))
+                    words.append({'text':str(text),'position':(x,bottom),'bounds':(x,y,right-x,bottom-y),'rotation':angle,'quadrilateral':[(float(a)*sx,float(b)*sy) for a,b in box],'method':'RapidOCR local model; uncalibrated text proposal'})
         return {'engine':'RapidOCR 3.10 / ONNX Runtime','available':True,'model_downloaded':False,'words':words,'elapsed_ms':round((time.monotonic()-started)*1000,2),'confidence_is_probability':False}
     except Exception as exc:
         if 'engine' in locals():

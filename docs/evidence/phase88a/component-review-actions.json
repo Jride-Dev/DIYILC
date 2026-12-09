@@ -1,0 +1,69 @@
+{
+  "confirmed_components": [
+    "C11",
+    "R5",
+    "U1",
+    "U2"
+  ],
+  "source_pin_counts": {
+    "R5": 2,
+    "C11": 2,
+    "U1": 8,
+    "U2": 8
+  },
+  "actions": [
+    "visual.recognize",
+    "inspect R5",
+    "visual.confirm",
+    "inspect C11",
+    "visual.confirm",
+    "inspect U1",
+    "visual.confirm",
+    "inspect U2",
+    "visual.confirm",
+    "acknowledge provisional source review",
+    "generate physical layout",
+    "visual.generate_provisional"
+  ],
+  "gui_operations": 12,
+  "save_reload": true,
+  "editable_views": [
+    "Schematic",
+    "2D Layout",
+    "3D Layout"
+  ],
+  "confirmed_conductors": 0,
+  "scope": "Authored symbol/terminal review and explicitly provisional layout; not full circuit reconstruction or independent electrical correctness",
+  "family_value_before": {
+    "actions": [
+      "inspect R5",
+      "choose family R5",
+      "replace value R5",
+      "apply R5",
+      "inspect C11",
+      "choose family C11",
+      "replace value C11",
+      "apply C11",
+      "inspect U1",
+      "choose family U1",
+      "apply U1",
+      "inspect U2",
+      "choose family U2",
+      "apply U2"
+    ],
+    "gui_operations": 14,
+    "manual_corrections": 6,
+    "scope": "Four component family/value inspections only. A selection, dropdown selection, whole-field replacement and Apply each count one operation. Terminal mapping, net tracing and final acceptance are excluded."
+  },
+  "family_value_after": {
+    "actions": [
+      "inspect R5",
+      "inspect C11",
+      "inspect U1",
+      "inspect U2"
+    ],
+    "gui_operations": 4,
+    "manual_corrections": 0,
+    "scope": "Four component family/value inspections only. A selection, dropdown selection, whole-field replacement and Apply each count one operation. Terminal mapping, net tracing and final acceptance are excluded."
+  }
+}

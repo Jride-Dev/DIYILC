@@ -240,7 +240,11 @@ def propose(document):
         if len(points)<2:continue
         xs,ys=zip(*points);items.append(VisualCandidate(category='path',page=page,bounds=(min(xs),min(ys),max(xs)-min(xs),max(ys)-min(ys)),points=points,method=shape['method']+'; unclassified '+shape['primitive'],state='UNRESOLVED',unresolved=['Outline, annotation or conductor? Explicit terminal tracing required']))
     if not document['texts']:
-        for box in document['raster_regions'][:100]:items.append(VisualCandidate(page=page,bounds=box,method='raster contour region; no symbol verification',confidence=.2,unresolved=['Region may be text, symbol or noise; identify manually']))
+        for box in document['raster_regions'][:100]:
+            items.append(VisualCandidate(category='path',page=page,bounds=box,state='UNRESOLVED',
+                method='unclassified raster geometry; not a component or conductor',
+                unresolved=['Region may be text, symbol or noise; inspect source pixels'],
+                evidence={'region_class':'UNKNOWN','suppressed':True,'noncomponent_geometry':True}))
     # Geometric intersections are UNKNOWN proposals; no conductive union is performed here.
     paths=[c for c in items if c.category=='path' and len(c.points)==2][:200];seen=set()
     for i,a in enumerate(paths):

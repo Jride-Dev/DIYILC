@@ -1,0 +1,14 @@
+{
+  "annotation_source": "Hand-authored independently of recognition code; source symbol boundaries, not physical packages",
+  "split": "development",
+  "license": "CC0-1.0; original DIYILC regression artwork and annotations",
+  "components": {
+    "R5": {"kind":"resistor","value":"100R","bounds":[90,110,46,20],"terminals":[[75,120],[150,120]]},
+    "C13": {"kind":"capacitor","value":"10uF","bounds":[175,155,12,40],"terminals":[[175,175],[187,175]]},
+    "C11": {"kind":"polarized_capacitor","value":"100uF","bounds":[110,295,13,40],"terminals":[[110,315],[123,315]]},
+    "U1": {"kind":"ic","value":"LM386","bounds":[400,105,110,130],"terminals":[[400,135],[400,205],[510,170],[425,120],[450,135],[475,150],[425,220],[450,205]]},
+    "U2": {"kind":"ic","value":"LM386","bounds":[650,105,110,130],"terminals":[[650,135],[650,205],[760,170],[675,120],[700,135],[725,150],[675,220],[700,205]]},
+    "J1": {"kind":"pin_header","value":"","bounds":[277,95,26,26],"terminals":[[303,108]]},
+    "J2": {"kind":"pin_header","value":"","bounds":[797,300,26,26],"terminals":[[797,313]]}
+  }
+}

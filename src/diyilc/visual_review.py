@@ -128,7 +128,7 @@ class VisualSession(VisualRecord):
             if c.id not in protected and len(protected)<10000:protected[c.id]=c
         self.candidates=protected
 
-    def unresolved_count(self):return sum(c.page in self.selected_pages and c.state in ('PROPOSED','UNRESOLVED') and c.category!='text' for c in self.candidates.values())
+    def unresolved_count(self):return sum(c.page in self.selected_pages and c.state in ('PROPOSED','UNRESOLVED') and c.category!='text' and not c.evidence.get('noncomponent_geometry') for c in self.candidates.values())
 
 def reconstruct(source,session):
     session=session.model_copy(deep=True)
