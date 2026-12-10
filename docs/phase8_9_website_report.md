@@ -45,8 +45,18 @@ Title, description, Open Graph/Twitter previews, canonical URL, JSON-LD, favicon
 
 Initial repository Pages lookup returned 404 (not configured). The authorized repository setting was created with build_type=workflow, HTTPS enforced and no custom domain. The website-only Actions workflow uses pinned checkout/setup-node/configure-pages/upload-pages-artifact/deploy-pages revisions, Node 24 and Chromium checks before artifact deployment. Pull requests build/test without deploying. No unrelated application workflow was modified.
 
-Official target: https://jride-dev.github.io/DIYILC/. Live status, dedicated PR, cloud checks and preservation results will be recorded below after deployment. A live deployment is not claimed until successful HTTP/browser verification.
+Official target: https://jride-dev.github.io/DIYILC/. Verified live status, dedicated PR, cloud checks and preservation results are recorded below.
 
 ## Known limits and remaining work
 
 PayPal and Stripe await owner-provided verified live destinations. Ko-fi automated verification is blocked by its host. Broader real-device/browser testing remains useful. A custom domain requires explicit owner authorization, verified ownership and DNS configuration; no domain or CNAME was invented. Project-subpath robots.txt cannot control a separate domain-root robots policy. Future validated releases require an explicit refresh of the pinned release metadata and both download formats.
+
+## Verified publication results
+
+Published on 2026-12-10 at https://jride-dev.github.io/DIYILC/ (HTTP 200). Initial public website commit: b3dafb8067a20747dd8b085f1a9bfa9b5bb26f11. Dedicated draft PR: https://github.com/Jride-Dev/DIYILC/pull/6.
+
+GitHub Actions build and Pages deployment both succeeded: https://github.com/Jride-Dev/DIYILC/actions/runs/48649662292. The independent pull-request build also passed (run 48649693079); PR runs intentionally skip deployment. The Pages environment permits main and the exact initial website branch. The repository homepage now points to the live site.
+
+All ten browser tests passed against the public HTTPS site in 12.7 seconds, including five viewport sizes, seven image loads, downloads, keyboard/mobile controls, JavaScript-disabled navigation, custom 404 and SEO files. Local and deployed browser evidence is retained under build/phase89/browser and build/phase89/live-browser. Public navigation/documentation/download HEAD checks pass; the owner-provided Ko-fi link remains the documented 403 automated-access exception. No payment transaction was tested.
+
+The deployed artifact contains 26 files totaling 1,353,675 bytes. The preservation audit compared SHA256 digests for all 1,537 baseline application/test/source-asset/runtime/release files: zero changed or missing. No application rebuild or release version change occurred. Existing local release metadata changes were preserved and excluded from this website PR. The public commit contains only website source/assets, its workflow, this report and the README website link; private development ancestry was not published.
