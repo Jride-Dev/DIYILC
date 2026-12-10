@@ -17,6 +17,7 @@ jobs:
     timeout-minutes: 90
     env:
       GALLIUM_DRIVER: llvmpipe
+      QT_SCALE_FACTOR: '1'
     defaults:
       run:
         shell: pwsh
@@ -41,6 +42,12 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw 'Dependency installation failed' }
           New-Item -ItemType Directory -Force build | Out-Null
           .venv\Scripts\python.exe -m pip freeze | Set-Content build\ci-dependencies.txt
+      - name: Configure a desktop large enough for native Qt interaction tests
+        working-directory: F:\DIYILC
+        run: |
+          Set-DisplayResolution -Width 1920 -Height 1080 -Force
+          .venv\Scripts\python.exe -c "from PySide6.QtWidgets import QApplication; a=QApplication([]); s=a.primaryScreen(); print(s.geometry(), s.devicePixelRatio()); assert s.availableGeometry().width() >= 1920 and s.availableGeometry().height() >= 1000"
+          if ($LASTEXITCODE -ne 0) { throw 'Native GUI test desktop is too small' }
       - name: Configure software OpenGL on the disposable runner
         working-directory: F:\DIYILC
         run: |

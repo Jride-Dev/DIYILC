@@ -14,6 +14,8 @@ The initial hosted run exposed a VTK initialization crash without modern OpenGL.
 The disposable runner therefore installs hash-verified Mesa 26.3.1 software OpenGL;
 it is a test-machine driver, not a bundled runtime dependency. Payload checks reject
 Mesa driver DLLs. Rendering acceptance here is software-rendered, not GPU certification.
+The runner desktop is set to 1920x1080 at Qt scale 1 so native mouse-event targets
+are visible; a screen-size assertion fails early if that environment is unavailable.
 
 The CI-only driver builds a non-promoted installer candidate, then runs the existing
 administrator acceptance harness on the disposable runner. Fresh install, reinstall,
