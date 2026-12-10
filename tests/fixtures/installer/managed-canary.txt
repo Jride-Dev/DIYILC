@@ -1,0 +1,1 @@
+Obsolete installer-managed QA fixture. The beta.2 payload does not contain this file.

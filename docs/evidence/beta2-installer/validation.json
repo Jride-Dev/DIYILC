@@ -1,0 +1,374 @@
+{
+  "application_version": "0.9.0-beta.2",
+  "source_commit": "9f57e880a790178ac7eb12c625ed22672622795e",
+  "payload_source_commit": "ef1a87febfc5aa602846096c95695976c19f65dc",
+  "installer_file": "DIYILC-Setup-0.9.0-beta.2-x64.exe",
+  "installer_bytes": 164969052,
+  "sha256": "845D92D9D142A40D896836F1FA1C22AE7F9F98F480E8A2F86CD8E2F7FF47F534",
+  "compiler": "Inno Setup 7.1.1",
+  "signing_status": "unsigned",
+  "payload_sha256": "4E8F571539561AE226AD66B2CD933924CE2D69B12C9E388F9B29BAA8FEA2C821",
+  "payload_distribution_bytes": 612781882,
+  "regression_tests": {
+    "tests": 628,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "packaging_source_public_commit": "b264f32c566187fb1ea4c47e03358abd642deecc",
+  "installer_acceptance": {
+    "host_existing_installation_touched": false,
+    "expected_version": "0.9.0-beta.2",
+    "clean_machine": true,
+    "bootstrap_only": false,
+    "success": true,
+    "tests": [
+      {
+        "scenario": "guest-os",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "source-checkout-absent",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "external-python-absent",
+        "exit_code": 1,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "user-canaries",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "user-settings-seed",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "user-hash-before",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "fresh",
+        "exit_code": 0,
+        "context": "System"
+      },
+      {
+        "scenario": "fresh-installed-smoke",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "fresh-version",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "fresh-uninstall-registered-uninstaller",
+        "exit_code": 0,
+        "context": "System"
+      },
+      {
+        "scenario": "fresh-uninstall",
+        "exit_code": 0,
+        "context": "System"
+      },
+      {
+        "scenario": "fresh-uninstall-program-removed",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "fresh-uninstall-runtime-removed",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "reinstall",
+        "exit_code": 0,
+        "context": "System"
+      },
+      {
+        "scenario": "same-version-repair",
+        "exit_code": 0,
+        "context": "System"
+      },
+      {
+        "scenario": "second-same-version-repair",
+        "exit_code": 0,
+        "context": "System"
+      },
+      {
+        "scenario": "reinstalled-installed-smoke",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "reinstalled-version",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "reinstall-uninstall-registered-uninstaller",
+        "exit_code": 0,
+        "context": "System"
+      },
+      {
+        "scenario": "reinstall-uninstall",
+        "exit_code": 0,
+        "context": "System"
+      },
+      {
+        "scenario": "reinstall-uninstall-program-removed",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "reinstall-uninstall-runtime-removed",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "previous-version",
+        "exit_code": 0,
+        "context": "System"
+      },
+      {
+        "scenario": "old-managed-file-instrumentation",
+        "exit_code": 0,
+        "context": "System"
+      },
+      {
+        "scenario": "obsolete-managed-file-present",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "unmanaged-user-file-seed",
+        "exit_code": 0,
+        "context": "System"
+      },
+      {
+        "scenario": "upgrade",
+        "exit_code": 0,
+        "context": "System"
+      },
+      {
+        "scenario": "obsolete-managed-file-removed",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "unmanaged-user-file-preserved",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "downgrade-blocked",
+        "exit_code": 1,
+        "context": "System"
+      },
+      {
+        "scenario": "upgraded-installed-smoke",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "upgraded-version",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "project-association",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "project-window",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "close-qa-project",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "upgrade-uninstall-registered-uninstaller",
+        "exit_code": 0,
+        "context": "System"
+      },
+      {
+        "scenario": "upgrade-uninstall",
+        "exit_code": 0,
+        "context": "System"
+      },
+      {
+        "scenario": "upgrade-uninstall-program-removed",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "upgrade-uninstall-runtime-removed",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "user-hash-after",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      },
+      {
+        "scenario": "user-settings-after",
+        "exit_code": 0,
+        "context": "ExistingLogin"
+      }
+    ],
+    "os": "Microsoft Windows [Version 10.0.26100.9974]",
+    "source_checkout_mapped": false,
+    "application_context": "Sandbox ExistingLogin; not an independent standard-user token test",
+    "obsolete_managed_file_removed": true,
+    "unmanaged_user_file_preserved": true,
+    "installer": "845D92D9D142A40D896836F1FA1C22AE7F9F98F480E8A2F86CD8E2F7FF47F534",
+    "user_data_preserved": true
+  },
+  "obsolete_marker_appended_to_genuine_old_uninstall_log": true,
+  "historical_beta1_report_preserved": true,
+  "original_beta1_installer_preserved": true,
+  "user_project_unchanged": true,
+  "validation_note": "628 tests are from the unchanged application/test source; installer-only iteration used fresh smoke and every payload file hash before/after packaging.",
+  "installed_smokes": {
+    "fresh": {
+      "success": true,
+      "application_version": "0.9.0-beta.2",
+      "accepted_assets_hash_verified": 46,
+      "recognition88a": {
+        "confirmed_components": [
+          "C11",
+          "R5",
+          "U1",
+          "U2"
+        ],
+        "source_pin_counts": {
+          "R5": 2,
+          "C11": 2,
+          "U1": 8,
+          "U2": 8
+        },
+        "actions": [
+          "visual.recognize",
+          "inspect R5",
+          "visual.confirm",
+          "inspect C11",
+          "visual.confirm",
+          "inspect U1",
+          "visual.confirm",
+          "inspect U2",
+          "visual.confirm",
+          "acknowledge provisional source review",
+          "generate physical layout",
+          "visual.generate_provisional"
+        ],
+        "gui_operations": 12,
+        "save_reload": true,
+        "editable_views": [
+          "Schematic",
+          "2D Layout",
+          "3D Layout"
+        ],
+        "confirmed_conductors": 0,
+        "scope": "Authored symbol/terminal review and explicitly provisional layout; not full circuit reconstruction or independent electrical correctness"
+      }
+    },
+    "reinstalled": {
+      "success": true,
+      "application_version": "0.9.0-beta.2",
+      "accepted_assets_hash_verified": 46,
+      "recognition88a": {
+        "confirmed_components": [
+          "C11",
+          "R5",
+          "U1",
+          "U2"
+        ],
+        "source_pin_counts": {
+          "R5": 2,
+          "C11": 2,
+          "U1": 8,
+          "U2": 8
+        },
+        "actions": [
+          "visual.recognize",
+          "inspect R5",
+          "visual.confirm",
+          "inspect C11",
+          "visual.confirm",
+          "inspect U1",
+          "visual.confirm",
+          "inspect U2",
+          "visual.confirm",
+          "acknowledge provisional source review",
+          "generate physical layout",
+          "visual.generate_provisional"
+        ],
+        "gui_operations": 12,
+        "save_reload": true,
+        "editable_views": [
+          "Schematic",
+          "2D Layout",
+          "3D Layout"
+        ],
+        "confirmed_conductors": 0,
+        "scope": "Authored symbol/terminal review and explicitly provisional layout; not full circuit reconstruction or independent electrical correctness"
+      }
+    },
+    "upgraded": {
+      "success": true,
+      "application_version": "0.9.0-beta.2",
+      "accepted_assets_hash_verified": 46,
+      "recognition88a": {
+        "confirmed_components": [
+          "C11",
+          "R5",
+          "U1",
+          "U2"
+        ],
+        "source_pin_counts": {
+          "R5": 2,
+          "C11": 2,
+          "U1": 8,
+          "U2": 8
+        },
+        "actions": [
+          "visual.recognize",
+          "inspect R5",
+          "visual.confirm",
+          "inspect C11",
+          "visual.confirm",
+          "inspect U1",
+          "visual.confirm",
+          "inspect U2",
+          "visual.confirm",
+          "acknowledge provisional source review",
+          "generate physical layout",
+          "visual.generate_provisional"
+        ],
+        "gui_operations": 12,
+        "save_reload": true,
+        "editable_views": [
+          "Schematic",
+          "2D Layout",
+          "3D Layout"
+        ],
+        "confirmed_conductors": 0,
+        "scope": "Authored symbol/terminal review and explicitly provisional layout; not full circuit reconstruction or independent electrical correctness"
+      }
+    }
+  },
+  "payload_files_hash_verified": 1265
+}
