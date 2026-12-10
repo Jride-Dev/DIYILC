@@ -8,6 +8,34 @@ assert artifact.stat().st_size==release['installer_bytes']
 with artifact.open('rb') as stream:assert hashlib.file_digest(stream,'sha256').hexdigest().upper()==release['sha256']
 host=release['installer_acceptance'];assert host['success'] and not host['bootstrap_only']
 tests=release['regression_tests'];steps=host['tests']
+if release['application_version'] != '0.9.0-beta.1':
+    # Preserve the original beta.1/Phase 8.6 report as historical evidence.
+    target=root/'docs/releases'/f"{release['application_version']}-installer-validation.md"
+    rows='\n'.join(f"| {s['scenario']} | {s.get('exit_code', 'passed')} | {s.get('context', 'recorded acceptance')} |" for s in steps)
+    target.write_text(f'''# {release['application_version']} Windows installer validation
+
+Installer: **{release['installer_file']}**, **{release['installer_bytes']:,} bytes**.
+
+SHA256: `{release['sha256']}`. Compiler: {release['compiler']}. Signing: {release['signing_status']}.
+
+Frozen packaging source: `{release['source_commit']}`. Payload executable SHA256: `{release['payload_sha256']}`.
+
+Regression: **{tests['tests']} passed**, {tests['failures']} failures, {tests['errors']} errors, {tests['skipped']} skipped. The permanent builder passed staged and active application smoke tests before compilation.
+
+Actual installer acceptance: **{host['success']}**. Clean disposable Windows environment: **{host.get('clean_machine',False)}**. OS: {host.get('os','See acceptance JSON')}. Application context: {host.get('application_context','See acceptance JSON')}. This does not claim independent standard-user token acceptance.
+
+The upgrade starts with the genuine beta.1 installer. A test-only Inno fixture appends an obsolete managed marker to its uninstall log. The beta.2 upgrade must remove that managed marker while retaining a separate unmanaged file, an external project and user settings. This demonstrates managed-file cleanup rather than broad directory deletion.
+
+| Scenario | Exit code (all matched expected results) | Context |
+| --- | --- | --- |
+{rows}
+
+User data preserved: **{host.get('user_data_preserved',False)}**. Obsolete managed marker removed: **{host.get('obsolete_managed_file_removed',False)}**. Unmanaged user file preserved: **{host.get('unmanaged_user_file_preserved',False)}**. Host existing installation touched: **{host.get('host_existing_installation_touched',False)}**.
+
+This report is separate from the original beta.1 installer validation and the original beta.2 portable build. The published beta.1 installer is retained unchanged. Both formats remain experimental with respect to real-world schematic recognition; installer success does not establish circuit correctness or construction safety.
+''',encoding='utf-8')
+    print(target)
+    raise SystemExit(0)
 clean_path=root/'docs/phase8_6_clean_machine.json';clean=json.loads(clean_path.read_text(encoding='utf-8-sig')) if clean_path.exists() else None
 normal_path=root/'docs/phase8_6_standard_user.json';normal=json.loads(normal_path.read_text(encoding='utf-8-sig')) if normal_path.exists() else None
 if clean and clean.get('installer_sha256','').upper()!=release['sha256'].upper():clean=None

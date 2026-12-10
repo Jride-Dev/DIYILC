@@ -8,4 +8,4 @@ Run setup, approve Windows administrator consent, choose the installation direct
 
 Only .diyilc is registered. Existing choices are retained; use Windows Open with / Default Apps if another application already owns that extension. PDF, SVG, images and KiCad documents stay in File > Import workflows.
 
-Compatible updates reuse the beta directory and preserve settings and projects. Close the application and resolve unsaved work first. A newer installed release blocks an older installer. No project is migrated or relocated automatically.
+To update, close DIYILC and resolve unsaved work, then run the newer setup EXE. Setup reuses the installed beta directory, runs the previous registered uninstaller to remove its recorded program files, and installs the new version. This removes obsolete managed files instead of leaving a second application copy. Settings, projects and external libraries are preserved; no broad folder deletion is used. If the previous uninstall fails, setup stops. A newer installed release blocks an older installer. No project is migrated or relocated automatically.

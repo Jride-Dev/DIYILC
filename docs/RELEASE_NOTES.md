@@ -2,7 +2,7 @@
 
 ## 0.9.0-beta.2 — December 9, 2026
 
-Portable Windows 11 x64 recognition test build: [download and instructions](releases/v0.9.0-beta.2.md).
+Windows 11 x64 recognition beta with a recommended installer and optional portable ZIP: [download, update and extraction instructions](releases/v0.9.0-beta.2.md).
 
 - Separate OCR, reference, value, symbol geometry and terminal evidence with competing ownership/conflict review.
 - Improved resistor/capacitor association and LM386 IC-body/terminal proposals; explicit source labels remain separate from physical pin functions.
@@ -10,7 +10,7 @@ Portable Windows 11 x64 recognition test build: [download and instructions](rele
 - 628 automated tests, staged/active application smoke tests, and all 46 accepted assets preserved.
 - Real-world recognition remains partial. One independently held SVG failed import; public diagram classification failures remain documented. No automatic electrical confirmation was added.
 
-The beta.1 installer/release is unchanged. Beta.2 portable validation does not claim a new installer or clean-machine installer acceptance. See the [recognition report](phase8_8a_recognition_report.md) for measured scope and limitations.
+The installer updates the existing beta directory through its registered managed-file uninstaller, removing obsolete program files while preserving user data. Existing users do not need the portable ZIP. The beta.1 release remains archived unchanged. See the [recognition report](phase8_8a_recognition_report.md) for measured recognition scope and limitations; installer acceptance is recorded separately.
 
 ## 0.9.0-beta.1 — December 8, 2026
 
