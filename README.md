@@ -8,7 +8,7 @@ An offline electronics schematic and physical layout editor for guitars, bass gu
 
 ## Beta availability
 
-**[DOWNLOAD DIYILC FOR WINDOWS](https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.2)** — Download **DIYILC-Setup-0.9.0-beta.2-x64.exe**. If DIYILC is already installed, close it and run this setup: it upgrades the same installation, removes the previous installer's managed program files, and preserves projects and settings. You do not need the portable ZIP or a separate installation. Administrator consent is required for setup; ordinary use does not require it.
+**[DOWNLOAD DIYILC FOR WINDOWS — INSTALLER](https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.2/DIYILC-Setup-0.9.0-beta.2-x64.exe)** — If DIYILC is already installed, close it and run this setup: it upgrades the same installation, removes the previous installer's managed program files, and preserves projects and settings. You do not need the portable ZIP or a separate installation. Administrator consent is required for setup; ordinary use does not require it.
 
 **Optional portable download:** only if you do not want to install DIYILC, download DIYILC-Portable-0.9.0-beta.2-x64.zip. Extract the **entire ZIP** to `%LOCALAPPDATA%\Programs\DIYILC-Portable-beta.2`, then run `%LOCALAPPDATA%\Programs\DIYILC-Portable-beta.2\DIYILC\DIYILC.exe`. Keep `_internal` beside the EXE. Do not extract over an installed copy or run the EXE inside the ZIP. Save projects outside the program folder, for example `%USERPROFILE%\DIYILC Projects`.
 

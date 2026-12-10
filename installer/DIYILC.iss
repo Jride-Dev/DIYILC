@@ -76,7 +76,8 @@ begin
 end;
 
 function PrepareToInstall(var NeedsRestart: Boolean): String;
-var Uninstaller, PreviousDirectory: String; ExitCode: Integer;
+var Uninstaller, PreviousDirectory, UninstallerName: String; ExitCode, I: Integer;
+  ValidName: Boolean;
 begin
   Result := '';
   if PreviousInstallationRemoved then exit;
@@ -90,8 +91,17 @@ begin
       exit;
     end;
     Uninstaller := RemoveQuotes(Uninstaller);
+    UninstallerName := ExtractFileName(Uninstaller);
+    ValidName := (Length(UninstallerName) = 12) and
+      (CompareText(Copy(UninstallerName, 1, 5), 'unins') = 0) and
+      (CompareText(Copy(UninstallerName, 9, 4), '.exe') = 0);
+    for I := 6 to 8 do
+      if (Copy(UninstallerName, I, 1) < '0') or
+         (Copy(UninstallerName, I, 1) > '9') then ValidName := False;
     if CompareText(ExpandFileName(Uninstaller),
-      ExpandFileName(AddBackslash(PreviousDirectory) + 'unins000.exe')) <> 0 then begin
+      ExpandFileName(AddBackslash(PreviousDirectory) + UninstallerName)) <> 0 then
+      ValidName := False;
+    if not ValidName then begin
       Result := 'The existing DIYILC uninstaller could not be verified. The installation was left untouched.';
       exit;
     end;
