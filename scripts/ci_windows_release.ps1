@@ -27,6 +27,7 @@ $expanded=Join-Path $root 'build\ci-portable-extracted'
 Expand-Archive -LiteralPath $zip -DestinationPath $expanded
 # Compare every extracted payload file before executing the extracted copy.
 $original=@(Get-ChildItem "$root\dist\DIYILC" -File -Recurse)
+if (@($original | Where-Object { $_.Name -in @('mesadrv.dll','opengl32.dll','libgallium_wgl.dll') }).Count) { throw 'CI-only Mesa driver must not be bundled in the release payload' }
 $extracted=@(Get-ChildItem "$expanded\DIYILC" -File -Recurse)
 if ($original.Count -ne $extracted.Count) { throw 'Portable archive file count mismatch' }
 foreach($file in $original) {

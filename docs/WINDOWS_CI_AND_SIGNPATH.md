@@ -10,6 +10,10 @@ All application builds still pass through scripts/build_windows.ps1: full pytest
 candidate staging, packaged smoke, required asset validation, activation smoke and rollback.
 Dependencies are installed from public PyPI and the resolved versions are recorded.
 Inno Setup 7.1.1 and the older beta.1 installer have pinned download URLs and SHA256 checks.
+The initial hosted run exposed a VTK initialization crash without modern OpenGL.
+The disposable runner therefore installs hash-verified Mesa 26.3.1 software OpenGL;
+it is a test-machine driver, not a bundled runtime dependency. Payload checks reject
+Mesa driver DLLs. Rendering acceptance here is software-rendered, not GPU certification.
 
 The CI-only driver builds a non-promoted installer candidate, then runs the existing
 administrator acceptance harness on the disposable runner. Fresh install, reinstall,

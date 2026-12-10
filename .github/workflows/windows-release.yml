@@ -15,6 +15,8 @@ jobs:
   build-and-validate:
     runs-on: windows-2025
     timeout-minutes: 90
+    env:
+      GALLIUM_DRIVER: llvmpipe
     defaults:
       run:
         shell: pwsh
@@ -39,6 +41,16 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw 'Dependency installation failed' }
           New-Item -ItemType Directory -Force build | Out-Null
           .venv\Scripts\python.exe -m pip freeze | Set-Content build\ci-dependencies.txt
+      - name: Configure software OpenGL on the disposable runner
+        working-directory: F:\DIYILC
+        run: |
+          $archive='build\mesa3d.7z'
+          Invoke-WebRequest 'https://github.com/pal1000/mesa-dist-win/releases/download/26.3.1/mesa3d-26.3.1-release-msvc.7z' -OutFile $archive
+          if ((Get-FileHash $archive).Hash -ne '64E84CF13D67DD354640BF443ED0445E6A83AFD06A5729F0750B3744D633B3F1') { throw 'Mesa download hash mismatch' }
+          7z x $archive '-obuild\mesa' -y
+          if ($LASTEXITCODE -ne 0) { throw 'Mesa extraction failed' }
+          & build\mesa\systemwidedeploy.cmd 1
+          if ($LASTEXITCODE -ne 0) { throw 'Runner OpenGL setup failed' }
       - name: Install hash-verified official Inno Setup compiler
         working-directory: F:\DIYILC
         run: |
