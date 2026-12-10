@@ -69,6 +69,9 @@ def test_installer_user_data_and_association_contract():
  assert '[UninstallDelete]' not in source;assert 'PrivilegesRequired=admin' in source
  assert 'DIYILC.Beta.Project' in source and '""%1""' in source
  assert 'InstalledOrder > {#ReleaseOrder}' in source
+ assert 'function PrepareToInstall' in source and 'ewWaitUntilTerminated' in source
+ assert 'Removing previous installer-managed program files' in source
+ assert '[InstallDelete]' not in source
 
 def test_real_qt_feedback_welcome_and_about(profile,monkeypatch):
  from PySide6.QtWidgets import QApplication,QFileDialog,QPushButton,QTextBrowser

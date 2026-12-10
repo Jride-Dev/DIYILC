@@ -16,7 +16,9 @@ if (-not (Test-Path -LiteralPath $IsccPath)) { throw 'Inno Setup compiler unavai
 if (-not $CompileOnly -and -not $PreviousInstaller -and -not $InstallerTestReport) { throw 'Promotion requires an actual earlier installer for upgrade testing; provide -PreviousInstaller or a matching full acceptance report. Use -CompileOnly for a non-promotable candidate.' }
 $commit=(& git rev-parse HEAD).Trim()
 if ($commit -ne $ExpectedCommit) { throw 'Source revision differs from -ExpectedCommit' }
-$dirty=@(& git status --porcelain -- src scripts installer tests docs/beta assets pyproject.toml | Where-Object { $_ -ne '?? tests/testing.diyilc' })
+$dirty=@(& git status --porcelain --untracked-files=no -- src scripts installer tests docs/beta assets pyproject.toml)
+$unexpectedInputs=@(& git ls-files --others --exclude-standard -- src scripts installer docs/beta assets/source)
+if ($unexpectedInputs.Count) { throw ('Untracked packaging inputs must be reviewed first: '+($unexpectedInputs -join ', ')) }
 if ($dirty.Count) { throw ('Release inputs must be committed first: '+($dirty -join ', ')) }
 $python=Join-Path $repoRoot '.venv\Scripts\python.exe'
 $env:PYTHONPATH=Join-Path $repoRoot 'src'
@@ -24,7 +26,7 @@ $version=(& $python -c 'import json;from diyilc.release_info import version_fiel
 if ($LASTEXITCODE -ne 0) { throw 'Cannot read authoritative application version' }
 if ($SigningCertificateThumbprint -and (-not $SignToolPath -or -not (Test-Path -LiteralPath $SignToolPath))) { throw 'Configured signing requires an existing SignTool executable' }
 # The permanent builder owns regression, candidate freeze, assets, rollback and active validation.
-& (Join-Path $PSScriptRoot 'build_windows.ps1') -SmokeFlag '--phase86-smoke-test'
+& (Join-Path $PSScriptRoot 'build_windows.ps1') -SmokeFlag '--phase88a-smoke-test'
 if ($LASTEXITCODE -ne 0) { throw 'Permanent application build failed' }
 $active=Get-Content docs/active_release.json -Raw | ConvertFrom-Json
 if ($active.git_commit -ne $ExpectedCommit -or $active.application_version -ne $version.version -or -not $active.smoke.success) { throw 'Validated payload does not match intended source/version' }

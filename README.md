@@ -4,13 +4,15 @@
 
 An offline electronics schematic and physical layout editor for guitars, bass guitars, effects pedals, amplifiers and general audio electronics. Inspect one editable project in logical schematic, physical 2D and interactive VTK 3D views.
 
-**0.9.0-beta.2 · Windows 11 x64 · Portable recognition test build · Experimental image recognition.**
+**0.9.0-beta.2 · Windows 11 x64 · Windows installer recommended · Experimental image recognition.**
 
 ## Beta availability
 
-**[DOWNLOAD THE UPDATED TEST BUILD](https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.2)** — Windows 11 x64, version 0.9.0-beta.2. Download DIYILC-Portable-0.9.0-beta.2-x64.zip and SHA256SUMS.txt, extract the entire ZIP, then run DIYILC/DIYILC.exe. No installer or administrator access is required. Source archives are not runnable builds. This unsigned test build improves resistor/capacitor text ownership and LM386 recognition; recognition still requires review. See [test-build notes](docs/releases/v0.9.0-beta.2.md) and the [recognition report](docs/phase8_8a_recognition_report.md).
+**[DOWNLOAD DIYILC FOR WINDOWS](https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.2)** — Download **DIYILC-Setup-0.9.0-beta.2-x64.exe**. If DIYILC is already installed, close it and run this setup: it upgrades the same installation, removes the previous installer's managed program files, and preserves projects and settings. You do not need the portable ZIP or a separate installation. Administrator consent is required for setup; ordinary use does not require it.
 
-The earlier [0.9.0-beta.1 installer](https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.1) remains available unchanged. Its installer acceptance results apply to beta.1; beta.2 is currently distributed as a portable build.
+**Optional portable download:** only if you do not want to install DIYILC, download DIYILC-Portable-0.9.0-beta.2-x64.zip. Extract the **entire ZIP** to `%LOCALAPPDATA%\Programs\DIYILC-Portable-beta.2`, then run `%LOCALAPPDATA%\Programs\DIYILC-Portable-beta.2\DIYILC\DIYILC.exe`. Keep `_internal` beside the EXE. Do not extract over an installed copy or run the EXE inside the ZIP. Save projects outside the program folder, for example `%USERPROFILE%\DIYILC Projects`.
+
+Both downloads are unsigned and recognition remains experimental. Verify the matching SHA256SUMS.txt entry. GitHub source archives are not runnable builds. See [installation and update instructions](docs/releases/v0.9.0-beta.2.md) and the [recognition report](docs/phase8_8a_recognition_report.md). The earlier beta.1 release remains archived unchanged.
 
 ## Features
 
