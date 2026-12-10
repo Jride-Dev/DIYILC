@@ -1,0 +1,76 @@
+name: Windows installer and portable validation
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, codex/windows-release-actions]
+    paths: ['src/**', 'tests/**', 'scripts/**', 'installer/**', 'examples/**', 'pyproject.toml', '.github/workflows/windows-release.yml']
+  pull_request:
+    paths: ['src/**', 'tests/**', 'scripts/**', 'installer/**', 'examples/**', 'pyproject.toml', '.github/workflows/windows-release.yml']
+permissions:
+  contents: read
+concurrency:
+  group: windows-release-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build-and-validate:
+    runs-on: windows-2025
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.14'
+          architecture: x64
+      - name: Map disposable checkout to the permanent build path
+        run: |
+          if (Test-Path F:\) { throw 'F drive is already occupied; refusing to alter it' }
+          if ((Split-Path $env:GITHUB_WORKSPACE -Leaf) -ne 'DIYILC') { throw 'Unexpected checkout folder' }
+          subst F: (Split-Path $env:GITHUB_WORKSPACE -Parent)
+          if ($LASTEXITCODE -ne 0) { throw 'Drive mapping failed' }
+          git config --global --add safe.directory F:/DIYILC
+      - name: Install build and runtime dependencies from the public package index
+        working-directory: F:\DIYILC
+        run: |
+          python -m venv .venv
+          .venv\Scripts\python.exe -m pip install --disable-pip-version-check --index-url https://pypi.org/simple '.[desktop,recognition,build]'
+          if ($LASTEXITCODE -ne 0) { throw 'Dependency installation failed' }
+          New-Item -ItemType Directory -Force build | Out-Null
+          .venv\Scripts\python.exe -m pip freeze | Set-Content build\ci-dependencies.txt
+      - name: Install hash-verified official Inno Setup compiler
+        working-directory: F:\DIYILC
+        run: |
+          $setup='build\innosetup-7.1.1-x64.exe'
+          Invoke-WebRequest 'https://github.com/jrsoftware/issrc/releases/download/is-7_1_1/innosetup-7.1.1-x64.exe' -OutFile $setup
+          if ((Get-FileHash $setup).Hash -ne '8A5A6711C3766A6E5FB74F280BA0E3551E719CE94538D901FDBD1F8F9920B3F0') { throw 'Compiler download hash mismatch' }
+          $p=Start-Process $setup -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART' -PassThru -WindowStyle Hidden
+          if (-not $p.WaitForExit(180000) -or $p.ExitCode -ne 0) { throw 'Compiler installation failed' }
+      - name: Regression, permanent build, installer upgrade acceptance and extracted ZIP smoke
+        working-directory: F:\DIYILC
+        run: ./scripts/ci_windows_release.ps1 -IsccPath 'C:\Program Files\Inno Setup 7\ISCC.exe'
+      - name: Upload BOTH validated unsigned Windows formats
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: DIYILC-Windows-validated-${{ github.sha }}
+          path: build/ci-release/
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 0
+      - name: Preserve diagnostic evidence even on failure
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: DIYILC-Windows-evidence-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            build/ci-dependencies.txt
+            build/ci-installer-acceptance/**/*.json
+            build/ci-installer-acceptance/**/*.log
+            build/beta-installer-*/compile.log
+            build/beta-installer-*/candidate.json
+            docs/releases/*-tests.xml
+            docs/releases/*-staged.json
+            docs/releases/*-active.json
+          if-no-files-found: warn
+          retention-days: 14
