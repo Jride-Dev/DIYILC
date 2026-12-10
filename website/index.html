@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#080d11">
+  <title>DIYILC — Electronics layout in 2D &amp; 3D</title>
+  <meta name="description" content="From schematic to reality. Plan guitar, bass, pedal and amplifier electronics with an offline schematic editor, linked 2D and 3D views, and reviewed wiring tools.">
+  <link rel="canonical" href="{{URL}}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DIYILC — From schematic to reality.">
+  <meta property="og:description" content="Design, visualize, and build electronic layouts in 2D and 3D. Explore the offline Windows beta, real application views and documentation.">
+  <meta property="og:url" content="{{URL}}">
+  <meta property="og:image" content="{{URL}}assets/DIYILC_Logo_1260x640.png">
+  <meta property="og:image:width" content="1260">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="DIYILC Instrument Layout Creator approved logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DIYILC — From schematic to reality.">
+  <meta name="twitter:description" content="An independent, offline electronics layout application. Schematic, 2D and 3D, in one editable project.">
+  <meta name="twitter:image" content="{{URL}}assets/DIYILC_Logo_1260x640.png">
+  <link rel="icon" type="image/png" href="{{BASE}}assets/favicon.png">
+  <link rel="stylesheet" href="{{BASE}}styles.css">
+  <script src="{{BASE}}app.js" defer></script>
+  <script type="application/ld+json">{{JSON_LD}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#home" aria-label="DIYILC home"><picture><source srcset="{{BASE}}assets/logo.webp" type="image/webp"><img src="{{BASE}}assets/DIYILC_Logo_1260x640.png" width="1260" height="640" alt="DIYILC — Instrument Layout Creator"></picture></a>
+      <button class="menu-toggle" aria-controls="primary-nav" aria-expanded="false" hidden><span>Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <nav id="primary-nav" aria-label="Main navigation">
+        <a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="#documentation">Docs</a><a href="#roadmap">Roadmap</a><a href="#support">Support</a><a href="#about">About</a>
+        <a class="nav-download" href="#download">Get the beta <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="home" aria-labelledby="hero-title">
+      <div class="eyebrow"><span class="status-dot" aria-hidden="true"></span> INDEPENDENT. OFFLINE. OPEN SOURCE.</div>
+      <h1 id="hero-title">FROM SCHEMATIC<br><span>TO REALITY.</span></h1>
+      <p class="hero-description">Design, visualize, and build electronic layouts in 2D and 3D.</p>
+      <p class="hero-context">DIYILC — Do-It-Yourself Instrument Layout Creator.<br>For guitar and bass electronics, effects pedals, amplifiers, and general electronic circuits.</p>
+      <div class="hero-actions"><a class="button primary" href="{{INSTALLER_URL}}">Download Windows beta <span aria-hidden="true">↓</span></a><a class="button secondary" href="#features">Explore features <span aria-hidden="true">↘</span></a></div>
+      <div class="hero-meta"><span>Windows 11 x64 · {{VERSION}} · Unsigned beta</span><a href="https://github.com/Jride-Dev/DIYILC">View on GitHub <span aria-hidden="true">↗</span></a></div>
+      <figure class="app-frame hero-frame">
+        <a href="{{BASE}}assets/screenshots/main.webp" data-gallery data-caption="Main interface · Linked physical 2D and 3D views in the validated beta.2 executable."><img src="{{BASE}}assets/screenshots/main.webp" srcset="{{BASE}}assets/screenshots/main-small.webp 720w, {{BASE}}assets/screenshots/main.webp 1600w" sizes="(max-width: 760px) 100vw, 1200px" width="1600" height="870" fetchpriority="high" alt="Actual DIYILC beta.2 interface with single-coil and humbucker wiring shown in linked 2D and 3D workspaces"></a>
+        <figcaption><span><i aria-hidden="true"></i> ACTUAL APPLICATION CAPTURE</span><span>One project. Multiple perspectives. <span aria-hidden="true">↗</span></span></figcaption>
+      </figure>
+      <div class="use-cases" aria-label="Supported electronics workflows"><span>GUITAR &amp; BASS</span><b aria-hidden="true">+</b><span>PEDALS &amp; AMPLIFIERS</span><b aria-hidden="true">+</b><span>GENERAL AUDIO CIRCUITS</span></div>
+    </section>
+
+    <section id="features" class="section wrap" aria-labelledby="features-title">
+      <div class="section-heading"><div><p class="eyebrow">01 / THE WORKFLOW</p><h2 id="features-title">Bring your circuit.<br><span class="muted">Keep control.</span></h2></div><p>Start with a schematic. Review the electrical details. Work toward an editable physical layout.</p></div>
+      <div class="import-showcase">
+        <div class="import-copy"><span class="feature-tag">SCHEMATIC IMPORT</span><h3>A starting point,<br>not a guessing game.</h3><p>Import KiCad schematics and netlists, or bring in PDF, SVG, PNG and JPG documents. Offline OCR and recognition propose components, values, terminals and conductive paths.</p><p>You review uncertain information, correct the source and confirm electrical connections. Automatic image reconstruction is still experimental.</p><a class="text-link" href="https://github.com/Jride-Dev/DIYILC/blob/main/docs/schematics/README.md">Explore schematic importing <span aria-hidden="true">↗</span></a></div>
+        <figure class="app-frame"><a href="{{BASE}}assets/screenshots/import-review.webp" data-gallery data-caption="Import review · Real packaged beta.2 recognition proposals on the independently authored acceptance fixture; proposals are not confirmed electrical connections."><img loading="lazy" src="{{BASE}}assets/screenshots/import-review-small.webp" width="720" height="440" alt="Actual schematic import review workspace showing source symbols, proposed component bounds and manual review controls"></a><figcaption>Recognition proposes. You decide.</figcaption></figure>
+      </div>
+      <div class="workflow-strip"><div><span>01</span><h3>Import</h3><p>Keep the original source in view.</p></div><div><span>02</span><h3>Review</h3><p>Inspect symbols, terminals and nets.</p></div><div><span>03</span><h3>Lay out</h3><p>Edit the physical arrangement in 2D and 3D.</p></div></div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="card-index">01 — LINKED VIEWS</span><h3>See the whole project.</h3><p>Move between a logical schematic, physical 2D layout and interactive 3D representation. Inspect component selections and terminals without losing the project context.</p><a class="text-link" href="#screenshots">See the workspaces <span aria-hidden="true">↗</span></a></article>
+        <article class="feature-card"><span class="card-index">02 — COMPONENT LIBRARY</span><h3>Parts you can inspect.</h3><p>Generic and manufacturer-specific entries for pickups, potentiometers, switches, capacitors, resistors, jacks and more. {{ASSET_COUNT}} accepted 3D assets, with evidence and provisional details kept visible.</p><a class="text-link" href="https://github.com/Jride-Dev/DIYILC/blob/main/docs/components/README.md">Browse component guidance <span aria-hidden="true">↗</span></a></article>
+        <article class="feature-card"><span class="card-index">03 — WIRING TOOLS</span><h3>Follow every conductor.</h3><p>Individual wires, multi-conductor pickup cables, shields, grounds, editable routes and physical breakouts. Retain separate terminal and conductor identities as you work.</p><a class="text-link" href="https://github.com/Jride-Dev/DIYILC/blob/main/docs/wiring/README.md">Understand the wiring tools <span aria-hidden="true">↗</span></a></article>
+        <article class="feature-card"><span class="card-index">04 — OFFLINE BY DESIGN</span><h3>Your workbench. Your files.</h3><p>No account required. No mandatory cloud processing. Save local .diyilc projects and use offline recognition assistance. Keep project backups in a folder you control.</p><a class="text-link" href="https://github.com/Jride-Dev/DIYILC/blob/main/docs/user-guide/README.md">Learn about projects <span aria-hidden="true">↗</span></a></article>
+      </div>
+    </section>
+
+    <section id="screenshots" class="section gallery-section" aria-labelledby="screenshots-title"><div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow">02 / INSIDE DIYILC</p><h2 id="screenshots-title">Real tools.<br><span class="muted">Real application views.</span></h2></div><p>Explore actual captures from the validated application. Click an image to enlarge it.</p></div>
+      <div class="gallery-grid">{{GALLERY}}</div>
+      <p class="section-note">Five native beta.2 captures and two retained packaged beta.2 acceptance captures. Some examples intentionally retain unresolved packages or unconnected proposals. <a href="{{BASE}}assets/screenshot-provenance.json">Screenshot provenance ↗</a></p>
+    </div></section>
+
+    <section id="download" class="section wrap" aria-labelledby="download-title">
+      <div class="section-heading"><div><p class="eyebrow">03 / START BUILDING</p><h2 id="download-title">Your next project<br><span class="muted">starts here.</span></h2></div><p>The public Windows beta is ready to explore. Choose one download format—you do not need both.</p></div>
+      <div class="download-grid">
+        <article class="download-card recommended"><div class="card-top"><span class="feature-tag">RECOMMENDED</span><span class="release-pill">{{VERSION}}</span></div><h3>Windows installer</h3><p class="platform">Windows 11 x64 <span>·</span> {{INSTALLER_MB}} MB</p><p>New installation or an update? Use setup. It upgrades the existing beta installation, removes obsolete installer-managed files, and preserves projects and settings.</p><a class="button primary download-button" href="{{INSTALLER_URL}}">Download Windows installer <span aria-hidden="true">↓</span></a><p class="download-footnote">Close DIYILC before updating. Setup requests administrator consent; ordinary use does not require it.</p><details><summary>Verify installer · SHA256</summary><div class="hash-block"><code id="installer-hash">{{INSTALLER_SHA}}</code><button class="copy-button" data-copy="installer-hash" hidden>Copy checksum</button></div><p>Exact installer size: {{INSTALLER_BYTES}} bytes. Compare with PowerShell <code>Get-FileHash -Algorithm SHA256</code>.</p></details></article>
+        <article class="download-card portable"><div class="card-top"><span class="feature-tag neutral">OPTIONAL / NO INSTALLATION</span><span class="release-pill">{{VERSION}}</span></div><h3>Portable ZIP</h3><p class="platform">Windows 11 x64 <span>·</span> {{PORTABLE_MB}} MB</p><p>Prefer a separate, non-installed copy? Extract the entire archive. Existing installed users only need the installer.</p><a class="button secondary download-button" href="{{PORTABLE_URL}}">Download portable ZIP <span aria-hidden="true">↓</span></a><details class="extract-instructions" open><summary>Where to extract and what to run</summary><ol><li>Right-click the ZIP and choose <strong>Extract All</strong>.</li><li>Use this destination:<code class="path">%LOCALAPPDATA%\Programs\DIYILC-Portable-beta.2</code></li><li>Run:<code class="path">%LOCALAPPDATA%\Programs\DIYILC-Portable-beta.2\DIYILC\DIYILC.exe</code></li></ol><p>Keep <code>_internal</code> beside the EXE. Do not run inside the ZIP or extract over an installed copy. Save projects outside the program folder.</p></details><details><summary>Verify ZIP · SHA256</summary><div class="hash-block"><code id="portable-hash">{{PORTABLE_SHA}}</code><button class="copy-button" data-copy="portable-hash" hidden>Copy checksum</button></div><p>Exact ZIP size: {{PORTABLE_BYTES}} bytes.</p></details></article>
+      </div>
+      <div class="download-links"><span>Unsigned beta · Windows 11 x64 tested</span><a href="{{CHECKSUM_URL}}">SHA256SUMS.txt ↗</a><a href="{{RELEASE_URL}}">Release notes &amp; validation ↗</a><a href="#limitations">Known limitations ↓</a></div>
+      <aside id="limitations" class="beta-note" aria-labelledby="limits-title"><div><span class="orange-dot" aria-hidden="true"></span><h3 id="limits-title">Powerful tools. Still a beta.</h3></div><ul><li>Arbitrary schematic-image reconstruction is incomplete. Review components, pin mappings, crossings and net proposals before confirming them.</li><li>Physical packages and dimensions may remain provisional. Appearance alone does not establish dimensions or manufacturer pin numbering.</li><li>No circuit simulation, PCB fabrication readiness or high-voltage construction certification is provided. Windows 10, Linux and Android compatibility are not claimed.</li></ul><a class="text-link" href="https://github.com/Jride-Dev/DIYILC/blob/main/docs/beta/KNOWN_LIMITATIONS.md">Read the known limitations ↗</a></aside>
+    </section>
+
+    <section id="documentation" class="section docs-section" aria-labelledby="docs-title"><div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow">04 / THE MANUAL</p><h2 id="docs-title">A little guidance.<br><span class="muted">A lot of possibilities.</span></h2></div><p>Practical guides for the workbench. The repository documentation is authoritative; the Wiki offers another way to browse it.</p></div>
+      <div class="docs-grid">{{DOCS}}</div><div class="section-links"><a class="text-link" href="https://github.com/Jride-Dev/DIYILC/blob/main/docs/README.md">All documentation ↗</a><a class="text-link" href="https://github.com/Jride-Dev/DIYILC/wiki">Browse the Wiki ↗</a></div>
+    </div></section>
+
+    <section id="roadmap" class="section wrap" aria-labelledby="roadmap-title">
+      <div class="section-heading"><div><p class="eyebrow">05 / WHAT COMES NEXT</p><h2 id="roadmap-title">Built in the open.<br><span class="muted">Moving forward.</span></h2></div><p>Available features, current testing and future plans are different things. Here is where the project stands.</p></div>
+      <div class="roadmap-grid"><article><span class="roadmap-status available">AVAILABLE NOW</span><h3>The Windows beta</h3><ul><li>Schematic, physical 2D and 3D views</li><li>Component and wiring tools</li><li>KiCad and visual schematic imports</li><li>Offline OCR and reviewed proposals</li><li>Local projects and undo/redo</li></ul></article><article><span class="roadmap-status testing">CURRENT TESTING</span><h3>Refining the essentials</h3><ul><li>Stability and wiring usability</li><li>Schematic recognition accuracy</li><li>Component identification</li><li>Electrical topology review</li><li>Usability on real projects</li></ul></article><article><span class="roadmap-status planned">PLANNED / NOT YET AVAILABLE</span><h3>A broader workbench</h3><ul><li>Better automatic recognition</li><li>More physical component models</li><li>Amplifier and pedal planning workflows</li><li>Turret, eyelet and stripboard planning</li><li>Additional platform support</li></ul></article></div>
+      <a class="text-link" href="https://github.com/Jride-Dev/DIYILC/blob/main/docs/ROADMAP.md">Follow the project roadmap ↗</a>
+    </section>
+
+    <section id="support" class="section support-section" aria-labelledby="support-title"><div class="wrap support-inner"><div><p class="eyebrow">06 / SUPPORT DIYILC DEVELOPMENT</p><h2 id="support-title">Help build<br>what comes next.</h2><p>DIYILC is independently developed. Support helps make time for development, testing and documentation.</p><div class="support-actions">{{FUNDING}}</div></div><div class="community-panel"><span class="feature-tag neutral">MORE WAYS TO HELP</span><a href="https://github.com/Jride-Dev/DIYILC/issues">Report a reproducible bug <span aria-hidden="true">↗</span></a><a href="https://github.com/Jride-Dev/DIYILC/discussions">Share ideas and feedback <span aria-hidden="true">↗</span></a><a href="https://github.com/Jride-Dev/DIYILC/blob/main/CONTRIBUTING.md">Contribute to the project <span aria-hidden="true">↗</span></a></div></div></section>
+
+    <section id="about" class="section wrap about-section" aria-labelledby="about-title"><div><p class="eyebrow">07 / ABOUT DIYILC</p><h2 id="about-title">Built for<br><span class="muted">the workbench.</span></h2></div><div><p class="about-lead">An independent electronics layout application, rooted in guitar and bass electronics.</p><p>DIYILC has expanded into effects pedals, amplifiers and general audio circuits. It connects the electrical drawing with a physical arrangement you can inspect and edit, while keeping uncertain information visible.</p><a class="text-link" href="https://github.com/Jride-Dev/DIYILC">Explore the source on GitHub ↗</a></div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-top"><a class="brand" href="#home" aria-label="Back to DIYILC home"><picture><source srcset="{{BASE}}assets/logo.webp" type="image/webp"><img loading="lazy" src="{{BASE}}assets/DIYILC_Logo_1260x640.png" width="1260" height="640" alt="DIYILC"></picture></a><p>Do-It-Yourself Instrument Layout Creator.<br>From the drawing to your workbench.</p><nav aria-label="Community links"><a href="https://github.com/Jride-Dev/DIYILC">GitHub</a><a href="https://github.com/Jride-Dev/DIYILC/issues">Issues</a><a href="https://github.com/Jride-Dev/DIYILC/discussions">Discussions</a><a href="https://github.com/Jride-Dev/DIYILC/releases">Releases</a><a href="https://github.com/Jride-Dev/DIYILC/wiki">Wiki</a></nav></div><div class="wrap footer-bottom"><span>Independent software · GPL-3.0 · No tracking scripts</span><a href="https://github.com/Jride-Dev/DIYILC/blob/main/LICENSE">License &amp; source ↗</a></div></footer>
+  <dialog id="screenshot-dialog" aria-labelledby="screenshot-caption"><div class="dialog-toolbar"><span>ACTUAL APPLICATION CAPTURE</span><button class="dialog-close" aria-label="Close enlarged screenshot">Close <span aria-hidden="true">×</span></button></div><img id="enlarged-image" alt=""><div class="dialog-bottom"><button class="gallery-previous" aria-label="Previous screenshot">←</button><p id="screenshot-caption"></p><button class="gallery-next" aria-label="Next screenshot">→</button></div><a class="original-image" href="#screenshots">Open full image ↗</a></dialog>
+  <p class="visually-hidden" id="copy-status" role="status" aria-live="polite"></p>
+</body>
+</html>

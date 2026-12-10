@@ -1,0 +1,79 @@
+[
+  {
+    "name": "main",
+    "source": "build/phase89/captures/main.jpg",
+    "source_sha256": "d3b3846d075223fd763f5181ae095ae9a096cec503f5b07e1cf47040d2f1a5df",
+    "output": "main.webp",
+    "width": 1600,
+    "height": 870,
+    "bytes": 42728,
+    "capture": "Phase 8.9 native beta.2 UI capture",
+    "processing": "Resize and WebP encoding only; no invented or replaced interface elements"
+  },
+  {
+    "name": "layout-2d",
+    "source": "build/phase89/captures/layout-2d.jpg",
+    "source_sha256": "dbc950a092f00aa343a31a968e2ce4ba44c1146d8243a62cf8b02858bb1bd406",
+    "output": "layout-2d.webp",
+    "width": 1600,
+    "height": 870,
+    "bytes": 67468,
+    "capture": "Phase 8.9 native beta.2 UI capture",
+    "processing": "Resize and WebP encoding only; no invented or replaced interface elements"
+  },
+  {
+    "name": "layout-3d",
+    "source": "build/phase89/captures/layout-3d.jpg",
+    "source_sha256": "b0f84b8ec7db8bcf74ace6689b2edcba1389f8067d28605e68c19e2d5ada59eb",
+    "output": "layout-3d.webp",
+    "width": 1600,
+    "height": 870,
+    "bytes": 30610,
+    "capture": "Phase 8.9 native beta.2 UI capture",
+    "processing": "Resize and WebP encoding only; no invented or replaced interface elements"
+  },
+  {
+    "name": "catalog",
+    "source": "build/phase89/captures/catalog.jpg",
+    "source_sha256": "672be56240298fe9c88f4e0c70ce4255d2e98dbdd3e8d49392604905680a430a",
+    "output": "catalog.webp",
+    "width": 1600,
+    "height": 870,
+    "bytes": 54082,
+    "capture": "Phase 8.9 native beta.2 UI capture",
+    "processing": "Resize and WebP encoding only; no invented or replaced interface elements"
+  },
+  {
+    "name": "wiring",
+    "source": "build/phase89/captures/wiring.jpg",
+    "source_sha256": "c29a260ca681bdc954c1904d67247c5b97d78a52160d90d12522cd9f289c3f93",
+    "output": "wiring.webp",
+    "width": 1600,
+    "height": 870,
+    "bytes": 73226,
+    "capture": "Phase 8.9 native beta.2 UI capture",
+    "processing": "Resize and WebP encoding only; no invented or replaced interface elements"
+  },
+  {
+    "name": "schematic",
+    "source": "docs/evidence/phase88a/packaged-Schematic.png",
+    "source_sha256": "d9f93f261064296a3da4d66f4f460370b9805840f71ef2e982d4b3a4850b169d",
+    "output": "schematic.webp",
+    "width": 1450,
+    "height": 880,
+    "bytes": 64546,
+    "capture": "Retained validated packaged beta.2 acceptance capture",
+    "processing": "Resize and WebP encoding only; no invented or replaced interface elements"
+  },
+  {
+    "name": "import-review",
+    "source": "docs/evidence/phase88a/packaged-source-overlay.png",
+    "source_sha256": "0f7c53cf22ef87c453e101871600bd2b603294c539ffda686816a1a27e3d71c0",
+    "output": "import-review.webp",
+    "width": 1480,
+    "height": 920,
+    "bytes": 107938,
+    "capture": "Retained validated packaged beta.2 acceptance capture",
+    "processing": "Resize and WebP encoding only; no invented or replaced interface elements"
+  }
+]

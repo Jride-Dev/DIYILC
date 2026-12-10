@@ -1,0 +1,20 @@
+{
+  "name": "diyilc-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "playwright test",
+    "check:paths": "node scripts/check-base-paths.mjs",
+    "verify:links": "node scripts/verify-links.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
