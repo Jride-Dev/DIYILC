@@ -75,7 +75,13 @@ function Run-Installed-Smoke([string]$label) {
     $results.Add(@{scenario=$label;installed_smoke=$smoke})
 }
 function Uninstall([string]$label) {
-    $process=Start-Process -FilePath (Join-Path $installRoot 'unins000.exe') -ArgumentList @('/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART',('/LOG="'+(Join-Path $qaRoot ($label+'-uninstall.log'))+'"')) -WindowStyle Hidden -PassThru
+    # Inno may allocate unins001.exe (or later) after an upgrade. Exercise the
+    # actual registered uninstaller, exactly as Installed Apps does.
+    $command=(Get-ItemProperty -LiteralPath $registry).UninstallString
+    if ($command -notmatch '^"([^"]+)"(?:\s.*)?$') { throw 'Unexpected registered uninstaller command' }
+    $uninstaller=[IO.Path]::GetFullPath($Matches[1])
+    if ((Split-Path $uninstaller -Parent) -ne $installRoot -or (Split-Path $uninstaller -Leaf) -notmatch '^unins\d+\.exe$') { throw 'Registered uninstaller is outside the test installation' }
+    $process=Start-Process -FilePath $uninstaller -ArgumentList @('/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART',('/LOG="'+(Join-Path $qaRoot ($label+'-uninstall.log'))+'"')) -WindowStyle Hidden -PassThru
     if (-not $process.WaitForExit(120000) -or $process.ExitCode -ne 0) { throw 'Uninstall did not complete' }
     Start-Sleep -Seconds 2
     if (Test-Path -LiteralPath $registry) { throw 'Installed Apps entry survived uninstall' }
