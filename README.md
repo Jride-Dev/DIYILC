@@ -4,6 +4,8 @@
 
 An offline electronics schematic and physical layout editor for guitars, bass guitars, effects pedals, amplifiers and general audio electronics. Inspect one editable project in logical schematic, physical 2D and interactive VTK 3D views.
 
+**[Official website](https://jride-dev.github.io/DIYILC/)** · [Documentation portal](https://jride-dev.github.io/DIYILC/#documentation) · [Downloads and update instructions](https://jride-dev.github.io/DIYILC/#download)
+
 **0.9.0-beta.2 · Windows 11 x64 · Windows installer recommended · Experimental image recognition.**
 
 ## Beta availability
