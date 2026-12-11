@@ -7,6 +7,7 @@ param(
     [string]$TimestampUrl,
     [string]$PreviousInstaller,
     [switch]$CompileOnly,
+    [switch]$CandidateOnly,
     [switch]$ReuseValidatedApplication
 )
 $ErrorActionPreference='Stop'
@@ -14,7 +15,7 @@ $repoRoot=[IO.Path]::GetFullPath((Split-Path $PSScriptRoot -Parent))
 if ($repoRoot -ne 'F:\DIYILC') { throw 'Use the existing F:\DIYILC checkout' }
 Set-Location -LiteralPath $repoRoot
 if (-not (Test-Path -LiteralPath $IsccPath)) { throw 'Inno Setup compiler unavailable. Install the official compiler and provide -IsccPath. No installer was built.' }
-if (-not $CompileOnly -and -not $PreviousInstaller -and -not $InstallerTestReport) { throw 'Promotion requires an actual earlier installer for upgrade testing; provide -PreviousInstaller or a matching full acceptance report. Use -CompileOnly for a non-promotable candidate.' }
+if (-not $CompileOnly -and -not $CandidateOnly -and -not $PreviousInstaller -and -not $InstallerTestReport) { throw 'Promotion requires an actual earlier installer for upgrade testing; provide -PreviousInstaller or a matching full acceptance report. Use -CompileOnly for a non-promotable candidate.' }
 $commit=(& git rev-parse HEAD).Trim()
 if ($commit -ne $ExpectedCommit) { throw 'Source revision differs from -ExpectedCommit' }
 $dirty=@(& git status --porcelain --untracked-files=no -- src scripts installer tests docs/beta assets pyproject.toml)
@@ -90,6 +91,12 @@ $metadata.payload_source_commit=$active.git_commit
 if ($reuseEvidence) { $metadata.application_validation_record=$reuseEvidence }
 $metadata | ConvertTo-Json -Depth 20 | Set-Content -LiteralPath (Join-Path $candidateRoot 'candidate.json') -Encoding UTF8
 # Actual installation testing is mandatory. A candidate is reviewable before administrator consent.
+if ($CandidateOnly) {
+    # CI validates in its disposable elevated runner before uploading artifacts.
+    # This mode never promotes a release or claims installer acceptance.
+    Write-Output (Join-Path $candidateRoot 'candidate.json')
+    return
+}
 if (-not $InstallerTestReport -and $CompileOnly) {
     Write-Host "Candidate compiled at $candidate"
     Write-Host 'Run scripts/test_beta_installer.ps1 in an administrator PowerShell, then scripts/promote_beta_installer.ps1 with the candidate metadata and matching test report.'

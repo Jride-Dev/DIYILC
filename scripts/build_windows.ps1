@@ -44,6 +44,7 @@ foreach ($registryName in @('registry.json','phase82_registry.json','phase83_reg
     }
 }
 $installed = $false
+New-Item -ItemType Directory -Force -Path (Split-Path $activeRoot -Parent) | Out-Null
 try {
     Get-Process DIYILC -ErrorAction SilentlyContinue | Where-Object { $_.Path -and ([IO.Path]::GetFullPath($_.Path)).StartsWith($activeRoot + '\',[StringComparison]::OrdinalIgnoreCase) } | ForEach-Object { $_.CloseMainWindow() | Out-Null; if (-not $_.WaitForExit(10000)) { throw 'Active application has not closed; candidate retained, active untouched' } }
     if (Test-Path -LiteralPath $activeRoot) { Move-Item -LiteralPath $activeRoot -Destination $rollbackRoot }
