@@ -31,7 +31,7 @@ if ($SigningCertificateThumbprint -and (-not $SignToolPath -or -not (Test-Path -
 # may reuse its payload only with identical runtime/test inputs and fresh smoke.
 $reuseEvidence=$null
 if (-not $ReuseValidatedApplication) {
-    & (Join-Path $PSScriptRoot 'build_windows.ps1') -SmokeFlag '--phase88a-smoke-test'
+    & (Join-Path $PSScriptRoot 'build_windows.ps1') -SmokeFlag '--phase9-smoke-test'
     if ($LASTEXITCODE -ne 0) { throw 'Permanent application build failed' }
 }
 $active=Get-Content docs/active_release.json -Raw | ConvertFrom-Json
@@ -48,7 +48,7 @@ if ($ReuseValidatedApplication) {
     }
     $payloadHashes=Get-PayloadHashes
     $smokeOutput=Join-Path $reuseRoot 'active-smoke.json'
-    $probe=Start-Process -FilePath (Join-Path $repoRoot 'dist\DIYILC\DIYILC.exe') -ArgumentList @('--phase88a-smoke-test',$smokeOutput) -WindowStyle Hidden -PassThru
+    $probe=Start-Process -FilePath (Join-Path $repoRoot 'dist\DIYILC\DIYILC.exe') -ArgumentList @('--phase9-smoke-test',$smokeOutput) -WindowStyle Hidden -PassThru
     if (-not $probe.WaitForExit(240000) -or $probe.ExitCode -ne 0) { throw 'Fresh validated-payload smoke failed' }
     $smoke=Get-Content -LiteralPath $smokeOutput -Raw|ConvertFrom-Json
     if (-not $smoke.success -or $smoke.build.source_commit -ne $active.git_commit) { throw 'Fresh payload smoke/source mismatch' }
