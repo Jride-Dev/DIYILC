@@ -147,6 +147,8 @@ class BuildTools:
         menu.addAction('Build from a schematic',self.import_file)
         menu.addAction('Audio attenuator example',self.example)
         menu.addAction('Parts list',self.parts)
+        menu.addAction('Review output RC networks',self.networks)
+        menu.addAction('Output network example',self.network_example)
         menu.addAction('Preview new jumper routes',self.rebuild)
         self.dock = QDockWidget('DIY   /   Build guide',w)
         self.dock.setFeatures(QDockWidget.DockWidgetFeature.NoDockWidgetFeatures)
@@ -166,6 +168,7 @@ class BuildTools:
         button(line,'Save project',lambda:w.save())
         self.status = label(box,'')
         button(box,'Show technical details',self.details)
+        self.network_button = button(box,'Review output RC networks',self.networks)
         self.count = label(box,'','color:#ffb36b; font-weight:bold')
         self.title = label(box,'',ACCENT)
         self.detail = label(box,'','font-size:11pt')
@@ -225,6 +228,18 @@ class BuildTools:
             if key in self.w.project.components:
                 actor.SetVisibility(bool(expert or self.parts_visible.isChecked()))
         view.terminal_labels(self.previous_labels if expert else self.labels.isChecked() and self.parts_visible.isChecked())
+
+    def networks(self):
+        from .compensation_ui import NetworkReview
+        NetworkReview(self.w).exec()
+
+    def network_example(self):
+        from .schematic_layout import generate_project
+        ir = read_source(str(files('diyilc')/'assets/schematics/rc-output.xml'))
+        project = generate_project(ir,acknowledged=True,preset='amplifier')
+        self.w.replace(project)
+        if self.w.project is project:
+            self.networks()
 
     def design(self):
         self.w.replace(Project())
@@ -357,6 +372,7 @@ class BuildTools:
         if self.selector.currentIndex():
             return
         self.visibility()
+        self.network_button.setVisible(bool(p.imported_schematic))
         self.steps = []
         try:
             self.steps = plan(p)

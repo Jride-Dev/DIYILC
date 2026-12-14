@@ -18,7 +18,7 @@ def symbol_registry():
       'Power':'battery dc_source ac_source positive_rail negative_rail ground chassis_ground protective_earth virtual_ground power_flag fuse',
       'Connectors':'mono_jack stereo_jack switched_jack dc_jack rca xlr pin_header',
       'Switches':'spst spdt dpdt 3pdt rotary_switch momentary latching selector relay',
-      'Amplifier':'tube multi_section_tube pentode tube_socket output_transformer power_transformer choke terminal_strip turret_board eyelet_board',
+      'Amplifier':'tube multi_section_tube pentode tube_socket output_transformer power_transformer choke terminal_strip turret_board eyelet_board loudspeaker',
       'Guitar':'single_coil_pickup humbucker multi_coil_pickup special_pot',
       'Unresolved':'unknown'}
     for category,kinds in groups.items():
@@ -45,6 +45,10 @@ ALIASES={
 def identify_symbol(symbol,description=''):
     library,_,name=symbol.rpartition(':');name=name.casefold();library=library.casefold()
     if name in ALIASES:return ALIASES[name]
+    if name in ('speaker','loudspeaker','speaker_small'):return 'loudspeaker'
+    if name in ('output_transformer','transformer_output') or re.search(r'\boutput transformer\b',description,re.I):
+        return 'output_transformer'
+    if re.fullmatch(r'transformer_\d+p\d*c?_\d+s\d*c?',name):return 'transformer'
     for pattern,kind in [('npn','npn'),('pnp','pnp'),('n-channel mosfet','nmos'),('p-channel mosfet','pmos'),('operational amplifier','opamp'),('triode','tube')]:
         if re.search(r'\b'+re.escape(pattern)+r'\b',description.casefold()):return kind
     if library=='amplifier_operational':return 'opamp'

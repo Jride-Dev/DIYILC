@@ -614,10 +614,10 @@ class Viewport(QVTKRenderWindowInteractor):
         self.renderer.ResetCameraClippingRange()
         self.highlight(selection)
 
-    def highlight(self, key):
+    def highlight(self, key, group=()):
         states={}
         for actor,(owner,color) in self.actors.items():
-            accent='#64e4d4' if owner==key else '#f1adfa' if owner in self.trace_wires or self.terminal_actors.get(actor) in self.trace_net else None
+            accent='#64e4d4' if owner==key or owner in group else '#f1adfa' if owner in self.trace_wires or self.terminal_actors.get(actor) in self.trace_net else None
             source=getattr(self,'active_source',None)
             if source and self.terminal_actors.get(actor)==(source.component_id,source.terminal_id):accent='#64e4d4'
             from .materials import linear_color
