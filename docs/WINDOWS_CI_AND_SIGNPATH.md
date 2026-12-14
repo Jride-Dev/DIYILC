@@ -9,7 +9,7 @@ additional source checkout or change the developer machine's permanent distribut
 All application builds still pass through scripts/build_windows.ps1: full pytest,
 candidate staging, packaged smoke, required asset validation, activation smoke and rollback.
 Dependencies are installed from public PyPI and the resolved versions are recorded.
-Inno Setup 7.1.1 and the older beta.1 installer have pinned download URLs and SHA256 checks.
+Inno Setup 7.1.1 and the older beta.2 installer have pinned download URLs and SHA256 checks.
 The initial hosted run exposed a VTK initialization crash without modern OpenGL.
 The disposable runner therefore installs hash-verified Mesa 26.3.1 software OpenGL;
 it is a test-machine driver, not a bundled runtime dependency. Payload checks reject
@@ -19,7 +19,7 @@ are visible; a screen-size assertion fails early if that environment is unavaila
 
 The CI-only driver builds a non-promoted installer candidate, then runs the existing
 administrator acceptance harness on the disposable runner. Fresh install, reinstall,
-actual beta.1 upgrade, downgrade rejection, uninstall, project associations, shortcuts,
+actual beta.2 upgrade, downgrade rejection, uninstall, project associations, shortcuts,
 installed application smoke and project/settings preservation must pass. It builds the
 optional portable ZIP from the same payload, extracts it, compares every file hash and
 smoke-tests the extracted executable. The artifact upload occurs only after both pass.

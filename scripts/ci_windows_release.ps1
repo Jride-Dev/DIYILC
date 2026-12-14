@@ -15,9 +15,9 @@ $installer=Join-Path $output $candidate.installer_file
 Copy-Item -LiteralPath $candidate.candidate_path -Destination $installer
 if ((Get-FileHash $installer).Hash -ne $candidate.sha256) { throw 'Installer copy hash mismatch' }
 # Immutable older public release: used for actual upgrade/downgrade testing only.
-$previous=Join-Path $root 'build\previous-beta1.exe'
-Invoke-WebRequest 'https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.1/DIYILC-Setup-0.9.0-beta.1-x64.exe' -OutFile $previous
-if ((Get-FileHash $previous).Hash -ne 'B87690B2B43E55C15F1773863EC1EE5F65CD706E2EC822CB001727CC39AB5945') { throw 'Previous installer hash mismatch' }
+$previous=Join-Path $root 'build\previous-beta2.exe'
+Invoke-WebRequest 'https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.2/DIYILC-Setup-0.9.0-beta.2-x64.exe' -OutFile $previous
+if ((Get-FileHash $previous).Hash -ne '845D92D9D142A40D896836F1FA1C22AE7F9F98F480E8A2F86CD8E2F7FF47F534') { throw 'Previous installer hash mismatch' }
 & "$PSScriptRoot\test_beta_installer.ps1" -Installer $installer -ExpectedVersion $candidate.application_version -PreviousInstaller $previous -OutputDirectory "$root\build\ci-installer-acceptance"
 $acceptance=Get-Content "$root\build\ci-installer-acceptance\installer-test.json" -Raw | ConvertFrom-Json
 if (-not $acceptance.success -or $acceptance.bootstrap_only -or $acceptance.installer -ne $candidate.sha256 -or 'upgrade' -notin @($acceptance.tests.scenario)) { throw 'Full installer/upgrade acceptance did not pass' }
@@ -36,9 +36,11 @@ foreach($file in $original) {
 }
 $env:PYTHONPATH='';$env:PYTHONHOME=''
 $smoke=Join-Path $output 'portable-smoke.json'
-$probe=Start-Process "$expanded\DIYILC\DIYILC.exe" -ArgumentList @('--phase88a-smoke-test',$smoke) -WindowStyle Hidden -PassThru
+$probe=Start-Process "$expanded\DIYILC\DIYILC.exe" -ArgumentList @('--phase9-smoke-test',$smoke) -WindowStyle Hidden -PassThru
 if (-not $probe.WaitForExit(240000)) { $probe.Kill();throw 'Extracted portable smoke timed out' }
-if ($probe.ExitCode -ne 0 -or -not (Get-Content $smoke -Raw|ConvertFrom-Json).success) { throw 'Extracted portable smoke failed' }
+$portable=Get-Content $smoke -Raw|ConvertFrom-Json
+if ($probe.ExitCode -ne 0 -or -not $portable.success -or $portable.build.application_version -ne $candidate.application_version -or $portable.build.source_commit -ne $commit) { throw 'Extracted portable smoke failed' }
+if ($portable.assembly.steps -ne 10 -or $portable.output_networks.inspection_steps -ne 7 -or -not $portable.output_networks.project_unchanged) { throw 'Portable Phase 9 acceptance incomplete' }
 $hashes=@($installer,$zip)|ForEach-Object { (Get-FileHash $_).Hash+'  '+[IO.Path]::GetFileName($_) }
 $hashes | Set-Content "$output\SHA256SUMS.txt" -Encoding ascii
 Copy-Item "$root\build\ci-installer-acceptance\installer-test.json" "$output\installer-test.json"

@@ -34,13 +34,27 @@ $results=[Collections.Generic.List[object]]::new()
 function Assert-Preserved {
     foreach ($relative in $canaryPaths) { if ((Get-FileHash -LiteralPath (Join-Path $qaRoot $relative)).Hash -ne $hashes[$relative]) { throw "User-data preservation failed: $relative" } }
 }
+function Confirm-ApplicationPreferences {
+    # Opening and saving projects legitimately updates Recent Projects. Check
+    # user settings after app activity, then pin the whole file across setup.
+    $relative='profile\roaming\DIYILC\preferences.json'
+    $path=Join-Path $qaRoot $relative
+    $settings=Get-Content -LiteralPath $path -Raw | ConvertFrom-Json
+    if ($settings.preservation_canary -cne 'phase86' -or $settings.welcome_dismissed -ne $true) {
+        throw 'Application lost existing preferences'
+    }
+    $hashes[$relative]=(Get-FileHash -LiteralPath $path).Hash
+    Assert-Preserved
+}
 function Run-Setup([string]$file,[string]$label,[bool]$expectFailure=$false) {
+    Assert-Preserved
     $log=Join-Path $qaRoot ($label+'-setup.log')
     $arguments=@('/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART','/TASKS=desktopicon',('/DIR="'+$installRoot+'"'),('/LOG="'+$log+'"'))
     $process=Start-Process -FilePath $file -ArgumentList $arguments -WindowStyle Hidden -PassThru
     if (-not $process.WaitForExit(180000)) { throw 'Setup timed out; test installation retained for inspection' }
     if ($expectFailure) { if ($process.ExitCode -eq 0) { throw 'Downgrade was unexpectedly accepted' } }
     elseif ($process.ExitCode -ne 0) { throw "Setup failed ($label): $($process.ExitCode)" }
+    Assert-Preserved
     $results.Add(@{scenario=$label;exit_code=$process.ExitCode})
 }
 function Assert-Installed {
@@ -61,16 +75,19 @@ function Launch-And-Close([string]$file,[string]$label,[string]$expectedTitle='D
     if ($process.HasExited -or $process.MainWindowTitle -notlike ('*'+$expectedTitle+'*')) { throw "Application window did not open: $label" }
     $process.CloseMainWindow() | Out-Null
     if (-not $process.WaitForExit(20000)) { throw 'Close the test application manually; no forced closure was performed' }
+    Confirm-ApplicationPreferences
     $results.Add(@{scenario=$label;passed=$true})
 }
 function Run-Installed-Smoke([string]$label) {
     if ($BootstrapOnly) { Launch-And-Close (Join-Path $installRoot 'DIYILC.exe') $label;return }
     $output=Join-Path $qaRoot ($label+'-installed.json')
-    $process=Start-Process -FilePath (Join-Path $installRoot 'DIYILC.exe') -ArgumentList @('--beta-installed-smoke-test',('"'+$output+'"')) -WindowStyle Hidden -PassThru
+    $process=Start-Process -FilePath (Join-Path $installRoot 'DIYILC.exe') -ArgumentList @('--phase9-smoke-test',('"'+$output+'"')) -WindowStyle Hidden -PassThru
     if (-not $process.WaitForExit(240000)) { throw 'Installed feature smoke timed out; application retained for inspection' }
     if ($process.ExitCode -ne 0) { throw "Installed feature smoke failed: $output" }
     $smoke=Get-Content -LiteralPath $output -Raw | ConvertFrom-Json
     if (-not $smoke.success -or $smoke.build.application_version -ne $ExpectedVersion) { throw 'Installed smoke/version failure' }
+    if ($smoke.assembly.steps -ne 10 -or $smoke.output_networks.inspection_steps -ne 7 -or -not $smoke.output_networks.project_unchanged) { throw 'Installed Phase 9 acceptance incomplete' }
+    Confirm-ApplicationPreferences
     Launch-And-Close $smoke.project_with_spaces ($label+'-Explorer-association') 'DIYILC Installer QA'
     $results.Add(@{scenario=$label;installed_smoke=$smoke})
 }

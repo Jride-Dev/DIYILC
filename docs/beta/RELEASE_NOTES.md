@@ -1,5 +1,15 @@
 # Beta release notes
 
+## 0.9.0-beta.4
+
+Use the installer to upgrade an existing Windows beta. Keep a backup of your projects. Save test edits to a new file, since older versions may reject files containing assembly progress.
+
+- Try DIY and Expert modes on the same layout. Test Save/Open and undo after an edit.
+- The guided example supports a narrow range of low-level resistor networks on isolated perfboard.
+- Inspect output RC branches and their transformer connections. The 3D checklist is for review only. Tube amplifier installation and power-up remain outside the guide.
+
+## Windows beta features
+
 This beta prepares the existing editor for external installation and testing. It adds consistent build metadata, Windows application/project registration, local welcome/help, diagnostics export and offline feedback packaging.
 
 Existing capabilities include component placement, independent wire and pickup-cable routing, accepted 3D assets, editable 2D/3D/logical views, Save/Open, KiCad structured import and PDF/SVG/PNG/JPEG visual import. OCR models are bundled and optional; ordinary startup does not load them, and recognition never downloads weights silently.

@@ -50,19 +50,5 @@ class Feedback(QDialog):
             try:export_feedback(filename,fields,**self.attachments);self.accept()
             except (ValueError,OSError) as exc:self.status.setText(str(exc))
 def welcome(window):
-    try:
-        if preferences().get('welcome_dismissed',False):return
-    except (ValueError,OSError):pass
-    dialog=QDialog(window);dialog.setObjectName('beta.welcome');dialog.setWindowTitle('Welcome to DIYILC Beta');layout=QVBoxLayout(dialog);layout.addWidget(QLabel('Offline instrument electronics layout. Recognition proposals require review.'))
-    from .model import Project,load
-    from importlib.resources import files
-    for title,callback in [('New Project',lambda:window.replace(Project())),('Open Project',window.open),('Open Example',lambda:window.replace(load(Path(str(files('diyilc')/'assets/schematics/C_primary_booster.diyilc'))))),('Quick Start Guide',lambda:show_document(dialog,'QUICK_START.md')),('Known Limitations',lambda:show_document(dialog,'KNOWN_LIMITATIONS.md'))]:
-        button=QPushButton(title);button.setObjectName('welcome.'+title.split()[0].lower());layout.addWidget(button)
-        def activate(checked=False,cb=callback,t=title):
-            cb()
-            if t in ('New Project','Open Project','Open Example'):dialog.accept()
-        button.clicked.connect(activate)
-    remember=QCheckBox('Do not show this welcome again');remember.setChecked(True);layout.addWidget(remember);close=QPushButton('Continue');close.clicked.connect(dialog.accept);layout.addWidget(close);dialog.exec()
-    if remember.isChecked():
-        try:set_preference('welcome_dismissed',True)
-        except (ValueError,OSError):pass
+    from .build_ui import welcome as show_start
+    show_start(window)
