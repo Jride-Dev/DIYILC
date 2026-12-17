@@ -381,6 +381,16 @@ class NamedNet(Record):
     terminals: list[Terminal]
 
 
+class Assembly(Record):
+    method: Literal["isolated perfboard"] = "isolated perfboard"
+    span: Literal[6, 8]
+    index: int = Field(default=0, ge=0)
+    completed: list[str] = Field(default_factory=list)
+    purchasing: dict[str, tuple[str, str]] = Field(default_factory=dict)
+    warnings: list[str] = Field(default_factory=list)
+    instructions: list[str] = Field(default_factory=list)
+
+
 class Project(Record):
     format_version: Literal[8] = 8
 
@@ -404,6 +414,7 @@ class Project(Record):
     model_assets: dict[str,ModelAsset] = Field(default_factory=dict)
     named_nets: dict[str, NamedNet] = Field(default_factory=dict)
     imported_schematic: "ImportedSchematic | None" = None
+    assembly: Assembly | None = None
 
     def add(self, key: str, definition: Definition, x: float, y: float) -> Component:
         definition = self.definitions.setdefault(key, definition)
@@ -744,6 +755,8 @@ def save(project: Project, path: Path) -> None:
     from .user_data import validate_user_destination
     path=validate_user_destination(path)
     data = Project.model_validate(project.model_dump()).model_dump()
+    if project.assembly is None:
+        data.pop('assembly', None)  # Keep ordinary projects readable by older v8 clients.
     temporary = None
     try:
         with NamedTemporaryFile(mode="w", encoding="utf-8", newline="\n", dir=path.parent,

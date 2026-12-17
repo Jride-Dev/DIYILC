@@ -424,6 +424,13 @@ class Viewport(QVTKRenderWindowInteractor):
         from .diagnostics import log
         log.info('Renderer update parts=%d wires=%d',len(project.components),len(project.wires))
         self.project = project
+        if bool(project.assembly) != bool(getattr(self,'board_actors',[])):
+            from .perfboard import board_actors
+            for actor in getattr(self,'board_actors',[]):
+                self.renderer.RemoveActor(actor)
+            self.board_actors = list(board_actors()) if project.assembly else []
+            for actor in self.board_actors:
+                self.renderer.AddActor(actor)
         self.annotation_renderer.SetDraw(self.inspection_mode)
         old_base=self.base_rgb;self.base_rgb={}
         if self.wire_preview:self.renderer.RemoveActor(self.wire_preview)
@@ -557,7 +564,8 @@ class Viewport(QVTKRenderWindowInteractor):
                     solder.SetUserMatrix(matrix);solder.PickableOff();self.add_actor(solder,key,'#a5b1b7','solder')
                 label = vtkBillboardTextActor3D()
                 label.SetObjectName("terminal_label")
-                label.SetInput(terminal_id if self.inspection_mode else definition.compact_terminal_label(terminal_id))
+                label.SetInput(part.name+' / '+terminal_id if project.assembly else
+                               terminal_id if self.inspection_mode else definition.compact_terminal_label(terminal_id))
                 x, y, z = part.transform(anchor)
                 label.SetPosition(x, y, z + 3)
                 label.GetTextProperty().SetFontSize(11)
@@ -570,6 +578,9 @@ class Viewport(QVTKRenderWindowInteractor):
                     x, y, z = anchor
                     body_x = max(-definition.dimensions[0] / 2, min(x, definition.dimensions[0] / 2))
                     lead = tube([(body_x,max(-definition.dimensions[1]/2,min(y,definition.dimensions[1]/2)),max(0,min(z,definition.dimensions[2]))),(x,y,z)],.6)
+                    if part.package_override and part.package_override.id.startswith('perf.axial.'):
+                        mid = definition.dimensions[2]/2
+                        lead = tube([(body_x,0,mid),(x,y,mid),(x,y,z)],.6)
                     lead.SetUserMatrix(matrix)
                     self.add_actor(lead, key, "#adbfc9")
             for pin,lead in part.passive_leads.items():
@@ -603,10 +614,10 @@ class Viewport(QVTKRenderWindowInteractor):
         self.renderer.ResetCameraClippingRange()
         self.highlight(selection)
 
-    def highlight(self, key):
+    def highlight(self, key, group=()):
         states={}
         for actor,(owner,color) in self.actors.items():
-            accent='#64e4d4' if owner==key else '#f1adfa' if owner in self.trace_wires or self.terminal_actors.get(actor) in self.trace_net else None
+            accent='#64e4d4' if owner==key or owner in group else '#f1adfa' if owner in self.trace_wires or self.terminal_actors.get(actor) in self.trace_net else None
             source=getattr(self,'active_source',None)
             if source and self.terminal_actors.get(actor)==(source.component_id,source.terminal_id):accent='#64e4d4'
             from .materials import linear_color

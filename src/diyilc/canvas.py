@@ -88,6 +88,15 @@ class Canvas(QGraphicsView):
         scene = self.scene()
         scene.clear()
         self.lead_preview = None
+        if project.assembly:
+            from .assembly import PITCH, SIZE
+            board = scene.addRect(-PITCH/2,-PITCH/2,SIZE*PITCH,SIZE*PITCH,
+                                  QPen(QColor('#5da89e'),.15),QBrush(QColor('#153833')))
+            board.setZValue(-5)
+            for i in range(SIZE):
+                for j in range(SIZE):
+                    pad = scene.addEllipse(i*PITCH-.5,j*PITCH-.5,1,1,QPen(QColor('#457569'),.2))
+                    pad.setZValue(-4)
         for cable in project.cables.values():
             points=project.cable_path(cable)
             if not points:continue
@@ -176,6 +185,9 @@ class Canvas(QGraphicsView):
             label.setPos(x - label.boundingRect().width() * 0.135,
                          y + min(-definition.dimensions[1]/2,
                                  min((point[1] for point in definition.terminals.values()), default=0)) - 10)
+            if project.assembly:
+                label.setScale(.13)
+                label.setPos(x-label.boundingRect().width()*.065,y-5.35)
             label.setData(0, part.id)
             for pin in definition.terminals:
                 terminal = Terminal(component_id=part.id, terminal_id=pin)

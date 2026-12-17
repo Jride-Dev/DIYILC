@@ -121,6 +121,8 @@ class Window(CableTools,QMainWindow):
         scroll.setWidget(inspector)
         self.dock("Properties", scroll, Qt.DockWidgetArea.RightDockWidgetArea, 300)
         self.actions()
+        from .build_ui import BuildTools
+        self.build = BuildTools(self)
         self.mode("2D Layout")
         self.refresh()
         self.resize(1450, 880)
@@ -366,7 +368,7 @@ class Window(CableTools,QMainWindow):
         labels.toggled.connect(self.viewport.terminal_labels)
         labels.toggled.connect(self.show_terminal_labels)
         view.addAction(labels)
-        snap = QCheckBox("5 mm snap")
+        snap = self.snap_toggle = QCheckBox("5 mm snap")
         snap.setChecked(True)
         snap.toggled.connect(lambda checked: setattr(self.canvas, "snap", checked))
         toolbar.addWidget(snap)
@@ -444,6 +446,8 @@ class Window(CableTools,QMainWindow):
             self.viewport.highlight(self.selection)
         if inspector:
             self.inspect()
+        self.snap_toggle.setText("2.54 mm snap" if self.project.assembly else "5 mm snap")
+        self.build.sync()
         dirty = self.clean != self.project.model_dump_json()
         from . import VERSION
         self.setWindowTitle(f"{self.project.name}{' *' if dirty else ''} — DIYILC {VERSION}")
@@ -457,6 +461,12 @@ class Window(CableTools,QMainWindow):
             unresolved=sum(not c.package_choice for c in self.project.imported_schematic.ir.components.values())
             if unresolved:warnings.append(f'{unresolved} unresolved import packages; generic envelopes')
             if any('High-voltage' in warning for warning in self.project.imported_schematic.warnings):warnings.append('High-voltage concept: construction safety unvalidated')
+        if self.project.assembly and self.build.selector.currentIndex():
+            from .assembly import plan
+            try:
+                plan(self.project)
+            except (ValueError, KeyError) as error:
+                warnings.append(str(error))
         if warnings:hint+=" / "+"; ".join(warnings)
         self.statusBar().showMessage(
             f"{hint}  |  {selected}  |  {len(self.project.components)} parts  |  "
@@ -625,7 +635,8 @@ class Window(CableTools,QMainWindow):
             self.place(x, y)
 
     def snap(self, value):
-        return round(value / 5) * 5 if self.canvas.snap else value
+        pitch = 2.54 if self.project.assembly else 5
+        return round(value / pitch) * pitch if self.canvas.snap else value
 
     def place(self, x, y):
         if self.placement not in self.definitions:return
@@ -1239,6 +1250,9 @@ class Window(CableTools,QMainWindow):
             return
         self.trace_pin = None
         self.project, self.path = project, path
+        if path:
+            from .build_ui import recent
+            recent(path)
         self.clean = project.model_dump_json()
         self.selection = self.pending = None
         self.routing_conductor=None;self.routing_breakout=None;self.routing_origin=None
@@ -1249,6 +1263,8 @@ class Window(CableTools,QMainWindow):
         self.future.clear()
         self.refresh()
         self.fit()
+        if project.assembly and not self.build.selector.currentIndex():
+            self.build.go(0)
 
     def open(self):
         path, _ = QFileDialog.getOpenFileName(self, "Open layout",dir=QStandardPaths.writableLocation(QStandardPaths.StandardLocation.DocumentsLocation), filter="DIYILC (*.diyilc)")
@@ -1273,6 +1289,8 @@ class Window(CableTools,QMainWindow):
             QMessageBox.warning(self, "Save layout", str(error))
             return False
         self.path = path
+        from .build_ui import recent
+        recent(path)
         self.clean = self.project.model_dump_json()
         self.refresh(geometry=False)
         if self.pending or self.passive_start is not None or self.canvas.tool=='place':
@@ -1337,6 +1355,9 @@ def main():
         app._installer_mutex=kernel.CreateMutexW(None,False,'DIYILC.Beta.Application')
     window = Window()
     window.show()
+    if '--phase9-smoke-test' in sys.argv:
+        from .assembly_exercise import run
+        raise SystemExit(run(window,sys.argv[sys.argv.index('--phase9-smoke-test')+1]))
     if '--phase88a-smoke-test' in sys.argv:
         from .smoke_phase88a import run
         raise SystemExit(run(window,sys.argv[sys.argv.index('--phase88a-smoke-test')+1]))
@@ -1394,10 +1415,13 @@ def main():
         raise SystemExit(run(window, sys.argv[index+1]))
     testing=any('smoke-test' in arg for arg in sys.argv[1:])
     projects=[Path(arg) for arg in sys.argv[1:] if Path(arg).suffix.lower()=='.diyilc'] if not testing else []
+    if not testing:
+        from .build_ui import setting
+        window.build.selector.setCurrentText(setting('interface','DIY Mode'))
     if projects:
         try:window.replace(load(projects[0]),projects[0]);log.info('Launch project loaded successfully')
         except (ValueError,OSError) as exc:log.warning('Launch project rejected',exc_info=True);QMessageBox.warning(window,'Open project',str(exc))
     elif not testing:
-        from .beta_ui import welcome
+        from .build_ui import welcome
         QTimer.singleShot(0,lambda:welcome(window))
     app.exec()

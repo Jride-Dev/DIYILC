@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<!-- Synthetic inspection fixture only. Values are not design guidance. -->
+<export version="E">
+ <components>
+  <comp ref="T1"><value>Output transformer</value><libsource lib="Demo" part="Output_Transformer"/>
+   <fields><field name="Turns ratio">25:1</field><field name="Ratio secondary pins">4,5</field>
+    <field name="Load at frequency">1000 Hz 7+2j</field></fields></comp>
+  <comp ref="LS1"><value>Nominal 8 ohm</value><libsource lib="Device" part="Speaker"/></comp>
+  <comp ref="R1"><value>10R</value><libsource lib="Device" part="R"/>
+   <fields><field name="Function">Zobel</field><field name="Tolerance">5%</field></fields></comp>
+  <comp ref="C1"><value>100nF</value><libsource lib="Device" part="C"/>
+   <fields><field name="Technology">film</field></fields></comp>
+ </components>
+ <libparts>
+  <libpart lib="Demo" part="Output_Transformer"><pins>
+   <pin num="1" name="PRI1"/><pin num="2" name="CT"/><pin num="3" name="PRI2"/>
+   <pin num="4" name="8ohm"/><pin num="5" name="COM"/><pin num="6" name="4ohm"/>
+  </pins></libpart>
+  <libpart lib="Device" part="Speaker"><pins><pin num="1" name="+"/><pin num="2" name="return"/></pins></libpart>
+  <libpart lib="Device" part="R"><pins><pin num="1"/><pin num="2"/></pins></libpart>
+  <libpart lib="Device" part="C"><pins><pin num="1"/><pin num="2"/></pins></libpart>
+ </libparts>
+ <nets>
+  <net code="1" name="SPK_OUT"><node ref="T1" pin="4"/><node ref="LS1" pin="1"/><node ref="R1" pin="1"/></net>
+  <net code="2" name="RC"><node ref="R1" pin="2"/><node ref="C1" pin="1"/></net>
+  <net code="3" name="SPK_RETURN"><node ref="C1" pin="2"/><node ref="T1" pin="5"/><node ref="LS1" pin="2"/></net>
+  <net code="4" name="NFB"><node ref="T1" pin="6"/></net>
+ </nets>
+</export>
