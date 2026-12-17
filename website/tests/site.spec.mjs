@@ -15,7 +15,7 @@ for(const [name,width,height] of [['mobile-small',320,800],['mobile',390,844],['
     else{await page.locator('#primary-nav a[href="#download"]').click();await expect(page).toHaveURL(/#download$/);}
     await expect(page.locator('.recommended a.download-button')).toHaveAttribute('href',release.installer.url);
     await expect(page.locator('.portable a.download-button')).toHaveAttribute('href',release.portable.url);
-    await expect(page.locator('.extract-instructions')).toContainText('%LOCALAPPDATA%\\Programs\\DIYILC-Portable-beta.2\\DIYILC\\DIYILC.exe');
+    await expect(page.locator('.extract-instructions')).toContainText(`%LOCALAPPDATA%\\Programs\\DIYILC-Portable-${release.version}\\DIYILC\\DIYILC.exe`);
     await page.locator('#screenshots').scrollIntoViewIfNeeded();
     for(const img of await page.locator('.gallery-grid img').all()) {await img.scrollIntoViewIfNeeded();await expect(img).toHaveJSProperty('complete',true);expect(await img.evaluate(i=>i.naturalWidth)).toBeGreaterThan(0);expect((await img.getAttribute('alt')).length).toBeGreaterThan(20);}
     expect(new Set(await page.locator('.gallery-grid a').evaluateAll(items=>items.map(i=>i.href))).size).toBe(7);

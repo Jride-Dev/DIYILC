@@ -26,7 +26,9 @@ jobs:
         with:
           sparse-checkout: |
             website
+            tools
             docs/assets/branding
+      - run: python3 -m unittest discover -s ../tools -p 'test_release*.py'
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: '24'
@@ -35,6 +37,10 @@ jobs:
       - run: npm ci --ignore-scripts --no-fund
       - run: npm run check:paths
       - run: npm run check
+      - name: Match download links and checksums to the published beta
+        run: node scripts/check-release.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - run: npx playwright install --with-deps chromium
       - run: npm test
       - name: Upload only generated static website

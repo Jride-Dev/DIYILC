@@ -22,8 +22,11 @@ for(const p of paths)assert((await stat(path.join(dist,p))).isFile(),'Missing ou
 const logo='assets/DIYILC_Logo_1260x640.png';
 const hash=p=>readFile(p).then(b=>createHash('sha256').update(b).digest('hex'));
 assert.equal(await hash(path.join(dist,logo)),await hash(path.join(root,'../docs/assets/branding/DIYILC_Logo_1260x640.png')),'Approved logo changed');
-assert(html.includes('845D92D9D142A40D896836F1FA1C22AE7F9F98F480E8A2F86CD8E2F7FF47F534'));
-assert(html.includes('31C6293DD4707FCD51D96A0075526E8DDDF2C3FD8A56A076991582EE7313CB04'));
+const release=JSON.parse(await readFile(path.join(root,'data/release.json'),'utf8'));
+for(const asset of [release.installer,release.portable]){
+  assert.match(asset.sha256,/^[A-F0-9]{64}$/);
+  assert(html.includes(asset.sha256)&&html.includes('href="'+asset.url+'"'));
+}
 assert(!html.includes('href="https://www.paypal')&&!html.includes('href="https://buy.stripe'));
 let bytes=0,count=0;
 async function inspect(folder){for(const name of await readdir(folder)){const p=path.join(folder,name),s=await stat(p);if(s.isDirectory())await inspect(p);else{assert(!/\.(exe|dll|zip|map)$/i.test(name),'Unexpected published binary or source map');bytes+=s.size;count++;}}}

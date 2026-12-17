@@ -1,6 +1,8 @@
 # Quick start
 
-1. Choose New Project in the welcome screen or File > New. You can dismiss the welcome screen permanently without an account.
+For a guided example, choose **Build > Audio attenuator example**. Review the package dimensions and lead spacing before generating the ten-step perfboard guide. For model inspection only, choose **Build > Output network example**. Use the upper-right selector to switch between DIY and Expert mode. Reopen the start screen with **Build > Welcome**.
+
+1. Choose **Design my own circuit** on the welcome screen or **File > New** in Expert mode.
 2. Select a component in the catalog, then click its position in 2D Layout. Inspect its terminals, selected definition and source evidence. Unverified construction remains provisional.
 3. Select a hookup-wire entry in the catalog. Click the first terminal, optional bends and the destination terminal. Escape cancels unfinished placement or routing. Inspect electrical connectivity before treating wires as confirmed.
 4. For a supported pickup, use its Create Pickup Cable context command. Route each independent conductor and shield using the cable controls. Use a manufacturer-verified color assignment only for the identified pickup variant; unknown pickups require explicit mapping.

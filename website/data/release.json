@@ -1,24 +1,25 @@
 {
-  "version": "0.9.0-beta.2",
-  "tag": "v0.9.0-beta.2",
-  "releaseUrl": "https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.2",
+  "version": "0.9.0-beta.4",
+  "tag": "v0.9.0-beta.4",
+  "releaseUrl": "https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.4",
   "platform": "Windows 11 x64",
   "unsigned": true,
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-17",
+  "sourceCommit": "7242d199a3a70cf52bcf4ac3a524f869f77e04d2",
   "acceptedAssets": 46,
-  "regressionTests": 628,
-  "installerSteps": 41,
-  "checksumUrl": "https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.2/SHA256SUMS.txt",
+  "regressionTests": 671,
+  "installerSteps": 17,
   "installer": {
-    "name": "DIYILC-Setup-0.9.0-beta.2-x64.exe",
-    "url": "https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.2/DIYILC-Setup-0.9.0-beta.2-x64.exe",
-    "bytes": 164969052,
-    "sha256": "845D92D9D142A40D896836F1FA1C22AE7F9F98F480E8A2F86CD8E2F7FF47F534"
+    "name": "DIYILC-Setup-0.9.0-beta.4-x64.exe",
+    "url": "https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.4/DIYILC-Setup-0.9.0-beta.4-x64.exe",
+    "bytes": 166129348,
+    "sha256": "6C4EAAFC31DDD1746102479B9296270625763CC21D094F4CA0797D86EFA81579"
   },
   "portable": {
-    "name": "DIYILC-Portable-0.9.0-beta.2-x64.zip",
-    "url": "https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.2/DIYILC-Portable-0.9.0-beta.2-x64.zip",
-    "bytes": 247099288,
-    "sha256": "31C6293DD4707FCD51D96A0075526E8DDDF2C3FD8A56A076991582EE7313CB04"
-  }
+    "name": "DIYILC-Portable-0.9.0-beta.4-x64.zip",
+    "url": "https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.4/DIYILC-Portable-0.9.0-beta.4-x64.zip",
+    "bytes": 249907641,
+    "sha256": "05B9543323566C7468DE79A966C2DBA9BF2C868290641552C1691FC99BF21E89"
+  },
+  "checksumUrl": "https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.4/SHA256SUMS.txt"
 }

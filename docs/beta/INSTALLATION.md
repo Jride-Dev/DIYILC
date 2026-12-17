@@ -1,4 +1,16 @@
-# Installation
+# Installation and updates
+
+Choose **one** Windows format from the [official downloads](https://jride-dev.github.io/DIYILC/#download). Check the matching SHA-256 with `Get-FileHash -Algorithm SHA256` and the downloaded filename. Both packages include their own runtime. A source archive requires a development environment.
+
+## Portable ZIP and migration
+
+1. Save projects in a separate user folder, back them up and close DIYILC. Download the complete portable ZIP. Keep the existing installation if you want to try portable first.
+2. Choose **Extract All** and use a fresh versioned folder. For beta.4 use `%LOCALAPPDATA%\Programs\DIYILC-Portable-0.9.0-beta.4`. Future releases give their own folder names in the release notes. Never extract into Program Files or overlay an earlier runtime.
+3. Run `%LOCALAPPDATA%\Programs\DIYILC-Portable-0.9.0-beta.4\DIYILC\DIYILC.exe`. Leave `_internal` alongside it. Check **Help → About DIYILC** and open a copy of an existing project via **File → Open**. Keep backups of earlier files because older builds may reject assembly progress.
+4. Portable leaves the installed beta and Explorer file associations unchanged. An existing shortcut or double-click may still open the installed beta. Point your portable shortcut to the new executable after testing.
+5. Settings in `%APPDATA%\DIYILC` and logs under `%LOCALAPPDATA%\DIYILC\logs` stay outside the distribution. Copies share these profile paths. For rollback, close DIYILC, relaunch the previous copy and use your saved project backup. No automatic updater runs.
+
+## Installer
 
 The beta channel uses one per-machine installation under Program Files\DIYILC Beta, a stable installation identity and administrator consent during setup. Running the installed application does not require administrator privileges. Windows 11 x64 is the beta target; Windows 10 acceptance is not established.
 

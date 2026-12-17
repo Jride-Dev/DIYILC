@@ -6,15 +6,15 @@ An offline electronics schematic and physical layout editor for guitars, bass gu
 
 **[Official website](https://jride-dev.github.io/DIYILC/)** · [Documentation portal](https://jride-dev.github.io/DIYILC/#documentation) · [Downloads and update instructions](https://jride-dev.github.io/DIYILC/#download)
 
-**0.9.0-beta.2 · Windows 11 x64 · Windows installer recommended · Experimental image recognition.**
+<!-- beta-downloads -->
+## Windows 11 x64 • 0.9.0-beta.4
 
-## Beta availability
+**[Download the Windows installer](https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.4/DIYILC-Setup-0.9.0-beta.4-x64.exe)** (recommended). Close DIYILC and run Setup to upgrade the existing beta. Setup requires administrator consent and preserves projects and settings.
 
-**[DOWNLOAD DIYILC FOR WINDOWS — INSTALLER](https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.2/DIYILC-Setup-0.9.0-beta.2-x64.exe)** — If DIYILC is already installed, close it and run this setup: it upgrades the same installation, removes the previous installer's managed program files, and preserves projects and settings. You do not need the portable ZIP or a separate installation. Administrator consent is required for setup; ordinary use does not require it.
+**[Optional portable ZIP](https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.4/DIYILC-Portable-0.9.0-beta.4-x64.zip)**. You need only one format. Close DIYILC and extract the entire ZIP to a new, empty `%LOCALAPPDATA%\Programs\DIYILC-Portable-0.9.0-beta.4` folder. Run `%LOCALAPPDATA%\Programs\DIYILC-Portable-0.9.0-beta.4\DIYILC\DIYILC.exe`. Keep projects outside the folder. The portable copy leaves your installed beta unchanged.
 
-**Optional portable download:** only if you do not want to install DIYILC, download DIYILC-Portable-0.9.0-beta.2-x64.zip. Extract the **entire ZIP** to `%LOCALAPPDATA%\Programs\DIYILC-Portable-beta.2`, then run `%LOCALAPPDATA%\Programs\DIYILC-Portable-beta.2\DIYILC\DIYILC.exe`. Keep `_internal` beside the EXE. Do not extract over an installed copy or run the EXE inside the ZIP. Save projects outside the program folder, for example `%USERPROFILE%\DIYILC Projects`.
-
-Both downloads are unsigned and recognition remains experimental. Verify the matching SHA256SUMS.txt entry. GitHub source archives are not runnable builds. See [installation and update instructions](docs/releases/v0.9.0-beta.2.md) and the [recognition report](docs/phase8_8a_recognition_report.md). The earlier beta.1 release remains archived unchanged.
+Both downloads are unsigned. [Check SHA-256](https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.4/SHA256SUMS.txt) before running. See [release notes and installation instructions](docs/releases/v0.9.0-beta.4.md) and [portable updates and rollback](docs/beta/INSTALLATION.md). GitHub source archives require a development environment.
+<!-- /beta-downloads -->
 
 ## Features
 
@@ -62,7 +62,7 @@ Both downloads are unsigned and recognition remains experimental. Verify the mat
 
 Arbitrary scanned schematic reconstruction remains incomplete. OCR, symbol classes, terminals and paths can be wrong. Unknown crossings and gaps need review. Appearance does not establish dimensions or pin numbering.
 
-No circuit simulation, PCB fabrication readiness or high-voltage construction certification is provided. Windows 10 is unverified. The beta.2 application passed **628 automated tests** and staged/active executable smoke tests. The earlier beta.1 installer separately passed install/upgrade/uninstall, standard-user and clean Windows 11 Sandbox acceptance. This describes the tested builds, not every PC. See [known limitations](docs/beta/KNOWN_LIMITATIONS.md).
+No circuit simulation, PCB fabrication readiness or high-voltage construction certification is provided. Windows 10 is unverified. Validation results are specific to the build linked above. See [the release checklist](docs/BETA_PUBLICATION.md) and [known limitations](docs/beta/KNOWN_LIMITATIONS.md).
 
 ## Documentation and community
 
