@@ -151,6 +151,12 @@ def raster_components(document,texts,source_hash,reference,part,stable_id,region
     output=[c for c,_,_,_ in components]
     from .terminal_evidence import enrich
     enrich(document,output)
+    # Connector captions describe the load, never an electrical net name.
+    connectors=[c for c in output if c.kind in ('pin_header','mono_jack','connector')]
+    for t in texts:
+        if not re.search(r'\b(?:speaker|input|output)\b',t['text'],re.I):continue
+        owners=[c for c in connectors if math.dist(center(c.bounds),center(token_box(t)))<max(c.bounds[2:])*2]
+        if len(owners)==1:owners[0].evidence['port_caption']=t
     for index,body in enumerate(bodies):
         if index in assigned_bodies:continue
         if region and not inside(center(body['bounds']),region):continue

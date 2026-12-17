@@ -26,6 +26,13 @@ def inspect_page(session,page):
                 problems[key].append("Check this contact on the positive supply.")
     def network(c,p):
         return membership.get((c.id,p))
+    def peers(c):
+        for pin in c.pins:
+            net = network(c,pin)
+            if net:
+                for key,other in net.evidence["terminals"]:
+                    if key in parts and key!=c.id:
+                        yield parts[key],other,net
     for c in parts.values():
         if c.state=="CONFIRMED":
             continue
@@ -52,12 +59,27 @@ def inspect_page(session,page):
                     issues.append("Follow pin 6 to the supply. Its rail is unlabeled.")
             if network(c,"2") and network(c,"2") is network(c,"3"):
                 issues.append("Both inputs appear tied together. Check the crossing.")
+            if network(c,"5") and network(c,"5").domain in ("power","signal_ground"):
+                issues.append("The output appears tied to a rail. Inspect the wire at pin 5.")
+        elif "speaker" in c.evidence.get("port_caption",{}).get("text","").lower():
+            output = any(other.functions.get(pin)=="output" or (
+                "capacitor" in other.kind and any(n is not net and neighbor.functions.get(q)=="output"
+                for neighbor,q,n in peers(other))) for other,pin,net in peers(c))
+            if not output:
+                issues.append("Follow the speaker lead to the amplifier output. Its path is unclear.")
         elif any(not network(c,p) for p in c.pins):
             issues.append("Check the open end or missing wire.")
         if c.kind in PASSIVE|{"potentiometer"}:
             connected = [network(c,p).id for p in c.pins if network(c,p)]
             if len(connected)!=len(set(connected)):
                 issues.append("Two contacts share a conductor. Check for a bypass or intentional tie.")
+        if c.kind=="resistor":
+            for cap,pin,net in peers(c):
+                if "capacitor" not in cap.kind or len(net.evidence["terminals"])!=2:
+                    continue
+                ends = [network(part,p) for part in (c,cap) for p in part.pins if network(part,p) is not net]
+                if len(ends)!=2 or not all(ends) or ends[0] is ends[1]:
+                    issues.append("Check the outer ends of this series resistor and capacitor.")
         if issues:
             problems[c.id].extend(issues)
     return parts,nets,dict(problems)

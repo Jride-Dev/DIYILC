@@ -218,6 +218,23 @@ def trace(document,components,texts,source_hash,ocr=True,refine=True,junction_re
      d,i,q=rank[0];key=union.find(i);attachments[key].append((c.id,pin,p));attach_evidence.append({'component':c.id,'pin':pin,'position':p,'source_anchor':(q[0]*sx,q[1]*sy),'distance_source_units':d*sx,'route':i,'state':'PROPOSED'})
  # Label proposals require a visible terminal/lead; signed supply values alone do not qualify.
  labels=defaultdict(list);label_evidence=[]
+ # A repeated port legend is also useful on block diagrams without rails.
+ # Require two distinct numbered contacts, visible ink and an aligned caption.
+ ports=defaultdict(set)
+ if not document['texts'] and layer is None:
+  for t in texts:
+   word=t['text'].strip()
+   if word not in SEMANTICS and word not in ('INPUT','OUTPUT','BASE','COLLECTOR','EMITTER') and not re.fullmatch(r'[+-]\d+(?:\.\d+)?V',word):continue
+   if not t.get('bounds') or t.get('method','').startswith('local '):continue
+   x,y,w,h=t['bounds']
+   owners=[]
+   for part in components:
+    for terminal,(u,v) in part.pins.items():
+     if not terminal.isdigit() or not (x<=u<=x+w and 0<y-v<h*.65):continue
+     i,j=round(u/sx),round(v/sy);radius=max(4,round(h/sy*.5))
+     sample=ink[max(0,j-1):j+2,max(0,i-radius):i+radius+1]
+     if sample.size and (sample>0).any(axis=0).sum()>=radius*.7:owners.append((part.id,terminal))
+   if len(owners)==1:ports[word].add(owners[0])
  anchored=anchored_labels(anchors,routes,union,attachments,ambiguous_routes,stroke)
  for root,options in anchored.items():
   if len(options)!=1:continue
@@ -233,8 +250,9 @@ def trace(document,components,texts,source_hash,ocr=True,refine=True,junction_re
    for t in texts:
     label=t['text'].strip();upper=label.upper();tx,ty=t['position'];bx,by,bw,bh=t.get('bounds',(tx,ty-12*sy,len(label)*6*sx,14*sy))
     if not LABEL.fullmatch(label) or reference(label) or PART.fullmatch(label) or upper in ('NPN','PNP','UNKNOWN','INPUTS','OUTPUTS'):continue
-    # OCR-only rail ownership requires the stem/continuity proof above.
-    if not document['texts'] or t.get('method','').startswith('local '):continue
+    if not document['texts']:
+     if (c.id,pin) not in ports[label] or len({key for key,_ in ports[label]})<2:continue
+     if not (bx<=p[0]<=bx+bw and 0<by-p[1]<bh*.65) or t.get('method','').startswith('local '):continue
     if inside((bx,by+bh/2),body,-stroke*sx):continue
     if body[0]<=bx<=body[0]+body[2] and by+bh<body[1]:continue
     dx=max(bx-p[0],p[0]-(bx+bw),0);dy=max(by-p[1],p[1]-(by+bh),0);cost=math.hypot(dx,dy)

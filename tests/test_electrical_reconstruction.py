@@ -76,3 +76,23 @@ def test_short_and_grounded_positive_are_flagged():
     issues=inspect_page(session,0)[2][c.id]
     assert len(issues)>=2 and not checked_batch(session,0)
     assert session.candidates[c.id].functions["a"]=="positive"
+
+
+def test_numbered_stubs_require_repeated_ownership():
+    parts=[Candidate(reference=str(i),pins={"1":p},bounds=(-20,-20,1,1))
+           for i,p in enumerate(((20,100),(300,100)))]
+    words=[dict(text="GND",position=(x,120),bounds=(x-6,108,20,16)) for x in (20,300)]
+    for count in (1,2):
+        result,stats=trace(drawing(),parts,words[:count],"port",False,False)
+        assert len(stats["label_assignments"])==(2 if count==2 else 0)
+        assert all(c.state!="CONFIRMED" for c in result)
+
+
+def test_open_series_rc_and_untraced_speaker_need_review():
+    r=Candidate(reference="R2",kind="resistor",value="10R",pins={"a":(0,0),"b":(1,1)})
+    c=Candidate(reference="C1",kind="capacitor",value="47n",pins={"a":(4,4),"b":(5,5)})
+    j=Candidate(reference="J2",kind="pin_header",evidence={"port_caption":{"text":"8 ohm speaker"}})
+    n=Candidate(category="text",evidence={"record_type":"net_group","terminals":[[r.id,"b"],[c.id,"a"]],"members":[]})
+    issues=inspect_page(VisualSession(candidates={x.id:x for x in (r,c,j,n)}),0)[2]
+    assert "series resistor" in " ".join(issues[r.id])
+    assert "speaker lead" in " ".join(issues[j.id])
