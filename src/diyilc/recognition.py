@@ -185,12 +185,17 @@ def recognize(document,source_hash,ocr_enabled=True,region=None):
                 if any(math.dist(p,point)<18 for sh in shapes for point in sh['points']):
                     c.pins[label]=p;c.functions[label]='unknown'
                     c.evidence.setdefault('terminal_proposals',[]).append({'id':label,'position':p,'method':'OCR label near visible line endpoint; requires correction/review'})
+        if kind in ('resistor','capacitor','polarized_capacitor') and len(c.pins)>2:
+            c.evidence['competing_contacts']=c.evidence.pop('terminal_proposals',[])
+            c.pins.clear();c.functions.clear()
+            c.unresolved.append('More than two contact candidates. Check for a crossing or tapped part.')
         if not document['shapes']:c.unresolved.append('Review raster terminal locations and explicit pin labels')
         if not c.pins:c.unresolved.append('No reliable terminal attachments detected')
         if kind in ('battery','polarized_capacitor'):
             plus=[t for t in texts if t['text']=='+' and math.dist(t['position'],(cx,cy))<65]
-            if plus and len(c.pins)==2:
-                ordered=sorted(c.pins,key=lambda pin:math.dist(c.pins[pin],plus[0]['position']));c.functions[ordered[0]]='positive';c.functions[ordered[1]]='negative'
+            from .terminal_evidence import polarity
+            roles=polarity(c.pins,[t['position'] for t in plus])
+            if roles:c.functions.update(roles)
             elif len(c.pins)==2:c.unresolved.append('Polarity requires explicit source review')
         if kind in ('npn','pnp','transistor','tube','ic','opamp') and any(v=='unknown' for v in c.functions.values()):c.unresolved.append('Review active-device terminal functions; no physical pin order inferred')
         candidates.append(c);used.update(body['shapes'])
@@ -208,6 +213,9 @@ def recognize(document,source_hash,ocr_enabled=True,region=None):
             options=[]
             for t in texts:
                 label=t['text'].strip();tx,ty=t['position']
+                if not document['texts']:
+                    from .net_trace import SEMANTICS
+                    if label not in SEMANTICS:continue
                 if label in excluded or PART.fullmatch(label) or reference(label):continue
                 if not re.fullmatch(r'(?:[+-]?\d+V|GND[A-Z]*|AGND|DGND|CHASSIS|PE|VREF|VCC|VDD|VSS|[A-Z][A-Z_]{2,20}|B\+)',label):continue
                 if label in ('NPN','PNP','INPUTS','OUTPUTS'):continue
