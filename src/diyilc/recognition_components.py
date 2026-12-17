@@ -141,10 +141,7 @@ def raster_components(document,texts,source_hash,reference,part,stable_id,region
             c.evidence['recognition_evidence']['terminals'].append({'id':pin,'position':p,'label':texts[ti] if ti is not None else None,
                   'method':'observed body attachment; explicit source label' if ti is not None else 'observed source-local attachment; no physical pin number inferred'})
         c.evidence['terminal_proposals']=c.evidence['recognition_evidence']['terminals']
-        if body and body.get('polarity_marks') and len(points)==2:
-            ordered=sorted(c.pins,key=lambda p:math.dist(c.pins[p],body['polarity_marks'][0]))
-            c.functions[ordered[0]]='positive';c.functions[ordered[1]]='negative'
-        elif c.kind in ('resistor','capacitor'):
+        if c.kind in ('resistor','capacitor'):
             c.functions={pin:'passive' for pin in c.pins}
         if not c.pins:c.unresolved.append('No reliable source terminal localization')
         elif c.kind in ('ic','opamp','audio_amplifier'):
@@ -152,6 +149,8 @@ def raster_components(document,texts,source_hash,reference,part,stable_id,region
         c.evidence['ranking']={'independent_support':sum(bool(v) for v in (body,c.reference,c.value,c.pins)),
                                'conflicting':bool(c.evidence['conflicts']),'not_a_probability':True}
     output=[c for c,_,_,_ in components]
+    from .terminal_evidence import enrich
+    enrich(document,output)
     for index,body in enumerate(bodies):
         if index in assigned_bodies:continue
         if region and not inside(center(body['bounds']),region):continue
@@ -162,6 +161,8 @@ def raster_components(document,texts,source_hash,reference,part,stable_id,region
             pins=anonymous_pins,functions={p:'unknown' for p in anonymous_pins},
             unresolved=['No reviewed reference/value/terminal assignment'],evidence={'body_bounds':body['bounds'],
              'recognition_evidence':{'geometry':body},'region_class':'POSSIBLE COMPONENT','requires_user_acceptance':True}))
+    from .terminal_evidence import find_controls
+    find_controls(document,output,texts)
     for box in document.get('raster_regions',[])[:100]:
         output.append(VisualCandidate(id=stable_id(source_hash,page,'unclassified-region',repr(box)),category='path',page=page,
             bounds=box,state='UNRESOLVED',method='recognition: retained unclassified geometry; not a component or conductor',

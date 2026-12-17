@@ -87,6 +87,12 @@ class VisualWorkspace(QDialog):
         self.provisional=QCheckBox('Allow explicitly provisional layout with unresolved candidates');self.provisional.setObjectName('visual.provisional');bottom.addWidget(self.provisional)
         self.add_button(bottom,'Generate Provisional Layout',lambda:(self.provisional.setChecked(True),self.generate()),'visual.generate_provisional')
         self.add_button(bottom,'Generate Layout',self.generate,'visual.generate');self.add_button(bottom,'Close',self.reject)
+        self.filter.addItem('Needs clarification')
+        self.readiness=QLabel();self.readiness.setWordWrap(True);self.readiness.setObjectName('trace.readiness')
+        left_layout.insertWidget(1,self.readiness)
+        self.add_button(attachment_bar,'Show questions',self.show_questions,'trace.questions')
+        checked=self.add_button(attachment_bar,'Confirm checked proposals',self.accept_checked,'trace.checked')
+        checked.setToolTip('Accept reviewed two-terminal parts and complete observed paths between eligible contacts on this page. Uncertain parts require separate decisions.')
         self.page.valueChanged.connect(lambda value:self.navigate(value-1))
         self.refresh_tree();QTimer.singleShot(0,lambda:self.analyze_page(self.session.selected_pages[0] if self.session.selected_pages else 0))
 
@@ -284,11 +290,34 @@ class VisualWorkspace(QDialog):
         d=self.frames.get(self.page.value()-1)
         if d:self.angle.setValue(-d['deskew_angle'])
     def clear_crop(self):self.display_options().pop('crop',None);self.redraw();self.fit_view()
+    def show_questions(self):
+        self.filter.setCurrentText('Needs clarification')
+        if self.tree.topLevelItemCount():self.tree.setCurrentItem(self.tree.topLevelItem(0))
+
+    def accept_checked(self):
+        from .source_checks import checked_batch
+        keys=checked_batch(self.session,self.page.value()-1)
+        if not keys:
+            self.status.setText('No eligible groups. Check the highlighted symbols and open ends.')
+            self.show_questions();return
+        try:
+            self.snapshot();self.session.confirm_many(keys);self.refresh_tree();self.redraw()
+            self.status.setText(f'Confirmed {len(keys)} reviewed proposals. Physical construction remains unverified.')
+        except ValueError as exc:self.warn(exc)
+
     def refresh_tree(self,*args):
+        from .source_checks import inspect_page
+        parts,nets,self.questions=inspect_page(self.session,self.page.value()-1)
+        packages=sum(not c.package_choice for c in parts.values())
+        verified=sum(c.state=='CONFIRMED' for c in parts.values())
+        self.readiness.setText(f'{len(parts)} components recognized • {len(nets)} proposed nets • '
+            f'{len(self.questions)} need clarification • {packages} packages to select\n'
+            f'{verified} components source-reviewed. Physical routing and construction review pending.')
         self.loading=True;self.tree.clear()
         for c in self.session.candidates.values():
             if c.page!=self.page.value()-1:continue
             mode=self.filter.currentText()
+            if mode=='Needs clarification' and c.id not in self.questions:continue
             if c.evidence.get('suppressed') and mode not in ('All including rejected','Inspect suppressed geometry'):continue
             if mode=='Inspect suppressed geometry' and not c.evidence.get('suppressed'):continue
             if mode=='Review Conflicting Classifications' and not c.evidence.get('conflicts'):continue
@@ -323,6 +352,9 @@ class VisualWorkspace(QDialog):
             for node in self.logical_preview.nodes.values():node.setSelected(node.cid==cid)
         self.status.setText(c.id+' | page '+str(c.page+1)+' | '+c.method+' | '+c.state+' | '+', '.join(c.unresolved));self.redraw()
         if c.category=='component':self.view.ensureVisible(QRectF(*c.bounds),20,20)
+        if self.filter.currentText()=='Needs clarification' and c.id in self.questions:
+            self.evidence_summary.setText((c.reference or 'Connection')+' — '+' '.join(self.questions[c.id]))
+            self.view.fitInView(QRectF(*c.bounds).adjusted(-60,-60,60,60),Qt.AspectRatioMode.KeepAspectRatio)
     def select_candidate(self,key):
         self.selected=key
         for i in range(self.tree.topLevelItemCount()):

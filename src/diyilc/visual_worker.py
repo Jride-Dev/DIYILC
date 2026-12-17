@@ -8,7 +8,7 @@ def trace_components(candidates,seeds):
     # Unidentified machine bodies remain review evidence, not extra source devices
     # in an already reviewed circuit's terminal partitions. Assign an identity or
     # explicitly review them before including their terminal hypotheses in tracing.
-    def eligible(c):return c.category=='component' and not (
+    def eligible(c):return c.category=='component' and c.state!='REJECTED' and not (
         c.method.startswith('recognition:') and not c.reference and not c.corrections and
         c.state!='CONFIRMED' and c.evidence.get('recognition_evidence'))
     selected={c.id:c for c in candidates if eligible(c)}

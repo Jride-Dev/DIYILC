@@ -95,7 +95,10 @@ def refine_terminals(document,components,texts):
  lines=cv2.HoughLinesP(ink,1,np.pi/360,threshold=max(6,round(stroke*3)),minLineLength=max(5,round(stroke*4)),maxLineGap=0)
  lines=lines.reshape(-1,4)[:1600] if lines is not None else []
  for c in components:
-  if c.state=='CONFIRMED' or c.corrections:continue
+  if c.state in ('CONFIRMED','REJECTED') or c.corrections:continue
+  if c.evidence.get('recognition_evidence',{}).get('geometry') and c.pins:
+   # A lead's far end may be another symbol or a branch. Keep body contacts.
+   continue
   box=c.evidence.get('body_bounds',c.bounds);cx,cy=center(box);candidates=[]
   for x1,y1,x2,y2 in lines:
    a=(float(x1)*sx,float(y1)*sy);b=(float(x2)*sx,float(y2)*sy);length=math.dist(a,b)
@@ -119,6 +122,7 @@ def refine_terminals(document,components,texts):
     if any(math.dist(far,p)<stroke*3*sx for p in candidates):continue
     candidates.append(far)
   if not 1<=len(candidates)<=16:continue
+  if c.kind in ('resistor','capacitor','polarized_capacitor') and (c.pins or len(candidates)!=2):continue
   pins={};functions={};evidence=[];proposals=[]
   for i,p in enumerate(sorted(candidates)):
    labels=[]
@@ -152,10 +156,19 @@ def trace(document,components,texts,source_hash,ocr=True,refine=True,junction_re
  if refine and not document['shapes']:components=refine_terminals(document,components,texts)
  gray,ink,distance,stroke,sx,sy=image_data(document);mask=ink.copy();page=document['page'];output=[]
  # Mask recognized annotations and symbol bodies, preserving original pixels.
- for t in texts:
+ from .trace_layers import cad_layer,lead_exit,anchored_labels,contact
+ layer,anchors=cad_layer(document,components,texts,stroke,sx,sy)
+ if layer is not None:
+  mask=layer.copy();ink=layer;distance=cv2.distanceTransform(ink,cv2.DIST_L2,3)
+ for t in texts if layer is None else ():
   x,y=t['position'];bx,by,bw,bh=t.get('bounds',(x,y-12*sy,max(8,len(t['text'])*6)*sx,14*sy))
   x0=max(0,int(bx/sx));y0=max(0,int(by/sy));x1=max(0,min(mask.shape[1],math.ceil((bx+bw)/sx)));y1=max(0,min(mask.shape[0],math.ceil((by+bh)/sy)));mask[y0:y1,x0:x1]=0
  for c in components:
+  if layer is not None and c.kind in ('capacitor','polarized_capacitor'):
+   x,y,w,h=c.bounds
+   pad=stroke*(3.6 if c.kind=='polarized_capacitor' else 2)
+   mask[max(0,int(y/sy-pad)):math.ceil((y+h)/sy+pad),max(0,int(x/sx-pad)):math.ceil((x+w)/sx+pad)]=0
+   continue
   x,y,w,h=c.evidence.get('body_bounds',c.bounds);pad=stroke*.75;x0=max(0,int(x/sx-pad));y0=max(0,int(y/sy-pad));x1=max(0,min(mask.shape[1],math.ceil((x+w)/sx+pad)));y1=max(0,min(mask.shape[0],math.ceil((y+h)/sy+pad)));mask[y0:y1,x0:x1]=0
  routes,adj=pixel_paths(thin(mask));pin_pixels=[(p[0]/sx,p[1]/sy) for c in components for p in c.pins.values()]
  routes=[r for r in routes if sum(math.dist(a,b) for a,b in zip(r,r[1:]))>=stroke*5 or any(math.dist(q,p)<=stroke*3 for q in (r[0],r[-1]) for p in pin_pixels)]
@@ -190,9 +203,14 @@ def trace(document,components,texts,source_hash,ocr=True,refine=True,junction_re
  for c in components:
   for pin,p in c.pins.items():
    px,py=p[0]/sx,p[1]/sy;rank=[]
+   if layer is not None and not c.corrections and c.state=='PROPOSED':
+    px,py=lead_exit(c,p,sx,sy,stroke)
    for i,r in enumerate(routes):
     best=min((math.dist((px,py),q),q) for q in r)
-    if best[0]<=stroke*3:rank.append((best[0],i,best[1]))
+    if layer is not None and not c.corrections and c.state=='PROPOSED':
+     if not contact(c,(px,py),best[1],ink,sx,sy,stroke):continue
+    elif best[0]>stroke*3:continue
+    rank.append((best[0],i,best[1]))
    rank.sort()
    if rank:
     roots={union.find(i) for d,i,q in rank if d<=rank[0][0]+stroke*.5}
@@ -200,6 +218,13 @@ def trace(document,components,texts,source_hash,ocr=True,refine=True,junction_re
      d,i,q=rank[0];key=union.find(i);attachments[key].append((c.id,pin,p));attach_evidence.append({'component':c.id,'pin':pin,'position':p,'source_anchor':(q[0]*sx,q[1]*sy),'distance_source_units':d*sx,'route':i,'state':'PROPOSED'})
  # Label proposals require a visible terminal/lead; signed supply values alone do not qualify.
  labels=defaultdict(list);label_evidence=[]
+ anchored=anchored_labels(anchors,routes,union,attachments,ambiguous_routes,stroke)
+ for root,options in anchored.items():
+  if len(options)!=1:continue
+  label,proof=next(iter(options.items()))
+  cid,pin,p=attachments[root][0];scope='page:'+str(page);domain=net_domain(label)
+  labels[(scope,domain,label)].append((cid,pin,p))
+  label_evidence.append(dict(component=cid,pin=pin,label=label,domain=domain,scope=scope,evidence=proof,ambiguous=False))
  for c in components:
   body=c.evidence.get('body_bounds',c.bounds)
   reviewed=c.evidence.get('reviewed_terminal_labels',{})
@@ -208,6 +233,8 @@ def trace(document,components,texts,source_hash,ocr=True,refine=True,junction_re
    for t in texts:
     label=t['text'].strip();upper=label.upper();tx,ty=t['position'];bx,by,bw,bh=t.get('bounds',(tx,ty-12*sy,len(label)*6*sx,14*sy))
     if not LABEL.fullmatch(label) or reference(label) or PART.fullmatch(label) or upper in ('NPN','PNP','UNKNOWN','INPUTS','OUTPUTS'):continue
+    # OCR-only rail ownership requires the stem/continuity proof above.
+    if not document['texts'] or t.get('method','').startswith('local '):continue
     if inside((bx,by+bh/2),body,-stroke*sx):continue
     if body[0]<=bx<=body[0]+body[2] and by+bh<body[1]:continue
     dx=max(bx-p[0],p[0]-(bx+bw),0);dy=max(by-p[1],p[1]-(by+bh),0);cost=math.hypot(dx,dy)
@@ -219,7 +246,7 @@ def trace(document,components,texts,source_hash,ocr=True,refine=True,junction_re
     visible=bool(ink[max(0,py-1):py+2,max(0,px-1):px+2].any())
    if pin in reviewed:
     value=reviewed[pin];label=value if isinstance(value,str) else value.get('name','');evidence={'method':'explicit user-reviewed source terminal label','source_position':p};ambiguous=False
-   elif candidates and visible:
+   elif candidates and visible and layer is None:
     _,label,evidence=candidates[0];ambiguous=len(candidates)>1 and candidates[1][0]-candidates[0][0]<stroke*2*sx and candidates[1][1]!=label
    else:continue
    if not label:continue
@@ -232,7 +259,14 @@ def trace(document,components,texts,source_hash,ocr=True,refine=True,junction_re
   for first,second in zip(members,members[1:]):
    # Preserve every segment in the provisional net, not a straight endpoint chord.
    cid=stable_id(source_hash,page,'trace-conductor',repr((first[:2],second[:2],geometry)))
-   path=VisualCandidate(id=cid,category='path',page=page,points=geometry[0],endpoints=[first[:2],second[:2]],unresolved=['Review straight-through continuity at an unresolved crossing'] if any(i in ambiguous_routes for i in indices) else [],method='recognition: auto-trace observed conductor network',evidence={'source_segments':geometry,'attachments':[e for e in attach_evidence if union.find(e['route'])==key],'label_scope':'page:'+str(page),'requires_user_acceptance':True});output.append(path);memberids.append(cid)
+   path=VisualCandidate(id=cid,category='path',page=page,points=geometry[0],endpoints=[first[:2],second[:2]],unresolved=['Review straight-through continuity at an unresolved crossing'] if any(i in ambiguous_routes for i in indices) else [],method='recognition: auto-trace observed conductor network',evidence={'source_segments':geometry,'attachments':[e for e in attach_evidence if union.find(e['route'])==key],'label_scope':'page:'+str(page),'requires_user_acceptance':True})
+   if key in anchored:
+    if len(anchored[key])==1:
+     path.net_name=next(iter(anchored[key]));path.domain=net_domain(path.net_name)
+     path.evidence['label_semantics']=SEMANTICS.get(path.net_name,path.domain)
+     path.evidence['labels']=list(anchored[key].values())
+    else:path.unresolved.append('Different rail labels appear on the same trace')
+   output.append(path);memberids.append(cid)
   if not memberids:
    cid=stable_id(source_hash,page,'trace-fragment',repr(geometry));output.append(VisualCandidate(id=cid,category='path',page=page,points=geometry[0],state='UNRESOLVED',method='recognition: observed line network; electrical role unresolved',unresolved=['Review conductor versus annotation/symbol and attach source terminals'],evidence={'source_segments':geometry,'fragment':True,'attached_terminals':[list(m[:2]) for m in members],'requires_user_acceptance':True}));memberids=[cid]
  for (scope,domain,label),members in labels.items():
@@ -262,6 +296,7 @@ def trace(document,components,texts,source_hash,ocr=True,refine=True,junction_re
  result=[*components,*output];result.extend(net_groups(result,source_hash,page))
  for (scope,domain,label),members in labels.items():
   if len(members)!=1:continue
+  if any(c.category=='path' and c.net_name==label and members[0][:2] in c.endpoints for c in output):continue
   cid,pin,p=members[0];key=stable_id(source_hash,page,'trace-singleton',repr((scope,label,cid,pin)))
   result.append(VisualCandidate(id=key,category='text',page=page,bounds=(p[0]-5,p[1]-5,10,10),text='Single-terminal net reference',net_name=label,domain=domain,method='recognition: explicit singleton net label',evidence={'record_type':'net_group','members':[],'terminals':[[cid,pin]],'source_segments':[],'scope':scope,'label_semantics':SEMANTICS.get(label,domain),'requires_user_acceptance':True}))
  return result,{'elapsed_seconds':round(time.monotonic()-started,3),'line_thickness_pixels':stroke,'pixel_to_source':[sx,sy],'original_pixels_preserved':True,'observed_segments':len(routes),'terminal_attachments':attach_evidence,'label_assignments':label_evidence,'junctions':len(junctions),'candidate_paths':sum(c.category=='path' for c in output),'automatic_confirmations':0,'text_words':texts}
