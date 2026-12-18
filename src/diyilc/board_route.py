@@ -187,13 +187,27 @@ def route(project,progress,rewire=True):
                 wire.stripped_start_mm=wire.stripped_end_mm=1.2
     def ends(w):
         return points[pin(w.source)],points[pin(w.destination)]
-    used=set()
-    for i,w in enumerate(sorted(project.wires.values(),key=lambda w:(dist(*ends(w)),ends(w)))):
-        progress("Routing "+(w.label or "jumper"),i,len(project.wires))
+    ordered=sorted(project.wires.values(),key=lambda w:(dist(*ends(w)),ends(w)))
+    # If a terminal gets boxed in, reserve an exit for that connection first.
+    # Never apply partial routes. Bound the number of complete retries.
+    for attempt in range(4):
+        used=set()
+        paths=[]
+        for i,w in enumerate(ordered):
+            progress("Routing "+(w.label or "jumper"),i,len(ordered))
+            try:
+                cells=path(*ends(w),project.assembly.board,used,pads,progress)
+            except ValueError:
+                if not i or attempt==3:raise
+                ordered.insert(0,ordered.pop(i))
+                break
+            used.update(cells[1:-1])
+            used.update(frozenset(pair) for pair in zip(cells,cells[1:]))
+            paths.append((w,cells))
+        else:
+            break
+    for w,cells in paths:
         start,end=ends(w)
-        cells=path(start,end,project.assembly.board,used,pads,progress)
-        used.update(cells[1:-1])
-        used.update(frozenset(pair) for pair in zip(cells,cells[1:]))
         w.routing_segments=[]
         w.routing_reference_component=None
         w.controls=[xyz(q) for j,q in enumerate(cells) if not j or j==len(cells)-1 or

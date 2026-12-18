@@ -60,7 +60,7 @@ def test_package_evidence(ir):
         mapping(chip,"LM386N-1")
 
 
-def test_polarity(ir,project):
+def test_polarity(ir):
     c=ir.components["C1"]
     c.kind="polarized_capacitor"
     with pytest.raises(ValueError):
@@ -68,8 +68,9 @@ def test_polarity(ir,project):
     c.pins["1"].function="negative"
     c.pins["2"].function="positive"
     assert mapping(c,"electro")=={"1":"negative","2":"positive"}
-    project.imported_schematic.ir.components["C1"]=c
-    assert any("polarity" in s for s in board.limitations(project))
+    project=board.build(ir,choices(ir),reviewed=True)
+    assert any("polarity" in s for s in project.assembly.warnings)
+    assert not project.assembly.instructions
     with pytest.raises(ValueError):
         plan(project)
 
