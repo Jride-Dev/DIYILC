@@ -382,6 +382,12 @@ class NamedNet(Record):
 
 
 class FitReview(Record):
+    manufacturer: str = ""
+    part_number: str = ""
+    datasheet: str = ""
+    mounting: str = ""
+    package: str = ""
+    dimensions: Point | None = None
     description: str
     rating: float | None = None
     stress: float | None = None
@@ -389,6 +395,8 @@ class FitReview(Record):
 
 
 class BoardPlan(Record):
+    review_position: str = ""
+    review_part: str = ""
     reviews: dict[str, FitReview] = Field(default_factory=dict)
     completed_evidence: dict[str, str] = Field(default_factory=dict)
     reference: dict = Field(default_factory=dict)

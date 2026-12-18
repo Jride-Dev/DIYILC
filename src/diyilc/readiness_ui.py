@@ -37,6 +37,21 @@ class EvidenceDialog(QDialog):
             if u:
                 self.rating.setText(str(old.rating))
                 self.stress.setText(str(old.stress))
+        self.fields={}
+        if ref in b.packages:
+            for k,title in (("manufacturer","Manufacturer"),("part_number","Part number"),
+                            ("datasheet","Datasheet or reference"),("mounting","Mounting")):
+                field=QLineEdit()
+                if old and rd.valid_review(p,ref):field.setText(getattr(old,k))
+                self.fields[k]=field
+                form.addRow(title,field)
+            if b.packages[ref] in rd.VARIANTS:
+                for field,value in (("part_number",b.packages[ref]),("manufacturer","Texas Instruments")):
+                    self.fields[field].setText(value)
+                    self.fields[field].setReadOnly(True)
+                if not self.fields["datasheet"].text():self.fields["datasheet"].setText(rd.TI)
+            self.dimensions=QLineEdit(" × ".join(map(str,s.size)))
+            form.addRow("Body W × D × H (mm)",self.dimensions)
         self.check=QCheckBox("I checked these dimensions, orientation, fit and requirements against the actual item.")
         form.addRow(self.check)
         self.error=QLabel("Leave this open if the operating conditions or part details are unknown.",wordWrap=True)
@@ -53,6 +68,14 @@ class EvidenceDialog(QDialog):
         try:
             values=[float(w.text()) for w in (self.rating,self.stress)] if rd.unit(self.p,self.ref) else []
             self.entry=rd.evidence(self.p,self.ref,self.name.text(),*values)
+            if self.fields:
+                size=tuple(float(x.strip()) for x in self.dimensions.text().replace("×","x").split("x"))
+                key=self.p.assembly.board.packages[self.ref]
+                if size!=rd.SHAPES[key].size:
+                    raise ValueError("Dimensions differ. Choose a matching footprint before recording this part.")
+                self.entry.package=key
+                self.entry.dimensions=size
+                for k,field in self.fields.items():setattr(self.entry,k,field.text().strip())
             self.accept()
         except ValueError as exc:self.error.setText(str(exc))
 

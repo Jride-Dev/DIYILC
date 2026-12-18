@@ -172,7 +172,10 @@ def evidence(p,ref,description,rating=None,stress=None):
 def valid_review(p,ref):
     entry=p.assembly.board.reviews.get(ref)
     if not entry:return False
-    try:return entry==evidence(p,ref,entry.description,entry.rating,entry.stress)
+    try:
+        if entry.package and entry.package!=p.assembly.board.packages.get(ref):return False
+        if entry.dimensions and entry.dimensions!=SHAPES[entry.package].size:return False
+        return entry.signature==evidence(p,ref,entry.description,entry.rating,entry.stress).signature
     except (ValueError,KeyError):return False
 
 
@@ -212,6 +215,16 @@ def inspect(p):
         f"{len(ir.components)} parts and {len(ir.nets)} source nets. "+("Image import." if v else "Structured import."),
         "Show source",ir.source.filename+" • "+ir.source.sha256)
     open_items=pending(v)
+    if v:
+        from .guided import stale
+        open_items.extend(c for c in stale(p) if c not in open_items)
+        for c in v.candidates.values():
+            record=c.evidence.get("guided_review")
+            if record and c not in open_items and c.page in v.selected_pages:
+                add(SOURCE,c.category.title()+" "+c.id[:8],INFO,
+                    "Automatically covered" if record["automatic"] else "User reviewed",
+                    record["reason"]+" • no contact changes","Review detection",
+                    f"Page {c.page+1} • {c.points[:1]} • "+c.id+" • "+str(record),source_owner(p,c),c.id)
     for index,c in enumerate(open_items,1):
         point=c.points[0] if c.points else c.bounds[:2]
         label="Fragment" if c.evidence.get("fragment") else c.category.title()
@@ -360,6 +373,13 @@ def apply_source(p,session):
     if p.assembly.board.fingerprint!=fingerprint(p):
         raise ValueError("Check edited placement and routes before updating the source.")
     trial=session.model_copy(deep=True)
+    for item in trial.candidates.values():
+        if item.evidence.get("guided_review") and (item.state in ("PROPOSED","UNRESOLVED")
+                or item.decision in ("connected","unconnected")
+                or (item.state=="REJECTED" and item.decision=="covered")):
+            item.evidence.pop("guided_review")
+            if item.decision=="covered":
+                item.decision="unknown"
     trial.provisional=bool(pending(trial))
     fresh=reconstruct(link.ir.source,trial)
     def identity(ir):
