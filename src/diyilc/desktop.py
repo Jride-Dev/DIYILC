@@ -409,6 +409,14 @@ class Window(CableTools,QMainWindow):
             self.refresh()
 
     def refresh(self, inspector=True, geometry=True):
+        a=self.project.assembly
+        if a and a.board and a.board.checks:
+            from .board import fingerprint
+            if a.board.fingerprint!=fingerprint(self.project):
+                a.instructions,a.completed,a.index=[],[],0
+                a.board.checks=[]
+                a.board.reviewed=False
+                a.warnings=["Layout changed. Review packages and routes before building."]
         if self.schematic.isVisible():
             if geometry:self.schematic.sync(self.project,self.selection)
             else:

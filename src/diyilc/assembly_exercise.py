@@ -132,6 +132,8 @@ def run(w, output):
             result['assembly'] = exercise(w,output.with_suffix(''))
             from .compensation_exercise import exercise as networks
             result['output_networks'] = networks(w,output.with_suffix(''))
+            from .board_exercise import exercise as physical
+            result['perfboard'] = physical(w,output.with_suffix(''))
         except Exception:
             result.update(success=False,error=traceback.format_exc())
             code = 1

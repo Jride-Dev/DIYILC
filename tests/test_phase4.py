@@ -97,7 +97,7 @@ def test_documented_lug_order_and_evidence_limits():
     assert definitions['switch.blade.5way.fender_super_0992251000'].documentation
 
 
-@pytest.mark.parametrize('path',list(Path('examples').glob('*.diyilc')))
+@pytest.mark.parametrize('path',list(map(Path,Path(__file__).with_name('shipped_examples.txt').read_text().splitlines())))
 def test_actual_legacy_projects_migrate_without_reference_changes(tmp_path,path):
     original = json.loads(path.read_text(encoding='utf-8'))
     project = load(path)

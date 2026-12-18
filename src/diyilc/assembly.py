@@ -147,6 +147,9 @@ def check_source(project):
 
 
 def plan(project, reroute=False):
+    if project.assembly and project.assembly.board:
+        from .board import guide
+        return guide(project)
     check_source(project)
     steps = [Step('Prepare the board', 'Use 11 × 11 separate pads, 2.54 mm pitch, 1 mm holes and 1.6 mm thickness. Mark A1 at bottom left on the component face. Columns run right, rows A–K run up. Check isolation.')]
     occupied = set()
@@ -202,6 +205,9 @@ def plan(project, reroute=False):
 
 
 def regenerate(project):
+    if project.assembly and project.assembly.board:
+        from .board import reroute
+        return reroute(project)
     candidate = project.model_copy(deep=True)
     steps = plan(candidate, True)
     state = candidate.assembly

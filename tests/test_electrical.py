@@ -58,7 +58,7 @@ def test_multiple_wires_and_passive_isolation():
     assert analyze(project).invalid_endpoints == [(wire.id, "destination", pin(wire.destination))]
 
 
-@pytest.mark.parametrize("filename", sorted(Path("examples").glob("*.diyilc")))
+@pytest.mark.parametrize("filename", sorted(map(Path, Path(__file__).with_name("shipped_examples.txt").read_text().splitlines())))
 def test_example_round_trip_and_cli(filename, tmp_path):
     project = load(filename)
     path = tmp_path / filename.name

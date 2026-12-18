@@ -381,7 +381,22 @@ class NamedNet(Record):
     terminals: list[Terminal]
 
 
+class BoardPlan(Record):
+    columns: int = Field(ge=12, le=64)
+    rows: int = Field(ge=10, le=26)
+    pitch: Literal[2.54] = 2.54
+    thickness: Literal[1.6] = 1.6
+    hole: Literal[1.0] = 1.0
+    pad: Literal[1.9] = 1.9
+    packages: dict[str, str]
+    evidence: dict[str, str]
+    checks: list[str] = Field(default_factory=list)
+    reviewed: bool = False
+    fingerprint: str = ""
+
+
 class Assembly(Record):
+    board: BoardPlan | None = None
     method: Literal["isolated perfboard"] = "isolated perfboard"
     span: Literal[6, 8]
     index: int = Field(default=0, ge=0)

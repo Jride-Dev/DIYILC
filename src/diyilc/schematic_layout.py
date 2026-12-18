@@ -130,7 +130,9 @@ def compare_source(project):
             if current[field]!=before.get(field):corrections.append(ref+': reviewed '+field)
     if [n.model_dump(mode='json') for n in link.ir.nets]!=original.get('nets',[]):corrections.append('Reviewed source nets differ from initial extraction')
     return {'connectivity_match':not missing and not unexpected and not issues,'missing_nets':missing,'unexpected_nets':unexpected,'issues':issues,
-            'physical_packages_resolved':all(c.package_choice for c in link.ir.components.values()),'warnings':link.warnings,
+            'physical_packages_resolved':all(c.package_choice for c in link.ir.components.values()) and
+                (not project.assembly or not project.assembly.board or
+                 (project.assembly.board.reviewed and not project.assembly.warnings)),'warnings':link.warnings,
             'comparison_basis':'SOURCE-REVIEWED CONNECTIVITY; not independently verified' if link.ir.source.recognition=='manual_assisted' else 'Reviewed IR; embedded original and initial extraction preserved',
             'independently_verified':False,'unresolved_visual_items':link.ir.visual_review.unresolved_count() if link.ir.visual_review else 0,
             'review_modified_source':bool(corrections),'source_review_changes':corrections,

@@ -90,11 +90,13 @@ class Canvas(QGraphicsView):
         self.lead_preview = None
         if project.assembly:
             from .assembly import PITCH, SIZE
-            board = scene.addRect(-PITCH/2,-PITCH/2,SIZE*PITCH,SIZE*PITCH,
+            plan=project.assembly.board
+            columns,rows=(plan.columns,plan.rows) if plan else (SIZE,SIZE)
+            board = scene.addRect(-PITCH/2,-PITCH/2,columns*PITCH,rows*PITCH,
                                   QPen(QColor('#5da89e'),.15),QBrush(QColor('#153833')))
             board.setZValue(-5)
-            for i in range(SIZE):
-                for j in range(SIZE):
+            for i in range(columns):
+                for j in range(rows):
                     pad = scene.addEllipse(i*PITCH-.5,j*PITCH-.5,1,1,QPen(QColor('#457569'),.2))
                     pad.setZValue(-4)
         for cable in project.cables.values():
