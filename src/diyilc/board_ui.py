@@ -17,8 +17,10 @@ def show_bom(window):
     state=p.assembly.board
     count=len(state.packages)
     changed=board.fingerprint(p)!=state.fingerprint
+    from .readiness import valid_review
+    remaining=sum(not valid_review(p,r) for r in state.packages)
     layout.addWidget(QLabel(f"{count} electrically identified  •  {count} package selections  •  "+
-        ("Review changed layout" if changed else "Physical checks recorded" if state.reviewed else f"{count} require fit and rating checks")))
+        ("Review changed layout" if changed else f"{remaining} require fit and rating checks")))
     table=QTableWidget(0,6)
     table.setHorizontalHeaderLabels(["References","Family","Value / length","Qty","Selected package","Evidence and open checks"])
     table.setEditTriggers(QAbstractItemView.EditTrigger.NoEditTriggers)
@@ -95,8 +97,8 @@ class Planner(QDialog):
         self.info=QLabel(wordWrap=True)
         self.info.setTextFormat(Qt.TextFormat.PlainText)
         layout.addWidget(self.info)
-        self.review=QCheckBox("I checked the source, actual pinouts, fit, ratings, thermal spacing and wire clearances for this low-voltage assembly.")
-        self.review.setEnabled(ir.source.recognition=="structured" and not ir.visual_review and not ir.issues)
+        self.review=QCheckBox("I checked the source, polarity, pin order, mounting, thermal spacing and wire clearances. Record ratings in Construction readiness.")
+        self.review.setEnabled(not ir.issues and (ir.source.recognition=="structured" or bool(ir.visual_review and not ir.visual_review.unresolved_count())))
         layout.addWidget(self.review)
         self.keep=QCheckBox("Keep existing placements and routes. Clear to preview a complete replacement of manual edits.")
         self.keep.setVisible(bool(original))
@@ -205,7 +207,7 @@ class Planner(QDialog):
             self.apply.setText("Replace existing jumper bends")
             enabled=False
         for widget in (self.parts,self.stock,self.keep):widget.setEnabled(enabled)
-        self.review.setEnabled(enabled and self.ir.source.recognition=="structured" and not self.ir.visual_review and not self.ir.issues)
+        self.review.setEnabled(enabled and not self.ir.issues and (self.ir.source.recognition=="structured" or bool(self.ir.visual_review and not self.ir.visual_review.unresolved_count())))
 
     def finished_plan(self):
         job=self.worker
@@ -220,7 +222,8 @@ class Planner(QDialog):
         self.view.fit(True)
         a=job.result.assembly
         self.info.setText("  •  ".join(a.board.checks))
-        self.status.setText(("Provisional • "+" ".join(a.warnings)) if a.warnings else
+        from .readiness import summary,inspect
+        self.status.setText(("Provisional • "+summary(inspect(job.result))+" Open Construction readiness after applying.") if a.warnings else
             f"{len(a.instructions)} unpowered steps. Check real hardware independently.")
         self.apply.setEnabled(True)
 

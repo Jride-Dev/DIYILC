@@ -381,7 +381,18 @@ class NamedNet(Record):
     terminals: list[Terminal]
 
 
+class FitReview(Record):
+    description: str
+    rating: float | None = None
+    stress: float | None = None
+    signature: str
+
+
 class BoardPlan(Record):
+    reviews: dict[str, FitReview] = Field(default_factory=dict)
+    completed_evidence: dict[str, str] = Field(default_factory=dict)
+    reference: dict = Field(default_factory=dict)
+    audit: list[str] = Field(default_factory=list)
     columns: int = Field(ge=12, le=64)
     rows: int = Field(ge=10, le=26)
     pitch: Literal[2.54] = 2.54
@@ -763,7 +774,11 @@ class Project(Record):
 
 
 def load(path: Path) -> Project:
-    return Project.model_validate_json(path.read_bytes())
+    p=Project.model_validate_json(path.read_bytes())
+    if p.assembly and p.assembly.board:
+        from .readiness import reconcile
+        reconcile(p)
+    return p
 
 
 def save(project: Project, path: Path) -> None:

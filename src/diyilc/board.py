@@ -100,35 +100,47 @@ def validate(project):
 
 
 def limitations(project):
+    from .readiness import inspect,INFO,GUIDE
+    return [x.item+" • "+x.message for x in inspect(project) if x.severity!=INFO and x.section!=GUIDE]
+
+
+def source_limits(project):
     link=project.imported_schematic
     state=project.assembly.board
     ir=link.ir
-    issues=list(ir.issues)
-    if ir.visual_review or ir.source.recognition!="structured":
-        issues.append("Image evidence needs independent checking. This board is a proposal only.")
+    issues=[]
+    if not ir.visual_review and ir.source.recognition!="structured":
+        issues.append("Missing source review.")
+    if ir.visual_review:
+        from .visual_review import reconstruct
+        from .readiness import source_groups
+        try:
+            reviewed=reconstruct(ir.source,ir.visual_review)
+            if source_groups(reviewed)!=source_groups(ir) or set(ir.components)!=set(reviewed.components) or any(
+                r not in reviewed.components or reviewed.components[r].pins!=c.pins or
+                reviewed.components[r].value_text!=c.value_text for r,c in ir.components.items()):
+                issues.append("Source review differs from stored electrical contacts.")
+        except (KeyError,ValueError) as exc:issues.append(str(exc))
     if any("High-voltage" in s for s in link.warnings):
         issues.append("High-voltage assemblies are unsupported.")
-    if not state.reviewed:
-        issues.append("Check footprints, ratings, lead order, board stock and jumper clearances against real parts.")
-    if any(v in ("dip","socket","control","jack") for v in state.packages.values()):
-        issues.append("A device variant or mounting arrangement is still provisional.")
+    # The inspector reports ambiguous devices on their own references.
     if not project.wires or not ir.nets:
         issues.append("No connected source circuit.")
-    if not ir.visual_review:
+    if ir.components:
         if not any(n.domain=="power" for n in ir.nets):
             issues.append("A low-voltage supply must be identified before guided assembly.")
-        if compare_source(project)["review_modified_source"]:
+        if not ir.visual_review and compare_source(project)["review_modified_source"]:
             issues.append("Source edits require a new review.")
         if any(n.domain=="power" and n.name.upper() not in ("+5V","+3.3V","+9V") for n in ir.nets):
             issues.append("Only explicitly identified low-voltage supplies are supported.")
         members={(p.reference,p.pin):n for n in ir.nets for p in n.pins}
         for ref,c in ir.components.items():
-            if c.confidence<1 or c.contact_states or any(
+            if (not ir.visual_review and c.confidence<1) or c.contact_states or any(
                 (ref,p) not in members and not item.no_connect or
                 (ref,p) in members and (item.no_connect or len(members[ref,p].pins)<2)
                 for p,item in c.pins.items()):
                 issues.append(ref+" has uncertain or floating connections.")
-            if state.packages[ref] in VARIANTS:
+            if state.packages.get(ref) in VARIANTS:
                 for p,role in (("4","signal_ground"),("6","power")):
                     if not members.get((ref,p)) or members[ref,p].domain!=role:
                         issues.append(ref+" needs a supply and ground review.")
@@ -160,19 +172,41 @@ def guide(project):
     for w in sorted(project.wires.values(),key=lambda w:(w.label,contact(w.source),contact(w.destination))):
         via=" → ".join(address((round(p[0]/PITCH),round(p[1]/PITCH)))+f" ({-p[2]-1.6:.1f} mm below)" for p in w.controls)
         steps.append(Step("Connect "+w.label,contact(w.source)+" to "+contact(w.destination)+
-            ". Insulated jumper via "+via+". Keep exposed ends on their own pads.",w.id,True))
-    steps.append(Step("Inspect unpowered","Check each connection and isolation from adjacent pads. Independent mechanical and circuit review is still necessary.",underside=True))
+            ". Solder side • A1 at lower right when viewed from below. Keep labels fixed. Insulated jumper via "+via+". Keep exposed ends on their own pads.",w.id,True))
+    steps.append(Step("Inspect unpowered","Check polarity and pin 1 from above. On the solder side, inspect each joint, continuity and isolation from adjacent pads. Keep power disconnected pending independent review.",underside=True))
     return steps
+
+
+def step_evidence(project,step):
+    from .readiness import digest
+    b=project.assembly.board
+    data=[step.key,b.columns,b.rows]
+    if step.owner in project.wires:
+        w=project.wires[step.owner]
+        data.extend([w.model_dump(mode="json"),project.wire_path(w)])
+        owners=[w.source.component_id,w.destination.component_id]
+    elif step.owner in project.components:
+        owners=[step.owner]
+    else:
+        owners=[]
+        if step.underside:data.append(b.fingerprint)
+    for key in owners:
+        part=project.components[key]
+        data.extend([part.model_dump(mode="json"),project.definition_for(part).model_dump(mode="json")])
+    return digest(data)
 
 
 def finish(project):
     a=project.assembly
     a.board.checks=validate(project)
-    a.warnings=limitations(project)
     a.board.fingerprint=fingerprint(project)
-    a.instructions=[] if a.warnings else [s.key for s in guide(project)]
-    a.completed=[]
-    a.index=0
+    a.warnings=limitations(project)
+    steps=[] if a.warnings else guide(project)
+    a.instructions=[s.key for s in steps]
+    a.completed=[s.key for s in steps if a.board.completed_evidence.get(s.key)==step_evidence(project,s)]
+    if steps:
+        a.board.completed_evidence={k:a.board.completed_evidence[k] for k in a.completed}
+    a.index=min(a.index,max(0,len(a.instructions)-1))
     return project
 
 

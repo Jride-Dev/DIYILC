@@ -19,9 +19,19 @@ def choices(ir):
     return {ref:options(c)[0] for ref,c in ir.components.items()}
 
 
+def simulate_review(p):
+    """Synthetic QA inputs only, never loaded automatically for any real project."""
+    from diyilc.readiness import evidence,unit
+    from diyilc.board import finish
+    for ref in [*p.imported_schematic.ir.components,"@board","@wire"]:
+        p.assembly.board.reviews[ref]=evidence(p,ref,"Simulated fixture review • no hardware tested",
+            *([16.0,5.0] if unit(p,ref)=="V" else [2.0,1.0] if unit(p,ref) else []))
+    return finish(p)
+
+
 @pytest.fixture
 def project(ir):
-    return board.build(ir,choices(ir),reviewed=True)
+    return simulate_review(board.build(ir,choices(ir),reviewed=True))
 
 
 def test_source_to_actual_physical_nets(project):
