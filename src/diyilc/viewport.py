@@ -92,6 +92,10 @@ def solid(shape, center, size):
 
 
 def solids(definition, part=None):
+    if definition.shape=='module' and definition.properties.get('board_shape'):
+        from .board_parts import solids as package_solids
+        yield from package_solids(definition)
+        return
     if definition.shape=='module' and definition.properties.get('generic_package'):
         from .generic_packages import solids as generic_solids
         yield from generic_solids(definition)
@@ -424,11 +428,14 @@ class Viewport(QVTKRenderWindowInteractor):
         from .diagnostics import log
         log.info('Renderer update parts=%d wires=%d',len(project.components),len(project.wires))
         self.project = project
-        if bool(project.assembly) != bool(getattr(self,'board_actors',[])):
+        board=project.assembly.board if project.assembly else None
+        board_size=(board.columns,board.rows) if board else (11,11) if project.assembly else ()
+        if board_size!=getattr(self,'board_size',()):
+            self.board_size=board_size
             from .perfboard import board_actors
             for actor in getattr(self,'board_actors',[]):
                 self.renderer.RemoveActor(actor)
-            self.board_actors = list(board_actors()) if project.assembly else []
+            self.board_actors = list(board_actors(*board_size)) if board_size else []
             for actor in self.board_actors:
                 self.renderer.AddActor(actor)
         self.annotation_renderer.SetDraw(self.inspection_mode)
@@ -454,6 +461,7 @@ class Viewport(QVTKRenderWindowInteractor):
                 if terminal:self.terminal_actors[actor]=terminal
             for label in record[2]:
                 if label.GetObjectName()=='terminal_label':label.SetVisibility(self.labels_visible);self.labels.append(label)
+                elif label.GetObjectName()=='board_reference':self.labels.append(label)
             self.import_warnings.extend(record[3])
             self.render_cache[key]=record
             return True
@@ -475,6 +483,9 @@ class Viewport(QVTKRenderWindowInteractor):
                     for actor,_,_ in self.render_cache[key][1]:
                         old_matrix=actor.GetUserMatrix()
                         if old_matrix is not None and old_matrix not in updated:old_matrix.DeepCopy(matrix);updated.add(old_matrix)
+                    for label in self.render_cache[key][2]:
+                        if label.GetObjectName()=='board_reference':
+                            label.SetPosition(*part.transform((0,0,d.dimensions[2]+1.2)))
                     for label,anchor in zip(self.render_cache[key][2],d.terminals.values()):
                         x,y,z=part.transform(anchor);label.SetPosition(x,y,z+3)
                 self.component_poses[key]=pose;continue
@@ -578,11 +589,24 @@ class Viewport(QVTKRenderWindowInteractor):
                     x, y, z = anchor
                     body_x = max(-definition.dimensions[0] / 2, min(x, definition.dimensions[0] / 2))
                     lead = tube([(body_x,max(-definition.dimensions[1]/2,min(y,definition.dimensions[1]/2)),max(0,min(z,definition.dimensions[2]))),(x,y,z)],.6)
-                    if part.package_override and part.package_override.id.startswith('perf.axial.'):
+                    if definition.properties.get('board_shape') or part.package_override and part.package_override.id.startswith('perf.axial.'):
                         mid = definition.dimensions[2]/2
                         lead = tube([(body_x,0,mid),(x,y,mid),(x,y,z)],.6)
                     lead.SetUserMatrix(matrix)
                     self.add_actor(lead, key, "#adbfc9")
+            if board:
+                ref=vtkBillboardTextActor3D()
+                ref.SetInput(part.name)
+                ref.SetObjectName("board_reference")
+                ref.SetPosition(*part.transform((0,0,definition.dimensions[2]+1.2)))
+                ref.GetTextProperty().SetFontSize(13)
+                ref.GetTextProperty().SetJustificationToCentered()
+                ref.GetTextProperty().SetColor(1,.96,.82)
+                ref.GetTextProperty().SetBackgroundColor(.06,.1,.14)
+                ref.GetTextProperty().SetBackgroundOpacity(.7)
+                ref.PickableOff()
+                self.renderer.AddActor(ref)
+                self.labels.append(ref)
             for pin,lead in part.passive_leads.items():
                 self.add_actor(tube(project.passive_lead_path(part,pin),lead.diameter_mm),key,"#bb784d" if lead.material.lower()=="copper" and lead.color=="#adbfc9" else lead.color,"copper" if lead.material.lower()=="copper" else "tinned_copper")
             cache(key,signature,self.labels[start_labels:],self.import_warnings[start_warnings:])
@@ -679,7 +703,12 @@ class Viewport(QVTKRenderWindowInteractor):
             camera.SetFocalPoint(0, 0, 0)
             camera.SetPosition(0.65, -1, 1.1)
             camera.SetViewUp(0, 0, 1)
-        self.renderer.ResetCamera()
+        if getattr(self,"board_size",()) and self.project.assembly.board:
+            cols,rows=self.board_size
+            self.renderer.ResetCamera(-4,(cols-1)*2.54+4,-4,(rows-1)*2.54+4,-8,14)
+            camera.Zoom(1.13)
+        else:
+            self.renderer.ResetCamera()
         self.fit_pending = False
         self.draw()
 
@@ -694,7 +723,8 @@ class Viewport(QVTKRenderWindowInteractor):
     def terminal_labels(self, visible):
         self.labels_visible = visible
         for label in self.labels:
-            label.SetVisibility(visible)
+            if label.GetObjectName()!='board_reference':
+                label.SetVisibility(visible)
         self.draw()
 
     def projection(self, parallel):

@@ -6,7 +6,7 @@ from vtkmodules.vtkRenderingCore import vtkActor, vtkPolyDataMapper, vtkBillboar
 from .assembly import PITCH, SIZE, BOTTOM
 
 
-def mesh(pads):
+def mesh(pads, columns=SIZE, rows=SIZE):
     points, cells = vtkPoints(), vtkCellArray()
 
     def quad(*vertices):
@@ -14,8 +14,8 @@ def mesh(pads):
         for v in vertices:
             cells.InsertCellPoint(points.InsertNextPoint(*v))
 
-    for row in range(SIZE):
-        for col in range(SIZE):
+    for row in range(rows):
+        for col in range(columns):
             def ring(i, radius, z):
                 a = tau*i/24
                 x, y = cos(a), sin(a)
@@ -31,8 +31,8 @@ def mesh(pads):
                     quad(ring(i,.5,BOTTOM), ring(j,.5,BOTTOM), ring(j,0,BOTTOM), ring(i,0,BOTTOM))
                     quad(ring(i,.5,0), ring(j,.5,0), ring(j,.5,BOTTOM), ring(i,.5,BOTTOM))
     if not pads:
-        a, b = -PITCH/2, (SIZE-.5)*PITCH
-        corners = [(a,a),(b,a),(b,b),(a,b)]
+        a,b,c = -PITCH/2, (columns-.5)*PITCH, (rows-.5)*PITCH
+        corners = [(a,a),(b,a),(b,c),(a,c)]
         for i, p in enumerate(corners):
             q = corners[(i+1)%4]
             quad((*p,0), (*p,BOTTOM), (*q,BOTTOM), (*q,0))
@@ -48,11 +48,14 @@ def mesh(pads):
     return actor
 
 
-def board_actors():
-    yield mesh(False)
-    yield mesh(True)
-    for i in range(SIZE):
-        for text, x, y in [(str(i+1),i,-1), (chr(65+i),-1,i)]:
+def board_actors(columns=SIZE, rows=SIZE):
+    yield mesh(False,columns,rows)
+    yield mesh(True,columns,rows)
+    for i in range(max(columns,rows)):
+        labels=[]
+        if i<columns:labels.append((str(i+1),i,-1))
+        if i<rows:labels.append((chr(65+i),-1,i))
+        for text,x,y in labels:
             label = vtkBillboardTextActor3D()
             label.SetInput(text)
             label.SetPosition(x*PITCH,y*PITCH,0)

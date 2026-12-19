@@ -1,0 +1,83 @@
+"""Native dry run only. The checkbox simulates review on an unpowered test fixture."""
+from importlib.resources import files
+from unittest.mock import patch
+from PySide6.QtCore import Qt, QTimer
+from PySide6.QtWidgets import QApplication
+from PySide6.QtTest import QTest
+from .assembly import plan
+from .board import validate
+from .board_ui import Planner
+from .capture import capture_window
+from .electrical import analyze
+from .model import load, save
+
+
+def exercise(w,folder):
+    app=QApplication.instance()
+    ui=w.build
+    failures=[]
+    def click(widget):
+        assert widget.isEnabled() and widget.isVisible(),widget.objectName()
+        QTest.mouseClick(widget,Qt.MouseButton.LeftButton)
+        app.processEvents()
+
+    def review():
+        dialog=app.activeModalWidget()
+        try:
+            assert isinstance(dialog,Planner)
+            assert not dialog.method.model().item(1).isEnabled()
+            assert dialog.choices["U1"].currentData()=="LM386N-1"
+            dialog.review.setFocus()
+            QTest.keyClick(dialog.review,Qt.Key.Key_Space)
+            click(dialog.preview)
+            def finish():
+                if dialog.worker:
+                    QTimer.singleShot(50,finish)
+                elif dialog.candidate and dialog.candidate.assembly.instructions:
+                    click(dialog.apply)
+                else:
+                    failures.append(dialog.status.text())
+                    dialog.reject()
+            finish()
+        except Exception as exc:
+            failures.append(repr(exc))
+            if dialog:dialog.reject()
+
+    with patch("diyilc.build_ui.remember"):
+        w.clean=w.project.model_dump_json()
+        ui.selector.setCurrentIndex(0)
+        execute=Planner.exec
+        def enter(dialog):
+            QTimer.singleShot(150,review)
+            QTimer.singleShot(60000,dialog,dialog.reject)
+            return execute(dialog)
+        with patch.object(Planner,"exec",enter):
+            ui.import_file(str(files("diyilc")/"assets/schematics/board_audio.xml"))
+        assert not failures,failures
+        project=w.project
+        assert len(ui.steps)==30 and len(analyze(project).nets)==8
+        assert len(w.viewport.board_actors)==70
+        for i in range(30):
+            assert project.assembly.index==i
+            step=ui.steps[i]
+            if step.owner:assert w.selection==step.owner
+            if i in (3,13):capture_window(w,folder/f"audio-step-{i+1}.png")
+            click(ui.mark)
+            if i<29:click(ui.next)
+        click(ui.prev)
+        click(ui.replay)
+        assert len(project.assembly.completed)==30
+        path=folder/"audio-board.diyilc"
+        save(project,path)
+        saved=load(path)
+        assert saved==project and plan(saved)==ui.steps
+        QTest.keyClick(ui.selector,Qt.Key.Key_End)
+        w.modes.setCurrentText("Split View")
+        app.processEvents()
+        assert w.canvas.project is project is w.viewport.project
+        QTest.keyClick(ui.selector,Qt.Key.Key_Home)
+        assert project==saved and len(ui.steps)==30
+        validate(saved)
+        w.clean=project.model_dump_json()
+        return dict(parts=len(project.components),jumpers=len(project.wires),
+                    nets=len(analyze(project).nets),steps=len(ui.steps),marked=len(project.assembly.completed))

@@ -146,7 +146,10 @@ class BuildTools:
         menu.addAction('Welcome',lambda: welcome(w,True))
         menu.addAction('Build from a schematic',self.import_file)
         menu.addAction('Audio attenuator example',self.example)
+        menu.addAction('Plan physical assembly…',self.plan_board)
         menu.addAction('Parts list',self.parts)
+        for title,preset in [('Component side','top'),('Solder side','bottom'),('Isometric','iso'),('Wiring view','wire'),('Current step','step')]:
+            menu.addAction(title,lambda checked=False,key=preset:self.camera(key))
         menu.addAction('Review output RC networks',self.networks)
         menu.addAction('Output network example',self.network_example)
         menu.addAction('Preview new jumper routes',self.rebuild)
@@ -166,6 +169,10 @@ class BuildTools:
         line = row(box)
         button(line,'Parts list',self.parts)
         button(line,'Save project',lambda:w.save())
+        button(box,'Plan physical assembly…',self.plan_board)
+        line=row(box)
+        for title,preset in [('Top','top'),('Bottom','bottom'),('Isometric','iso'),('Step','step')]:
+            button(line,title,lambda checked=False,key=preset:self.camera(key))
         self.status = label(box,'')
         button(box,'Show technical details',self.details)
         self.network_button = button(box,'Review output RC networks',self.networks)
@@ -227,6 +234,9 @@ class BuildTools:
         for actor,(key,_) in view.actors.items():
             if key in self.w.project.components:
                 actor.SetVisibility(bool(expert or self.parts_visible.isChecked()))
+        for label_actor in view.labels:
+            if label_actor.GetObjectName()=="board_reference":
+                label_actor.SetVisibility(bool(expert or self.parts_visible.isChecked()))
         view.terminal_labels(self.previous_labels if expert else self.labels.isChecked() and self.parts_visible.isChecked())
 
     def networks(self):
@@ -270,6 +280,16 @@ class BuildTools:
             try:
                 eligibility(ir,self.w.definitions)
             except ValueError as exc:
+                from .board_parts import options
+                if ir.components and all(options(c) for c in ir.components.values()):
+                    from .board_ui import Planner
+                    dialog=Planner(ir,self.w)
+                    if dialog.exec():
+                        self.w.replace(dialog.project)
+                        if self.w.project is dialog.project:
+                            self.w.clean=''
+                            self.camera('iso')
+                    return
                 if QMessageBox.question(self.w,'Build unavailable',str(exc)+'\nOpen the original Expert review?') == QMessageBox.StandardButton.Yes:
                     from .schematic_ui import ImportReview
                     review = ImportReview(ir,self.w.definitions,self.w)
@@ -328,8 +348,45 @@ class BuildTools:
                 self.selector.setCurrentIndex(0)
                 self.go(0)
 
+    def plan_board(self):
+        from .board_ui import Planner
+        p=self.w.project
+        if not p.imported_schematic or not p.imported_schematic.ir.components:
+            QMessageBox.information(self.w,'Source needed','Import and review the source components first.')
+            return
+        dialog=Planner(p.imported_schematic.ir,self.w,p if p.assembly and p.assembly.board else None)
+        if dialog.exec():
+            if not dialog.keep.isChecked() and QMessageBox.question(
+                    self.w,"Replace layout?","This rebuilds the source layout and replaces manual placement, "
+                    "wiring and added parts. You can undo this change. Continue?")!=QMessageBox.StandardButton.Yes:
+                return
+            self.w.snapshot()
+            self.w.project=dialog.project
+            self.w.selection=None
+            self.w.refresh()
+            self.camera('iso')
+
+    def camera(self,preset):
+        if preset=='step':
+            self.go(0)
+            return
+        view=self.w.viewport
+        self.w.modes.setCurrentText('3D Layout')
+        board=self.w.project.assembly
+        spec=board.board if board else None
+        x,y=((spec.columns-1)*PITCH/2,(spec.rows-1)*PITCH/2) if spec else (12.7,12.7)
+        camera=view.renderer.GetActiveCamera()
+        camera.SetFocalPoint(x,y,0)
+        dx,dy,dz={'top':(0,0,120),'bottom':(0,0,-120),'iso':(45,-110,100),'wire':(30,-40,-120)}[preset]
+        camera.SetPosition(x+dx,y+dy,dz)
+        camera.SetViewUp(0,1,0)
+        view.fit()
+
     def parts(self):
         p = self.w.project
+        if p.assembly and p.assembly.board:
+            from .board_ui import show_bom
+            return show_bom(self.w)
         if not p.assembly:
             QMessageBox.information(self.w,'Parts list','Generate a supported board first.')
             return
@@ -349,6 +406,18 @@ class BuildTools:
             self.w.refresh(geometry=False)
 
     def rebuild(self):
+        if self.w.project.assembly and self.w.project.assembly.board:
+            from .board_ui import Planner
+
+            p=self.w.project
+            review=Planner(p.imported_schematic.ir,self.w,p)
+            review.rerouting=True
+            review.start()
+            if review.exec():
+                self.w.snapshot()
+                self.w.project=review.project
+                self.w.refresh()
+            return
         try:
             candidate = regenerate(self.w.project)
             message = preview(candidate)+'\nReplace the jumper paths shown above? Positions and unrelated edits are preserved.'
@@ -360,6 +429,8 @@ class BuildTools:
             QMessageBox.warning(self.w,'Cannot route this board',str(exc))
 
     def face(self, underside):
+        if self.w.project.assembly and self.w.project.assembly.board:
+            return self.camera('wire' if underside else 'top')
         view = self.w.viewport
         camera = view.renderer.GetActiveCamera()
         camera.SetFocalPoint(12.7,12.7,0)
@@ -381,6 +452,12 @@ class BuildTools:
                 raise ValueError('The guide changed. Preview new jumper routes to update it.')
         except (KeyError,ValueError) as error:
             self.status.setText('Unresolved   /   Guide unavailable')
+            if p.assembly and p.assembly.board:
+                from .board import fingerprint
+                b=p.assembly.board
+                if b.fingerprint==fingerprint(p):
+                    self.status.setText(' • '.join(b.checks)+'\nProvisional • Guide unavailable')
+                else:self.status.setText('Layout changed • Check positions and preview routes again')
             self.count.clear()
             self.title.setText('Review needed' if p.assembly else 'Start a build')
             message = 'Choose a structured low-level audio circuit or try Build → Audio attenuator example. Other designs remain editable in Expert mode.'

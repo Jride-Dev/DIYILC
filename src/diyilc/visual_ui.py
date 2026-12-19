@@ -85,7 +85,8 @@ class VisualWorkspace(QDialog):
         self.add_button(bottom,'Undo',self.undo,'visual.undo');self.add_button(bottom,'Redo',self.redo)
         self.add_button(bottom,'Save reconstruction draft',self.save_draft,'visual.save_draft')
         self.provisional=QCheckBox('Allow explicitly provisional layout with unresolved candidates');self.provisional.setObjectName('visual.provisional');bottom.addWidget(self.provisional)
-        self.add_button(bottom,'Generate Provisional Layout',lambda:(self.provisional.setChecked(True),self.generate()),'visual.generate_provisional')
+        self.add_button(bottom,'Plan perfboard…',self.plan_board,'visual.perfboard')
+        self.add_button(bottom,'Provisional concept only',lambda:(self.provisional.setChecked(True),self.generate()),'visual.generate_provisional')
         self.add_button(bottom,'Generate Layout',self.generate,'visual.generate');self.add_button(bottom,'Close',self.reject)
         self.filter.addItem('Needs clarification')
         self.readiness=QLabel();self.readiness.setWordWrap(True);self.readiness.setObjectName('trace.readiness')
@@ -546,6 +547,17 @@ class VisualWorkspace(QDialog):
             from .schematic_ir import SchematicIR,ImportedSchematic
             ir=SchematicIR(source=self.source,visual_review=self.session);project=Project(name='Visual reconstruction draft',instrument_type='general',imported_schematic=ImportedSchematic(ir=ir,component_ids={},pin_maps={},net_ids={},generated_wires={}))
             save(project,Path(path));self.status.setText('Portable draft saved with original source and review decisions')
+    def plan_board(self):
+        from .board_ui import Planner
+        trial=self.session.model_copy(deep=True)
+        trial.provisional=bool(trial.unresolved_count())
+        try:
+            review=Planner(reconstruct(self.source,trial),self)
+            if review.exec():
+                self.project=review.project
+                self.accept()
+        except (ValueError,KeyError) as exc:self.warn(exc)
+
     def generate(self):
         try:
             self.session.provisional=self.provisional.isChecked();ir=reconstruct(self.source,self.session)
