@@ -33,7 +33,7 @@ def exercise(w,folder):
             def finish():
                 if dialog.worker:
                     QTimer.singleShot(50,finish)
-                elif dialog.candidate and dialog.candidate.assembly.instructions:
+                elif dialog.candidate and not dialog.candidate.assembly.instructions:
                     click(dialog.apply)
                 else:
                     failures.append(dialog.status.text())
@@ -54,6 +54,32 @@ def exercise(w,folder):
         with patch.object(Planner,"exec",enter):
             ui.import_file(str(files("diyilc")/"assets/schematics/board_audio.xml"))
         assert not failures,failures
+        from .readiness_ui import Inspector,EvidenceDialog
+        assert not ui.steps
+        ui.readiness()
+        app.processEvents()
+        panel=w.findChild(Inspector,"construction.readiness")
+        assert panel and panel.isVisible()
+        for ref in [*w.project.imported_schematic.ir.components,"@board","@wire"]:
+            issue,item=next((x,t) for x,t in panel.items if x.item==ref and x.action=="Record part")
+            panel.tree.setCurrentItem(item)
+            if issue.owner:assert w.selection==issue.owner
+            def supply():
+                d=app.activeModalWidget()
+                if not isinstance(d,EvidenceDialog):
+                    if d:d.reject()
+                    return
+                QTest.keyClicks(d.name,"Simulated test data only")
+                if d.rating.isVisible():
+                    QTest.keyClicks(d.rating,"16" if ref.startswith("C") else "2")
+                    QTest.keyClicks(d.stress,"5" if ref.startswith("C") else "1")
+                QTest.keyClick(d.check,Qt.Key.Key_Space)
+                d.submit()
+                if d.isVisible():d.reject()
+            QTimer.singleShot(60,supply)
+            click(panel.primary)
+            assert ref in w.project.assembly.board.reviews
+        panel.close()
         project=w.project
         assert len(ui.steps)==30 and len(analyze(project).nets)==8
         assert len(w.viewport.board_actors)==70

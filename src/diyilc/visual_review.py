@@ -128,7 +128,11 @@ class VisualSession(VisualRecord):
             if c.id not in protected and len(protected)<10000:protected[c.id]=c
         self.candidates=protected
 
-    def unresolved_count(self):return sum(c.page in self.selected_pages and c.state in ('PROPOSED','UNRESOLVED') and c.category!='text' and not c.evidence.get('noncomponent_geometry') for c in self.candidates.values())
+    def needs_review(self,c):
+        return (c.page in self.selected_pages and c.state in ('PROPOSED','UNRESOLVED')
+                and c.category!='text' and not c.evidence.get('noncomponent_geometry'))
+
+    def unresolved_count(self):return sum(map(self.needs_review,self.candidates.values()))
 
 def reconstruct(source,session):
     session=session.model_copy(deep=True)
@@ -184,6 +188,7 @@ def reconstruct(source,session):
             ref,pin=terminals[tuple(c.endpoints[0])];ir.components[ref].pins[pin].no_connect=True
             if any(c.endpoints[0] in p.endpoints for p in paths.values()):raise ValueError('Confirmed no-connect conflicts with a confirmed conductor')
     ir.review_notes.append('SOURCE-REVIEWED CONNECTIVITY. Layout comparison is consistency checking, not independent proof of visual-source correctness.')
+    session.provisional=bool(session.unresolved_count())
     if session.provisional:ir.issues.append('PROVISIONAL visual reconstruction: unresolved regions/connections remain ('+str(session.unresolved_count())+')')
     ir.visual_review=session
     return finalize(ir)

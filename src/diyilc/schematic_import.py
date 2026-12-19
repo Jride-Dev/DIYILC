@@ -53,6 +53,10 @@ def component(reference,symbol,value,properties=None,pins=None,description=''):
 
 def finalize(ir):
     for c in ir.components.values():
+        if c.kind=="potentiometer":
+            from .schematic_values import potentiometer
+            _,letter=potentiometer(c.value_text)
+            if letter:c.properties["taper_mark"]=letter
         for pin in c.pins.values():pin.function=pin_function(pin.function,c.kind,pin.number,c.symbol)
         if c.kind=='unknown':ir.issues.append(c.reference+': unresolved electrical symbol '+c.symbol)
         if c.normalized_unit and c.normalized_value is None:ir.issues.append(c.reference+': value not normalized: '+c.value_text)

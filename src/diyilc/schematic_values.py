@@ -20,7 +20,18 @@ def normalize_value(text,unit):
     if not math.isfinite(value) or unit!='V' and value<0:raise ValueError('Invalid finite '+unit+' value')
     return value
 
+def potentiometer(text):
+    """Preserve the marking. Taper conventions belong to specific manufacturers."""
+    match=re.fullmatch(r"([ABab])?\s*(\d+(?:\.\d+)?(?:[kKMR]\d*)?)\s*([ABab])?",text.strip())
+    if not match or (match[1] and match[3]):return None,""
+    try:return normalize_value(match[2],"Ω"),match[1] or match[3] or ""
+    except ValueError:return None,""
+
+
 def extract_value(text,kind):
+    if kind=="potentiometer":
+        value,_=potentiometer(text)
+        if value is not None:return value,"Ω"
     from .schematic_symbols import symbol_registry
     unit=symbol_registry().get(kind,symbol_registry()['unknown']).unit
     if not unit:return None,''
