@@ -146,6 +146,7 @@ class BuildTools:
         menu.addAction('Welcome',lambda: welcome(w,True))
         menu.addAction('Build from a schematic',self.import_file)
         menu.addAction('Audio attenuator example',self.example)
+        menu.addAction('Resolve build questions',self.guided)
         menu.addAction('Construction readiness',self.readiness)
         menu.addAction('Plan physical assembly…',self.plan_board)
         menu.addAction('Parts list',self.parts)
@@ -170,7 +171,8 @@ class BuildTools:
         line = row(box)
         button(line,'Parts list',self.parts)
         button(line,'Save project',lambda:w.save())
-        button(box,'Construction readiness',self.readiness,True)
+        button(box,'Resolve build questions',self.guided,True)
+        button(box,'Construction readiness',self.readiness)
         button(box,'Plan physical assembly…',self.plan_board)
         line=row(box)
         for title,preset in [('Top','top'),('Bottom','bottom'),('Isometric','iso'),('Step','step')]:
@@ -354,6 +356,14 @@ class BuildTools:
                 self.selector.setCurrentIndex(0)
                 self.go(0)
 
+    def guided(self):
+        from .guided_ui import Guided
+        p=self.w.project
+        if not (p.assembly and p.assembly.board and p.imported_schematic):
+            QMessageBox.information(self.w,"Resolve build questions","Plan a mixed perfboard first. For an attenuator use Check my work.")
+            return
+        Guided(self.w).exec()
+
     def readiness(self):
         from .readiness_ui import Inspector
         p=self.w.project
@@ -494,9 +504,7 @@ class BuildTools:
                     message = (f'{count} items still need review. An unclear crossing may join two wires or keep them separate. Open File → Review imported visual source and select the crossing.' if count else 'Source reviewed against the drawing. Image imports cannot generate construction steps.')
                 message += ' ' + ' '.join(s for s in link.warnings if 'High-voltage' in s)
             if p.assembly and p.assembly.board:
-                from .readiness import inspect,summary
-                message=summary(inspect(p))
-                self.detail.setText(message+" Open Construction readiness.")
+                self.detail.setText("Open Resolve build questions to check the drawing, choose real parts and inspect the board. This preview is for planning only.")
             else:self.detail.setText(str(error) if p.assembly else message)
         for b in (self.prev,self.next,self.mark,self.replay):
             b.setEnabled(bool(self.steps))

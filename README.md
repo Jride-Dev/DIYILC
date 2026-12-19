@@ -34,6 +34,8 @@ Both downloads are unsigned. [Check SHA-256](https://github.com/Jride-Dev/DIYILC
 3. Inspect schematic, 2D and 3D views; save and reopen your project.
 4. Review imported terminals, crossings and proposed nets before confirming them.
 
+For the Phase 9.5 development build, see [Resolve build questions](docs/guided_build_review.md) for a pictured walkthrough of schematic review, part selection and assembly checks.
+
 ## Actual application views
 
 ### Logical schematic

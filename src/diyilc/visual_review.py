@@ -25,7 +25,7 @@ class VisualCandidate(VisualRecord):
     routes:list[str]=Field(default_factory=list,max_length=100)
     net_name:str=''
     domain:Literal['signal','signal_ground','chassis_ground','protective_earth','reference','power']='signal'
-    decision:Literal['connected','unconnected','unknown']='unknown'
+    decision:Literal['connected','unconnected','unknown','covered']='unknown'
     unresolved:list[str]=Field(default_factory=list)
     corrections:list[str]=Field(default_factory=list)
     rotation:float=0
@@ -62,7 +62,7 @@ class VisualSession(VisualRecord):
                 if not component or pin not in component.pins:raise ValueError('Route terminal must belong to a confirmed component')
             if any(n.category=='no_connect' and n.state=='CONFIRMED' and any(e in c.endpoints for e in n.endpoints) for n in self.candidates.values()):raise ValueError('Explicit no-connect conflicts with this conductor; review one decision first')
         elif c.category in ('junction','crossing'):
-            if c.decision=='unknown':raise ValueError('Choose connected or unconnected explicitly')
+            if c.decision in ('unknown','covered'):raise ValueError('Choose connected or unconnected explicitly')
             if len(c.routes)<2 and not (c.decision=='unconnected' and c.evidence.get('incident_source_segments')):raise ValueError('Select at least two explicit route IDs')
             for route in c.routes:
                 path=self.candidates.get(route)
