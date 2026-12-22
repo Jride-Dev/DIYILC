@@ -146,6 +146,8 @@ class BuildTools:
         menu.addAction('Welcome',lambda: welcome(w,True))
         menu.addAction('Build from a schematic',self.import_file)
         menu.addAction('Audio attenuator example',self.example)
+        menu.addAction('Resolve build questions',self.guided)
+        menu.addAction('Construction readiness',self.readiness)
         menu.addAction('Plan physical assembly…',self.plan_board)
         menu.addAction('Parts list',self.parts)
         for title,preset in [('Component side','top'),('Solder side','bottom'),('Isometric','iso'),('Wiring view','wire'),('Current step','step')]:
@@ -169,6 +171,8 @@ class BuildTools:
         line = row(box)
         button(line,'Parts list',self.parts)
         button(line,'Save project',lambda:w.save())
+        button(box,'Resolve build questions',self.guided,True)
+        button(box,'Construction readiness',self.readiness)
         button(box,'Plan physical assembly…',self.plan_board)
         line=row(box)
         for title,preset in [('Top','top'),('Bottom','bottom'),('Isometric','iso'),('Step','step')]:
@@ -184,6 +188,10 @@ class BuildTools:
         self.replay = button(line,'Replay',lambda:self.go(0))
         self.next = button(line,'Next',lambda:self.go(1))
         self.mark = button(box,'Mark complete',self.complete,True)
+        self.checklist=QComboBox()
+        self.checklist.setObjectName("build.checklist")
+        self.checklist.activated.connect(lambda i:self.go(i-self.w.project.assembly.index))
+        box.addWidget(self.checklist)
         label(box,'Checkmarks track your progress only.')
         button(box,'Check my work',self.check)
         button(box,'Preview new jumper routes',self.rebuild)
@@ -348,13 +356,38 @@ class BuildTools:
                 self.selector.setCurrentIndex(0)
                 self.go(0)
 
-    def plan_board(self):
+    def guided(self):
+        from .guided_ui import Guided
+        p=self.w.project
+        if not (p.assembly and p.assembly.board and p.imported_schematic):
+            QMessageBox.information(self.w,"Resolve build questions","Plan a mixed perfboard first. For an attenuator use Check my work.")
+            return
+        Guided(self.w).exec()
+
+    def readiness(self):
+        from .readiness_ui import Inspector
+        p=self.w.project
+        if not (p.assembly and p.assembly.board and p.imported_schematic):
+            QMessageBox.information(self.w,"Construction readiness","Plan a mixed perfboard first. For an attenuator use Check my work.")
+            return
+        existing=self.w.findChild(Inspector,"construction.readiness")
+        if existing and existing.isVisible():
+            existing.reload()
+            existing.raise_()
+            return
+        panel=Inspector(self.w)
+        panel.move(self.w.mapToGlobal(self.w.rect().topLeft()))
+        panel.show()
+
+    def plan_board(self,ref=None):
         from .board_ui import Planner
         p=self.w.project
         if not p.imported_schematic or not p.imported_schematic.ir.components:
             QMessageBox.information(self.w,'Source needed','Import and review the source components first.')
             return
         dialog=Planner(p.imported_schematic.ir,self.w,p if p.assembly and p.assembly.board else None)
+        if ref in dialog.choices:
+            dialog.parts.selectRow(list(dialog.choices).index(ref))
         if dialog.exec():
             if not dialog.keep.isChecked() and QMessageBox.question(
                     self.w,"Replace layout?","This rebuilds the source layout and replaces manual placement, "
@@ -446,6 +479,8 @@ class BuildTools:
         self.network_button.setVisible(bool(p.imported_schematic))
         self.steps = []
         try:
+            if p.assembly and p.assembly.board and not p.assembly.instructions:
+                raise ValueError("Open construction readiness.")
             self.steps = plan(p)
             if [s.key for s in self.steps] != p.assembly.instructions:
                 self.steps = []
@@ -468,17 +503,25 @@ class BuildTools:
                     count = link.ir.visual_review.unresolved_count()
                     message = (f'{count} items still need review. An unclear crossing may join two wires or keep them separate. Open File → Review imported visual source and select the crossing.' if count else 'Source reviewed against the drawing. Image imports cannot generate construction steps.')
                 message += ' ' + ' '.join(s for s in link.warnings if 'High-voltage' in s)
-            self.detail.setText(str(error) if p.assembly else message)
+            if p.assembly and p.assembly.board:
+                self.detail.setText("Open Resolve build questions to check the drawing, choose real parts and inspect the board. This preview is for planning only.")
+            else:self.detail.setText(str(error) if p.assembly else message)
         for b in (self.prev,self.next,self.mark,self.replay):
             b.setEnabled(bool(self.steps))
+        self.checklist.setVisible(bool(self.steps and p.assembly.board))
         if self.steps:
-            self.status.setText('Structured source verified against imported connections\nPhysically routed · Grid and spacing checked')
+            self.status.setText('Connections matched within model\nPhysically routed · Grid and spacing checked')
             state = p.assembly
             i = min(state.index,len(self.steps)-1)
             step = self.steps[i]
+            if state.board:
+                self.checklist.clear()
+                self.checklist.addItems([("✓ " if s.key in state.completed else "○ ")+f"{j+1}. {s.title}" for j,s in enumerate(self.steps)])
+                self.checklist.setCurrentIndex(i)
             self.prev.setEnabled(i>0)
             self.next.setEnabled(i+1<len(self.steps))
-            self.count.setText(f'STEP {i+1} OF {len(self.steps)}    ·    {len(state.completed)} marked')
+            face=("Solder side" if step.underside else "Component side") if state.board else ""
+            self.count.setText(f'STEP {i+1} OF {len(self.steps)}    ·    {len(state.completed)} marked  {face}')
             self.title.setText(step.title)
             self.detail.setText(step.text)
             self.mark.setText('Undo checkmark' if step.key in state.completed else 'Mark complete')
@@ -499,8 +542,12 @@ class BuildTools:
         self.w.snapshot()
         if key in state.completed:
             state.completed.remove(key)
+            if state.board:state.board.completed_evidence.pop(key,None)
         else:
             state.completed.append(key)
+            if state.board:
+                from .board import step_evidence
+                state.board.completed_evidence[key]=step_evidence(self.w.project,self.steps[state.index])
         self.w.refresh(geometry=False)
 
     def details(self):

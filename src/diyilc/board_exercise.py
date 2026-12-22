@@ -33,7 +33,7 @@ def exercise(w,folder):
             def finish():
                 if dialog.worker:
                     QTimer.singleShot(50,finish)
-                elif dialog.candidate and dialog.candidate.assembly.instructions:
+                elif dialog.candidate and not dialog.candidate.assembly.instructions:
                     click(dialog.apply)
                 else:
                     failures.append(dialog.status.text())
@@ -54,6 +54,56 @@ def exercise(w,folder):
         with patch.object(Planner,"exec",enter):
             ui.import_file(str(files("diyilc")/"assets/schematics/board_audio.xml"))
         assert not failures,failures
+        from .readiness_ui import Inspector,EvidenceDialog
+        assert not ui.steps
+        ui.readiness()
+        app.processEvents()
+        panel=w.findChild(Inspector,"construction.readiness")
+        assert panel and panel.isVisible()
+        from .guided_ui import Guided
+        refs=list(w.project.imported_schematic.ir.components)
+        for index,ref in enumerate([*refs,"@board","@wire"]):
+            if index==0:
+                issue,item=next((x,t) for x,t in panel.items if x.item==ref and x.action=="Record part")
+                panel.tree.setCurrentItem(item)
+                if issue.owner:assert w.selection==issue.owner
+                action=panel.primary
+            else:
+                if index==1:
+                    panel.close()
+                    guided=Guided(w)
+                    guided.show()
+                    QTest.qWait(200)
+                    assert guided.q.action!="guide" and not ui.steps
+                row=next(i for i,q in enumerate(guided.questions) if ref in q.keys)
+                node=guided.nodes[row]
+                guided.tree.scrollToItem(node)
+                app.processEvents()
+                QTest.mouseClick(guided.tree.viewport(),Qt.MouseButton.LeftButton,
+                                 pos=guided.tree.visualItemRect(node).center())
+                assert ref in guided.q.keys
+                if ref in refs:
+                    guided.part.setCurrentIndex(guided.part.findData(ref))
+                    action=guided.record
+                else:action=guided.yes
+            def supply():
+                d=app.activeModalWidget()
+                if not isinstance(d,EvidenceDialog):
+                    if d:d.reject()
+                    return
+                QTest.keyClicks(d.name,"Simulated test data only")
+                if d.rating.isVisible():
+                    QTest.keyClicks(d.rating,"16" if ref.startswith("C") else "2")
+                    QTest.keyClicks(d.stress,"5" if ref.startswith("C") else "1")
+                QTest.keyClick(d.check,Qt.Key.Key_Space)
+                d.submit()
+                if d.isVisible():d.reject()
+            QTimer.singleShot(60,supply)
+            click(action)
+            assert ref in w.project.assembly.board.reviews
+        guided.tree.setCurrentItem(guided.nodes[-1])
+        assert guided.yes.isEnabled()
+        click(guided.yes)
         project=w.project
         assert len(ui.steps)==30 and len(analyze(project).nets)==8
         assert len(w.viewport.board_actors)==70
