@@ -1,5 +1,11 @@
 # Beta release notes
 
+## 0.9.0-beta.8
+
+Review proposed schematic paths and terminal connections, generate an editable perfboard layout and inspect placements and jumpers. Choose Resolve build questions to compare the drawing with actual parts. Instructions stay locked when required evidence is missing. The guide covers supported unpowered examples. Review every connection and physical part independently.
+
+[Install](INSTALLATION.md) · [Portable](PORTABLE_INSTALLATION.md) · [Update](UPDATING.md) · [Troubleshooting](TROUBLESHOOTING.md)
+
 ## 0.9.0-beta.4
 
 Use the installer to upgrade an existing Windows beta. Keep a backup of your projects. Save test edits to a new file, since older versions may reject files containing assembly progress.

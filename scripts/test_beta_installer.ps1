@@ -3,6 +3,7 @@ param(
     [Parameter(Mandatory=$true)][string]$ExpectedVersion,
     [Parameter(Mandatory=$true)][string]$OutputDirectory,
     [string]$PreviousInstaller,
+    [string]$Beta4Installer,
     [switch]$BootstrapOnly
 )
 $ErrorActionPreference='Stop'
@@ -115,7 +116,9 @@ try {
     Launch-And-Close (Join-Path $env:PUBLIC 'Desktop\DIYILC Beta.lnk') 'Desktop'
     Launch-And-Close (Join-Path $qaRoot 'projects\preserved project.diyilc') 'Existing project from another folder' 'Preserved legacy QA project'
     Run-Installed-Smoke 'fresh';Uninstall 'first'
-    Run-Setup $Installer 'reinstall';Assert-Installed;Run-Installed-Smoke 'reinstalled';Uninstall 'second'
+    Run-Setup $Installer 'reinstall';Assert-Installed
+    Run-Setup $Installer 'repair-in-place';Assert-Installed
+    Run-Installed-Smoke 'reinstalled';Uninstall 'second'
     if ($PreviousInstaller) {
         Run-Setup $PreviousInstaller 'previous-version'
         if (-not (Test-Path -LiteralPath $registry) -or (Get-ItemProperty -LiteralPath 'HKLM:\Software\DIYILC\Beta').ReleaseOrder -ge $expectedOrder) { throw 'Previous installer did not create an actual older compatible beta-channel installation' }
@@ -123,6 +126,13 @@ try {
         Run-Setup $PreviousInstaller 'downgrade-blocked' $true;Assert-Installed;Run-Installed-Smoke 'upgraded';Uninstall 'upgrade-final'
     } else {
         Run-Setup $Installer 'upgrade-seed';Run-Setup $Installer 'same-version-repair';Assert-Installed;Uninstall 'repair-final'
+    }
+    if ($Beta4Installer) {
+        Run-Setup $Beta4Installer 'beta4-seed'
+        if ((Get-Item -LiteralPath (Join-Path $installRoot 'DIYILC.exe')).VersionInfo.ProductVersion -ne '0.9.0-beta.4') { throw 'Incorrect beta.4 seed' }
+        Run-Setup $Installer 'beta4-upgrade';Assert-Installed
+        Run-Setup $Beta4Installer 'beta4-downgrade-blocked' $true
+        Assert-Installed;Run-Installed-Smoke 'from-beta4';Uninstall 'beta4-final'
     }
     $report=@{success=$true;expected_version=$ExpectedVersion;bootstrap_only=[bool]$BootstrapOnly;installer=(Get-FileHash -LiteralPath $Installer).Hash;installation_path=$installRoot;tests=$results;preserved_paths=$canaryPaths;clean_machine=$false;developer_environment_removed=$true;os=[Environment]::OSVersion.VersionString;account_context='elevated local administrator harness';application_token_note='Host harness is elevated; independent standard-user acceptance must be recorded separately'}
 } catch { $report=@{success=$false;error=$_.Exception.Message;tests=$results};$report | ConvertTo-Json -Depth 40 | Set-Content -LiteralPath (Join-Path $qaRoot 'installer-test.json') -Encoding UTF8;throw }

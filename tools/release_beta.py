@@ -62,6 +62,14 @@ def validate_reports(app, qa, portable, version, sha, installer_hash):
             qa["installer"] == installer_hash, "Installer acceptance mismatch")
     rows = qa["tests"]
     expected = {"fresh","reinstall","previous-version","upgrade","downgrade-blocked","upgrade-final"}
+    if re.fullmatch(r"0\.9\.0-beta\.\d+", version) and int(version.split(".")[-1]) >= 8:
+        require(tests["tests"] >= 742, "Test count below beta.8 baseline")
+        expected.update({"repair-in-place","beta4-seed","beta4-upgrade","beta4-downgrade-blocked","beta4-final"})
+        upgraded = next(row["installed_smoke"] for row in rows if row["scenario"] == "from-beta4")
+        validate_smoke(upgraded,version,sha)
+        for result in (app["smoke"],portable,upgraded):
+            board = result["perfboard"]
+            require(board["marked"] == board["steps"] == 30, "Incomplete guided assembly")
     require(expected <= {row["scenario"] for row in rows}, "Missing installer check")
     for scenario in ("fresh","reinstalled","upgraded"):
         item = next(row for row in rows if row["scenario"] == scenario and "installed_smoke" in row)

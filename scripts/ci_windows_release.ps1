@@ -18,12 +18,15 @@ if ((Get-FileHash $installer).Hash -ne $candidate.sha256) { throw 'Installer cop
 $previous=Join-Path $root 'build\previous-beta2.exe'
 Invoke-WebRequest 'https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.2/DIYILC-Setup-0.9.0-beta.2-x64.exe' -OutFile $previous
 if ((Get-FileHash $previous).Hash -ne '845D92D9D142A40D896836F1FA1C22AE7F9F98F480E8A2F86CD8E2F7FF47F534') { throw 'Previous installer hash mismatch' }
-& "$PSScriptRoot\test_beta_installer.ps1" -Installer $installer -ExpectedVersion $candidate.application_version -PreviousInstaller $previous -OutputDirectory "$root\build\ci-installer-acceptance"
+$beta4=Join-Path $root 'build\previous-beta4.exe'
+Invoke-WebRequest 'https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.4/DIYILC-Setup-0.9.0-beta.4-x64.exe' -OutFile $beta4
+if ((Get-FileHash $beta4).Hash -ne '6C4EAAFC31DDD1746102479B9296270625763CC21D094F4CA0797D86EFA81579') { throw 'Beta.4 seed hash mismatch' }
+& "$PSScriptRoot\test_beta_installer.ps1" -Beta4Installer $beta4 -Installer $installer -ExpectedVersion $candidate.application_version -PreviousInstaller $previous -OutputDirectory "$root\build\ci-installer-acceptance"
 $acceptance=Get-Content "$root\build\ci-installer-acceptance\installer-test.json" -Raw | ConvertFrom-Json
 if (-not $acceptance.success -or $acceptance.bootstrap_only -or $acceptance.installer -ne $candidate.sha256 -or 'upgrade' -notin @($acceptance.tests.scenario)) { throw 'Full installer/upgrade acceptance did not pass' }
 $zip=Join-Path $output ('DIYILC-Portable-'+$candidate.application_version+'-x64.zip')
 Compress-Archive -LiteralPath "$root\dist\DIYILC" -DestinationPath $zip -CompressionLevel Optimal
-$expanded=Join-Path $root 'build\ci-portable-extracted'
+$expanded=Join-Path $root 'build\ci portable extracted'
 Expand-Archive -LiteralPath $zip -DestinationPath $expanded
 # Compare every extracted payload file before executing the extracted copy.
 $original=@(Get-ChildItem "$root\dist\DIYILC" -File -Recurse)
@@ -36,7 +39,7 @@ foreach($file in $original) {
 }
 $env:PYTHONPATH='';$env:PYTHONHOME=''
 $smoke=Join-Path $output 'portable-smoke.json'
-$probe=Start-Process "$expanded\DIYILC\DIYILC.exe" -ArgumentList @('--phase9-smoke-test',$smoke) -WindowStyle Hidden -PassThru
+$probe=Start-Process "$expanded\DIYILC\DIYILC.exe" -WorkingDirectory "$expanded\DIYILC" -ArgumentList @('--phase9-smoke-test',$smoke) -WindowStyle Hidden -PassThru
 if (-not $probe.WaitForExit(240000)) { $probe.Kill();throw 'Extracted portable smoke timed out' }
 $portable=Get-Content $smoke -Raw|ConvertFrom-Json
 if ($probe.ExitCode -ne 0 -or -not $portable.success -or $portable.build.application_version -ne $candidate.application_version -or $portable.build.source_commit -ne $commit) { throw 'Extracted portable smoke failed' }
