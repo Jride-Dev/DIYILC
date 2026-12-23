@@ -1,5 +1,9 @@
 # DIYILC Release Notes
 
+## 0.9.0-beta.8
+
+[Release notes and both Windows downloads](https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.8). Review reconstructed nets, generate editable placements and jumpers, inspect construction blockers and resolve grouped questions. The guide requires verified evidence.
+
 ## 0.9.0-beta.2 — December 9, 2026
 
 Windows 11 x64 recognition beta with a recommended installer and optional portable ZIP: [download, update and extraction instructions](releases/v0.9.0-beta.2.md).

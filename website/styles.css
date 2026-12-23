@@ -15,3 +15,11 @@ dialog{background:#0c151c;color:var(--text);border:1px solid #466572;border-radi
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 
 @media(max-width:900px){html:not(.js) .site-header{height:auto;position:static}html:not(.js) .header-inner{flex-wrap:wrap}html:not(.js) .site-header nav{position:static;flex-basis:100%;padding:12px 0;border:0}}
+
+.install-help{display:flex;flex-wrap:wrap;gap:.7rem 1.4rem;margin:0 0 1.6rem;font-size:.94rem}
+.install-help a,.install-compare caption{color:#78e6d2;font-weight:600}
+.install-help a:hover,.install-help a:focus-visible{text-decoration:underline}
+.install-compare{width:100%;margin-top:2rem;border-collapse:collapse;text-align:left;font-size:.96rem;line-height:1.5}
+.install-compare caption{text-align:left;padding-bottom:.6rem;font-size:1.14rem}
+.install-compare th,.install-compare td{padding:.8rem;border-bottom:1px solid #385063;vertical-align:top}
+@media(max-width:600px){.install-compare{font-size:.84rem}.install-compare th,.install-compare td{padding:.6rem .24rem;overflow-wrap:anywhere}.install-help{gap:.7rem 1rem}}

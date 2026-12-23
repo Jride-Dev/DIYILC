@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.0-beta.8
+
+[Release notes and both Windows downloads](https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.8). Review reconstructed nets, generate editable placements and jumpers, inspect construction blockers and resolve grouped questions. The guide requires verified evidence.
+
 ## 0.9.0-beta.1
 
 First locally validated Windows installer beta: linked schematic/2D/3D projects, component catalog, wires/cables/shields, KiCad import, assisted PDF/SVG/image recognition and net review, diagnostics and file association. Preserves 46 accepted GLBs and original CAD. The frozen build passed 604 tests and recorded Windows 11 installer/upgrade/uninstall/standard-user/Sandbox checks.

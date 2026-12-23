@@ -1,6 +1,6 @@
 # DIYILC documentation
 
-Start with [installation](getting-started/installation.md) and [quick start](beta/QUICK_START.md).
+Start with [illustrated installation](../INSTALL.md) and [quick start](beta/QUICK_START.md).
 
 | Task | Guide |
 | --- | --- |
