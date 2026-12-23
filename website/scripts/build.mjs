@@ -27,7 +27,8 @@ const gallery = [
 ];
 const docs = [
   ['Getting started','A first tour of the workspaces and controls.','docs/beta/QUICK_START.md'],
-  ['Installation & updates','Install once, update in place, or choose portable.',`docs/releases/${release.tag}.md`],
+  ['Installation & updates','Install once, update in place, or choose portable.','INSTALL.md'],
+  ['Resolve build questions','Check the drawing, parts and jumper routes before assembly.','docs/guided_build_review.md'],
   ['Creating projects','Local files, Save/Open and project compatibility.','docs/user-guide/README.md'],
   ['Component placement','Parts, dimensions and provisional properties.','docs/components/README.md'],
   ['Wiring components','Wire endpoints, editable routes and grounding.','docs/wiring/README.md'],

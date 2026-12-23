@@ -2,7 +2,7 @@
 
 [Documentation](../README.md) · [Beta testing](../BETA_TESTING.md)
 
-**Which download is the installer?** Use [v0.9.0-beta.1](https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.1) and its setup EXE/checksum. A source ZIP is not an installer. Check [publication status](../developers/publication.md).
+**Which download is the installer?** Choose [Windows Installer](https://jride-dev.github.io/DIYILC/#download). See [installation](../../INSTALL.md) and [Windows troubleshooting](../beta/TROUBLESHOOTING.md).
 
 **Unknown publisher?** This beta is unsigned. Verify the official SHA256 and follow your administrator's software policy. A checksum is not a trusted signature.
 

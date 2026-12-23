@@ -183,23 +183,30 @@ def update_downloads(data):
     folder = rf"%LOCALAPPDATA%\Programs\DIYILC-Portable-{version}"
     content = f"""## Windows 11 x64 • {version}
 
-**[Download the Windows installer]({data['installer']['url']})** (recommended). Close DIYILC and run Setup to upgrade the existing beta. Setup requires administrator consent and preserves projects and settings.
+**[Download Windows Installer — Recommended]({data['installer']['url']})** · [Download Portable ZIP]({data['portable']['url']}) · [Installation Instructions](INSTALL.md)
 
-**[Optional portable ZIP]({data['portable']['url']})**. You need only one format. Close DIYILC and extract the entire ZIP to a new, empty `{folder}` folder. Run `{folder}\\DIYILC\\DIYILC.exe`. Keep projects outside the folder. The portable copy leaves your installed beta unchanged.
+Choose **one** format. Both packages are unsigned. [Check SHA-256]({data['checksumUrl']}) before running. Skip GitHub's Source code archives.
 
-Both downloads are unsigned. [Check SHA-256]({data['checksumUrl']}) before running. See [release notes and installation instructions](docs/releases/{data['tag']}.md) and [portable updates and rollback](docs/beta/INSTALLATION.md). GitHub source archives require a development environment.
+| Format | What to do | Updates |
+|---|---|---|
+| Installer | Close DIYILC, run Setup and approve administrator access if trusted. | Upgrades in place and preserves projects and settings. |
+| Portable ZIP | Extract All into a new empty folder. Keep _internal beside DIYILC.exe. | Use a fresh folder and update your shortcuts. |
+
+For portable, extract to `{folder}` and run `{folder}\\DIYILC\\DIYILC.exe`. Keep projects outside the program folder. [Updating](docs/beta/UPDATING.md)
+
+[Getting Started](docs/beta/QUICK_START.md) · [User Documentation](docs/README.md) · [Report a Bug]({URL}/issues/new/choose) · [Discussions]({URL}/discussions) · [Release Notes]({data['releaseUrl']})
 """
     readme.write_text(text.split(start)[0]+start+"\n"+content+end+text.split(end)[1],encoding="utf-8")
     (ROOT/"website/data/release.json").write_text(json.dumps(data,indent=2)+"\n",encoding="utf-8")
 
 
-def verify(tag,sha,paths,app,qa):
+def verify(tag,sha,paths,app,qa,run_id):
     release = api("releases/tags/"+tag)
     require(release["prerelease"] and not release["draft"] and release["tag_name"]==tag
             and api("commits/"+tag)["sha"]==sha,"Published source mismatch")
     check_assets(release,paths)
     data = dict(version=tag[1:],tag=tag,releaseUrl=release["html_url"],platform="Windows 11 x64",
-                unsigned=True,checkedAt=str(datetime.date.today()),sourceCommit=sha,
+                unsigned=True,checkedAt=str(datetime.date.today()),sourceCommit=sha,validationRun=run_id,
                 acceptedAssets=app["smoke"]["accepted_assets_hash_verified"],
                 regressionTests=app["regression_tests"]["tests"],installerSteps=len(qa["tests"]))
     for key,path in zip(("installer","portable","checksums"),paths):
@@ -234,9 +241,13 @@ def main():
         tag,paths,notes,app,qa = candidate(args.run,args.source,Path(temp))
         if args.publish:
             require(args.publish==tag,"Authorization does not match candidate version")
+            from release_sync import check_phases, check_run, in_main
+            check_phases()
+            check_run(api(f"actions/runs/{args.run}"), args.source)
+            require(in_main(args.source), "Release commit is absent from main")
             publish(tag,args.source,paths,notes)
         if args.verify_public or args.publish:
-            verify(tag,args.source,paths,app,qa)
+            verify(tag,args.source,paths,app,qa,args.run)
 
 
 if __name__=="__main__":

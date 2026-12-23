@@ -7,13 +7,20 @@ An offline electronics schematic and physical layout editor for guitars, bass gu
 **[Official website](https://jride-dev.github.io/DIYILC/)** · [Documentation portal](https://jride-dev.github.io/DIYILC/#documentation) · [Downloads and update instructions](https://jride-dev.github.io/DIYILC/#download)
 
 <!-- beta-downloads -->
-## Windows 11 x64 • 0.9.0-beta.4
+## Windows 11 x64 • 0.9.0-beta.8
 
-**[Download the Windows installer](https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.4/DIYILC-Setup-0.9.0-beta.4-x64.exe)** (recommended). Close DIYILC and run Setup to upgrade the existing beta. Setup requires administrator consent and preserves projects and settings.
+**[Download Windows Installer — Recommended](https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.8/DIYILC-Setup-0.9.0-beta.8-x64.exe)** · [Download Portable ZIP](https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.8/DIYILC-Portable-0.9.0-beta.8-x64.zip) · [Installation Instructions](INSTALL.md)
 
-**[Optional portable ZIP](https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.4/DIYILC-Portable-0.9.0-beta.4-x64.zip)**. You need only one format. Close DIYILC and extract the entire ZIP to a new, empty `%LOCALAPPDATA%\Programs\DIYILC-Portable-0.9.0-beta.4` folder. Run `%LOCALAPPDATA%\Programs\DIYILC-Portable-0.9.0-beta.4\DIYILC\DIYILC.exe`. Keep projects outside the folder. The portable copy leaves your installed beta unchanged.
+Choose **one** format. Both packages are unsigned. [Check SHA-256](https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.8/SHA256SUMS.txt) before running. Skip GitHub's Source code archives.
 
-Both downloads are unsigned. [Check SHA-256](https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.4/SHA256SUMS.txt) before running. See [release notes and installation instructions](docs/releases/v0.9.0-beta.4.md) and [portable updates and rollback](docs/beta/INSTALLATION.md). GitHub source archives require a development environment.
+| Format | What to do | Updates |
+|---|---|---|
+| Installer | Close DIYILC, run Setup and approve administrator access if trusted. | Upgrades in place and preserves projects and settings. |
+| Portable ZIP | Extract All into a new empty folder. Keep _internal beside DIYILC.exe. | Use a fresh folder and update your shortcuts. |
+
+For portable, extract to `%LOCALAPPDATA%\Programs\DIYILC-Portable-0.9.0-beta.8` and run `%LOCALAPPDATA%\Programs\DIYILC-Portable-0.9.0-beta.8\DIYILC\DIYILC.exe`. Keep projects outside the program folder. [Updating](docs/beta/UPDATING.md)
+
+[Getting Started](docs/beta/QUICK_START.md) · [User Documentation](docs/README.md) · [Report a Bug](https://github.com/Jride-Dev/DIYILC/issues/new/choose) · [Discussions](https://github.com/Jride-Dev/DIYILC/discussions) · [Release Notes](https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.8)
 <!-- /beta-downloads -->
 
 ## Features
@@ -25,6 +32,8 @@ Both downloads are unsigned. [Check SHA-256](https://github.com/Jride-Dev/DIYILC
 - Structured KiCad schematic/netlist import and source-to-layout connectivity comparison.
 - PDF, SVG, PNG and JPG/JPEG import, optional offline OCR and assisted symbol/value/electrical reconstruction.
 - Provisional nets with explicit confirm/reject/split/merge and manual correction.
+- Generate editable perfboard placements and jumper routes from supported reviewed circuits.
+- Resolve build questions with source crops, part previews and board checks. Missing evidence keeps assembly instructions locked.
 - Local .diyilc projects, undo/redo, SVG/PNG export and user-controlled diagnostics.
 
 ## Start here
@@ -34,7 +43,7 @@ Both downloads are unsigned. [Check SHA-256](https://github.com/Jride-Dev/DIYILC
 3. Inspect schematic, 2D and 3D views; save and reopen your project.
 4. Review imported terminals, crossings and proposed nets before confirming them.
 
-For the Phase 9.5 development build, see [Resolve build questions](docs/guided_build_review.md) for a pictured walkthrough of schematic review, part selection and assembly checks.
+For a generated perfboard layout, see [Resolve build questions](docs/guided_build_review.md) for a pictured walkthrough of schematic review, part selection and assembly checks.
 
 ## Actual application views
 

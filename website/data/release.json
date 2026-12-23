@@ -1,25 +1,26 @@
 {
-  "version": "0.9.0-beta.4",
-  "tag": "v0.9.0-beta.4",
-  "releaseUrl": "https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.4",
+  "version": "0.9.0-beta.8",
+  "tag": "v0.9.0-beta.8",
+  "releaseUrl": "https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.8",
   "platform": "Windows 11 x64",
   "unsigned": true,
-  "checkedAt": "2026-12-17",
-  "sourceCommit": "7242d199a3a70cf52bcf4ac3a524f869f77e04d2",
+  "checkedAt": "2026-12-22",
+  "sourceCommit": "c307123b11468ed3c16e7b7440d2e53157f5199c",
+  "validationRun": 51231655034,
   "acceptedAssets": 46,
-  "regressionTests": 671,
-  "installerSteps": 17,
+  "regressionTests": 742,
+  "installerSteps": 24,
   "installer": {
-    "name": "DIYILC-Setup-0.9.0-beta.4-x64.exe",
-    "url": "https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.4/DIYILC-Setup-0.9.0-beta.4-x64.exe",
-    "bytes": 166129348,
-    "sha256": "6C4EAAFC31DDD1746102479B9296270625763CC21D094F4CA0797D86EFA81579"
+    "name": "DIYILC-Setup-0.9.0-beta.8-x64.exe",
+    "url": "https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.8/DIYILC-Setup-0.9.0-beta.8-x64.exe",
+    "bytes": 166541348,
+    "sha256": "5C279C4CF9EC7330131B10865C358BB24E1473515D921593838AF0F2B8F0DE89"
   },
   "portable": {
-    "name": "DIYILC-Portable-0.9.0-beta.4-x64.zip",
-    "url": "https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.4/DIYILC-Portable-0.9.0-beta.4-x64.zip",
-    "bytes": 249907641,
-    "sha256": "05B9543323566C7468DE79A966C2DBA9BF2C868290641552C1691FC99BF21E89"
+    "name": "DIYILC-Portable-0.9.0-beta.8-x64.zip",
+    "url": "https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.8/DIYILC-Portable-0.9.0-beta.8-x64.zip",
+    "bytes": 250130908,
+    "sha256": "2D2403848538320D3223CE47AB6F86EC8A671227EA8DB5DDFC205B1EA2D82A80"
   },
-  "checksumUrl": "https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.4/SHA256SUMS.txt"
+  "checksumUrl": "https://github.com/Jride-Dev/DIYILC/releases/download/v0.9.0-beta.8/SHA256SUMS.txt"
 }

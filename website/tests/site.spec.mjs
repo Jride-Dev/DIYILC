@@ -19,11 +19,17 @@ for(const [name,width,height] of [['mobile-small',320,800],['mobile',390,844],['
     await page.locator('#screenshots').scrollIntoViewIfNeeded();
     for(const img of await page.locator('.gallery-grid img').all()) {await img.scrollIntoViewIfNeeded();await expect(img).toHaveJSProperty('complete',true);expect(await img.evaluate(i=>i.naturalWidth)).toBeGreaterThan(0);expect((await img.getAttribute('alt')).length).toBeGreaterThan(20);}
     expect(new Set(await page.locator('.gallery-grid a').evaluateAll(items=>items.map(i=>i.href))).size).toBe(7);
-    await expect(page.locator('.docs-grid a')).toHaveCount(11);
+    await expect(page.locator('.docs-grid a')).toHaveCount(12);
+    await expect(page.locator('.docs-grid a[href$="/docs/guided_build_review.md"]')).toBeVisible();
+    await expect(page.locator('.install-help a[href$="/INSTALL.md"]')).toBeVisible();
+    await expect(page.locator('.install-compare tbody tr')).toHaveCount(2);
+    await expect(page.locator('.install-help a[href*="/releases/tag/"]')).toHaveAttribute('href',release.releaseUrl);
     expect(errors).toEqual([]);
     if(evidence&&(name==='desktop'||name==='mobile')){
       await fs.mkdir(evidence,{recursive:true});await page.goto('./');await page.screenshot({path:path.join(evidence,name+'-home.png')});
-      await page.locator('#download').scrollIntoViewIfNeeded();await page.screenshot({path:path.join(evidence,name+'-download.png')});
+      await page.locator('#download').evaluate(node=>node.scrollIntoView({block:'start',behavior:'instant'}));
+      await page.screenshot({path:path.join(evidence,name+'-download.png')});
+      await page.locator('#download').screenshot({path:path.join(evidence,name+'-options.png'),animations:'disabled'});
       await fs.writeFile(path.join(evidence,name+'-browser.json'),JSON.stringify({browser:browser.version(),width,height,scope:'Headless Chromium viewport emulation; not physical-device or Safari testing'},null,2));
     }
   });

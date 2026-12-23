@@ -26,7 +26,10 @@ assert.equal(commit.sha,meta.sourceCommit);
 const prefix = site+'download/'+meta.tag+'/';
 assert.equal(meta.checksumUrl,prefix+'SHA256SUMS.txt');
 const sums = (await (await request(meta.checksumUrl)).text()).trim().split(/\r?\n/);
-for (const item of [meta.installer,meta.portable]) {
+assert.equal(sums.length,2,'Expected two checksum lines');
+for (const [kind,item] of [['Setup',meta.installer],['Portable',meta.portable]]) {
+  assert.equal(item.name,`DIYILC-${kind}-${meta.version}-x64.${kind==='Setup'?'exe':'zip'}`);
+  assert.match(item.sha256,/^[A-F0-9]{64}$/);
   const asset = release.assets.find(a=>a.name===item.name);
   assert.equal(asset?.state,'uploaded');
   assert.equal(asset.size,item.bytes);

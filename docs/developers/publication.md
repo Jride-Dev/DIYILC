@@ -2,6 +2,8 @@
 
 [Documentation](../README.md) · [Licensing](licensing.md)
 
+For current releases, use [Windows beta publication](../RELEASE_MANAGEMENT.md). The following historical record describes the original beta.1 publication.
+
 ## Audited starting state
 
 PR [#1](https://github.com/Jride-Dev/DIYILC/pull/1) is merged. Public main contains README, GPL-3.0 LICENSE, CONTRIBUTING and three beta guides. No application source, tags or releases were published at the Phase 8.7 audit. Private vulnerability reporting is disabled; Issues and Wiki features are enabled.

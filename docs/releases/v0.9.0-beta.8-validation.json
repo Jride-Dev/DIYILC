@@ -1,0 +1,94 @@
+{
+  "source": "c307123b11468ed3c16e7b7440d2e53157f5199c",
+  "windows_run": "https://github.com/Jride-Dev/DIYILC/actions/runs/51231655034",
+  "platform": "Microsoft Windows NT 10.0.26100.0",
+  "python": "3.14.11",
+  "dependencies": {
+    "PySide6": "6.12.0",
+    "PySide6-Pdf": "6.12.0.140",
+    "vtk": "9.7.3",
+    "pydantic": "2.14.4",
+    "pyinstaller": "6.22.3",
+    "pypdf": "7.3.0",
+    "opencv-python-headless": "5.1.0.95",
+    "rapidocr": "3.10.0",
+    "onnxruntime": "1.32.0"
+  },
+  "tests": {
+    "tests": 742,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "payload_file_count": 1273,
+  "accepted_glb": 46,
+  "practice_board": {
+    "parts": 10,
+    "jumpers": 18,
+    "nets": 8,
+    "steps": 30,
+    "marked": 30
+  },
+  "installer_account": "elevated local administrator harness",
+  "installer_checks": [
+    "fresh",
+    "Start Menu",
+    "Desktop",
+    "Existing project from another folder",
+    "fresh-Explorer-association",
+    "fresh",
+    "first",
+    "reinstall",
+    "repair-in-place",
+    "reinstalled-Explorer-association",
+    "reinstalled",
+    "second",
+    "previous-version",
+    "upgrade",
+    "downgrade-blocked",
+    "upgraded-Explorer-association",
+    "upgraded",
+    "upgrade-final",
+    "beta4-seed",
+    "beta4-upgrade",
+    "beta4-downgrade-blocked",
+    "from-beta4-Explorer-association",
+    "from-beta4",
+    "beta4-final"
+  ],
+  "portable_extraction": true,
+  "signing": "unsigned",
+  "assets": {
+    "DIYILC-Setup-0.9.0-beta.8-x64.exe": {
+      "bytes": 166541348,
+      "sha256": "5C279C4CF9EC7330131B10865C358BB24E1473515D921593838AF0F2B8F0DE89"
+    },
+    "DIYILC-Portable-0.9.0-beta.8-x64.zip": {
+      "bytes": 250130908,
+      "sha256": "2D2403848538320D3223CE47AB6F86EC8A671227EA8DB5DDFC205B1EA2D82A80"
+    },
+    "SHA256SUMS.txt": {
+      "bytes": 205,
+      "sha256": "1228A4A6D6F2A78AEF2E7FDB2B29EB647200C92E91CE3AD098666608212A8C33"
+    }
+  },
+  "public_downloads": {
+    "anonymous_sha256_and_size_match": true,
+    "checksum_file_matches": true,
+    "installed": {
+      "success": true,
+      "application_context": "Sandbox ExistingLogin (high integrity)",
+      "source_checkout_mapped": false,
+      "external_python_present": false,
+      "standard_user_token": false,
+      "fresh_install_uninstall_data_preservation": true
+    },
+    "portable": {
+      "platform": "Windows 11 Pro x64",
+      "token": "medium integrity, Administrators member",
+      "smoke": true,
+      "ocr": true,
+      "save_reload": true
+    }
+  }
+}

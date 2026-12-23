@@ -1,6 +1,8 @@
 # DIYILC Wiki
 
-Do-It-Yourself Instrument Layout Creator — Windows beta 0.9.0-beta.1. Recognition remains experimental; review electrical proposals.
+Do-It-Yourself Instrument Layout Creator for Windows 11 x64. [Official downloads](https://jride-dev.github.io/DIYILC/#download) · [Installer and portable instructions](Installation) · [Release notes](https://github.com/Jride-Dev/DIYILC/releases)
+
+Check proposed connections and actual parts before using the assembly guide.
 
 - [Getting started](Getting-Started)
 - [Installation](Installation)

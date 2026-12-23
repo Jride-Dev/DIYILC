@@ -1,16 +1,6 @@
-# DIYILC Beta Testing
+# DIYILC beta testing
 
-Version: **0.9.0-beta.1** (Windows 11 x64). This software is under active development.
-
-## Install
-
-Use the official [0.9.0-beta.1 prerelease](https://github.com/Jride-Dev/DIYILC/releases/tag/v0.9.0-beta.1). Its uploaded installer was downloaded and its SHA256 independently compared with the validated local file. Repository source ZIPs are not Windows installers.
-
-Verify the checksum of `DIYILC-Setup-0.9.0-beta.1-x64.exe`:
-
-`B87690B2B43E55C15F1773863EC1EE5F65CD706E2EC822CB001727CC39AB5945`
-
-The installer is **unsigned**. Normal operation requires no administrator privileges, but per-machine installation asks for administrator consent. Windows 10 compatibility is unverified.
+Use [official downloads](https://jride-dev.github.io/DIYILC/#download) and the [Windows 11 x64 installation guide](../INSTALL.md). Choose one format. Verify the file against SHA256SUMS.txt for that release. These beta packages are unsigned.
 
 ## Suggested test session
 
