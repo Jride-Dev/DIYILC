@@ -149,7 +149,8 @@ class VisualWorkspace(QDialog):
     def toggle_crossing(self):
         c=self.session.candidates.get(self.selected)
         if not c or c.category not in ('junction','crossing'):self.warn('Select a source crossing or junction');return
-        self.snapshot();c.decision={'unknown':'unconnected','unconnected':'connected','connected':'unknown'}[c.decision];c.state='PROPOSED';c.corrections.append('User changed crossing decision to '+c.decision)
+        self.snapshot();c.evidence.pop('guided_review',None)
+        c.decision={'covered':'unknown','unknown':'unconnected','unconnected':'connected','connected':'unknown'}[c.decision];c.state='PROPOSED';c.corrections.append('User changed crossing decision to '+c.decision)
         c.unresolved=[] if c.decision=='unconnected' else ['Review conductor routes before accepting this junction'];self.refresh_tree();self.redraw()
 
     def auto_trace(self):
@@ -346,7 +347,7 @@ class VisualWorkspace(QDialog):
         else:self.evidence_summary.setText(c.method+'\n'+json.dumps(c.evidence,ensure_ascii=False)[:1400])
         if c.category=='component':self.editing_component=c.id
         for widget,value in ((self.reference,c.reference),(self.value,c.value if c.category=='component' else c.text),(self.pins,', '.join(p+':'+f for p,f in c.functions.items())),(self.net,c.net_name)):widget.setText(value)
-        self.kind.setCurrentText(c.kind);self.domain.setCurrentText(c.domain);self.decision.setCurrentText(c.decision);self.rotation.setValue(c.rotation);self.pin.clear();self.pin.addItems(list(c.functions))
+        self.kind.setCurrentText(c.kind);self.domain.setCurrentText(c.domain);self.decision.setCurrentText('unknown' if c.decision=='covered' else c.decision);self.rotation.setValue(c.rotation);self.pin.clear();self.pin.addItems(list(c.functions))
         if hasattr(self,'logical_preview') and self.logical_preview.project and c.category=='component':
             link=self.logical_preview.project.imported_schematic
             cid=link.component_ids.get(c.reference)

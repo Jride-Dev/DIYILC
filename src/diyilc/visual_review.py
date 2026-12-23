@@ -25,7 +25,7 @@ class VisualCandidate(VisualRecord):
     routes:list[str]=Field(default_factory=list,max_length=100)
     net_name:str=''
     domain:Literal['signal','signal_ground','chassis_ground','protective_earth','reference','power']='signal'
-    decision:Literal['connected','unconnected','unknown']='unknown'
+    decision:Literal['connected','unconnected','unknown','covered']='unknown'
     unresolved:list[str]=Field(default_factory=list)
     corrections:list[str]=Field(default_factory=list)
     rotation:float=0
@@ -62,7 +62,7 @@ class VisualSession(VisualRecord):
                 if not component or pin not in component.pins:raise ValueError('Route terminal must belong to a confirmed component')
             if any(n.category=='no_connect' and n.state=='CONFIRMED' and any(e in c.endpoints for e in n.endpoints) for n in self.candidates.values()):raise ValueError('Explicit no-connect conflicts with this conductor; review one decision first')
         elif c.category in ('junction','crossing'):
-            if c.decision=='unknown':raise ValueError('Choose connected or unconnected explicitly')
+            if c.decision in ('unknown','covered'):raise ValueError('Choose connected or unconnected explicitly')
             if len(c.routes)<2 and not (c.decision=='unconnected' and c.evidence.get('incident_source_segments')):raise ValueError('Select at least two explicit route IDs')
             for route in c.routes:
                 path=self.candidates.get(route)
@@ -128,7 +128,11 @@ class VisualSession(VisualRecord):
             if c.id not in protected and len(protected)<10000:protected[c.id]=c
         self.candidates=protected
 
-    def unresolved_count(self):return sum(c.page in self.selected_pages and c.state in ('PROPOSED','UNRESOLVED') and c.category!='text' and not c.evidence.get('noncomponent_geometry') for c in self.candidates.values())
+    def needs_review(self,c):
+        return (c.page in self.selected_pages and c.state in ('PROPOSED','UNRESOLVED')
+                and c.category!='text' and not c.evidence.get('noncomponent_geometry'))
+
+    def unresolved_count(self):return sum(map(self.needs_review,self.candidates.values()))
 
 def reconstruct(source,session):
     session=session.model_copy(deep=True)
@@ -184,6 +188,7 @@ def reconstruct(source,session):
             ref,pin=terminals[tuple(c.endpoints[0])];ir.components[ref].pins[pin].no_connect=True
             if any(c.endpoints[0] in p.endpoints for p in paths.values()):raise ValueError('Confirmed no-connect conflicts with a confirmed conductor')
     ir.review_notes.append('SOURCE-REVIEWED CONNECTIVITY. Layout comparison is consistency checking, not independent proof of visual-source correctness.')
+    session.provisional=bool(session.unresolved_count())
     if session.provisional:ir.issues.append('PROVISIONAL visual reconstruction: unresolved regions/connections remain ('+str(session.unresolved_count())+')')
     ir.visual_review=session
     return finalize(ir)
